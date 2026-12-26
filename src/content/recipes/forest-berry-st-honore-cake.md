@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 50
     milliliters: 55.4505
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 10 g honey
@@ -149,7 +149,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 11
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 g agar powder
@@ -174,9 +174,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 349
-    energyKj: 1461
+    energyKj: 1462
     protein_g: 6.8
-    fat_g: 20.4
+    fat_g: 20.3
     satFat_g: 4.2
     carbs_g: 35.5
     fiber_g: 3.1
@@ -198,14 +198,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 21.9
+    nrf: 11.2
+    nr: 22.6
     lim: 11.4
     penalties:
       satFat: 6
@@ -224,7 +224,7 @@ nutrition:
   micronutrients:
     manganese: 40
     selenium: 26
-    vitE: 19
+    vitE: 21
     copper: 16
     thiamin: 14
     folate: 13

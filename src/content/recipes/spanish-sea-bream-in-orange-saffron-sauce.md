@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -121,15 +121,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2481
+    energyKcal: 594
+    energyKj: 2486
     protein_g: 42.7
-    fat_g: 40.7
+    fat_g: 40.4
     satFat_g: 6.3
     carbs_g: 16.2
     fiber_g: 1.6
     sugar_g: 10.1
-    sodium_mg: 267
+    sodium_mg: 266
     availableCarb_g: 14.6
   glycemic:
     gi: 36
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.4
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.029
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 43.9
+    nrf: 36.2
+    nr: 46
     lim: 9.8
     penalties:
       satFat: 5.3
       freeSugar: 2.5
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "sea bream fillets"
@@ -172,12 +172,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 198
-    vitK: 117
+    vitK: 116
     niacin: 96
     vitC: 62
     vitB6: 56
+    vitE: 52
     phosphorus: 43
-    vitE: 37
     potassium: 28
     vitD: 25
     magnesium: 21
@@ -220,6 +220,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp baking powder
@@ -117,15 +117,15 @@ nutrition:
     version: "2023"
     coverage: 0.7
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 57.2
+    nrf: 50.7
+    nr: 57.5
     lim: 6.8
     penalties:
       satFat: 4.8
@@ -179,6 +179,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

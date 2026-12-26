@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g shelled walnuts
@@ -96,10 +96,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1096
-    energyKj: 4587
+    energyKcal: 1097
+    energyKj: 4590
     protein_g: 35.4
-    fat_g: 63.3
+    fat_g: 63.1
     satFat_g: 17.5
     carbs_g: 102.7
     fiber_g: 9.6
@@ -121,15 +121,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 36
+    nrf: 23.7
+    nr: 36.5
     lim: 12.8
     penalties:
       satFat: 8
@@ -150,8 +150,8 @@ nutrition:
     manganese: 86
     vitA: 77
     copper: 71
+    vitE: 60
     folate: 55
-    vitE: 54
     magnesium: 43
     riboflavin: 35
     calcium: 34
@@ -166,7 +166,7 @@ nutrition:
     thiamin: 17
     vitB12: 13
   processing:
-    minimallyProcessedPct: 27.7
+    minimallyProcessedPct: 27.8
     ultraProcessedPct: 10.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -197,6 +197,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

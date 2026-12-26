@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 209.3
     milliliters: 229.1954
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -75,14 +75,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 841
+    energyKj: 842
     protein_g: 3.7
-    fat_g: 15.6
-    satFat_g: 2.1
+    fat_g: 15.5
+    satFat_g: 2.2
     carbs_g: 12.4
     fiber_g: 1.2
     sugar_g: 7.2
-    sodium_mg: 17
+    sodium_mg: 16
     availableCarb_g: 11.2
   glycemic:
     gi: 62
@@ -99,14 +99,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 17.5
+    nrf: 7.1
+    nr: 19.6
     lim: 12.5
     penalties:
       satFat: 5.3
@@ -115,7 +115,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 39
       - name: "ground walnuts and hazelnuts"
         pct: 29
       - name: "honey"
@@ -125,8 +125,8 @@ nutrition:
   micronutrients:
     manganese: 22
     copper: 19
+    vitE: 15
     selenium: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

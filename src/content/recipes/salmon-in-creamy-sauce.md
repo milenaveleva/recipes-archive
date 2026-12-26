@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp tomato paste
@@ -119,7 +119,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 648
-    energyKj: 2711
+    energyKj: 2712
     protein_g: 44.9
     fat_g: 46.2
     satFat_g: 8.2
@@ -143,15 +143,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 45.1
+    nrf: 35.2
+    nr: 45.5
     lim: 10.3
     penalties:
       satFat: 6.3
@@ -174,7 +174,7 @@ nutrition:
     vitD: 88
     vitK: 81
     vitB6: 81
-    vitE: 73
+    vitE: 76
     pantothenicAcid: 56
     phosphorus: 45
     thiamin: 38
@@ -221,6 +221,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

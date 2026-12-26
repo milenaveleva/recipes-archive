@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g canned chopped tomatoes
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1657
-    energyKj: 6935
+    energyKcal: 1658
+    energyKj: 6937
     protein_g: 80.6
-    fat_g: 66.4
+    fat_g: 66.2
     satFat_g: 32.3
     carbs_g: 186.3
     fiber_g: 29.2
     sugar_g: 4.4
-    sodium_mg: 1333
+    sodium_mg: 1332
     availableCarb_g: 157.2
   glycemic:
     gi: 68
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 38.6
+    nrf: 25.7
+    nr: 39
     lim: 13.2
     penalties:
       satFat: 9.7
@@ -189,12 +189,12 @@ nutrition:
     folate: 52
     vitA: 51
     pantothenicAcid: 48
-    vitE: 35
+    vitE: 42
     vitK: 35
     potassium: 29
     choline: 17
   processing:
-    minimallyProcessedPct: 63.8
+    minimallyProcessedPct: 63.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -222,6 +222,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
@@ -107,7 +107,7 @@ nutrition:
     energyKcal: 269
     energyKj: 1126
     protein_g: 18.9
-    fat_g: 17.6
+    fat_g: 17.5
     satFat_g: 2.4
     carbs_g: 13.3
     fiber_g: 5.2
@@ -124,20 +124,20 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 62.4
+    nrf: 56.1
+    nr: 62.9
     lim: 6.8
     penalties:
       satFat: 4.4
@@ -196,6 +196,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

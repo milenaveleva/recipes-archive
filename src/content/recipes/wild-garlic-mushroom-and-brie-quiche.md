@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 86
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 6 eggs
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 ml water
@@ -113,10 +113,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
+    energyKcal: 394
+    energyKj: 1648
     protein_g: 13.3
-    fat_g: 28.5
+    fat_g: 28.3
     satFat_g: 6.3
     carbs_g: 22
     fiber_g: 3
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 32.1
+    nrf: 24.2
+    nr: 33.9
     lim: 9.7
     penalties:
       satFat: 8
@@ -157,7 +157,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 23
       - name: "plant-based cooking cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,8 +166,8 @@ nutrition:
     selenium: 53
     manganese: 46
     copper: 43
+    vitE: 40
     riboflavin: 34
-    vitE: 33
     pantothenicAcid: 24
     phosphorus: 21
     zinc: 20

@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -104,15 +104,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2771
+    energyKcal: 663
+    energyKj: 2774
     protein_g: 19.9
-    fat_g: 22.8
-    satFat_g: 5.2
+    fat_g: 22.6
+    satFat_g: 5.3
     carbs_g: 101.6
     fiber_g: 11.5
     sugar_g: 11.5
-    sodium_mg: 327
+    sodium_mg: 326
     availableCarb_g: 90.1
   glycemic:
     gi: 48
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 45.5
+    nrf: 40.6
+    nr: 46.7
     lim: 6.1
     penalties:
       satFat: 4
@@ -146,7 +146,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 43
+        pct: 42
       - name: "sweet potatoes"
         pct: 26
       - name: "extra virgin olive oil"
@@ -165,9 +165,9 @@ nutrition:
     vitC: 34
     zinc: 32
     magnesium: 31
+    vitE: 30
     thiamin: 30
     riboflavin: 23
-    vitE: 22
     calcium: 20
     iron: 18
     potassium: 17

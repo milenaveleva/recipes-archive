@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -139,15 +139,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1770
+    energyKcal: 424
+    energyKj: 1773
     protein_g: 38.5
-    fat_g: 21.4
+    fat_g: 21.3
     satFat_g: 3.9
     carbs_g: 20.3
     fiber_g: 4.5
     sugar_g: 10.5
-    sodium_mg: 325
+    sodium_mg: 324
     availableCarb_g: 15.2
   glycemic:
     gi: 12
@@ -164,15 +164,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 9
     band: excellent
-    nrf: 90.4
-    nr: 98.4
+    nrf: 91.8
+    nr: 99.8
     lim: 8
     penalties:
       satFat: 4.6
@@ -196,9 +196,9 @@ nutrition:
     niacin: 94
     vitK: 67
     vitB6: 63
+    vitE: 46
     copper: 44
     riboflavin: 41
-    vitE: 39
     thiamin: 39
     vitD: 38
     pantothenicAcid: 37
@@ -211,7 +211,7 @@ nutrition:
     zinc: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -242,6 +242,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

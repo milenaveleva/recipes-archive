@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -127,15 +127,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2249
+    energyKcal: 538
+    energyKj: 2252
     protein_g: 24.8
-    fat_g: 28.7
-    satFat_g: 6.4
+    fat_g: 28.5
+    satFat_g: 6.5
     carbs_g: 49.7
     fiber_g: 9.5
     sugar_g: 4.4
-    sodium_mg: 491
+    sodium_mg: 490
     availableCarb_g: 40.3
   glycemic:
     gi: 32
@@ -152,15 +152,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 42.3
+    nrf: 33.4
+    nr: 43.5
     lim: 10.1
     penalties:
       satFat: 6
@@ -186,20 +186,20 @@ nutrition:
     pantothenicAcid: 43
     thiamin: 42
     zinc: 36
-    iron: 33
     vitB6: 32
+    iron: 32
     phosphorus: 31
+    vitE: 27
     niacin: 27
     vitC: 22
     vitB12: 21
     potassium: 20
-    vitE: 19
     magnesium: 18
     vitA: 16
     choline: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 87.4
+    minimallyProcessedPct: 87.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,6 +231,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

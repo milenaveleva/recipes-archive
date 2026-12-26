@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: zest and juice of 1 organic lemon
@@ -120,10 +120,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2632
+    energyKcal: 630
+    energyKj: 2635
     protein_g: 18.1
-    fat_g: 30.4
+    fat_g: 30.2
     satFat_g: 5.2
     carbs_g: 76.3
     fiber_g: 9.5
@@ -147,13 +147,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 4
     band: low
-    nrf: 28.8
-    nr: 34.2
+    nrf: 30
+    nr: 35.4
     lim: 5.4
     penalties:
       satFat: 4.1
@@ -177,8 +177,8 @@ nutrition:
     magnesium: 31
     phosphorus: 31
     zinc: 31
-    iron: 27
-    vitE: 22
+    vitE: 30
+    iron: 26
     folate: 22
     calcium: 21
     vitB6: 20

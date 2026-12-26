@@ -23,7 +23,7 @@ ingredients:
     note: for the sponge
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 14 tbsp extra virgin olive oil, for the cream
@@ -34,7 +34,7 @@ ingredients:
     note: for the cream
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 200 g honey
@@ -164,10 +164,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2770
+    energyKcal: 664
+    energyKj: 2777
     protein_g: 9.1
-    fat_g: 44.4
+    fat_g: 44
     satFat_g: 9.6
     carbs_g: 59.4
     fiber_g: 5.5
@@ -189,14 +189,14 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: 0.3
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 21.7
+    nrf: 7.3
+    nr: 24
     lim: 16.7
     penalties:
       satFat: 8.4
@@ -214,13 +214,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 65
+    vitE: 57
     copper: 55
-    vitE: 41
     selenium: 27
     phosphorus: 25
-    iron: 23
+    iron: 22
     magnesium: 21
-    vitK: 20
+    vitK: 19
     zinc: 18
     thiamin: 13
     riboflavin: 13

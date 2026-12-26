@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 sprig rosemary, fresh
@@ -103,10 +103,10 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1772
+    energyKcal: 425
+    energyKj: 1776
     protein_g: 12.9
-    fat_g: 24.7
+    fat_g: 24.4
     satFat_g: 4.1
     carbs_g: 40.7
     fiber_g: 8
@@ -130,18 +130,18 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 35
+    nrf: 29.6
+    nr: 37.5
     lim: 7.9
     penalties:
       satFat: 4.8
       freeSugar: 0.7
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -154,8 +154,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 68
+    vitE: 40
     copper: 35
-    vitE: 29
     selenium: 27
     thiamin: 22
     folate: 18
@@ -164,14 +164,14 @@ nutrition:
     magnesium: 17
     phosphorus: 16
     zinc: 16
-    iron: 15
+    iron: 14
     calcium: 13
     niacin: 12
     potassium: 12
     riboflavin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 74
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 22.3
     band: minimally-processed
     method: NOVA (energy-weighted)

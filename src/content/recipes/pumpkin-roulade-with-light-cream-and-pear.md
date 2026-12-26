@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g cream cheese
@@ -176,12 +176,12 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
     nrf: 8.8
-    nr: 31.7
+    nr: 31.8
     lim: 22.9
     penalties:
       satFat: 8.2
@@ -235,6 +235,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

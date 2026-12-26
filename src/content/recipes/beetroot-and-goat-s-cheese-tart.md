@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -81,9 +81,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 504
-    energyKj: 2108
+    energyKj: 2109
     protein_g: 12.1
-    fat_g: 32.8
+    fat_g: 32.7
     satFat_g: 10.6
     carbs_g: 41.4
     fiber_g: 4.5
@@ -105,15 +105,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: 0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 2
     band: poor
-    nrf: 8.8
-    nr: 23
+    nrf: 9
+    nr: 23.3
     lim: 14.3
     penalties:
       satFat: 10.6
@@ -173,6 +173,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

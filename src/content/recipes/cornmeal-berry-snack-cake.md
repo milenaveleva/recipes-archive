@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -113,10 +113,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1479
+    energyKcal: 354
+    energyKj: 1481
     protein_g: 4.3
-    fat_g: 20.6
+    fat_g: 20.4
     satFat_g: 2.7
     carbs_g: 40.4
     fiber_g: 2.7
@@ -138,14 +138,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.1
-    nr: 21.1
+    nrf: 10.6
+    nr: 22.7
     lim: 12
     penalties:
       satFat: 3.8
@@ -154,7 +154,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "brown rice flour"
         pct: 19
       - name: "canola oil"
@@ -163,7 +163,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    vitE: 23
+    vitE: 29
     phosphorus: 19
     vitK: 12
     vitB6: 11

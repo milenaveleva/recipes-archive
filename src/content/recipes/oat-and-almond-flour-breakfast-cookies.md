@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -156,17 +156,17 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 37.1
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 37.9
     lim: 17.3
     penalties:
       satFat: 11.4
       freeSugar: 5.4
-      sodium: 0.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "shredded coconut"
@@ -181,7 +181,7 @@ nutrition:
     manganese: 35
     copper: 26
     magnesium: 21
-    vitE: 13
+    vitE: 15
     phosphorus: 12
   processing:
     minimallyProcessedPct: 89.1

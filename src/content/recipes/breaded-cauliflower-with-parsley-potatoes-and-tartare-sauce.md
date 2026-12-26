@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 20 g parsley, fresh
@@ -124,10 +124,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 705
-    energyKj: 2949
+    energyKj: 2951
     protein_g: 27.9
-    fat_g: 30.9
-    satFat_g: 5.3
+    fat_g: 30.7
+    satFat_g: 5.4
     carbs_g: 84.4
     fiber_g: 14.9
     sugar_g: 11.1
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 65.5
+    nrf: 59.6
+    nr: 66.2
     lim: 6.6
     penalties:
       satFat: 3.8
@@ -179,8 +179,8 @@ nutrition:
     vitB6: 72
     copper: 65
     selenium: 64
+    vitE: 62
     pantothenicAcid: 60
-    vitE: 56
     riboflavin: 45
     folate: 45
     thiamin: 44
@@ -194,8 +194,8 @@ nutrition:
     vitB12: 24
     calcium: 19
   processing:
-    minimallyProcessedPct: 78.4
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 21.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -224,6 +224,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

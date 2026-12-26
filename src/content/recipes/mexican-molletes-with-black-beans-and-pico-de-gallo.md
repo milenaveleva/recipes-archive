@@ -101,7 +101,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -116,15 +116,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
+    energyKcal: 590
+    energyKj: 2468
     protein_g: 23.9
-    fat_g: 21
+    fat_g: 20.9
     satFat_g: 9.2
     carbs_g: 77.9
     fiber_g: 9.4
     sugar_g: 3.3
-    sodium_mg: 767
+    sodium_mg: 766
     availableCarb_g: 68.5
   glycemic:
     gi: 64
@@ -141,20 +141,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 35.9
+    nrf: 23
+    nr: 36.5
     lim: 13.5
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat baguettes"
@@ -179,14 +179,14 @@ nutrition:
     vitB6: 21
     vitC: 19
     iron: 18
-    vitK: 17
-    vitE: 14
+    vitE: 17
+    vitK: 16
     potassium: 14
     manganese: 14
     vitB12: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 24.3
+    minimallyProcessedPct: 24.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

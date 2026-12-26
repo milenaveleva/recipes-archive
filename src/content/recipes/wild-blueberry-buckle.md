@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g gluten-free oat flour
@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -176,9 +176,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 490
-    energyKj: 2049
+    energyKj: 2052
     protein_g: 5.8
-    fat_g: 14.5
+    fat_g: 14.4
     satFat_g: 2.1
     carbs_g: 88.2
     fiber_g: 4.2
@@ -200,14 +200,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -2.4
-    nr: 17.8
+    nrf: -1.2
+    nr: 19
     lim: 20.2
     penalties:
       satFat: 2.2
@@ -227,14 +227,14 @@ nutrition:
     manganese: 129
     phosphorus: 28
     copper: 23
+    vitE: 22
     thiamin: 20
     magnesium: 17
-    vitE: 16
     vitB6: 16
     zinc: 16
     niacin: 15
     selenium: 14
-    iron: 12
+    iron: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 97

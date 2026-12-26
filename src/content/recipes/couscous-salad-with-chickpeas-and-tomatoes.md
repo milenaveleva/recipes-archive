@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -113,15 +113,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 797
-    energyKj: 3334
+    energyKcal: 799
+    energyKj: 3342
     protein_g: 16.9
-    fat_g: 48.7
-    satFat_g: 6.7
+    fat_g: 48.2
+    satFat_g: 6.8
     carbs_g: 77.9
     fiber_g: 8.4
     sugar_g: 6.7
-    sodium_mg: 20
+    sodium_mg: 19
     availableCarb_g: 69.5
   glycemic:
     gi: 59
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 24.8
+    nrf: 22.9
+    nr: 27.3
     lim: 4.4
     penalties:
       satFat: 4.2
@@ -164,17 +164,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 72
+    vitE: 64
     copper: 51
-    vitE: 43
-    vitK: 35
+    vitK: 34
     vitC: 27
     niacin: 24
     magnesium: 24
     folate: 23
     pantothenicAcid: 22
     thiamin: 21
-    iron: 20
     phosphorus: 20
+    iron: 19
     zinc: 18
     vitB6: 14
     selenium: 14
@@ -211,6 +211,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

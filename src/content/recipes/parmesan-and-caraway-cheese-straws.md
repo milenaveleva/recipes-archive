@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 40 ml oat milk, unsweetened
@@ -89,9 +89,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 148
-    energyKj: 619
+    energyKj: 621
     protein_g: 4.6
-    fat_g: 10.2
+    fat_g: 10.1
     satFat_g: 2.3
     carbs_g: 9.7
     fiber_g: 1.4
@@ -113,23 +113,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 35.7
+    nrf: 24
+    nr: 38.1
     lim: 14.1
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "whole-wheat flour"
         pct: 30
       - name: "Parmesan"
@@ -140,6 +140,7 @@ nutrition:
     phosphorus: 22
     manganese: 19
     calcium: 16
+    vitE: 12
     selenium: 11
   processing:
     minimallyProcessedPct: 82.9

@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp extra virgin olive oil, for the pan
@@ -100,7 +100,7 @@ ingredients:
     note: for the pan
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -124,10 +124,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1474
+    energyKcal: 353
+    energyKj: 1475
     protein_g: 8.2
-    fat_g: 9.5
+    fat_g: 9.4
     satFat_g: 1.5
     carbs_g: 64.5
     fiber_g: 8.5
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 39.5
+    nrf: 33.3
+    nr: 40.3
     lim: 7.1
     penalties:
       satFat: 2.1
@@ -168,7 +168,7 @@ nutrition:
       - name: "whole-grain polenta"
         pct: 61
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
       - name: "canned tomatoes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,9 +180,9 @@ nutrition:
     niacin: 23
     vitB6: 23
     magnesium: 23
+    vitE: 20
     iron: 20
     selenium: 20
-    vitE: 17
     phosphorus: 17
     riboflavin: 16
     zinc: 15
@@ -222,6 +222,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

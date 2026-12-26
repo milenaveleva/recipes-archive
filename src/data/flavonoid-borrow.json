@@ -1,0 +1,16 @@
+{
+  "_doc": "Hand-reviewed same-species borrowing of USDA Flavonoid Database R3.3 subclass values (scripts/build-polyphenols.mjs), for recipe-used plant foods that the database does not measure in their own form or state: the same species (and variety where the name gives one) measured raw, fresh or in a neighbouring processed form. `from` is one R3.3 NDB number, or `components` a mix of NDB numbers with their mass shares (a berry mix of its named berries). Values are carried on a dry-matter basis: each subclass × (100 − the food's water) ÷ (100 − the source's water) when both waters are known (the source's from its SR Legacy record), else × 1; `basis: energy` scales by the two energies instead (a record weighed with inedible parts). Every borrowed entry is marked `borrowed` in polyphenols.json, so measured and borrowed values stay apart. A food listed here and joined by a measured route keeps the measured value.",
+  "173949": { "from": "97085", "note": "wild blueberries, frozen → wild (lowbush) blueberries, raw: the same variety; freezing keeps the anthocyanins" },
+  "9000167": { "components": { "09318": 0.25, "09054": 0.25, "09042": 0.25, "99327": 0.25 }, "note": "frozen mixed berries (strawberries, blueberries, blackberries, raspberries on the median labels) → equal shares of frozen strawberries, frozen blueberries, raw blackberries (no frozen record) and frozen red raspberries" },
+  "91000344": { "from": "11282", "note": "yellow onion → onions, raw (the USDA onion is the yellow storage onion)" },
+  "170499": { "from": "11282", "note": "shallots → onions, raw: the same species (Allium cepa, Aggregatum group); R3.3 measures no shallot, so the onion's flavonols per gram of dry matter" },
+  "86000021": { "from": "09150", "note": "lemons, raw → lemons, raw, without peel" },
+  "83140130": { "from": "09150", "basis": "energy", "note": "lemon flesh weighed with peel and pips → lemons, raw, without peel, scaled by the record's energy against the flesh's (the share of flesh in the weighed mass; its water includes the peel's)" },
+  "174683": { "components": { "97074": 0.5, "99047": 0.5 }, "note": "grapes, red or green → equal shares of red grapes and white or green grapes, raw" },
+  "84009190": { "from": "99011", "note": "cherry tomatoes, raw → tomatoes, cherry, raw" },
+  "81006263": { "from": "11090", "note": "broccoli florets, raw → broccoli, raw" },
+  "81006308": { "from": "11246", "note": "leek, bulb and leaves, raw → leeks (bulb and lower leaf portion), raw" },
+  "81006017": { "from": "11450", "note": "edamame, frozen → soybeans, green, raw: the same immature soybean; freezing keeps the flavonoids" },
+  "174290": { "from": "16126", "note": "extra-firm tofu (nigari) → firm tofu (calcium sulfate and nigari), on dry matter" },
+  "170459": { "from": "11547", "note": "tomato paste → tomato purée, canned: the same concentrated tomato, on dry matter" }
+}

@@ -52,7 +52,7 @@ ingredients:
     note: browned
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 33 g pecans, finely chopped
@@ -127,7 +127,7 @@ ingredients:
     note: browned, cooled
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -183,14 +183,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 299
-    energyKj: 1249
+    energyKj: 1251
     protein_g: 3.5
-    fat_g: 14.5
+    fat_g: 14.4
     satFat_g: 1.8
     carbs_g: 41.6
     fiber_g: 2.2
     sugar_g: 17.6
-    sodium_mg: 121
+    sodium_mg: 120
     availableCarb_g: 39.4
   glycemic:
     gi: 62
@@ -207,15 +207,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 27.2
+    nrf: 12.2
+    nr: 28.2
     lim: 16
     penalties:
       satFat: 3
@@ -233,8 +233,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 58
+    vitE: 21
     vitA: 19
-    vitE: 17
     vitB6: 14
     copper: 14
     niacin: 12

@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 202 g honey
@@ -114,8 +114,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 554
+    energyKcal: 133
+    energyKj: 555
     protein_g: 1.7
     fat_g: 5.9
     satFat_g: 0.9
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.1
-    nr: 19.1
+    nrf: 4.4
+    nr: 20.4
     lim: 16
     penalties:
       satFat: 3.2
@@ -157,7 +157,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)

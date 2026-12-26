@@ -49,7 +49,7 @@ ingredients:
     note: for the tray and brushing
     grams: 50.6
     milliliters: 55.4505
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.9
     cooking: baked
@@ -93,9 +93,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 646
-    energyKj: 2702
+    energyKj: 2705
     protein_g: 24.9
-    fat_g: 27.8
+    fat_g: 27.7
     satFat_g: 10.5
     carbs_g: 75.4
     fiber_g: 10.7
@@ -117,15 +117,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 40.6
+    nrf: 31
+    nr: 41.4
     lim: 10.5
     penalties:
       satFat: 8.2
@@ -157,8 +157,8 @@ nutrition:
     iron: 25
     potassium: 24
     riboflavin: 23
+    vitE: 22
     pantothenicAcid: 20
-    vitE: 16
     folate: 16
     choline: 14
     vitK: 13
@@ -193,6 +193,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

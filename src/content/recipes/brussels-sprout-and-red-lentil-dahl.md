@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp garam masala
@@ -163,9 +163,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 769
-    energyKj: 3216
+    energyKj: 3218
     protein_g: 30.2
-    fat_g: 20.7
+    fat_g: 20.6
     satFat_g: 9.5
     carbs_g: 125.1
     fiber_g: 18
@@ -187,15 +187,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 57.8
+    nrf: 48.6
+    nr: 58.2
     lim: 9.6
     penalties:
       satFat: 6.2
@@ -216,7 +216,7 @@ nutrition:
     vitK: 158
     copper: 140
     vitC: 125
-    iron: 68
+    iron: 67
     thiamin: 58
     niacin: 54
     magnesium: 49
@@ -224,10 +224,10 @@ nutrition:
     vitB6: 42
     zinc: 42
     folate: 36
+    vitE: 31
     pantothenicAcid: 31
     potassium: 31
     selenium: 30
-    vitE: 27
     riboflavin: 18
     calcium: 10
   processing:

@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil
@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml vegetable broth
@@ -135,9 +135,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 433
-    energyKj: 1810
+    energyKj: 1812
     protein_g: 14.4
-    fat_g: 21.5
+    fat_g: 21.3
     satFat_g: 4.2
     carbs_g: 47.1
     fiber_g: 5
@@ -159,15 +159,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 31.2
+    nrf: 17.1
+    nr: 32.5
     lim: 15.4
     penalties:
       satFat: 4.9
@@ -176,7 +176,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 24
       - name: "plant-based whipping cream"
@@ -189,7 +189,7 @@ nutrition:
     thiamin: 38
     copper: 36
     manganese: 35
-    vitE: 26
+    vitE: 33
     folate: 24
     phosphorus: 23
     riboflavin: 22
@@ -200,7 +200,7 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 38.5
+    minimallyProcessedPct: 38.6
     ultraProcessedPct: 13.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -230,6 +230,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

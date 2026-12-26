@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 5 ml lemon juice (optional)
@@ -111,9 +111,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 353
-    energyKj: 1475
+    energyKj: 1476
     protein_g: 5.1
-    fat_g: 15.1
+    fat_g: 15
     satFat_g: 4.9
     carbs_g: 56.7
     fiber_g: 10.1
@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
-    nr: 47.7
+    nrf: 38.7
+    nr: 48.3
     lim: 9.6
     penalties:
       satFat: 7
@@ -161,7 +161,7 @@ nutrition:
   micronutrients:
     vitC: 46
     copper: 35
-    vitE: 27
+    vitE: 29
     manganese: 25
     riboflavin: 16
     iron: 15
@@ -194,8 +194,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 172.5
     milliliters: 188.5317
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 whole-wheat baguette, to serve
@@ -52,10 +52,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 323
+    energyKcal: 78
+    energyKj: 324
     protein_g: 0.1
-    fat_g: 8.6
+    fat_g: 8.5
     satFat_g: 1.2
     carbs_g: 0.2
     fiber_g: 0
@@ -77,15 +77,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.04
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 4.4
-    nr: 12.2
+    nrf: 9.9
+    nr: 17.6
     lim: 7.7
     penalties:
       satFat: 7.7
@@ -97,6 +97,8 @@ nutrition:
         pct: 99
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -127,6 +129,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

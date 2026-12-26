@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 82.5
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 30 g honey
@@ -106,11 +106,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1382
+    energyKcal: 331
+    energyKj: 1384
     protein_g: 6.7
-    fat_g: 13.3
-    satFat_g: 2.3
+    fat_g: 13.1
+    satFat_g: 2.4
     carbs_g: 49.3
     fiber_g: 4.4
     sugar_g: 16.8
@@ -131,19 +131,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 25.1
+    nrf: 14.7
+    nr: 26.6
     lim: 12
     penalties:
       satFat: 3.6
       freeSugar: 7.5
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -155,7 +155,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 14
+    vitE: 19
     magnesium: 12
     vitK: 10
     iron: 10
@@ -190,6 +190,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

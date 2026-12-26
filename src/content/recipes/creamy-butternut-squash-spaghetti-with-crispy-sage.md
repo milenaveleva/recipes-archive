@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 57.4
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 60 g Parmesan
@@ -88,15 +88,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2377
+    energyKcal: 569
+    energyKj: 2380
     protein_g: 18.9
-    fat_g: 24.4
-    satFat_g: 5
+    fat_g: 24.2
+    satFat_g: 5.1
     carbs_g: 75.8
     fiber_g: 10.4
     sugar_g: 5.4
-    sodium_mg: 191
+    sodium_mg: 190
     availableCarb_g: 65.3
   glycemic:
     gi: 50
@@ -113,15 +113,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 52
+    score: 7
+    band: high
+    nrf: 47.3
+    nr: 53.2
     lim: 5.9
     penalties:
       satFat: 4.4
@@ -142,7 +142,7 @@ nutrition:
     selenium: 121
     vitA: 72
     copper: 55
-    vitE: 38
+    vitE: 45
     niacin: 37
     magnesium: 34
     phosphorus: 32
@@ -152,7 +152,7 @@ nutrition:
     vitB6: 24
     pantothenicAcid: 23
     calcium: 21
-    iron: 20
+    iron: 19
     folate: 18
     riboflavin: 16
     vitK: 13
@@ -188,6 +188,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

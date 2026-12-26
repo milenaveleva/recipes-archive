@@ -39,15 +39,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1969
+    energyKcal: 472
+    energyKj: 1973
     protein_g: 7.6
-    fat_g: 29.8
+    fat_g: 29.6
     satFat_g: 3.9
     carbs_g: 45.2
     fiber_g: 5.3
@@ -69,14 +69,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 38.1
+    nrf: 35.6
+    nr: 40
     lim: 4.4
     penalties:
       satFat: 4.1
@@ -93,7 +93,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 44
+    vitE: 54
     vitB6: 44
     vitC: 41
     copper: 38
@@ -134,6 +134,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

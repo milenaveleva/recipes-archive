@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 11
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 400 ml reduced-fat coconut milk
@@ -112,14 +112,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 564
-    energyKj: 2360
+    energyKj: 2361
     protein_g: 38.8
     fat_g: 40
     satFat_g: 16
     carbs_g: 13.8
     fiber_g: 3.1
     sugar_g: 6.5
-    sodium_mg: 417
+    sodium_mg: 416
     availableCarb_g: 10.7
   glycemic:
     gi: 35
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 51.2
+    nrf: 34
+    nr: 51.4
     lim: 17.4
     penalties:
       satFat: 14.2
@@ -170,8 +170,8 @@ nutrition:
     phosphorus: 47
     copper: 47
     manganese: 46
+    vitE: 40
     pantothenicAcid: 40
-    vitE: 39
     vitA: 33
     riboflavin: 32
     thiamin: 29
@@ -215,6 +215,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 ml apple juice, 100 % (or strawberry juice)
@@ -73,9 +73,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 630
-    energyKj: 2634
+    energyKj: 2637
     protein_g: 13.7
-    fat_g: 34.6
+    fat_g: 34.5
     satFat_g: 5.1
     carbs_g: 74.9
     fiber_g: 8.3
@@ -97,18 +97,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 19.2
-    nr: 26.2
+    nrf: 20.3
+    nr: 27.3
     lim: 7
     penalties:
       satFat: 4.1
-      freeSugar: 2.9
+      freeSugar: 2.8
       sodium: 0.1
     coverage: 1
     energySources:
@@ -123,8 +123,8 @@ nutrition:
   micronutrients:
     copper: 59
     manganese: 39
+    vitE: 37
     magnesium: 36
-    vitE: 30
     iron: 22
     riboflavin: 13
     niacin: 13
@@ -161,6 +161,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

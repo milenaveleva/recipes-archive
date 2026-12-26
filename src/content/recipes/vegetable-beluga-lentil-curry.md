@@ -113,7 +113,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -170,9 +170,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 730
-    energyKj: 3052
+    energyKj: 3054
     protein_g: 27.2
-    fat_g: 19.4
+    fat_g: 19.3
     satFat_g: 9.3
     carbs_g: 119.6
     fiber_g: 14.8
@@ -194,15 +194,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.4
-    nr: 54.3
+    score: 7
+    band: high
+    nrf: 46.9
+    nr: 54.7
     lim: 7.8
     penalties:
       satFat: 6.4
@@ -233,7 +233,7 @@ nutrition:
     phosphorus: 41
     pantothenicAcid: 40
     zinc: 39
-    vitE: 33
+    vitE: 36
     selenium: 29
     potassium: 27
     riboflavin: 21
@@ -270,6 +270,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

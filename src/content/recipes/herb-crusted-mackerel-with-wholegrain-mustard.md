@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g red chilli
@@ -112,10 +112,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2196
+    energyKcal: 526
+    energyKj: 2199
     protein_g: 25.1
-    fat_g: 29.8
+    fat_g: 29.6
     satFat_g: 5.3
     carbs_g: 40.8
     fiber_g: 4.9
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 51
+    nrf: 43.3
+    nr: 52.2
     lim: 8.9
     penalties:
       satFat: 5.1
@@ -172,12 +172,12 @@ nutrition:
     copper: 41
     magnesium: 36
     phosphorus: 31
+    vitE: 30
     riboflavin: 30
     potassium: 27
     thiamin: 26
     iron: 25
     pantothenicAcid: 24
-    vitE: 23
     manganese: 22
     choline: 17
     zinc: 14

@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -104,10 +104,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1996
+    energyKcal: 478
+    energyKj: 1998
     protein_g: 18.2
-    fat_g: 18.4
+    fat_g: 18.2
     satFat_g: 4.6
     carbs_g: 65.6
     fiber_g: 9.9
@@ -131,18 +131,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 41.9
+    nrf: 35.3
+    nr: 43.1
     lim: 7.8
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -163,6 +163,7 @@ nutrition:
     zinc: 29
     vitC: 27
     magnesium: 27
+    vitE: 23
     thiamin: 23
     pantothenicAcid: 20
     calcium: 20
@@ -170,7 +171,6 @@ nutrition:
     folate: 19
     vitB6: 18
     iron: 18
-    vitE: 16
     potassium: 11
   processing:
     minimallyProcessedPct: 87
@@ -204,6 +204,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

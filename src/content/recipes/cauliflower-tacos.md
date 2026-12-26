@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 avocado
@@ -149,14 +149,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 465
-    energyKj: 1944
+    energyKj: 1945
     protein_g: 19.2
-    fat_g: 29.2
+    fat_g: 29.1
     satFat_g: 11.5
     carbs_g: 36.4
     fiber_g: 11.4
     sugar_g: 7.8
-    sodium_mg: 1238
+    sodium_mg: 1237
     availableCarb_g: 22.8
   glycemic:
     gi: 42
@@ -175,13 +175,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 65.6
+    nrf: 41.9
+    nr: 66.2
     lim: 24.3
     penalties:
       satFat: 12.4
@@ -214,9 +214,9 @@ nutrition:
     vitA: 28
     niacin: 27
     manganese: 26
+    vitE: 25
     potassium: 23
     magnesium: 22
-    vitE: 21
     choline: 18
     iron: 17
   processing:

@@ -76,7 +76,7 @@ ingredients:
     note: cooled
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 60 ml orange juice
@@ -134,10 +134,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 984
+    energyKcal: 236
+    energyKj: 986
     protein_g: 3.2
-    fat_g: 9.2
+    fat_g: 9.1
     satFat_g: 1.3
     carbs_g: 36.8
     fiber_g: 1.9
@@ -159,17 +159,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.5
-    nr: 21.2
+    nrf: 9.8
+    nr: 22.5
     lim: 12.7
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 8.3
       sodium: 1.6
     coverage: 1
@@ -185,9 +185,9 @@ nutrition:
   micronutrients:
     manganese: 54
     copper: 15
+    vitE: 14
     phosphorus: 13
     vitB6: 12
-    vitE: 11
     thiamin: 10
     niacin: 10
     pantothenicAcid: 10

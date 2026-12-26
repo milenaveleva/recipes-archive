@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 500 g mushrooms, finely chopped
@@ -183,7 +183,7 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
+    energyKcal: 275
     energyKj: 1149
     protein_g: 7.9
     fat_g: 14.2
@@ -208,15 +208,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 38.9
+    nrf: 30.7
+    nr: 39
     lim: 8.2
     penalties:
       satFat: 2.6

@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 360 ml tomato sauce
@@ -108,15 +108,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 841
-    energyKj: 3520
+    energyKcal: 842
+    energyKj: 3522
     protein_g: 31.5
-    fat_g: 31
-    satFat_g: 11.8
+    fat_g: 30.9
+    satFat_g: 11.9
     carbs_g: 114.1
     fiber_g: 7.5
     sugar_g: 7.3
-    sodium_mg: 585
+    sodium_mg: 584
     availableCarb_g: 106.2
   glycemic:
     gi: 61
@@ -133,14 +133,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 40.8
+    nrf: 30.9
+    nr: 41.3
     lim: 10.4
     penalties:
       satFat: 7
@@ -170,7 +170,7 @@ nutrition:
     riboflavin: 45
     selenium: 44
     magnesium: 43
-    vitE: 36
+    vitE: 41
     vitB12: 33
     vitA: 30
     folate: 25
@@ -178,7 +178,7 @@ nutrition:
     vitK: 18
     potassium: 18
   processing:
-    minimallyProcessedPct: 67.5
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -206,6 +206,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

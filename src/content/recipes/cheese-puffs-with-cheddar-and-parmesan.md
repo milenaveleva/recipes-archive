@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 130 g whole-grain spelt flour
@@ -82,9 +82,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 161
-    energyKj: 672
+    energyKj: 673
     protein_g: 7
-    fat_g: 9.4
+    fat_g: 9.3
     satFat_g: 3.4
     carbs_g: 12.6
     fiber_g: 1.5
@@ -108,13 +108,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
+    aromaticAdjustment: -0.008
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
-    nr: 33.6
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 34.8
     lim: 14.2
     penalties:
       satFat: 10.5
@@ -165,6 +165,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

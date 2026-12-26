@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -146,7 +146,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp whole-grain mustard
@@ -197,15 +197,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1770
+    energyKcal: 424
+    energyKj: 1773
     protein_g: 21
-    fat_g: 26.9
+    fat_g: 26.7
     satFat_g: 3.4
     carbs_g: 31.5
     fiber_g: 8.3
     sugar_g: 11.3
-    sodium_mg: 110
+    sodium_mg: 109
     availableCarb_g: 22.7
   glycemic:
     gi: 35
@@ -222,15 +222,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.18
+    method: fii v7
+    aromaticAdjustment: -0.018
   balance:
     score: 8
     band: high
-    nrf: 68.9
-    nr: 74.7
+    nrf: 70.1
+    nr: 75.9
     lim: 5.8
     penalties:
       satFat: 4
@@ -247,19 +247,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 120
+    vitK: 119
     manganese: 109
     vitC: 105
     copper: 72
     calcium: 43
     folate: 37
     selenium: 31
+    vitE: 29
     magnesium: 29
     phosphorus: 28
     thiamin: 27
     vitB6: 26
     zinc: 24
-    vitE: 23
     pantothenicAcid: 23
     iron: 23
     riboflavin: 21
@@ -297,6 +297,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

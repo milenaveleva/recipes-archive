@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1/2 tsp ground turmeric
@@ -54,9 +54,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 185
-    energyKj: 774
+    energyKj: 775
     protein_g: 3.7
-    fat_g: 9
+    fat_g: 8.9
     satFat_g: 2.1
     carbs_g: 23.6
     fiber_g: 2.3
@@ -80,13 +80,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 30.1
+    nrf: 23.6
+    nr: 31.3
     lim: 7.7
     penalties:
       satFat: 5.6
@@ -97,7 +97,7 @@ nutrition:
       - name: "oat milk"
         pct: 59
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "heaped tsp cocoa powder"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -105,13 +105,13 @@ nutrition:
   micronutrients:
     copper: 44
     manganese: 40
+    vitE: 13
     magnesium: 13
-    vitE: 11
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 41.1
-    ultraProcessedPct: 58.9
+    minimallyProcessedPct: 41.2
+    ultraProcessedPct: 58.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -53,7 +53,7 @@ ingredients:
     note: for the pastry
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 5 eggs
@@ -163,7 +163,7 @@ ingredients:
     note: for the custard
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 300 ml plant-based whipping cream
@@ -218,7 +218,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 222
-    energyKj: 928
+    energyKj: 929
     protein_g: 4.8
     fat_g: 10.6
     satFat_g: 1.8
@@ -242,14 +242,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 26.4
+    nrf: 12.1
+    nr: 27.7
     lim: 15.6
     penalties:
       satFat: 4.1
@@ -267,7 +267,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
-    vitE: 15
+    vitE: 18
     selenium: 15
     copper: 12
     choline: 10

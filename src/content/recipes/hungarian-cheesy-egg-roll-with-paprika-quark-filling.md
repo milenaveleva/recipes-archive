@@ -42,7 +42,7 @@ ingredients:
     note: for the baking paper
     grams: 11
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -128,14 +128,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 57.7
+    nrf: 33.8
+    nr: 57.9
     lim: 24.1
     penalties:
       satFat: 19.3
@@ -165,11 +165,11 @@ nutrition:
     vitK: 18
     vitB6: 16
     folate: 15
+    vitE: 13
     copper: 13
-    vitE: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 59
+    minimallyProcessedPct: 59.1
     ultraProcessedPct: 2.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -198,6 +198,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

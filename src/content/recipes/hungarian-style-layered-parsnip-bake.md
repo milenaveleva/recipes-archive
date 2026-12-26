@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 ml sunflower oil
@@ -141,14 +141,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 597
-    energyKj: 2498
+    energyKj: 2499
     protein_g: 28.2
-    fat_g: 30.1
+    fat_g: 30
     satFat_g: 11.3
     carbs_g: 57.3
     fiber_g: 12.7
     sugar_g: 14.3
-    sodium_mg: 579
+    sodium_mg: 578
     availableCarb_g: 43
   glycemic:
     gi: 56
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 55.3
+    nrf: 42.1
+    nr: 55.7
     lim: 13.7
     penalties:
       satFat: 9.4
@@ -203,17 +203,17 @@ nutrition:
     manganese: 37
     zinc: 34
     pantothenicAcid: 32
+    vitE: 29
     vitB12: 29
     magnesium: 29
     niacin: 27
-    vitE: 26
     vitA: 22
     thiamin: 21
     choline: 20
     iron: 18
   processing:
     minimallyProcessedPct: 63.3
-    ultraProcessedPct: 6.6
+    ultraProcessedPct: 6.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -243,6 +243,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

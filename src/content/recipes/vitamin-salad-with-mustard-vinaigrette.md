@@ -67,7 +67,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 91.3
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp mustard
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1112
+    energyKcal: 267
+    energyKj: 1117
     protein_g: 4.4
-    fat_g: 23.3
+    fat_g: 23
     satFat_g: 3.2
     carbs_g: 12.1
     fiber_g: 5.1
     sugar_g: 5.3
-    sodium_mg: 134
+    sodium_mg: 133
     availableCarb_g: 7
   glycemic:
     gi: 28
@@ -122,18 +122,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.7
-    nr: 71.9
+    nrf: 67.6
+    nr: 75.9
     lim: 8.2
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0
       sodium: 2.2
     coverage: 1
@@ -147,16 +147,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 56
+    vitK: 55
     vitA: 45
+    vitE: 39
     vitC: 35
-    vitE: 27
     manganese: 26
     folate: 23
     magnesium: 19
     copper: 18
-    iron: 14
     potassium: 14
+    iron: 13
     thiamin: 12
     riboflavin: 11
     vitB6: 10
@@ -192,6 +192,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

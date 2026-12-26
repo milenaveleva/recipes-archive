@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 organic lemon (45 ml)
@@ -119,10 +119,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2658
+    energyKcal: 636
+    energyKj: 2662
     protein_g: 18.3
-    fat_g: 35.8
+    fat_g: 35.6
     satFat_g: 7.1
     carbs_g: 66.7
     fiber_g: 9.4
@@ -146,13 +146,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.009
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 36.7
+    nrf: 28.5
+    nr: 38
     lim: 9.5
     penalties:
       satFat: 5.6
@@ -163,22 +163,22 @@ nutrition:
       - name: "farro"
         pct: 43
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 134
+    vitK: 133
     manganese: 132
     copper: 71
     vitC: 36
+    vitE: 35
     zinc: 35
     magnesium: 34
     niacin: 33
     thiamin: 29
     phosphorus: 29
-    vitE: 26
     calcium: 22
     vitB6: 20
     iron: 20

@@ -24,7 +24,7 @@ ingredients:
     note: in pieces
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: baked
   - raw: 120 g honey
@@ -92,7 +92,7 @@ ingredients:
     note: in pieces
     grams: 256.5
     milliliters: 280.9492
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: baked
   - raw: 223 g honey
@@ -154,10 +154,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 954
+    energyKcal: 229
+    energyKj: 956
     protein_g: 2.5
-    fat_g: 12.7
+    fat_g: 12.6
     satFat_g: 1.9
     carbs_g: 27.5
     fiber_g: 1
@@ -179,23 +179,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 16.2
+    nrf: 2.8
+    nr: 18.6
     lim: 15.8
     penalties:
       satFat: 4.1
-      freeSugar: 9.9
+      freeSugar: 9.8
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "brown rice flour"
         pct: 31
       - name: "honey"
@@ -204,7 +204,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
-    vitE: 13
+    vitE: 19
   processing:
     minimallyProcessedPct: 97.8
     ultraProcessedPct: 2.2

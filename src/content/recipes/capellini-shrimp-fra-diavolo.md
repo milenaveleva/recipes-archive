@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 8 g flat-leaf parsley, finely chopped
@@ -133,11 +133,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
+    energyKcal: 505
     energyKj: 2111
     protein_g: 28.7
     fat_g: 14.8
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 71.5
     fiber_g: 9.9
     sugar_g: 10.8
@@ -158,15 +158,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 50.7
+    nrf: 42.7
+    nr: 50.8
     lim: 8.2
     penalties:
       satFat: 2.3
@@ -189,7 +189,7 @@ nutrition:
     vitK: 55
     niacin: 37
     magnesium: 37
-    vitE: 35
+    vitE: 36
     iron: 33
     thiamin: 26
     zinc: 25
@@ -231,6 +231,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

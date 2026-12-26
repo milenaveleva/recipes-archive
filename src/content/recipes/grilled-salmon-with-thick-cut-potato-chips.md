@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp paprika (optional)
@@ -63,9 +63,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 564
-    energyKj: 2358
+    energyKj: 2360
     protein_g: 37.9
-    fat_g: 33.2
+    fat_g: 33.1
     satFat_g: 6.6
     carbs_g: 27.6
     fiber_g: 3.4
@@ -89,12 +89,12 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 42.9
+    nrf: 36.8
+    nr: 43.7
     lim: 6.9
     penalties:
       satFat: 5.9
@@ -117,7 +117,7 @@ nutrition:
     vitD: 75
     selenium: 75
     pantothenicAcid: 51
-    vitE: 43
+    vitE: 49
     phosphorus: 40
     vitC: 39
     thiamin: 37
@@ -160,6 +160,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

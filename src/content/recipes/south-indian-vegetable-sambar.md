@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -169,14 +169,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 662
-    energyKj: 2769
+    energyKj: 2770
     protein_g: 25.8
-    fat_g: 11.6
+    fat_g: 11.5
     satFat_g: 1.8
     carbs_g: 120.2
     fiber_g: 16.5
     sugar_g: 11.9
-    sodium_mg: 225
+    sodium_mg: 224
     availableCarb_g: 103.6
   glycemic:
     gi: 52
@@ -193,18 +193,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 48.1
+    nrf: 45.7
+    nr: 48.5
     lim: 2.9
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 0.1
       sodium: 1.5
     coverage: 1
@@ -229,10 +229,10 @@ nutrition:
     vitA: 37
     vitB6: 35
     vitK: 33
+    vitE: 30
     pantothenicAcid: 28
     folate: 28
     selenium: 28
-    vitE: 26
     potassium: 25
     vitC: 21
     riboflavin: 14
@@ -268,6 +268,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -90,10 +90,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1334
+    energyKcal: 320
+    energyKj: 1337
     protein_g: 5.3
-    fat_g: 24.7
+    fat_g: 24.5
     satFat_g: 2.9
     carbs_g: 23.2
     fiber_g: 6.3
@@ -117,12 +117,12 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
-    nr: 42.8
+    nrf: 39.6
+    nr: 44.8
     lim: 5.2
     penalties:
       satFat: 4.5
@@ -131,7 +131,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "pecans"
         pct: 30
       - name: "blueberries"
@@ -139,18 +139,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 142
+    vitK: 141
     manganese: 74
     vitC: 38
     copper: 31
-    vitE: 20
+    vitE: 27
     vitB6: 18
     thiamin: 16
     riboflavin: 15
     folate: 15
     vitA: 11
     zinc: 11
-    iron: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 100

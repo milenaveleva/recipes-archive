@@ -98,9 +98,9 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor

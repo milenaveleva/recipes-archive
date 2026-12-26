@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g Parmesan
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 881
-    energyKj: 3685
+    energyKcal: 882
+    energyKj: 3688
     protein_g: 27.2
-    fat_g: 53
-    satFat_g: 11.8
+    fat_g: 52.8
+    satFat_g: 11.9
     carbs_g: 76.2
     fiber_g: 3.3
     sugar_g: 5.6
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.18
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 28.4
+    nrf: 14.8
+    nr: 29.3
     lim: 14.5
     penalties:
       satFat: 6.7
@@ -168,8 +168,8 @@ nutrition:
     copper: 63
     phosphorus: 58
     riboflavin: 55
+    vitE: 51
     calcium: 49
-    vitE: 42
     magnesium: 37
     pantothenicAcid: 36
     vitB12: 29
@@ -179,11 +179,11 @@ nutrition:
     potassium: 18
     vitA: 16
     thiamin: 16
-    iron: 15
+    iron: 14
     vitB6: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

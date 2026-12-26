@@ -64,7 +64,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 150
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: fresh parsley, a little
@@ -109,15 +109,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3238
+    energyKcal: 776
+    energyKj: 3246
     protein_g: 34.6
-    fat_g: 53.9
+    fat_g: 53.4
     satFat_g: 7.7
     carbs_g: 37.9
     fiber_g: 2.7
     sugar_g: 1.5
-    sodium_mg: 1113
+    sodium_mg: 1112
     availableCarb_g: 35.2
   glycemic:
     gi: 43
@@ -136,18 +136,18 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.7
-    nr: 37
+    nrf: 28
+    nr: 39.3
     lim: 11.3
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 6.3
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -162,10 +162,10 @@ nutrition:
     vitB12: 1125
     manganese: 337
     selenium: 213
+    vitE: 76
     vitK: 61
-    vitE: 56
     thiamin: 56
-    iron: 55
+    iron: 53
     riboflavin: 50
     zinc: 43
     folate: 38

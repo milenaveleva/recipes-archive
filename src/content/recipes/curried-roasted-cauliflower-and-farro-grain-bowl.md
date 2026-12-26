@@ -100,7 +100,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g cashew yogurt, unsweetened
@@ -205,15 +205,15 @@ nutrition:
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 7
     band: high
-    nrf: 61.1
-    nr: 63
+    nrf: 61.3
+    nr: 63.2
     lim: 1.9
     penalties:
       satFat: 1.4
@@ -247,7 +247,7 @@ nutrition:
     riboflavin: 20
     selenium: 20
     choline: 18
-    vitE: 15
+    vitE: 16
     calcium: 13
     vitA: 10
   processing:

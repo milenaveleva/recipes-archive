@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 120 ml almond milk, unsweetened
@@ -118,10 +118,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3027
+    energyKcal: 724
+    energyKj: 3029
     protein_g: 13.5
-    fat_g: 57.3
+    fat_g: 57.2
     satFat_g: 23.7
     carbs_g: 47.8
     fiber_g: 7.6
@@ -145,13 +145,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 40.4
-    lim: 20.5
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 41
+    lim: 20.4
     penalties:
       satFat: 16.4
       freeSugar: 3.2
@@ -167,7 +167,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 93
+    vitE: 98
     manganese: 88
     copper: 84
     vitC: 51
@@ -207,9 +207,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

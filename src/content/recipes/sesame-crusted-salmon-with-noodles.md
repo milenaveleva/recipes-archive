@@ -122,7 +122,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 red chilli
@@ -145,10 +145,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 922
-    energyKj: 3859
+    energyKcal: 923
+    energyKj: 3860
     protein_g: 34.8
-    fat_g: 51.8
+    fat_g: 51.7
     satFat_g: 9
     carbs_g: 85.9
     fiber_g: 11.8
@@ -170,15 +170,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 38.9
+    nrf: 33.5
+    nr: 39.2
     lim: 5.7
     penalties:
       satFat: 4.9
@@ -202,7 +202,7 @@ nutrition:
     vitB6: 60
     pantothenicAcid: 56
     selenium: 52
-    vitE: 47
+    vitE: 50
     magnesium: 47
     vitD: 44
     folate: 44

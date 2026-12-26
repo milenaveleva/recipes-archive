@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 101
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 sprig rosemary, fresh
@@ -114,10 +114,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2050
+    energyKcal: 491
+    energyKj: 2055
     protein_g: 15.8
-    fat_g: 27.9
+    fat_g: 27.6
     satFat_g: 4.5
     carbs_g: 48.7
     fiber_g: 10.4
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
-    nr: 37.1
+    score: 5
+    band: moderate
+    nrf: 32.7
+    nr: 39.6
     lim: 6.9
     penalties:
       satFat: 4.6
@@ -166,16 +166,16 @@ nutrition:
   micronutrients:
     manganese: 76
     copper: 46
-    vitE: 31
+    vitE: 45
     selenium: 28
     folate: 26
     thiamin: 24
     magnesium: 21
-    vitK: 20
     zinc: 20
+    vitK: 19
     vitB6: 19
-    iron: 19
     phosphorus: 19
+    iron: 18
     potassium: 16
     calcium: 14
     riboflavin: 11

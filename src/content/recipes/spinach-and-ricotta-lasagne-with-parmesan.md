@@ -112,7 +112,7 @@ ingredients:
     note: plus a little for the dish
     grams: 38
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 50 g whole-wheat flour
@@ -147,10 +147,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 813
-    energyKj: 3403
+    energyKcal: 814
+    energyKj: 3405
     protein_g: 33.6
-    fat_g: 36.1
+    fat_g: 36
     satFat_g: 11.7
     carbs_g: 95.3
     fiber_g: 11.5
@@ -172,15 +172,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
-    nr: 49.3
+    nrf: 39.1
+    nr: 49.8
     lim: 10.7
     penalties:
       satFat: 7.2
@@ -202,10 +202,10 @@ nutrition:
     selenium: 146
     copper: 74
     vitA: 62
+    vitE: 55
     phosphorus: 55
     riboflavin: 52
     magnesium: 52
-    vitE: 50
     folate: 50
     calcium: 45
     zinc: 44
@@ -219,7 +219,7 @@ nutrition:
     potassium: 21
     choline: 12
   processing:
-    minimallyProcessedPct: 65.2
+    minimallyProcessedPct: 65.3
     ultraProcessedPct: 10.5
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp whole-wheat flour
@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground white pepper
@@ -136,10 +136,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1257
-    energyKj: 5258
+    energyKj: 5261
     protein_g: 54.9
-    fat_g: 79.3
-    satFat_g: 40.1
+    fat_g: 79.1
+    satFat_g: 40.2
     carbs_g: 82.9
     fiber_g: 5.9
     sugar_g: 9.5
@@ -162,12 +162,12 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.2
-    nr: 31
+    nrf: 10.7
+    nr: 31.5
     lim: 20.8
     penalties:
       satFat: 16
@@ -192,7 +192,7 @@ nutrition:
     zinc: 55
     riboflavin: 54
     vitB12: 47
-    vitE: 32
+    vitE: 39
     magnesium: 31
     iron: 24
     manganese: 23
@@ -201,7 +201,7 @@ nutrition:
     thiamin: 13
     vitB6: 10
   processing:
-    minimallyProcessedPct: 33.7
+    minimallyProcessedPct: 33.8
     ultraProcessedPct: 6.8
     band: moderately-processed
     method: NOVA (energy-weighted)

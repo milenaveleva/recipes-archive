@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 6 dates, pitted
@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 650
+    energyKcal: 156
+    energyKj: 651
     protein_g: 2.6
     fat_g: 8.1
     satFat_g: 1.3
@@ -89,14 +89,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 28.3
+    nrf: 24.4
+    nr: 30.4
     lim: 6
     penalties:
       satFat: 4.1
@@ -104,14 +104,16 @@ nutrition:
       sodium: 0
     coverage: 0.95
     energySources:
-      - name: "rolled oats"
-        pct: 38
       - name: "extra virgin olive oil"
+        pct: 39
+      - name: "rolled oats"
         pct: 38
       - name: "dates"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -138,7 +140,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

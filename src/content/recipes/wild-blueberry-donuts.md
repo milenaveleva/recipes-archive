@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -151,7 +151,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp water, as needed
@@ -168,10 +168,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2193
+    energyKcal: 525
+    energyKj: 2196
     protein_g: 7
-    fat_g: 23.8
+    fat_g: 23.6
     satFat_g: 3.6
     carbs_g: 75.6
     fiber_g: 3.8
@@ -193,14 +193,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.9
-    nr: 18.7
+    nrf: 0.6
+    nr: 20.1
     lim: 19.6
     penalties:
       satFat: 3.4
@@ -219,13 +219,13 @@ nutrition:
   micronutrients:
     manganese: 104
     copper: 47
+    vitE: 28
     phosphorus: 27
     magnesium: 21
     thiamin: 20
     selenium: 20
-    vitE: 19
     zinc: 19
-    iron: 15
+    iron: 14
     vitK: 12
     vitB6: 11
   processing:
@@ -255,9 +255,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

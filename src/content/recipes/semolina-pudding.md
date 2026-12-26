@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 7.5
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp honey
@@ -68,10 +68,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1591
+    energyKcal: 381
+    energyKj: 1592
     protein_g: 8.3
-    fat_g: 11.4
+    fat_g: 11.3
     satFat_g: 1.6
     carbs_g: 63
     fiber_g: 5.7
@@ -93,17 +93,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 23.5
+    nrf: 14.8
+    nr: 24.5
     lim: 9.7
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 6.5
       sodium: 1
     coverage: 1
@@ -113,16 +113,16 @@ nutrition:
       - name: "oat milk"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 97
     copper: 30
     thiamin: 22
+    vitE: 20
     selenium: 18
     phosphorus: 17
-    vitE: 16
     magnesium: 16
     zinc: 15
     niacin: 14

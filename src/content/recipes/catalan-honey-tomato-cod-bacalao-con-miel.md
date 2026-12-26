@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -106,10 +106,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1422
+    energyKcal: 341
+    energyKj: 1425
     protein_g: 30.1
-    fat_g: 14.8
+    fat_g: 14.7
     satFat_g: 2.1
     carbs_g: 24.7
     fiber_g: 3.6
@@ -133,31 +133,31 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 55.9
+    nrf: 44.9
+    nr: 57.8
     lim: 12.9
     penalties:
       satFat: 3.1
-      freeSugar: 5.2
+      freeSugar: 5.1
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "cod fillet"
-        pct: 34
+        pct: 33
       - name: "canned chopped tomatoes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 115
-    vitE: 28
+    vitE: 35
     copper: 28
     manganese: 25
     vitC: 23
@@ -168,7 +168,7 @@ nutrition:
     thiamin: 11
     niacin: 11
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,6 +198,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

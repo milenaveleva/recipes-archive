@@ -86,7 +86,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 10 fresh basil leaves
@@ -125,10 +125,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2816
+    energyKcal: 674
+    energyKj: 2819
     protein_g: 29.1
-    fat_g: 18.2
+    fat_g: 18
     satFat_g: 2.6
     carbs_g: 110.7
     fiber_g: 20.7
@@ -150,15 +150,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 57.5
-    nr: 60.6
+    nrf: 58.4
+    nr: 61.6
     lim: 3.1
     penalties:
       satFat: 2
@@ -183,11 +183,11 @@ nutrition:
     vitC: 68
     folate: 53
     vitB6: 51
+    vitE: 50
     zinc: 49
     phosphorus: 48
     magnesium: 44
-    vitE: 43
-    vitK: 41
+    vitK: 40
     iron: 40
     riboflavin: 39
     potassium: 39
@@ -225,6 +225,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

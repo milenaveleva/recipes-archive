@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.3
     cooking: baked
@@ -100,9 +100,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 515
-    energyKj: 2153
+    energyKj: 2156
     protein_g: 31.2
-    fat_g: 42.1
+    fat_g: 41.9
     satFat_g: 7.6
     carbs_g: 1.6
     fiber_g: 0.4
@@ -124,15 +124,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.2
-    nr: 33.4
+    nrf: 26.2
+    nr: 34.4
     lim: 8.2
     penalties:
       satFat: 7.4
@@ -153,8 +153,8 @@ nutrition:
     niacin: 83
     vitD: 67
     selenium: 66
+    vitE: 56
     vitB6: 52
-    vitE: 50
     pantothenicAcid: 39
     vitK: 34
     phosphorus: 29
@@ -197,6 +197,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

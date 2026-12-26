@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -123,15 +123,15 @@ ingredients:
     note: for browning the potatoes
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 369
-    energyKj: 1543
+    energyKj: 1546
     protein_g: 12.7
-    fat_g: 21.6
+    fat_g: 21.4
     satFat_g: 7.4
     carbs_g: 34.6
     fiber_g: 4.2
@@ -153,20 +153,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 48
-    lim: 19.6
+    nrf: 30
+    nr: 49.5
+    lim: 19.5
     penalties:
       satFat: 10
       freeSugar: 0.8
-      sodium: 8.8
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -187,6 +187,7 @@ nutrition:
     phosphorus: 23
     potassium: 23
     folate: 22
+    vitE: 20
     niacin: 20
     zinc: 20
     pantothenicAcid: 17
@@ -194,7 +195,6 @@ nutrition:
     manganese: 16
     calcium: 15
     copper: 14
-    vitE: 13
     iron: 12
     selenium: 12
     vitA: 10
@@ -230,6 +230,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

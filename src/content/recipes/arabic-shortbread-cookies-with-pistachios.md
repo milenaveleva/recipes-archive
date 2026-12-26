@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 unsalted pistachios (or almonds)
@@ -79,18 +79,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 17.6
+    nrf: 6.3
+    nr: 20
     lim: 13.7
     penalties:
-      satFat: 3.9
-      freeSugar: 9.8
+      satFat: 4
+      freeSugar: 9.7
       sodium: 0
     coverage: 1
     energySources:
@@ -129,6 +129,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

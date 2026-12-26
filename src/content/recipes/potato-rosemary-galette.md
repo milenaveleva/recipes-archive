@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1.13 kg gold potatoes, scrubbed and sliced 3 mm thick
@@ -63,7 +63,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 241
-    energyKj: 1008
+    energyKj: 1009
     protein_g: 5.8
     fat_g: 2.8
     satFat_g: 0.4
@@ -87,15 +87,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 7
     band: high
-    nrf: 58.9
-    nr: 60.1
+    nrf: 59.4
+    nr: 60.6
     lim: 1.2
     penalties:
       satFat: 0.9
@@ -119,7 +119,7 @@ nutrition:
     thiamin: 16
     magnesium: 16
     pantothenicAcid: 15
-    iron: 14
+    iron: 13
     phosphorus: 13
     folate: 10
   processing:

@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 19
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 20 ml sunflower oil
@@ -138,7 +138,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 950
+    energyKj: 951
     protein_g: 7
     fat_g: 11.2
     satFat_g: 1.4
@@ -162,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 8
     band: high
-    nrf: 84.7
-    nr: 96.2
+    nrf: 85.6
+    nr: 97.1
     lim: 11.5
     penalties:
       satFat: 3.1
@@ -179,7 +179,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "sunflower oil"
         pct: 18
       - name: "green beans"
@@ -191,7 +191,7 @@ nutrition:
     vitK: 55
     manganese: 40
     vitC: 29
-    vitE: 27
+    vitE: 29
     copper: 27
     vitB6: 22
     thiamin: 17

@@ -52,11 +52,11 @@ export interface ScoredIngredient {
   grams: number | null;
   excludeFromNutrition?: boolean;
   nutrients?: NutrientVector | null;
-  /** USDA fdcId of the matched food: its free-sugar, trans-origin and matrix class (fii.ts). */
+  /** USDA fdcId of the matched food: its free-sugar, trans-origin, dairy and aromatic class (fii.ts). */
   fdcId?: number | null;
   /** Whether the fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep | null;
-  /** Cooking method, read by the inflammation score's dietary-AGE adjustment. */
+  /** Cooking method as stored on the ingredient (the nutrients are already cooked by it). */
   cooking?: string | null;
   /** Published GI of the matched food, or null when unknown. */
   gi?: number | null;
@@ -193,12 +193,11 @@ export function computeScores(
     const energyKcal = kcalPer100 != null ? (kcalPer100 * grams) / 100 : null;
 
     // Processing: the food's NOVA group (raised by explicit markers in the original
-    // line, e.g. "puff pastry"), energy-weighted into the recipe distribution and read by
-    // the inflammation score's ultra-processing adjustment.
+    // line, e.g. "puff pastry"), energy-weighted into the recipe distribution.
     const nova = promoteNova(ing.nova, ing.raw);
     // Inflammation: the dish's pooled cooked composition, read per 100 kcal (fii.ts) — the
     // per-kcal basis cancels the cooking water, so only retention losses move it.
-    if (ing.nutrients) inflammationItems.push({ grams, nutrients: ing.nutrients, fdcId: ing.fdcId, prep: ing.prep, cooking: ing.cooking, nova });
+    if (ing.nutrients) inflammationItems.push({ grams, nutrients: ing.nutrients, fdcId: ing.fdcId, prep: ing.prep });
 
     if (nova != null) processingItems.push({ energyKcal, nova });
 

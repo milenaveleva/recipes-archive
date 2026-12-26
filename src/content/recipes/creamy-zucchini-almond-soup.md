@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ⅛ tsp dried sage
@@ -69,14 +69,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 264
-    energyKj: 1106
+    energyKj: 1107
     protein_g: 13.7
     fat_g: 13.8
     satFat_g: 1.7
     carbs_g: 29.6
     fiber_g: 10.4
     sugar_g: 20.8
-    sodium_mg: 65
+    sodium_mg: 64
     availableCarb_g: 19.2
   glycemic:
     gi: 17
@@ -93,15 +93,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 9
     band: excellent
-    nrf: 138.2
-    nr: 142.5
+    nrf: 138.6
+    nr: 142.8
     lim: 4.2
     penalties:
       satFat: 3.2
@@ -126,7 +126,7 @@ nutrition:
     potassium: 48
     magnesium: 46
     folate: 43
-    vitE: 39
+    vitE: 41
     thiamin: 34
     phosphorus: 32
     vitK: 29
@@ -168,6 +168,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

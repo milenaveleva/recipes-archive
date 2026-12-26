@@ -225,17 +225,17 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 2
     band: poor
-    nrf: 17.3
+    nrf: 16.7
     nr: 37.8
-    lim: 20.5
+    lim: 21
     penalties:
       satFat: 3
-      freeSugar: 3.7
+      freeSugar: 4.3
       sodium: 13.8
     coverage: 0.79
     energySources:

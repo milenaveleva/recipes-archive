@@ -60,7 +60,7 @@ ingredients:
     note: chilled
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 65 g honey
@@ -80,7 +80,7 @@ ingredients:
     note: for greasing the moulds
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -139,7 +139,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 90 ml grapefruit juice
@@ -189,16 +189,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2515
+    energyKcal: 602
+    energyKj: 2519
     protein_g: 12.5
-    fat_g: 37.6
-    satFat_g: 10.2
+    fat_g: 37.4
+    satFat_g: 10.3
     carbs_g: 56.1
     fiber_g: 4.2
     sugar_g: 34.3
@@ -219,14 +219,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3
-    nr: 23.3
+    nrf: 4.6
+    nr: 24.9
     lim: 20.3
     penalties:
       satFat: 8.5
@@ -244,9 +244,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
+    vitE: 43
     selenium: 41
     copper: 37
-    vitE: 32
     choline: 27
     riboflavin: 23
     phosphorus: 22
@@ -254,16 +254,16 @@ nutrition:
     pantothenicAcid: 19
     zinc: 18
     magnesium: 17
-    iron: 15
-    vitK: 13
+    iron: 14
     thiamin: 13
+    vitK: 12
     niacin: 11
     vitB6: 11
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 76.6
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 23.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

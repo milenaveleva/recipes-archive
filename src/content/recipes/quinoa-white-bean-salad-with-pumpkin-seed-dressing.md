@@ -171,7 +171,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 400 g extra-firm tofu
@@ -228,7 +228,7 @@ nutrition:
     energyKcal: 538
     energyKj: 2250
     protein_g: 37.9
-    fat_g: 23
+    fat_g: 22.9
     satFat_g: 3.6
     carbs_g: 56.8
     fiber_g: 14
@@ -250,15 +250,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 8
     band: high
-    nrf: 74.7
-    nr: 81.4
+    nrf: 74.9
+    nr: 81.6
     lim: 6.7
     penalties:
       satFat: 3.3
@@ -291,7 +291,7 @@ nutrition:
     riboflavin: 27
     potassium: 27
     pantothenicAcid: 19
-    vitE: 17
+    vitE: 18
     niacin: 16
     vitA: 12
     choline: 12

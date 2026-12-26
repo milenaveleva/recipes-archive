@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic granules
@@ -85,9 +85,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 310
-    energyKj: 1295
+    energyKj: 1297
     protein_g: 6
-    fat_g: 8.1
+    fat_g: 8
     satFat_g: 1.1
     carbs_g: 56.5
     fiber_g: 6.2
@@ -111,13 +111,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 8
     band: high
-    nrf: 74.7
-    nr: 78
+    nrf: 75.7
+    nr: 79
     lim: 3.3
     penalties:
       satFat: 1.8
@@ -141,8 +141,8 @@ nutrition:
     pantothenicAcid: 38
     vitB6: 34
     potassium: 20
+    vitE: 19
     thiamin: 16
-    vitE: 15
     riboflavin: 13
     magnesium: 13
     phosphorus: 12

@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1014
-    energyKj: 4243
+    energyKcal: 1015
+    energyKj: 4247
     protein_g: 25.5
-    fat_g: 47.3
+    fat_g: 47
     satFat_g: 10.4
     carbs_g: 128.2
     fiber_g: 16.4
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 34.3
+    nrf: 26.6
+    nr: 35.3
     lim: 8.7
     penalties:
       satFat: 5.1
@@ -165,17 +165,17 @@ nutrition:
     manganese: 212
     vitK: 187
     copper: 140
+    vitE: 54
     vitB6: 54
     magnesium: 50
     niacin: 45
-    vitE: 44
     thiamin: 43
     folate: 43
     phosphorus: 39
     zinc: 37
     pantothenicAcid: 36
     vitC: 34
-    iron: 33
+    iron: 32
     calcium: 30
     riboflavin: 28
     vitA: 24
@@ -214,6 +214,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

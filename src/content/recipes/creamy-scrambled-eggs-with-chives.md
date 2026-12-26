@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 ml plant-based cooking cream
@@ -52,10 +52,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
+    energyKcal: 360
+    energyKj: 1507
     protein_g: 19.6
-    fat_g: 30
+    fat_g: 29.9
     satFat_g: 6.8
     carbs_g: 1.8
     fiber_g: 0.3
@@ -77,14 +77,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 38
+    nrf: 27.7
+    nr: 39.8
     lim: 12.1
     penalties:
       satFat: 9.5
@@ -106,9 +106,9 @@ nutrition:
     riboflavin: 51
     vitB12: 47
     pantothenicAcid: 38
+    vitE: 35
     vitA: 30
-    vitE: 28
-    vitK: 26
+    vitK: 25
     phosphorus: 25
     zinc: 19
     folate: 16

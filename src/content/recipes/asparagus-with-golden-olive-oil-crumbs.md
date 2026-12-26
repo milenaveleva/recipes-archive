@@ -39,20 +39,20 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 190
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2781
+    energyKcal: 667
+    energyKj: 2791
     protein_g: 18.1
-    fat_g: 50.1
+    fat_g: 49.5
     satFat_g: 7.2
     carbs_g: 43.9
     fiber_g: 13.9
     sugar_g: 11.9
-    sodium_mg: 272
+    sodium_mg: 271
     availableCarb_g: 29.5
   glycemic:
     gi: 52
@@ -71,12 +71,12 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
-    nr: 53.2
+    score: 7
+    band: high
+    nrf: 48.7
+    nr: 56.5
     lim: 7.8
     penalties:
       satFat: 5.4
@@ -93,12 +93,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 184
+    vitK: 183
+    vitE: 118
     copper: 115
-    vitE: 93
     manganese: 86
     thiamin: 68
-    iron: 66
+    iron: 64
     riboflavin: 59
     folate: 52
     selenium: 46
@@ -114,8 +114,8 @@ nutrition:
     choline: 17
     calcium: 16
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
+    minimallyProcessedPct: 78.3
+    ultraProcessedPct: 21.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -139,7 +139,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

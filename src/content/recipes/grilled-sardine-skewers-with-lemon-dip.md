@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 1 chilli
@@ -123,7 +123,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 348
-    energyKj: 1454
+    energyKj: 1455
     protein_g: 28.7
     fat_g: 19.8
     satFat_g: 4.5
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    nr: 56.9
+    nrf: 47.5
+    nr: 57.8
     lim: 10.3
     penalties:
       satFat: 6.4
@@ -187,11 +187,11 @@ nutrition:
     pantothenicAcid: 21
     iron: 21
     magnesium: 19
-    vitE: 13
+    vitE: 17
     thiamin: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 25.6
+    minimallyProcessedPct: 25.7
     ultraProcessedPct: 19.1
     band: moderately-processed
     method: NOVA (energy-weighted)

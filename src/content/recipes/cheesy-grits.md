@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 115 g extra-sharp cheddar cheese, finely grated
@@ -72,7 +72,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 253
-    energyKj: 1057
+    energyKj: 1058
     protein_g: 7
     fat_g: 14.9
     satFat_g: 4.9
@@ -96,20 +96,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 12.9
-    nr: 25.2
+    nrf: 14.2
+    nr: 26.5
     lim: 12.3
     penalties:
       satFat: 9.6
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "coarse yellow cornmeal"
@@ -122,14 +122,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 16
+    vitE: 14
     phosphorus: 13
     calcium: 11
     zinc: 11
-    vitE: 10
     riboflavin: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 55
+    minimallyProcessedPct: 55.1
     ultraProcessedPct: 14.4
     band: moderately-processed
     method: NOVA (energy-weighted)

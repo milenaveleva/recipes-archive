@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 454 g silken tofu
@@ -206,7 +206,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 353
-    energyKj: 1478
+    energyKj: 1479
     protein_g: 14
     fat_g: 21.7
     satFat_g: 3.5
@@ -230,15 +230,15 @@ nutrition:
     version: "2023"
     coverage: 0.78
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 49
+    nrf: 42.9
+    nr: 49.5
     lim: 6.6
     penalties:
       satFat: 6.3
@@ -268,7 +268,7 @@ nutrition:
     potassium: 22
     riboflavin: 21
     niacin: 20
-    vitE: 16
+    vitE: 18
     iron: 16
     vitC: 14
   processing:

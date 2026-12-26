@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -151,9 +151,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 481
-    energyKj: 2012
+    energyKj: 2014
     protein_g: 20.3
-    fat_g: 26.2
+    fat_g: 26.1
     satFat_g: 12.7
     carbs_g: 43.6
     fiber_g: 9.7
@@ -175,15 +175,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 65.6
+    nrf: 46.1
+    nr: 66.2
     lim: 20.2
     penalties:
       satFat: 13.2
@@ -200,7 +200,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 177
+    vitK: 176
     vitC: 87
     thiamin: 57
     selenium: 55
@@ -213,14 +213,14 @@ nutrition:
     vitB6: 31
     zinc: 31
     niacin: 29
+    vitE: 25
     magnesium: 25
     vitB12: 23
-    vitE: 22
     iron: 19
     manganese: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 22.8
+    minimallyProcessedPct: 22.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -251,6 +251,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

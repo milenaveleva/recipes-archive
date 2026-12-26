@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 400 ml boiling water
@@ -47,9 +47,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 252
-    energyKj: 1053
+    energyKj: 1054
     protein_g: 8
-    fat_g: 4.1
+    fat_g: 4
     satFat_g: 0.6
     carbs_g: 47.4
     fiber_g: 2.8
@@ -71,14 +71,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 19.2
+    nrf: 18.7
+    nr: 19.9
     lim: 1.2
     penalties:
       satFat: 1.1
@@ -124,9 +124,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

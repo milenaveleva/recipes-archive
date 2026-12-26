@@ -47,7 +47,7 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -58,7 +58,7 @@ ingredients:
     note: to drizzle
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 whole-wheat focaccia (about 100 g)
@@ -115,11 +115,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2908
+    energyKcal: 696
+    energyKj: 2914
     protein_g: 39.8
-    fat_g: 38.2
-    satFat_g: 5.7
+    fat_g: 37.9
+    satFat_g: 5.8
     carbs_g: 50.3
     fiber_g: 7.9
     sugar_g: 9.8
@@ -140,20 +140,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 46
+    nrf: 27.6
+    nr: 47.8
     lim: 20.2
     penalties:
       satFat: 4.1
       freeSugar: 1.4
-      sodium: 14.7
+      sodium: 14.6
     coverage: 0.7
     energySources:
       - name: "whole-wheat focaccia"
@@ -166,8 +166,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 107
+    vitE: 71
     vitC: 64
-    vitE: 56
     selenium: 47
     thiamin: 37
     copper: 35
@@ -175,8 +175,8 @@ nutrition:
     vitK: 25
     vitB6: 25
     magnesium: 23
-    iron: 22
     riboflavin: 21
+    iron: 21
     phosphorus: 21
     potassium: 21
     pantothenicAcid: 19
@@ -185,7 +185,7 @@ nutrition:
     calcium: 16
     vitA: 11
   processing:
-    minimallyProcessedPct: 38.2
+    minimallyProcessedPct: 38.3
     ultraProcessedPct: 40.6
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -213,6 +213,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

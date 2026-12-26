@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp black pepper
@@ -115,10 +115,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2298
+    energyKcal: 550
+    energyKj: 2300
     protein_g: 21.4
-    fat_g: 24.5
+    fat_g: 24.4
     satFat_g: 7.2
     carbs_g: 68.6
     fiber_g: 11.4
@@ -142,13 +142,13 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 41.2
+    nrf: 33.8
+    nr: 42
     lim: 8.2
     penalties:
       satFat: 6.5
@@ -178,15 +178,15 @@ nutrition:
     vitB12: 27
     thiamin: 26
     folate: 25
+    vitE: 23
     pantothenicAcid: 21
     iron: 21
     vitB6: 19
-    vitE: 18
     calcium: 15
     vitA: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,6 +216,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 g whole-wheat breadcrumbs
@@ -99,11 +99,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 786
-    energyKj: 3288
+    energyKcal: 787
+    energyKj: 3291
     protein_g: 21.8
-    fat_g: 20.4
-    satFat_g: 3.2
+    fat_g: 20.2
+    satFat_g: 3.3
     carbs_g: 133.7
     fiber_g: 17.9
     sugar_g: 34.1
@@ -124,14 +124,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 35.5
+    nrf: 28
+    nr: 36.4
     lim: 8.4
     penalties:
       satFat: 2.1
@@ -155,10 +155,10 @@ nutrition:
     niacin: 46
     vitB6: 45
     magnesium: 41
+    vitE: 38
     phosphorus: 37
     zinc: 35
-    iron: 32
-    vitE: 30
+    iron: 31
     vitC: 29
     pantothenicAcid: 25
     riboflavin: 24

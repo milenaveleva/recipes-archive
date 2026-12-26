@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 101
     milliliters: 110.901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 pinches ground black pepper
@@ -100,10 +100,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2191
+    energyKcal: 525
+    energyKj: 2196
     protein_g: 16.7
-    fat_g: 41.4
+    fat_g: 41
     satFat_g: 14.3
     carbs_g: 25.1
     fiber_g: 3.1
@@ -125,20 +125,20 @@ nutrition:
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 50.1
+    nrf: 28.7
+    nr: 52.3
     lim: 23.6
     penalties:
       satFat: 17.7
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.8
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
@@ -153,9 +153,9 @@ nutrition:
     vitC: 74
     vitK: 59
     calcium: 41
+    vitE: 40
     vitA: 33
     phosphorus: 32
-    vitE: 27
     selenium: 26
     zinc: 19
     riboflavin: 18
@@ -170,7 +170,7 @@ nutrition:
     vitB12: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 63.3
+    minimallyProcessedPct: 63.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,6 +199,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

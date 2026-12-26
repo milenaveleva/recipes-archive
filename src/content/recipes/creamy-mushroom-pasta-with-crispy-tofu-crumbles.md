@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 400 g extra-firm tofu, crumbled
@@ -144,7 +144,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp fennel seeds, lightly crushed
@@ -240,7 +240,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 496
-    energyKj: 2074
+    energyKj: 2075
     protein_g: 39.6
     fat_g: 15.8
     satFat_g: 2.1
@@ -264,15 +264,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.33
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 59.2
+    nrf: 53.8
+    nr: 59.6
     lim: 5.8
     penalties:
       satFat: 2.2
@@ -281,7 +281,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentil pasta"
-        pct: 47
+        pct: 46
       - name: "extra-firm tofu"
         pct: 23
       - name: "silken tofu"
@@ -304,7 +304,7 @@ nutrition:
     pantothenicAcid: 21
     potassium: 20
     vitB6: 17
-    vitE: 11
+    vitE: 14
   processing:
     minimallyProcessedPct: 65.1
     ultraProcessedPct: 0

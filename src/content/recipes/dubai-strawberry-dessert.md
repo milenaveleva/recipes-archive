@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g shelled unsalted pistachios
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1096
-    energyKj: 4584
+    energyKj: 4585
     protein_g: 23.5
-    fat_g: 60
+    fat_g: 59.9
     satFat_g: 16.7
     carbs_g: 118.4
     fiber_g: 17.5
@@ -137,14 +137,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 33.4
+    nrf: 22.1
+    nr: 33.5
     lim: 11.4
     penalties:
       satFat: 7.6
@@ -166,12 +166,12 @@ nutrition:
     vitC: 66
     vitB6: 62
     magnesium: 61
-    iron: 57
+    iron: 56
     thiamin: 55
     phosphorus: 50
     zinc: 42
     selenium: 37
-    vitE: 33
+    vitE: 35
     potassium: 26
     niacin: 25
     vitK: 21

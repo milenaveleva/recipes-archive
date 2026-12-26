@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 large heads garlic
@@ -107,10 +107,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
+    energyKcal: 540
+    energyKj: 2260
     protein_g: 17.2
-    fat_g: 23.6
+    fat_g: 23.5
     satFat_g: 4
     carbs_g: 70.5
     fiber_g: 9.1
@@ -132,15 +132,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 31.8
+    nrf: 28.4
+    nr: 33
     lim: 4.6
     penalties:
       satFat: 3.7
@@ -159,10 +159,10 @@ nutrition:
   micronutrients:
     manganese: 128
     selenium: 123
-    vitK: 62
+    vitK: 61
     copper: 56
+    vitE: 37
     vitB6: 31
-    vitE: 30
     niacin: 30
     phosphorus: 29
     zinc: 28

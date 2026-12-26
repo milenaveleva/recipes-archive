@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 ripe bananas
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1788
+    energyKcal: 428
+    energyKj: 1791
     protein_g: 6.6
-    fat_g: 21.7
-    satFat_g: 3.3
+    fat_g: 21.6
+    satFat_g: 3.4
     carbs_g: 53.4
     fiber_g: 2.2
     sugar_g: 11.1
@@ -119,14 +119,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 20.7
+    nrf: 16.8
+    nr: 22.1
     lim: 5.3
     penalties:
       satFat: 3.9
@@ -143,7 +143,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 30
+    vitE: 36
     manganese: 27
     copper: 22
     vitB6: 14

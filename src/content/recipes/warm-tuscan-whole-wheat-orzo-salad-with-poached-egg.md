@@ -78,7 +78,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 organic lemon, juiced
@@ -101,10 +101,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 769
-    energyKj: 3218
+    energyKcal: 770
+    energyKj: 3220
     protein_g: 33.4
-    fat_g: 37.7
+    fat_g: 37.5
     satFat_g: 8.2
     carbs_g: 85.7
     fiber_g: 14.1
@@ -128,13 +128,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 56.2
+    nrf: 48.8
+    nr: 57
     lim: 8.2
     penalties:
       satFat: 5.3
@@ -163,11 +163,11 @@ nutrition:
     zinc: 51
     folate: 48
     iron: 48
+    vitE: 44
     vitA: 43
     thiamin: 43
     pantothenicAcid: 43
     potassium: 38
-    vitE: 37
     vitB6: 32
     choline: 31
     calcium: 31
@@ -203,6 +203,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

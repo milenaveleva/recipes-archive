@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 g mixed fresh herbs (chives, basil, parsley)
@@ -104,20 +104,20 @@ ingredients:
     note: for the potatoes
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2300
+    energyKcal: 551
+    energyKj: 2304
     protein_g: 36
-    fat_g: 26.7
+    fat_g: 26.4
     satFat_g: 4.5
     carbs_g: 43.4
     fiber_g: 5.5
     sugar_g: 2.8
-    sodium_mg: 264
+    sodium_mg: 263
     availableCarb_g: 37.9
   glycemic:
     gi: 63
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 50.5
+    nrf: 45.7
+    nr: 52.2
     lim: 6.5
     penalties:
       satFat: 4.1
@@ -161,8 +161,8 @@ nutrition:
   micronutrients:
     vitK: 151
     vitC: 54
+    vitE: 46
     vitB6: 37
-    vitE: 35
     copper: 31
     potassium: 30
     manganese: 29
@@ -206,6 +206,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

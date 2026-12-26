@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 180 g oat flour
@@ -125,15 +125,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3009
+    energyKcal: 720
+    energyKj: 3013
     protein_g: 9.1
-    fat_g: 24.1
+    fat_g: 23.8
     satFat_g: 3.3
     carbs_g: 125.9
     fiber_g: 13.4
     sugar_g: 72.3
-    sodium_mg: 14
+    sodium_mg: 13
     availableCarb_g: 105.3
   glycemic:
     gi: 61
@@ -150,18 +150,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.7
-    nr: 27.4
+    nrf: 8.9
+    nr: 28.6
     lim: 19.7
     penalties:
       satFat: 2.3
-      freeSugar: 17.4
+      freeSugar: 17.3
       sodium: 0.1
     coverage: 0.98
     energySources:
@@ -176,9 +176,9 @@ nutrition:
   micronutrients:
     manganese: 139
     copper: 58
-    vitK: 38
+    vitE: 43
+    vitK: 37
     vitC: 33
-    vitE: 33
     magnesium: 28
     thiamin: 27
     zinc: 24
@@ -218,9 +218,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

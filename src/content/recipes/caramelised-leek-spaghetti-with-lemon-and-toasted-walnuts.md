@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 60 g Parmesan, grated
@@ -104,15 +104,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2607
+    energyKcal: 624
+    energyKj: 2611
     protein_g: 19.7
-    fat_g: 30.4
+    fat_g: 30.2
     satFat_g: 5.5
     carbs_g: 74
     fiber_g: 9.9
     sugar_g: 6
-    sodium_mg: 197
+    sodium_mg: 196
     availableCarb_g: 64
   glycemic:
     gi: 53
@@ -131,13 +131,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 32.8
+    nrf: 28.2
+    nr: 34
     lim: 5.8
     penalties:
       satFat: 4.4
@@ -157,15 +157,15 @@ nutrition:
     manganese: 142
     selenium: 122
     copper: 75
-    vitK: 44
+    vitK: 43
     magnesium: 33
+    vitE: 32
     niacin: 32
     phosphorus: 32
     zinc: 30
     vitB6: 28
     thiamin: 25
     iron: 25
-    vitE: 24
     folate: 22
     calcium: 20
     pantothenicAcid: 18
@@ -205,6 +205,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

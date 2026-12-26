@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 500 ml sunflower oil, for frying (about 40 g absorbed)
@@ -127,9 +127,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 740
-    energyKj: 3097
+    energyKj: 3098
     protein_g: 30.6
-    fat_g: 33.4
+    fat_g: 33.3
     satFat_g: 11.2
     carbs_g: 80.2
     fiber_g: 12.2
@@ -151,14 +151,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 40.6
+    nrf: 30.3
+    nr: 41
     lim: 10.8
     penalties:
       satFat: 7.6
@@ -177,8 +177,8 @@ nutrition:
   micronutrients:
     manganese: 162
     copper: 63
+    vitE: 54
     selenium: 54
-    vitE: 51
     thiamin: 51
     phosphorus: 49
     zinc: 47
@@ -224,6 +224,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

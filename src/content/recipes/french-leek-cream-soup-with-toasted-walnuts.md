@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -125,10 +125,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1353
+    energyKcal: 324
+    energyKj: 1354
     protein_g: 6.3
-    fat_g: 19.8
+    fat_g: 19.7
     satFat_g: 2.3
     carbs_g: 33.2
     fiber_g: 4.4
@@ -150,15 +150,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 52.7
+    nrf: 40.6
+    nr: 53.7
     lim: 13.1
     penalties:
       satFat: 3.6
@@ -171,17 +171,17 @@ nutrition:
       - name: "walnuts"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 87
+    vitK: 86
     manganese: 58
     copper: 51
-    vitE: 33
+    vitE: 36
     vitB6: 32
     folate: 26
-    iron: 26
+    iron: 25
     vitA: 22
     vitC: 22
     magnesium: 19

@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -93,7 +93,7 @@ ingredients:
     note: for frying the eggs
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -126,15 +126,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3184
+    energyKcal: 762
+    energyKj: 3188
     protein_g: 27.9
-    fat_g: 43.7
-    satFat_g: 15.7
+    fat_g: 43.5
+    satFat_g: 15.8
     carbs_g: 67.5
     fiber_g: 6.7
     sugar_g: 6.7
-    sodium_mg: 1516
+    sodium_mg: 1515
     availableCarb_g: 60.7
   glycemic:
     gi: 58
@@ -151,20 +151,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 9.9
-    nr: 28.9
+    nrf: 11
+    nr: 30
     lim: 19
     penalties:
       satFat: 10.3
       freeSugar: 0
-      sodium: 8.7
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -183,16 +183,16 @@ nutrition:
     zinc: 41
     vitK: 38
     vitB6: 37
+    vitE: 36
     thiamin: 35
     pantothenicAcid: 34
     copper: 32
     manganese: 30
     choline: 28
-    vitE: 27
     calcium: 27
     magnesium: 26
-    iron: 23
     niacin: 22
+    iron: 22
     vitA: 21
     folate: 18
     potassium: 10

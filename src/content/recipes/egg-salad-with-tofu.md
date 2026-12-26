@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp chopped coriander, fresh
@@ -138,9 +138,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 140
-    energyKj: 584
+    energyKj: 585
     protein_g: 11.1
-    fat_g: 9.7
+    fat_g: 9.6
     satFat_g: 1.8
     carbs_g: 3.9
     fiber_g: 1.9
@@ -164,13 +164,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 68.3
+    nrf: 50.2
+    nr: 69.4
     lim: 19.1
     penalties:
       satFat: 7.5
@@ -197,7 +197,7 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 53.6
+    minimallyProcessedPct: 53.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -227,6 +227,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

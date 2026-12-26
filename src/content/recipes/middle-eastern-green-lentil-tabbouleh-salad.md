@@ -79,7 +79,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 45.6
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: juice of 2 lemons
@@ -148,9 +148,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 699
-    energyKj: 2923
+    energyKj: 2926
     protein_g: 32.3
-    fat_g: 28.9
+    fat_g: 28.7
     satFat_g: 8
     carbs_g: 85.4
     fiber_g: 14
@@ -174,13 +174,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 50.5
+    nrf: 39.1
+    nr: 51.2
     lim: 12.2
     penalties:
       satFat: 5.7
@@ -210,10 +210,10 @@ nutrition:
     pantothenicAcid: 42
     vitB6: 41
     phosphorus: 40
+    vitE: 31
     magnesium: 31
     niacin: 27
     vitB12: 26
-    vitE: 25
     calcium: 23
     potassium: 21
     vitA: 19
@@ -250,6 +250,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

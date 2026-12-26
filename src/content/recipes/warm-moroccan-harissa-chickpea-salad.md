@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -154,15 +154,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 835
-    energyKj: 3494
+    energyKcal: 836
+    energyKj: 3497
     protein_g: 32.4
-    fat_g: 45.2
+    fat_g: 45
     satFat_g: 11.4
     carbs_g: 85.1
     fiber_g: 16.8
     sugar_g: 32.5
-    sodium_mg: 1112
+    sodium_mg: 1111
     availableCarb_g: 68.3
   glycemic:
     gi: 42
@@ -179,15 +179,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 51
+    nrf: 37.5
+    nr: 51.8
     lim: 14.3
     penalties:
       satFat: 6.8
@@ -204,19 +204,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 353
+    vitK: 352
     manganese: 185
     copper: 104
     folate: 85
     riboflavin: 73
-    vitE: 59
+    vitE: 67
     thiamin: 49
     vitB6: 47
     vitC: 46
-    iron: 46
     phosphorus: 46
     zinc: 46
     vitA: 45
+    iron: 45
     magnesium: 43
     vitB12: 35
     calcium: 35
@@ -257,6 +257,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

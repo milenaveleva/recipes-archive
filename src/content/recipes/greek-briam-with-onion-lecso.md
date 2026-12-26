@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 eggplant
@@ -141,15 +141,15 @@ ingredients:
     note: to drizzle
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
+    energyKcal: 351
+    energyKj: 1469
     protein_g: 9.1
-    fat_g: 18.8
+    fat_g: 18.6
     satFat_g: 4.9
     carbs_g: 40.8
     fiber_g: 7.9
@@ -171,15 +171,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.34
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 60.5
+    nrf: 45.9
+    nr: 62.3
     lim: 16.4
     penalties:
       satFat: 7
@@ -200,8 +200,8 @@ nutrition:
     copper: 49
     vitK: 45
     vitB6: 36
+    vitE: 34
     manganese: 29
-    vitE: 27
     potassium: 26
     riboflavin: 25
     iron: 24
@@ -246,6 +246,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

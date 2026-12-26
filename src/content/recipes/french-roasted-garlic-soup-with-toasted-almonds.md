@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable broth
@@ -131,10 +131,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2140
+    energyKcal: 512
+    energyKj: 2143
     protein_g: 13
-    fat_g: 29.7
+    fat_g: 29.5
     satFat_g: 3.6
     carbs_g: 50.6
     fiber_g: 5.7
@@ -158,18 +158,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.41
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 32.1
+    nrf: 22.4
+    nr: 33.6
     lim: 11.2
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 7.5
+      sodium: 7.4
     coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
@@ -181,7 +181,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 50
+    vitE: 59
     copper: 50
     manganese: 49
     selenium: 47
@@ -193,13 +193,13 @@ nutrition:
     magnesium: 21
     phosphorus: 21
     zinc: 17
-    vitK: 14
+    vitK: 13
     iron: 12
     potassium: 12
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 53.9
-    ultraProcessedPct: 14.9
+    ultraProcessedPct: 14.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

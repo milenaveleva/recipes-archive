@@ -61,7 +61,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp olive oil
@@ -104,14 +104,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 367
-    energyKj: 1536
+    energyKj: 1537
     protein_g: 7.3
-    fat_g: 17.9
+    fat_g: 17.8
     satFat_g: 2.5
     carbs_g: 47
     fiber_g: 6.3
     sugar_g: 8.5
-    sodium_mg: 678
+    sodium_mg: 677
     availableCarb_g: 40.7
   glycemic:
     gi: 45
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 30.2
+    nrf: 19.6
+    nr: 31.2
     lim: 11.6
     penalties:
       satFat: 3.3
@@ -153,7 +153,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 25
+    vitE: 29
     folate: 23
     copper: 21
     thiamin: 19

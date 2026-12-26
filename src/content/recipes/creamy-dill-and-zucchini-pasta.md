@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -96,11 +96,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 694
-    energyKj: 2905
+    energyKcal: 695
+    energyKj: 2908
     protein_g: 26.3
-    fat_g: 37.6
-    satFat_g: 7.7
+    fat_g: 37.4
+    satFat_g: 7.8
     carbs_g: 69.5
     fiber_g: 9.8
     sugar_g: 9.4
@@ -121,20 +121,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 45.2
+    nrf: 38.4
+    nr: 46.1
     lim: 7.7
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -149,7 +149,7 @@ nutrition:
     manganese: 136
     selenium: 125
     copper: 67
-    vitE: 54
+    vitE: 61
     phosphorus: 45
     vitC: 44
     magnesium: 38
@@ -162,7 +162,7 @@ nutrition:
     pantothenicAcid: 26
     folate: 26
     iron: 24
-    vitK: 21
+    vitK: 20
     potassium: 19
     vitA: 18
     vitB12: 13
@@ -197,6 +197,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

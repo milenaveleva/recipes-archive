@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 organic lemon
@@ -70,7 +70,7 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -152,9 +152,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 369
-    energyKj: 1542
+    energyKj: 1544
     protein_g: 11
-    fat_g: 17.2
+    fat_g: 17.1
     satFat_g: 4.7
     carbs_g: 44.9
     fiber_g: 4.5
@@ -176,14 +176,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 25.2
+    nrf: 11.5
+    nr: 26.2
     lim: 14.7
     penalties:
       satFat: 6.4
@@ -201,8 +201,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 36
+    vitE: 22
     copper: 21
-    vitE: 18
     selenium: 16
     magnesium: 10
     phosphorus: 10
@@ -237,6 +237,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

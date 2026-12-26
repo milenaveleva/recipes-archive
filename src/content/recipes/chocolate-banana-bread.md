@@ -34,7 +34,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 70 g runny honey
@@ -91,7 +91,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 251
-    energyKj: 1048
+    energyKj: 1049
     protein_g: 5.1
     fat_g: 10.7
     satFat_g: 3.6
@@ -115,14 +115,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 29.7
+    nrf: 12.3
+    nr: 30.6
     lim: 18.3
     penalties:
       satFat: 7.1
@@ -145,8 +145,8 @@ nutrition:
     iron: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 23.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

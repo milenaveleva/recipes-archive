@@ -120,10 +120,10 @@ nutrition:
     version: "2023"
     coverage: 0.28
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 2
     band: poor

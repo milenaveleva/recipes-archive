@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -131,10 +131,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1074
-    energyKj: 4493
+    energyKcal: 1075
+    energyKj: 4496
     protein_g: 47.1
-    fat_g: 64.4
+    fat_g: 64.2
     satFat_g: 16.2
     carbs_g: 85
     fiber_g: 10.4
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 43.9
+    nrf: 33.6
+    nr: 44.6
     lim: 11
     penalties:
       satFat: 7.6
@@ -182,8 +182,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 97
+    vitE: 93
     selenium: 89
-    vitE: 85
     phosphorus: 76
     riboflavin: 67
     pantothenicAcid: 62
@@ -198,14 +198,14 @@ nutrition:
     vitB6: 43
     folate: 43
     vitB12: 43
-    iron: 38
+    iron: 37
     vitC: 36
     niacin: 31
     potassium: 29
     vitD: 10
   processing:
     minimallyProcessedPct: 56.3
-    ultraProcessedPct: 25.5
+    ultraProcessedPct: 25.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

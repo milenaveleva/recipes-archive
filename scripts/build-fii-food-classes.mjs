@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Classify every bundled food for the two inflammation-score inputs that composition alone
+ * Classify every bundled food for the inflammation-score inputs that composition alone
  * cannot see, and write them to src/data/fii-food-classes.json (read by src/core/fii.ts):
  *
  *   fs     — the FREE-SUGAR FRACTION of the food's total sugars (WHO 2015 free sugars:
@@ -19,6 +19,10 @@
  *                 the food's dry matter (steps 5 and 7, "borrow from a similar food")
  *              6. sweetened dairy with an analysed lactose value → total − lactose
  *             10. anything else with sugar                         → 0.5 (last resort)
+ *            Label-derived condiments whose sugar source the name does not state are
+ *            classified by hand from their labels (scripts/lib/fii/free-sugar-overrides.json,
+ *            rule `reviewed`). A record without a water value takes its dry matter as the sum
+ *            of its protein, fat and carbohydrate.
  *            Purées and pastes (structure broken down) take the configured purée fraction
  *            (fii-parameters.json `pureeFreeSugarFraction`), the same one an ingredient
  *            marked `prep: blended` takes — WHO-as-operationalised by Wanselius excludes
@@ -26,23 +30,22 @@
  *            does not separate them from whole fruit (Thomassen 2026).
  *   fv     — true for fruit and vegetables, the foods whose sugars an ingredient-level
  *            `prep: blended` (or `juiced`) re-classifies.
- *   matrix — the food-matrix class whose composition-blind correction applies
- *            (fii-parameters.json `matrixDeltas`): milk, cheese, fermented-milk (yogurt,
- *            kefir) or soy (tofu, soy milk, tempeh, natto, edamame, soybeans).
- *   age    — the food's class for the dietary-AGE adjustment (fii-parameters.json
- *            `ageAdjustment`): meat (incl. poultry and fish), egg, starch (grains, legumes,
- *            potatoes, bakery), nut, produce; and `ageCooked`, the dry-heat method the food
- *            record already carries (a bread is baked, "dry roasted" nuts are roasted), which
- *            floors the ingredient's own cooking method.
+ *   matrix — the dairy food-matrix class (fii-parameters.json `dairyMatrix`, whose
+ *            saturated-fat discount applies inside the pooled composition): milk, cheese
+ *            (not the cream-based fresh cheeses) or fermented-milk (yogurt, kefir).
+ *   aromatic — the food is credited by the aromatic term (src/data/fii-aromatics.json), so its
+ *            flavonoid subclasses do not enter the polyphenol term as well.
  *   trans  — the origin of the food's trans fat: 'industrial' (partially hydrogenated oils;
  *            processed fats and the foods made with them) or 'natural' (ruminant fat in dairy
  *            and ruminant meat, plus the traces in other unprocessed foods). Only industrial
- *            trans is scored pro-inflammatory (Valenzuela 2021; Radtke 2017).
+ *            trans is scored pro-inflammatory (Bendsen 2011; Baer 2004); ruminant trans at
+ *            dietary levels left the markers unchanged (Radtke 2017).
  *
  * Each entry carries the rule that decided it, so the classification is auditable; the run
  * prints the count per rule. Re-run after the food data changes.
  *
- * The step-5 class references (the plain foods' median sugar per gram of dry matter) are read
+ * The step-5 references — the class medians (sugar per gram of dry matter of the plain foods of
+ * a class) and the same-fruit medians (the plain raw and dried records of each fruit) — are read
  * from the frozen scripts/lib/fii/free-sugar-references.json, so a database change never moves
  * them; --refreeze-references recomputes and rewrites that file.
  *
@@ -68,14 +71,24 @@ const fdc = loadFdc({ log });
 
 const text = (f) => `${f.description ?? ''} ${f.nameJa ?? ''} ${f.nameFr ?? ''}`.toLowerCase();
 const sugarOf = (f) => (Number.isFinite(f.n?.sugar_g) ? f.n.sugar_g : null);
-const dryMatter = (f) => (Number.isFinite(f.n?.water_g) ? Math.max(1, 100 - f.n.water_g) : null);
+/**
+ * Dry matter (g/100 g): 100 − water, or, for a record that reports no water (label-derived
+ * custom records), the sum of its protein, fat and carbohydrate — the solids the label declares.
+ */
+const dryMatter = (f) => {
+  if (Number.isFinite(f.n?.water_g)) return Math.max(1, 100 - f.n.water_g);
+  const parts = ['protein_g', 'fat_g', 'carbs_g'].map((k) => f.n?.[k]);
+  return parts.every(Number.isFinite) ? Math.max(1, Math.min(100, parts.reduce((a, b) => a + b, 0))) : null;
+};
+/** Analysed dry matter only (100 − water), the basis of the frozen references. */
+const measuredDryMatter = (f) => (Number.isFinite(f.n?.water_g) ? Math.max(1, 100 - f.n.water_g) : null);
 
 // ---- vocabulary (English USDA/Ciqual descriptions + Japanese MEXT names) ----
 const SWEETENER = /\b(sugars?|honey|syrups?|molasses|agave|treacle|jams?|jelly|jellies|marmalade|preserves|candies|candy|confection\w*|frosting|icing|fondant|marshmallow\w*|caramel\w*|toffee|fudge|chocolate|cocoa mix|gelatin dessert|sorbet|sweetened condensed|dulce)\b|砂糖|はちみつ|蜂蜜|シロップ|ジャム|マーマレード|水あめ|黒蜜|メープル|ようかん|まんじゅう|キャンデー|チョコレート|ゼリー/;
 const JUICE = /\bjuices?\b|\bnectar\b|\bconcentrate\b|\bcoconut water\b|ジュース|果汁|ネクター|ココナッツウォーター/;
 const SWEETENED = /\bsweetened\b|\bwith (added )?sugar\b|\b(heavy|light|extra heavy|extra light) syrup\b|\bsyrup pack\b|\bin syrup\b|\bjamu\b|maamareedo|缶詰|甘煮|佃煮|tsukuda煮|uzura豆|budou豆|\bcandied\b|\bglazed\b|\bhoney[- ]roasted\b|\bflavou?red\b|\bfruit\b.*\byogurt\b|\byogurt\b.*\b(fruit|vanilla|strawberry|blueberry|peach|cherry|raspberry|lemon)\b|\bice cream\b|\bpudding\b|\bcustard\b|\bmilkshake\b|\bchocolate\b|加糖|シラップ漬|甘露煮|砂糖漬|甘納豆|あん|アイスクリーム|調製豆乳/;
 const UNSWEETENED = /\bunsweetened\b|\bnot sweetened\b|\bwithout added sugar\b|\bno sugar\b|\bwithout (added )?sugar\b|\bplain\b|無糖/;
-const JUICE_PACK = /\bjuice pack\b|\bpacked in [a-z ]*juice\b|\bin (its own )?juice\b|果汁漬/;
+const JUICE_PACK = /\bjuice pack\b|\bpacked in [a-z ]*juice\b|\bin (its own )?juice\b|\b(pulp|solids) and juice\b|果汁漬/;
 const PUREE_FORM = /\bpur[eé]e\b|\bpaste\b|\bapplesauce\b|\bsauce, (apple|cranberry)\b|\bbutter, (apple|pumpkin)\b|ピューレー|ペースト|裏ごし/;
 const PLANT_MILK = /\bmilk, (soy|almond|oat|rice|coconut|cashew|hemp|pea)\b|\b(soy|almond|oat|rice|cashew) (milk|drink|beverage)\b|豆乳/;
 const DRINK_NOT_SUGAR = /\b(tea|coffee|espresso|water)\b|茶|コーヒー/;
@@ -97,7 +110,7 @@ function medianOf(xs) {
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 }
 const plainFoods = (pred) =>
-  foods.filter((f) => pred(f) && !SWEETENED.test(text(f)) && !JUICE.test(text(f)) && !SWEETENER.test(text(f)) && sugarOf(f) != null && dryMatter(f));
+  foods.filter((f) => pred(f) && !SWEETENED.test(text(f)) && !JUICE.test(text(f)) && !SWEETENER.test(text(f)) && sugarOf(f) != null && measuredDryMatter(f));
 const REF_CLASSES = {
   fruit: (f) => /^Fruits/.test(f.category) && !DRIED.test(text(f)),
   driedFruit: (f) => /^Fruits/.test(f.category) && DRIED.test(text(f)),
@@ -113,17 +126,23 @@ const REF_CLASSES = {
 // free-sugar fraction; --refreeze-references recomputes and rewrites them.
 const REF_FILE = join(ROOT, 'scripts/lib/fii/free-sugar-references.json');
 let frozenRefs;
+let frozenSameFruit;
 if (process.argv.includes('--refreeze-references')) {
   frozenRefs = Object.fromEntries(Object.entries(REF_CLASSES).map(([k, pred]) => {
     const fs = plainFoods(pred).sort((a, b) => a.fdcId - b.fdcId);
-    return [k, { ratio: medianOf(fs.map((f) => sugarOf(f) / dryMatter(f))), n: fs.length, foods: Object.fromEntries(fs.map((f) => [f.fdcId, f.description])) }];
+    return [k, { ratio: medianOf(fs.map((f) => sugarOf(f) / measuredDryMatter(f))), n: fs.length, foods: Object.fromEntries(fs.map((f) => [f.fdcId, f.description])) }];
   }));
-  const doc = 'GENERATED by scripts/build-fii-food-classes.mjs --refreeze-references — the frozen step-5 references of the free-sugar classifier: per class of plain food, the median total sugar per gram of dry matter (ratio), the number of foods (n) and the foods (fdcId → name) it was computed from. A sweetened food of the class takes its free sugar against this ratio.';
+  const doc = 'GENERATED by scripts/build-fii-food-classes.mjs --refreeze-references — the frozen step-5 references of the free-sugar classifier. `references`: per class of plain food, the median total sugar per gram of dry matter (ratio), the number of foods (n) and the foods (fdcId → name) it was computed from; a sweetened food of the class takes its free sugar against this ratio. `sameFruit`: per fruit (the first segment of its name) and form (raw, dried), the median sugar per 100 g (sugar) and per gram of dry matter (ratio) of its plain records and the foods it came from; a sweetened form of that fruit takes its free sugar against them.';
   const body = Object.entries(frozenRefs).map(([k, v]) => `    ${JSON.stringify(k)}: { "ratio": ${JSON.stringify(v.ratio)}, "n": ${v.n}, "foods": ${JSON.stringify(v.foods)} }`).join(',\n');
-  writeFileSync(REF_FILE, `{\n  "_doc": ${JSON.stringify(doc)},\n  "references": {\n${body}\n  }\n}\n`);
+  frozenSameFruit = sameFruitPools();
+  const sameBody = ['raw', 'dried'].map((form) => `    ${JSON.stringify(form)}: {\n${Object.entries(frozenSameFruit[form]).map(([k, v]) => `      ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}\n    }`).join(',\n');
+  writeFileSync(REF_FILE, `{\n  "_doc": ${JSON.stringify(doc)},\n  "references": {\n${body}\n  },\n  "sameFruit": {\n${sameBody}\n  }\n}\n`);
   log(`  step-5 references refrozen → ${REF_FILE}`);
 } else {
-  frozenRefs = JSON.parse(readFileSync(REF_FILE, 'utf8')).references;
+  const frozen = JSON.parse(readFileSync(REF_FILE, 'utf8'));
+  frozenRefs = frozen.references;
+  frozenSameFruit = frozen.sameFruit;
+  if (!frozenSameFruit) throw new Error(`${REF_FILE} has no sameFruit block — run with --refreeze-references`);
 }
 const REF = Object.fromEntries(Object.entries(frozenRefs).map(([k, v]) => [k, v.ratio]));
 log(`  step-5 references (g sugar per g dry matter): ${Object.entries(REF).map(([k, v]) => `${k}=${v?.toFixed(3)}`).join(' ')}`);
@@ -142,20 +161,33 @@ function step5(f, refKey, r = REF[refKey]) {
   return { fs: Math.round((free / s) * 100) / 100, rule: `step5:${refKey}` };
 }
 
-// Same-fruit references for sweetened fruit: the plain raw (or dried) record of the fruit
-// named by the description's first segment ("Peaches, canned, heavy syrup" → "Peaches, raw").
-const fruitKey = (f) => (f.description ?? '').toLowerCase().split(',')[0].trim();
-const RAW_FRUIT = new Map();
-const DRIED_FRUIT = new Map();
-for (const f of foods) {
-  if (!/^Fruits/.test(f.category ?? '') || f.source) continue;
-  const t = text(f);
-  if (SWEETENED.test(t) || JUICE.test(t) || /\bcanned\b|\bfrozen\b|\bcooked\b|\bstewed\b/.test(t) || sugarOf(f) == null) continue;
-  const m = /\bdried\b|\bdehydrated\b/.test(t) ? DRIED_FRUIT : /\braw\b/.test(t) ? RAW_FRUIT : null;
-  if (!m) continue;
-  const k = fruitKey(f);
-  if (!m.has(k)) m.set(k, []);
-  m.get(k).push(f);
+// Same-fruit references for sweetened fruit: the plain raw (or dried) records of the fruit
+// named by the description's first segment ("Peaches, canned, heavy syrup" → "Peaches, raw"),
+// frozen with the class references (free-sugar-references.json `sameFruit`: per fruit and
+// form the median sugar per 100 g and per gram of dry matter, and the foods it came from), so a
+// new raw record of a fruit never moves the free sugar of that fruit's canned forms.
+function fruitKey(f) { return (f.description ?? '').toLowerCase().split(',')[0].trim(); }
+function sameFruitPools() {
+  const pools = { raw: new Map(), dried: new Map() };
+  for (const f of foods) {
+    if (!/^Fruits/.test(f.category ?? '') || f.source) continue;
+    const t = text(f);
+    if (SWEETENED.test(t) || JUICE.test(t) || /\bcanned\b|\bfrozen\b|\bcooked\b|\bstewed\b/.test(t) || sugarOf(f) == null) continue;
+    const m = /\bdried\b|\bdehydrated\b/.test(t) ? pools.dried : /\braw\b/.test(t) ? pools.raw : null;
+    if (!m) continue;
+    const k = fruitKey(f);
+    if (!m.has(k)) m.set(k, []);
+    m.get(k).push(f);
+  }
+  const freeze = (m) => Object.fromEntries([...m].sort(([a], [b]) => a.localeCompare(b)).map(([k, fs]) => {
+    fs.sort((a, b) => a.fdcId - b.fdcId);
+    return [k, {
+      sugar: medianOf(fs.map(sugarOf)),
+      ratio: medianOf(fs.map((x) => (measuredDryMatter(x) ? sugarOf(x) / measuredDryMatter(x) : NaN))),
+      foods: Object.fromEntries(fs.map((x) => [x.fdcId, x.description])),
+    }];
+  }));
+  return { raw: freeze(pools.raw), dried: freeze(pools.dried) };
 }
 const median = (fs, fn) => medianOf(fs.map(fn));
 
@@ -169,13 +201,12 @@ function sweetenedFruit(f) {
   const k = fruitKey(f);
   const s = sugarOf(f);
   if (DRIED.test(text(f))) {
-    const ref = DRIED_FRUIT.get(k) ?? RAW_FRUIT.get(k);
-    const r = ref ? median(ref, (x) => sugarOf(x) / dryMatter(x)) : REF.driedFruit;
-    return step5(f, ref ? `same-fruit` : 'driedFruit', r);
+    const ref = frozenSameFruit.dried[k] ?? frozenSameFruit.raw[k];
+    return ref?.ratio != null ? step5(f, 'same-fruit', ref.ratio) : step5(f, 'driedFruit');
   }
-  const raw = RAW_FRUIT.get(k);
+  const raw = frozenSameFruit.raw[k];
   if (!raw) return step5(f, 'fruit');
-  const sUs = median(raw, sugarOf);
+  const sUs = raw.sugar;
   const free = Math.min(s, Math.max(0, (s - sUs) / (1 - sUs / 100)));
   return { fs: Math.round((free / s) * 100) / 100, rule: 'step5:same-fruit' };
 }
@@ -186,10 +217,18 @@ function lactoseOf(f) {
   return Number.isFinite(v) ? v : null;
 }
 
+// Hand-classified foods the tree cannot place from their name (scripts/lib/fii/free-sugar-overrides.json).
+const FS_OVERRIDES = read('scripts/lib/fii/free-sugar-overrides.json').foods;
+for (const [id, o] of Object.entries(FS_OVERRIDES)) {
+  if (!(o.fs >= 0 && o.fs <= 1) || !o.reason) throw new Error(`free-sugar-overrides.json ${id}: needs fs in [0, 1] and a reason`);
+}
+
 /** The WHO free-sugar fraction of one food and the tree step that decided it. */
 function freeSugar(f) {
   const s = sugarOf(f);
   if (s == null || s <= 0) return { fs: 0, rule: 'no-sugar' };
+  const o = FS_OVERRIDES[String(f.fdcId)];
+  if (o) return { fs: o.fs, rule: 'reviewed' };
   const t = text(f);
   const c = f.category ?? '';
   // Step 3: free under every definition.
@@ -202,7 +241,8 @@ function freeSugar(f) {
     // vegetables canned in their own juice (tomatoes) are canned vegetables.
     return /^Fruits/.test(c) ? sweetenedFruit(f) : { fs: 0, rule: 'intact-plant' };
   }
-  if (JUICE.test(t) && !/\bwith pulp\b/.test(t)) return { fs: 1, rule: 'juice' };
+  // WHO 2015: the sugars of fruit and vegetable juices are free, with or without their pulp.
+  if (JUICE.test(t)) return { fs: 1, rule: 'juice' };
   // Muscle meat and fish carry no intrinsic sugar beyond glycogen traces, so sugar there
   // was added (cures, glazes, marinades); shellfish glycogen is intrinsic.
   if (NO_INTRINSIC_SUGAR_CATS.test(c)) {
@@ -259,42 +299,38 @@ function transOrigin(f) {
 
 // ---- fruit/vegetable flag and food-matrix class ----
 const FV_CATS = /^(Vegetables( and Vegetable Products)?|Fruits( and Fruit Juices)?)$/;
+/**
+ * Dairy food-matrix class (fii-parameters.json `dairyMatrix`): plain milk and buttermilk,
+ * fermented milk (yogurt, kefir) and cheese — ripened, hard and fresh curd cheeses, not the
+ * cream-based fresh cheeses (cream cheese, Neufchâtel, mascarpone, burrata), which are
+ * compositionally cream. Butter, cream and processed cheese carry no class.
+ */
+const CREAM_CHEESE = /\bcheese, cream\b|\bcream cheese\b|\bneufch[aâ]tel\b|\bmascarpone\b|\bburrata\b|\b(double|triple)[- ]cream\b|クリームチーズ|マスカルポーネ/;
 function matrixOf(f) {
   const t = text(f);
   const c = f.category ?? '';
-  if (/\btofu\b|\bsoymilk\b|\bmilk, soy\b|\bsoy milk\b|\bedamame\b|\btempeh\b|\bnatto\b|\bsoybeans?\b|豆腐|豆乳|納豆|枝豆|daizu/.test(t)
-    && !/\bsauce\b|\boil\b|\bisolate\b|\bconcentrate\b|\bprotein\b|\blecithin\b|しょうゆ|醤油|shouyu/.test(t)) return 'soy';
   if (!DAIRY_CATS.test(c) || /plant-based|vegan|imitation|substitute|\bsoy\b|\balmond\b|\boat\b|\brice\b|\bcoconut\b/.test(t)) return null;
+  // Butter, butter oil and ghee are milk fat, not a dairy matrix (a "cheese dairy" butter included).
+  if (/^butter\b(?!milk)|\bbutter ?oil\b|\bghee\b|^(anhydrous )?milk ?fat\b/.test(t)) return null;
   if (/\byogh?urt\b|\bkefir\b|yooguruto|ヨーグルト/.test(t)) return 'fermented-milk';
-  if (/\bcheese\b|chiizu|チーズ/.test(t) && !/\bprocess|\bspread\b|\bcheese food\b|\bsauce\b|\bproduct\b/.test(t)) return 'cheese';
- if (/（液状乳類）/.test(t)) return /乳飲料/.test(t) ? null : 'milk';
+  if (/\bcheese\b|chiizu|チーズ/.test(t)) {
+    if (CREAM_CHEESE.test(t) || /\bprocess|\bspread\b|\bcheese food\b|\bsauce\b|\bproduct\b/.test(t)) return null;
+    return 'cheese';
+  }
+  // Cream is milk fat too (the trials' plain dairy is milk, yogurt and cheese).
+  if (/\bcream\b|クリーム/.test(t)) return null;
+  if (/（液状乳類）/.test(t)) return /乳飲料/.test(t) ? null : 'milk';
   if (/\bmilk\b|\bbuttermilk\b/.test(t) && !/牛乳及/.test(t) && !/\bchocolate\b|\bdry\b|\bpowder\b|\bcondensed\b|\bmilkshake\b|\bcreamer\b/.test(t)) return 'milk';
   return null;
 }
 
-// ---- dietary-AGE class (food class × cooking method; fii-parameters.json ageAdjustment) ----
-const AGE_MEAT = /^(Meats|Beef Products|Pork Products|Poultry Products|Lamb, Veal, and Game Products|Sausages and Luncheon Meats|Finfish and Shellfish Products|Fish and Shellfish)$/;
-const AGE_STARCH = /^(Cereal Grains and Pasta|Cereals and Cereal Products|Baked Products|Breakfast Cereals|Potatoes and Starches|Legumes( and Legume Products)?|Snacks)$/;
-function ageClassOf(f) {
-  const t = text(f);
-  const c = f.category ?? '';
-  let cls = null;
-  if (AGE_MEAT.test(c)) cls = 'meat';
-  else if ((DAIRY_CATS.test(c) || c === 'Eggs') && /\beggs?\b|卵/.test(t) && !/\beggnog\b/.test(t)) cls = 'egg';
-  else if (/^Nut/.test(c) && !/\bmilk\b|\bwater\b|\boil\b/.test(t)) cls = 'nut';
-  else if (AGE_STARCH.test(c)) cls = 'starch';
-  else if (/^(Vegetables|Fruits|Mushrooms)/.test(c)) cls = 'produce';
-  if (!cls) return null;
-  // Dry heat the record itself carries (the recipe's own method can only raise it).
-  const cooked = /\b(fried|deep-fried|pan-fried)\b|揚/.test(t) ? 'fried'
-    : /\b(roasted|toasted|grilled|broiled)\b|焼/.test(t) ? 'grilled'
-      : /\bbaked\b/.test(t) || c === 'Baked Products' ? 'baked' : null;
-  return { cls, cooked };
-}
+// Foods the aromatic term credits (src/data/fii-aromatics.json): their flavonoids are not
+// credited again by the polyphenol term.
+const AROMATIC_IDS = new Set(Object.values(read('src/data/fii-aromatics.json').aromatics).flatMap((a) => Object.keys(a.foods)));
 
 log('→ classifying…');
 const out = {
-  _doc: 'GENERATED by scripts/build-fii-food-classes.mjs — do not hand-edit. Per fdcId: `fs` = the WHO free-sugar fraction of the food\'s total sugars (Louie 2015 / Wanselius 2019 decision tree; `fsRule` names the step that decided it), `trans` = the origin of its trans fat (industrial or natural), `fv` marks fruit and vegetables (whose sugars `prep: blended|juiced` re-classifies), `matrix` the food-matrix class (fii-parameters.json matrixDeltas), and `age`/`ageCooked` the dietary-AGE class and the dry heat the record already carries (fii-parameters.json ageAdjustment). Read by src/core/fii.ts. A food with no sugar, no trans fat and no class is omitted (nothing to classify); the engine treats a sugar-bearing food missing from the file as unclassified (Louie step 10, half free), and a test requires every recipe-used food with sugar to be classified.',
+  _doc: 'GENERATED by scripts/build-fii-food-classes.mjs — do not hand-edit. Per fdcId: `fs` = the WHO free-sugar fraction of the food\'s total sugars (Louie 2015 / Wanselius 2019 decision tree; `fsRule` names the step that decided it, `reviewed` a hand classification in scripts/lib/fii/free-sugar-overrides.json), `trans` = the origin of its trans fat (industrial or natural), `fv` marks fruit and vegetables (whose sugars `prep: blended|juiced` re-classifies), `matrix` the dairy food-matrix class (fii-parameters.json dairyMatrix), `aromatic` a food the aromatic term credits (src/data/fii-aromatics.json), whose flavonoids the polyphenol term then leaves out. Read by src/core/fii.ts. A food with no sugar, no trans fat and no class is omitted (nothing to classify); the engine treats a sugar-bearing food missing from the file as unclassified (Louie step 10, half free), and a test requires every recipe-used food with sugar to be classified by a rule other than the last resort.',
   pureeFreeSugarFraction: PUREE,
   foods: {},
 };
@@ -304,15 +340,15 @@ for (const f of foods) {
   const tr = transOrigin(f);
   const fv = FV_CATS.test(f.category ?? '') && !JUICE.test(text(f));
   const matrix = matrixOf(f);
-  const age = ageClassOf(f);
-  if (fsr.rule === 'no-sugar' && !tr && !fv && !matrix && !age) continue;
+  const aromatic = AROMATIC_IDS.has(String(f.fdcId));
+  if (fsr.rule === 'no-sugar' && !tr && !fv && !matrix && !aromatic) continue;
   ruleCount[fsr.rule] = (ruleCount[fsr.rule] ?? 0) + 1;
   const e = {};
   if (fsr.rule !== 'no-sugar') { e.fs = fsr.fs; e.fsRule = fsr.rule; }
   if (tr) e.trans = tr;
   if (fv) e.fv = true;
   if (matrix) e.matrix = matrix;
-  if (age) { e.age = age.cls; if (age.cooked) e.ageCooked = age.cooked; }
+  if (aromatic) e.aromatic = true;
   out.foods[String(f.fdcId)] = e;
 }
 const matrixCount = {};

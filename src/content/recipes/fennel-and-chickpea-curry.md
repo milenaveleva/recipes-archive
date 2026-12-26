@@ -86,7 +86,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -149,8 +149,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2834
+    energyKcal: 678
+    energyKj: 2835
     protein_g: 19.7
     fat_g: 21.2
     satFat_g: 9.4
@@ -174,15 +174,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 38.7
+    nrf: 30.6
+    nr: 39.1
     lim: 8.5
     penalties:
       satFat: 6.9
@@ -208,18 +208,18 @@ nutrition:
     magnesium: 43
     folate: 42
     phosphorus: 38
-    iron: 37
+    iron: 36
     zinc: 33
     pantothenicAcid: 32
+    vitE: 29
     selenium: 28
     vitC: 27
     potassium: 27
-    vitE: 26
     riboflavin: 18
     choline: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.6
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -251,6 +251,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

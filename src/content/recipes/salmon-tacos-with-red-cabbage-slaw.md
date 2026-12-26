@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g red cabbage
@@ -155,15 +155,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.18
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 44
+    nrf: 32.4
+    nr: 44.2
     lim: 11.8
     penalties:
       satFat: 7.7
@@ -190,7 +190,7 @@ nutrition:
     riboflavin: 65
     pantothenicAcid: 56
     vitC: 52
-    vitE: 50
+    vitE: 51
     vitK: 47
     folate: 47
     copper: 43
@@ -233,6 +233,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

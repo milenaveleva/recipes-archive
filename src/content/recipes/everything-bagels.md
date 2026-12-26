@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp raw honey
@@ -168,10 +168,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2920
+    energyKcal: 699
+    energyKj: 2925
     protein_g: 9.7
-    fat_g: 32.4
+    fat_g: 32.2
     satFat_g: 7.1
     carbs_g: 97.9
     fiber_g: 15.3
@@ -193,15 +193,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 27.6
+    nrf: 19.8
+    nr: 29.1
     lim: 9.3
     penalties:
       satFat: 5.1
@@ -221,10 +221,10 @@ nutrition:
     manganese: 109
     copper: 87
     phosphorus: 39
+    vitE: 36
     magnesium: 35
     selenium: 29
-    vitE: 25
-    iron: 25
+    iron: 24
     zinc: 23
     calcium: 19
     thiamin: 16
@@ -263,6 +263,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

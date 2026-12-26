@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2706
+    energyKcal: 648
+    energyKj: 2709
     protein_g: 24.7
-    fat_g: 21
-    satFat_g: 3.2
+    fat_g: 20.8
+    satFat_g: 3.3
     carbs_g: 92.9
     fiber_g: 17.1
     sugar_g: 19.1
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 65.5
-    nr: 75.5
+    nrf: 66.4
+    nr: 76.4
     lim: 10
     penalties:
       satFat: 2.5
@@ -158,7 +158,7 @@ nutrition:
       - name: "stale whole-wheat sourdough bread"
         pct: 58
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "mixed vegetables"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,8 +170,8 @@ nutrition:
     selenium: 73
     copper: 64
     thiamin: 62
+    vitE: 59
     niacin: 55
-    vitE: 52
     vitB6: 43
     magnesium: 39
     phosphorus: 36
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

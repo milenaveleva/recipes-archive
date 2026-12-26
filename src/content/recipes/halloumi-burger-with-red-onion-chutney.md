@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 2.2
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 300 g red onions
@@ -174,7 +174,7 @@ ingredients:
     note: for brushing
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 30 g dill pickles
@@ -199,7 +199,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1225
-    energyKj: 5125
+    energyKj: 5126
     protein_g: 56.5
     fat_g: 84.5
     satFat_g: 51.1
@@ -223,19 +223,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    score: 0
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 1
     band: poor
     nrf: 8
-    nr: 40.6
-    lim: 32.6
+    nr: 40.8
+    lim: 32.8
     penalties:
-      satFat: 20.9
-      freeSugar: 2.1
+      satFat: 20.8
+      freeSugar: 2.4
       sodium: 9.6
     coverage: 1
     energySources:
@@ -257,13 +257,13 @@ nutrition:
     riboflavin: 54
     vitB12: 47
     vitC: 37
+    vitE: 36
     magnesium: 35
     copper: 34
-    vitE: 33
     manganese: 23
-    iron: 22
     potassium: 22
     pantothenicAcid: 21
+    iron: 21
     vitB6: 16
     folate: 14
     thiamin: 10

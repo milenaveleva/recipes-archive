@@ -52,7 +52,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -106,15 +106,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1720
+    energyKcal: 412
+    energyKj: 1723
     protein_g: 24.1
-    fat_g: 24.2
+    fat_g: 24.1
     satFat_g: 4.7
     carbs_g: 24
     fiber_g: 3.3
     sugar_g: 3.8
-    sodium_mg: 101
+    sodium_mg: 100
     availableCarb_g: 20.7
   glycemic:
     gi: 56
@@ -133,13 +133,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 40.7
+    nrf: 35.1
+    nr: 41.9
     lim: 6.8
     penalties:
       satFat: 5.7
@@ -161,8 +161,8 @@ nutrition:
     vitB6: 63
     selenium: 46
     vitD: 44
+    vitE: 35
     pantothenicAcid: 31
-    vitE: 30
     vitC: 26
     phosphorus: 26
     thiamin: 25
@@ -203,6 +203,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

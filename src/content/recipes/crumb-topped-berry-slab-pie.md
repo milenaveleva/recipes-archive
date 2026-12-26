@@ -90,7 +90,7 @@ ingredients:
     note: in pieces
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: baked
   - raw: 80 g honey
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 160
-    energyKj: 668
+    energyKj: 669
     protein_g: 1.8
-    fat_g: 8.4
+    fat_g: 8.3
     satFat_g: 2.8
     carbs_g: 20.7
     fiber_g: 1.8
@@ -157,14 +157,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 1.7
-    nr: 19
+    nrf: 2.1
+    nr: 19.4
     lim: 17.3
     penalties:
       satFat: 8.6

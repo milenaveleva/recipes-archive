@@ -97,7 +97,7 @@ nutrition:
   inflammation:
     score: -1.5
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 8
     band: high

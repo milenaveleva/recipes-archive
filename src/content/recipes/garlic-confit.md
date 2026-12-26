@@ -31,16 +31,16 @@ ingredients:
     note: to cover
     grams: 228
     milliliters: 251.3756
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 99
-    energyKj: 413
+    energyKj: 414
     protein_g: 1.7
-    fat_g: 7.7
+    fat_g: 7.6
     satFat_g: 1.1
     carbs_g: 6.6
     fiber_g: 1.2
@@ -62,15 +62,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
-    nrf: 17.3
-    nr: 22.8
+    score: 3
+    band: low
+    nrf: 21
+    nr: 26.5
     lim: 5.5
     penalties:
       satFat: 5.5
@@ -87,6 +87,7 @@ nutrition:
   micronutrients:
     manganese: 18
     vitB6: 17
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -117,6 +118,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

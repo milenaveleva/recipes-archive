@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 182 g brown rice flour
@@ -114,9 +114,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 174
-    energyKj: 726
+    energyKj: 728
     protein_g: 1.3
-    fat_g: 8.7
+    fat_g: 8.6
     satFat_g: 1.3
     carbs_g: 24.3
     fiber_g: 0.8
@@ -138,14 +138,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.7
-    nr: 13.7
+    nrf: -3.4
+    nr: 15.9
     lim: 19.3
     penalties:
       satFat: 3.7
@@ -163,6 +163,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

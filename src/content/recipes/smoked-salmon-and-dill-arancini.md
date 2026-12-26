@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown arborio rice
@@ -153,15 +153,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 714
-    energyKj: 2989
+    energyKcal: 715
+    energyKj: 2991
     protein_g: 24.7
-    fat_g: 28.6
+    fat_g: 28.5
     satFat_g: 8.5
     carbs_g: 90
     fiber_g: 5.1
@@ -183,14 +183,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 27.1
+    nrf: 13.3
+    nr: 27.7
     lim: 14.5
     penalties:
       satFat: 6
@@ -210,12 +210,12 @@ nutrition:
     manganese: 134
     magnesium: 34
     copper: 31
+    vitE: 30
     vitB6: 29
     pantothenicAcid: 28
     phosphorus: 28
     zinc: 28
     thiamin: 27
-    vitE: 25
     riboflavin: 25
     niacin: 24
     vitB12: 21
@@ -223,11 +223,11 @@ nutrition:
     selenium: 19
     vitK: 16
     calcium: 15
-    iron: 15
+    iron: 14
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -257,6 +257,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for the pan
@@ -51,7 +51,7 @@ ingredients:
     note: for the pan
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -117,15 +117,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2658
+    energyKcal: 636
+    energyKj: 2660
     protein_g: 26.6
-    fat_g: 33.9
+    fat_g: 33.7
     satFat_g: 14.7
     carbs_g: 56.7
     fiber_g: 8.1
     sugar_g: 2.3
-    sodium_mg: 506
+    sodium_mg: 505
     availableCarb_g: 48.6
   glycemic:
     gi: 67
@@ -144,13 +144,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 34.8
+    score: 3
+    band: low
+    nrf: 20.8
+    nr: 35.8
     lim: 15
     penalties:
       satFat: 11.5
@@ -163,7 +163,7 @@ nutrition:
       - name: "trappista cheese"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,10 +178,10 @@ nutrition:
     riboflavin: 29
     vitB12: 29
     thiamin: 26
+    vitE: 24
     niacin: 24
     iron: 20
     vitA: 17
-    vitE: 17
     vitB6: 15
     pantothenicAcid: 13
     folate: 10
@@ -217,6 +217,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

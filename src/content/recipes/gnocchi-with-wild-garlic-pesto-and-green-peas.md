@@ -72,7 +72,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 23
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp lemon juice
@@ -98,14 +98,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 718
-    energyKj: 3003
+    energyKj: 3005
     protein_g: 21.4
-    fat_g: 23.2
+    fat_g: 23
     satFat_g: 5.2
     carbs_g: 110
     fiber_g: 12
     sugar_g: 14
-    sodium_mg: 888
+    sodium_mg: 887
     availableCarb_g: 98
   glycemic:
     gi: 57
@@ -124,13 +124,13 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 3
     band: low
-    nrf: 20.8
-    nr: 29.8
+    nrf: 21.6
+    nr: 30.6
     lim: 9
     penalties:
       satFat: 3.6
@@ -151,9 +151,9 @@ nutrition:
     manganese: 37
     copper: 32
     vitK: 27
+    vitE: 24
     thiamin: 23
     magnesium: 20
-    vitE: 18
     vitB6: 15
     niacin: 13
     folate: 13
@@ -164,7 +164,7 @@ nutrition:
     phosphorus: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 31.3
+    minimallyProcessedPct: 31.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -194,6 +194,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

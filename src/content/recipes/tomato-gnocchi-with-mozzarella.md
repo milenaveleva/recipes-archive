@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 500 g potato gnocchi
@@ -112,10 +112,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2244
+    energyKcal: 537
+    energyKj: 2245
     protein_g: 19.4
-    fat_g: 27.1
+    fat_g: 27
     satFat_g: 10.5
     carbs_g: 56.9
     fiber_g: 4.9
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 31.6
+    nrf: 16.2
+    nr: 32.1
     lim: 15.9
     penalties:
       satFat: 9.8
@@ -163,7 +163,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 44
-    vitE: 30
+    vitE: 33
     riboflavin: 24
     vitA: 21
     calcium: 21
@@ -206,6 +206,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

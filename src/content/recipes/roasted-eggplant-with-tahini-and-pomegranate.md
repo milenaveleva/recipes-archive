@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground cumin
@@ -133,10 +133,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2363
+    energyKcal: 566
+    energyKj: 2368
     protein_g: 11.6
-    fat_g: 42.5
+    fat_g: 42.3
     satFat_g: 5.5
     carbs_g: 44.4
     fiber_g: 16.1
@@ -158,15 +158,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38
-    nr: 43.4
+    nrf: 39.7
+    nr: 45.1
     lim: 5.3
     penalties:
       satFat: 4.9
@@ -183,12 +183,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 137
+    vitK: 136
     copper: 113
     manganese: 96
     thiamin: 50
+    vitE: 46
     vitC: 36
-    vitE: 35
     folate: 34
     phosphorus: 31
     niacin: 28
@@ -232,6 +232,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

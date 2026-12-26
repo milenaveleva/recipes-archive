@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: pinch dried chilli flakes
@@ -70,7 +70,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 169
-    energyKj: 708
+    energyKj: 709
     protein_g: 3.6
     fat_g: 13
     satFat_g: 1.8
@@ -94,14 +94,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 23.4
+    nrf: 11
+    nr: 24.3
     lim: 13.4
     penalties:
       satFat: 5.4
@@ -149,8 +149,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

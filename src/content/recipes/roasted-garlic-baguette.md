@@ -32,7 +32,7 @@ ingredients:
     note: for the garlic spread
     grams: 52.5
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil, for roasting the garlic
@@ -43,7 +43,7 @@ ingredients:
     note: for roasting the garlic
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 heads garlic
@@ -88,15 +88,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1493
+    energyKcal: 358
+    energyKj: 1498
     protein_g: 6.9
-    fat_g: 20.6
+    fat_g: 20.4
     satFat_g: 2.8
     carbs_g: 37.3
     fiber_g: 3.8
     sugar_g: 0.3
-    sodium_mg: 238
+    sodium_mg: 237
     availableCarb_g: 33.5
   glycemic:
     gi: 70
@@ -113,15 +113,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 21
+    nrf: 16.9
+    nr: 23.7
     lim: 6.8
     penalties:
       satFat: 3.9
@@ -140,17 +140,17 @@ nutrition:
   micronutrients:
     selenium: 42
     vitK: 36
+    vitE: 31
     thiamin: 31
     vitB6: 23
     copper: 22
-    vitE: 21
     folate: 21
     manganese: 18
     niacin: 16
     riboflavin: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 58.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,6 +180,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 38 g baby spinach
@@ -78,7 +78,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 358
-    energyKj: 1498
+    energyKj: 1499
     protein_g: 20.9
     fat_g: 28.8
     satFat_g: 9.3
@@ -104,13 +104,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 51.3
+    nrf: 29.3
+    nr: 51.9
     lim: 22.7
     penalties:
       satFat: 12.9
@@ -139,7 +139,7 @@ nutrition:
     copper: 30
     zinc: 28
     folate: 27
-    vitE: 23
+    vitE: 25
     vitB6: 21
     iron: 20
     calcium: 18

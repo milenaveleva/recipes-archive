@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch white pepper
@@ -117,15 +117,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 62.3
+    nrf: 42.7
+    nr: 62.9
     lim: 20.2
     penalties:
       satFat: 14.7
@@ -146,7 +146,7 @@ nutrition:
     calcium: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 61.7
+    minimallyProcessedPct: 61.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

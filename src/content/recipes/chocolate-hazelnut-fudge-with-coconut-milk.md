@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 100 g shelled hazelnuts
@@ -88,14 +88,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.7
-    nr: 32.4
+    nrf: 10.1
+    nr: 32.7
     lim: 22.7
     penalties:
       satFat: 17.5
@@ -116,7 +116,7 @@ nutrition:
     manganese: 40
     iron: 17
     magnesium: 15
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 30.2
     ultraProcessedPct: 62.8
@@ -143,7 +143,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

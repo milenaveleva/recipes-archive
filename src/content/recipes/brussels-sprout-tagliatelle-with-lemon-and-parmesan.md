@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chili flakes
@@ -105,15 +105,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2191
+    energyKcal: 525
+    energyKj: 2195
     protein_g: 20
-    fat_g: 21.7
-    satFat_g: 4.4
+    fat_g: 21.5
+    satFat_g: 4.5
     carbs_g: 70
     fiber_g: 12.3
     sugar_g: 5.9
-    sodium_mg: 156
+    sodium_mg: 155
     availableCarb_g: 57.6
   glycemic:
     gi: 47
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    nr: 58.8
+    nrf: 54.5
+    nr: 60.2
     lim: 5.7
     penalties:
       satFat: 4.2
@@ -155,26 +155,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 157
+    vitK: 156
     selenium: 122
     manganese: 121
     vitC: 120
     copper: 50
     niacin: 33
+    vitE: 32
     phosphorus: 32
     thiamin: 29
     zinc: 29
     magnesium: 28
     vitB6: 25
-    vitE: 24
     folate: 21
     riboflavin: 20
     pantothenicAcid: 20
-    iron: 18
+    iron: 17
     calcium: 16
     potassium: 13
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

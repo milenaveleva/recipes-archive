@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan cheese
@@ -80,7 +80,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 15
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: fried
   - raw: 1 organic lemon (zest and a little juice)
@@ -102,10 +102,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2390
+    energyKcal: 572
+    energyKj: 2393
     protein_g: 19.7
-    fat_g: 28.4
+    fat_g: 28.2
     satFat_g: 5.3
     carbs_g: 67.5
     fiber_g: 10.5
@@ -129,13 +129,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 41.7
+    nrf: 36.8
+    nr: 43.2
     lim: 6.4
     penalties:
       satFat: 4.7
@@ -156,14 +156,14 @@ nutrition:
     selenium: 120
     vitC: 58
     copper: 58
+    vitE: 34
     niacin: 34
     phosphorus: 33
     zinc: 33
     magnesium: 31
-    vitK: 28
+    vitK: 27
     pantothenicAcid: 26
     vitB6: 26
-    vitE: 25
     thiamin: 25
     folate: 23
     riboflavin: 21
@@ -203,6 +203,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

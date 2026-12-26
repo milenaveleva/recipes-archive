@@ -53,7 +53,7 @@ ingredients:
     note: for the stock
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g plant-based sour cream
@@ -169,7 +169,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 277
-    energyKj: 1157
+    energyKj: 1158
     protein_g: 9.9
     fat_g: 6.2
     satFat_g: 0.9
@@ -193,15 +193,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 60.8
-    nr: 66.2
+    nrf: 61.3
+    nr: 66.7
     lim: 5.4
     penalties:
       satFat: 1.6
@@ -230,11 +229,11 @@ nutrition:
     magnesium: 21
     phosphorus: 17
     selenium: 16
+    vitE: 14
     pantothenicAcid: 14
-    iron: 14
     riboflavin: 13
+    iron: 13
     zinc: 13
-    vitE: 12
     vitA: 11
     calcium: 10
   processing:
@@ -275,7 +274,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

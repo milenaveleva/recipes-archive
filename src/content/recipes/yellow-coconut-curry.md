@@ -41,7 +41,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 13.5
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 medium onions, diced
@@ -138,7 +138,7 @@ nutrition:
     energyKcal: 482
     energyKj: 2018
     protein_g: 10.5
-    fat_g: 13.6
+    fat_g: 13.5
     satFat_g: 9.5
     carbs_g: 89.8
     fiber_g: 14.6
@@ -160,15 +160,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.45
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
     score: 8
     band: high
-    nrf: 78.9
-    nr: 90.2
+    nrf: 79.1
+    nr: 90.4
     lim: 11.4
     penalties:
       satFat: 9.8
@@ -188,7 +188,7 @@ nutrition:
     vitC: 105
     vitA: 100
     vitB6: 52
-    vitE: 50
+    vitE: 51
     copper: 50
     manganese: 47
     potassium: 41
@@ -234,6 +234,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

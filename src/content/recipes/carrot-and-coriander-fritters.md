@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 5 g dill, fresh
@@ -98,7 +98,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 247
-    energyKj: 1032
+    energyKj: 1034
     protein_g: 8
     fat_g: 10.3
     satFat_g: 1.9
@@ -117,19 +117,19 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 9
     band: excellent
-    nrf: 110.1
-    nr: 117
+    nrf: 111.3
+    nr: 118.2
     lim: 6.9
     penalties:
       satFat: 3.8
@@ -150,10 +150,10 @@ nutrition:
     vitK: 50
     manganese: 43
     copper: 25
+    vitE: 23
     selenium: 22
     vitB6: 21
     riboflavin: 20
-    vitE: 19
     niacin: 18
     pantothenicAcid: 18
     thiamin: 17

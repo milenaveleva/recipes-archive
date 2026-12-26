@@ -109,7 +109,7 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -186,7 +186,7 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
@@ -251,6 +251,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

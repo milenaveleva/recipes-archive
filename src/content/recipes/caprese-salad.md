@@ -37,7 +37,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 91.3
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch fresh basil
@@ -60,10 +60,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2330
+    energyKcal: 558
+    energyKj: 2334
     protein_g: 25
-    fat_g: 48.6
+    fat_g: 48.3
     satFat_g: 20.4
     carbs_g: 7.2
     fiber_g: 2.3
@@ -87,13 +87,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 2
     band: poor
-    nrf: 18.1
-    nr: 40.4
+    nrf: 20.1
+    nr: 42.3
     lim: 22.2
     penalties:
       satFat: 18.3
@@ -112,11 +112,11 @@ nutrition:
   micronutrients:
     vitB12: 89
     vitA: 47
+    vitE: 43
     riboflavin: 41
-    vitK: 37
     calcium: 37
+    vitK: 36
     zinc: 34
-    vitE: 31
     phosphorus: 30
     vitC: 27
     vitB6: 16
@@ -128,7 +128,7 @@ nutrition:
     pantothenicAcid: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 42.3
+    minimallyProcessedPct: 42.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -156,6 +156,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 vine tomatoes
@@ -132,9 +132,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 490
-    energyKj: 2049
+    energyKj: 2050
     protein_g: 16.9
-    fat_g: 16.2
+    fat_g: 16.1
     satFat_g: 4.7
     carbs_g: 72.5
     fiber_g: 10.3
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 0.78
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 38.8
+    nrf: 29
+    nr: 39.5
     lim: 10.5
     penalties:
       satFat: 6.2
@@ -196,8 +196,8 @@ nutrition:
     calcium: 18
     vitC: 17
     potassium: 16
+    vitE: 14
     niacin: 13
-    vitE: 11
     pantothenicAcid: 10
     selenium: 10
   processing:
@@ -231,6 +231,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

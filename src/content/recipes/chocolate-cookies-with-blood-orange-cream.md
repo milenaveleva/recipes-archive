@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ⅓ tsp baking soda
@@ -127,7 +127,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 egg yolks (about 50 g)
@@ -159,8 +159,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1135
+    energyKcal: 272
+    energyKj: 1137
     protein_g: 4.7
     fat_g: 18.4
     satFat_g: 5.6
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 29.6
-    lim: 22.4
+    nrf: 8.5
+    nr: 30.8
+    lim: 22.3
     penalties:
       satFat: 10.3
       freeSugar: 11.3
@@ -210,15 +210,15 @@ nutrition:
   micronutrients:
     copper: 43
     manganese: 24
-    vitE: 18
+    vitE: 22
     iron: 14
     magnesium: 14
     selenium: 12
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 38.7
+    minimallyProcessedPct: 61.4
+    ultraProcessedPct: 38.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -33,7 +33,7 @@ ingredients:
     note: for the potatoes
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for the mushrooms
@@ -44,7 +44,7 @@ ingredients:
     note: for the mushrooms
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 250 g fresh mushrooms, sliced
@@ -168,14 +168,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 507
-    energyKj: 2120
+    energyKj: 2122
     protein_g: 16.7
-    fat_g: 29.1
+    fat_g: 29
     satFat_g: 9.4
     carbs_g: 46.8
     fiber_g: 6.2
     sugar_g: 5.1
-    sodium_mg: 177
+    sodium_mg: 176
     availableCarb_g: 40.7
   glycemic:
     gi: 68
@@ -192,15 +192,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 42.7
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 43.3
     lim: 10.8
     penalties:
       satFat: 9.3
@@ -224,20 +224,19 @@ nutrition:
     manganese: 44
     selenium: 38
     vitC: 37
+    vitE: 33
     choline: 33
     phosphorus: 31
-    vitE: 30
-    potassium: 29
+    potassium: 28
     niacin: 27
     thiamin: 24
     vitA: 23
     vitB12: 23
     folate: 20
-    vitK: 19
     zinc: 19
+    vitK: 18
     magnesium: 18
     iron: 16
-    calcium: 10
   processing:
     minimallyProcessedPct: 84.2
     ultraProcessedPct: 15.4

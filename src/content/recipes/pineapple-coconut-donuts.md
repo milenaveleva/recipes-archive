@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp ground flaxseeds
@@ -142,14 +142,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 398
-    energyKj: 1664
+    energyKj: 1665
     protein_g: 5.1
-    fat_g: 17.9
+    fat_g: 17.8
     satFat_g: 11.1
     carbs_g: 59.6
     fiber_g: 4.8
     sugar_g: 40.4
-    sodium_mg: 91
+    sodium_mg: 90
     availableCarb_g: 54.8
   glycemic:
     gi: 60
@@ -166,15 +166,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -12.9
-    nr: 20.4
-    lim: 33.4
+    nrf: -12.4
+    nr: 21
+    lim: 33.3
     penalties:
       satFat: 14
       freeSugar: 18.4
@@ -225,8 +225,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

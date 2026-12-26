@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -114,14 +114,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 333
-    energyKj: 1393
+    energyKj: 1394
     protein_g: 13.5
-    fat_g: 8.5
+    fat_g: 8.4
     satFat_g: 1.6
     carbs_g: 51.1
     fiber_g: 7.6
     sugar_g: 2.2
-    sodium_mg: 43
+    sodium_mg: 42
     availableCarb_g: 43.5
   glycemic:
     gi: 69
@@ -138,14 +138,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 36.9
+    nrf: 33.9
+    nr: 37.4
     lim: 3.5
     penalties:
       satFat: 2.4
@@ -176,6 +176,7 @@ nutrition:
     vitB6: 13
     folate: 13
     choline: 13
+    vitE: 10
   processing:
     minimallyProcessedPct: 97.8
     ultraProcessedPct: 2.2

@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp white wine vinegar
@@ -70,14 +70,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 251
-    energyKj: 1050
+    energyKj: 1052
     protein_g: 6.1
-    fat_g: 19.7
+    fat_g: 19.6
     satFat_g: 2.1
     carbs_g: 16.6
     fiber_g: 5.8
     sugar_g: 8.7
-    sodium_mg: 8
+    sodium_mg: 7
     availableCarb_g: 10.7
   glycemic:
     gi: 34
@@ -94,24 +94,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 73.5
-    nr: 81.9
+    nrf: 75.4
+    nr: 83.8
     lim: 8.4
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "blanched hazelnuts"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 36
       - name: "Brussels sprouts"
@@ -123,7 +123,7 @@ nutrition:
     vitC: 103
     manganese: 56
     copper: 36
-    vitE: 30
+    vitE: 35
     thiamin: 17
     vitB6: 16
     folate: 13

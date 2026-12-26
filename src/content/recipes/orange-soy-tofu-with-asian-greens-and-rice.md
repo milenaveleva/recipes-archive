@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 g bok choy
@@ -115,10 +115,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
+    energyKcal: 590
+    energyKj: 2467
     protein_g: 25.7
-    fat_g: 21
+    fat_g: 20.9
     satFat_g: 3.1
     carbs_g: 79.4
     fiber_g: 6.6
@@ -140,15 +140,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.23
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 51.5
+    nrf: 44.2
+    nr: 52
     lim: 7.8
     penalties:
       satFat: 2.6
@@ -180,8 +180,8 @@ nutrition:
     folate: 25
     pantothenicAcid: 23
     vitA: 20
+    vitE: 17
     potassium: 16
-    vitE: 14
     riboflavin: 13
   processing:
     minimallyProcessedPct: 74.9
@@ -210,8 +210,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -111,14 +111,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 642
-    energyKj: 2685
+    energyKj: 2688
     protein_g: 29.5
-    fat_g: 48.6
-    satFat_g: 19.5
+    fat_g: 48.5
+    satFat_g: 19.6
     carbs_g: 26.3
     fiber_g: 11.4
     sugar_g: 14.8
-    sodium_mg: 2057
+    sodium_mg: 2056
     availableCarb_g: 14.5
   glycemic:
     gi: 12
@@ -135,16 +135,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 52.6
-    lim: 29.2
+    nrf: 24.5
+    nr: 53.6
+    lim: 29.1
     penalties:
       satFat: 15.2
       freeSugar: 0
@@ -160,7 +160,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 55
+    vitE: 62
     vitK: 50
     riboflavin: 49
     calcium: 49
@@ -211,6 +211,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

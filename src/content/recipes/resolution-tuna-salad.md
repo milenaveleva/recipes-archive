@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 50 g green beans
@@ -109,10 +109,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1649
+    energyKcal: 395
+    energyKj: 1653
     protein_g: 22.3
-    fat_g: 30.2
+    fat_g: 29.9
     satFat_g: 4.5
     carbs_g: 9.7
     fiber_g: 2.5
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 4
-    band: low
-    nrf: 31.1
-    nr: 41.4
+    score: 5
+    band: moderate
+    nrf: 33.9
+    nr: 44.1
     lim: 10.2
     penalties:
       satFat: 5.7
@@ -161,12 +161,12 @@ nutrition:
     vitK: 71
     vitB12: 64
     niacin: 57
-    vitE: 29
+    vitE: 42
     vitC: 28
     vitD: 23
     phosphorus: 22
     copper: 19
-    iron: 16
+    iron: 15
     pantothenicAcid: 13
     riboflavin: 12
     vitB6: 11
@@ -175,7 +175,7 @@ nutrition:
     potassium: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 61.3
+    minimallyProcessedPct: 61.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,6 +205,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

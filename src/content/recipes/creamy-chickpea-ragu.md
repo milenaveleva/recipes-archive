@@ -142,7 +142,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 7
     milliliters: 7.39338
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 g whole-wheat baguette, sliced
@@ -157,7 +157,7 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 794
+    energyKcal: 795
     energyKj: 3324
     protein_g: 38.3
     fat_g: 34.3
@@ -182,15 +182,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.018
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 45.4
+    nrf: 34.4
+    nr: 45.5
     lim: 11.1
     penalties:
       satFat: 5.7
@@ -218,7 +218,7 @@ nutrition:
     riboflavin: 42
     zinc: 37
     vitB6: 36
-    vitE: 32
+    vitE: 33
     magnesium: 32
     iron: 29
     niacin: 28
@@ -259,6 +259,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

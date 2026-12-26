@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried marjoram
@@ -87,7 +87,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 132
-    energyKj: 552
+    energyKj: 553
     protein_g: 3.6
     fat_g: 3.8
     satFat_g: 0.6
@@ -111,15 +111,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 46.5
+    nrf: 15.8
+    nr: 47.7
     lim: 31.9
     penalties:
       satFat: 2.3
@@ -142,7 +142,7 @@ nutrition:
     vitC: 14
     thiamin: 12
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,6 +173,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

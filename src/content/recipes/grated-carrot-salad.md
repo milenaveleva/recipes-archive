@@ -39,7 +39,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -54,12 +54,12 @@ nutrition:
     energyKcal: 73
     energyKj: 305
     protein_g: 0.7
-    fat_g: 4.7
-    satFat_g: 0.6
+    fat_g: 4.6
+    satFat_g: 0.7
     carbs_g: 7.9
     fiber_g: 2.2
     sugar_g: 3.8
-    sodium_mg: 53
+    sodium_mg: 52
     availableCarb_g: 5.7
   glycemic:
     gi: 37
@@ -76,15 +76,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 9
     band: excellent
-    nrf: 138.5
-    nr: 146.7
+    nrf: 141.1
+    nr: 149.3
     lim: 8.1
     penalties:
       satFat: 4.5
@@ -101,6 +101,7 @@ nutrition:
   micronutrients:
     vitA: 70
     vitK: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -127,8 +128,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

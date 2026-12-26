@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sunflower oil
@@ -77,11 +77,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1220
+    energyKcal: 292
+    energyKj: 1221
     protein_g: 5.5
-    fat_g: 15.2
-    satFat_g: 1.8
+    fat_g: 15.1
+    satFat_g: 1.9
     carbs_g: 35.5
     fiber_g: 4.4
     sugar_g: 0.4
@@ -102,14 +102,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
-    nr: 29.3
+    nrf: 26.6
+    nr: 30.4
     lim: 3.9
     penalties:
       satFat: 3.2
@@ -119,14 +119,14 @@ nutrition:
     energySources:
       - name: "whole spelt flour"
         pct: 50
+      - name: "extra virgin olive oil"
+        pct: 21
       - name: "sunflower oil"
         pct: 21
-      - name: "extra virgin olive oil"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 27
+    vitE: 31
     magnesium: 13
     iron: 10
   processing:
@@ -155,7 +155,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

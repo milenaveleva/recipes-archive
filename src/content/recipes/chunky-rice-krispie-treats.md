@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp vanilla extract
@@ -88,7 +88,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 220
-    energyKj: 920
+    energyKj: 921
     protein_g: 4.9
     fat_g: 13.5
     satFat_g: 3.2
@@ -112,14 +112,14 @@ nutrition:
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 23.2
+    nrf: 9.7
+    nr: 23.5
     lim: 13.9
     penalties:
       satFat: 7.3
@@ -137,9 +137,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 14
+    vitE: 13
     niacin: 13
     copper: 13
-    vitE: 12
     magnesium: 10
   processing:
     minimallyProcessedPct: 77.1
@@ -168,6 +168,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

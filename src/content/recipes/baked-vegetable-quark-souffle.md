@@ -76,7 +76,7 @@ ingredients:
     note: for greasing the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -117,14 +117,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 57.1
+    nrf: 33.8
+    nr: 57.3
     lim: 23.5
     penalties:
       satFat: 19.8
@@ -154,7 +154,7 @@ nutrition:
     zinc: 17
     pantothenicAcid: 16
     vitB6: 14
-    vitE: 12
+    vitE: 13
     iron: 11
     magnesium: 11
     manganese: 11
@@ -190,6 +190,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

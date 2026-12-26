@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 250 g white chocolate
@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g walnuts, to decorate
@@ -105,7 +105,7 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
+    energyKcal: 156
     energyKj: 651
     protein_g: 2.6
     fat_g: 9.6
@@ -130,18 +130,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.3
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -10.1
-    nr: 18.2
+    nrf: -9.7
+    nr: 18.6
     lim: 28.2
     penalties:
       satFat: 14.7
-      freeSugar: 11.5
+      freeSugar: 11.4
       sodium: 2.1
     coverage: 0.81
     energySources:
@@ -186,6 +186,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

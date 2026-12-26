@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -96,14 +96,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 275
-    energyKj: 1149
+    energyKj: 1150
     protein_g: 5.6
-    fat_g: 13.5
+    fat_g: 13.4
     satFat_g: 1.8
     carbs_g: 35
     fiber_g: 4.4
     sugar_g: 7.4
-    sodium_mg: 586
+    sodium_mg: 585
     availableCarb_g: 30.6
   glycemic:
     gi: 69
@@ -120,15 +120,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.9
-    nr: 51.7
+    nrf: 40.2
+    nr: 53
     lim: 12.8
     penalties:
       satFat: 3.2
@@ -148,9 +147,9 @@ nutrition:
     vitK: 45
     vitB6: 34
     copper: 31
+    vitE: 29
     manganese: 28
     vitC: 27
-    vitE: 25
     iron: 16
     folate: 15
     potassium: 15
@@ -161,8 +160,8 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 20.8
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 20.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -201,7 +200,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

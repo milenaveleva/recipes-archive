@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: ½ tsp ground cinnamon
@@ -104,14 +104,14 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v6
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.1
-    nr: 25.2
+    nrf: -2.9
+    nr: 25.4
     lim: 28.3
     penalties:
       satFat: 20.8
@@ -130,9 +130,9 @@ nutrition:
   micronutrients:
     vitA: 34
     vitC: 17
+    vitE: 17
     copper: 17
     riboflavin: 16
-    vitE: 15
     vitB12: 15
     vitK: 13
     manganese: 12
@@ -140,7 +140,7 @@ nutrition:
     phosphorus: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 42.2
+    minimallyProcessedPct: 42.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

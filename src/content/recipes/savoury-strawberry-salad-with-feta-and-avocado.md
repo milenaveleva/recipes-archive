@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -108,9 +108,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 450
-    energyKj: 1881
+    energyKj: 1884
     protein_g: 13.7
-    fat_g: 37.3
+    fat_g: 37.2
     satFat_g: 10.8
     carbs_g: 19.3
     fiber_g: 7.9
@@ -132,19 +132,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 62.9
+    nrf: 41
+    nr: 64.3
     lim: 23.3
     penalties:
       satFat: 12
       freeSugar: 1.3
-      sodium: 10.1
+      sodium: 10
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -162,6 +162,7 @@ nutrition:
     copper: 41
     vitB12: 35
     folate: 34
+    vitE: 31
     pantothenicAcid: 30
     magnesium: 30
     vitB6: 29
@@ -169,10 +170,9 @@ nutrition:
     zinc: 27
     calcium: 26
     phosphorus: 25
-    vitE: 24
     potassium: 23
     thiamin: 20
-    iron: 19
+    iron: 18
     selenium: 16
     vitK: 15
     niacin: 12

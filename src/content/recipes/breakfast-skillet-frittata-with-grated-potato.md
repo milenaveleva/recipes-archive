@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g baby spinach
@@ -94,9 +94,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 232
-    energyKj: 970
+    energyKj: 972
     protein_g: 9.2
-    fat_g: 17.5
+    fat_g: 17.4
     satFat_g: 4.5
     carbs_g: 9.8
     fiber_g: 1.2
@@ -118,15 +118,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 50.5
+    nrf: 37.8
+    nr: 52.5
     lim: 14.8
     penalties:
       satFat: 9.7
@@ -148,9 +147,9 @@ nutrition:
     selenium: 31
     riboflavin: 27
     choline: 23
+    vitE: 22
     vitB12: 19
     vitA: 17
-    vitE: 17
     pantothenicAcid: 17
     vitB6: 16
     phosphorus: 13
@@ -196,7 +195,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

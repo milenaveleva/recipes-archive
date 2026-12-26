@@ -32,7 +32,7 @@ ingredients:
     note: optional
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 cup reduced-fat coconut milk
@@ -102,7 +102,7 @@ nutrition:
     energyKcal: 234
     energyKj: 979
     protein_g: 1
-    fat_g: 6.5
+    fat_g: 6.4
     satFat_g: 4.7
     carbs_g: 47
     fiber_g: 0.3
@@ -126,12 +126,12 @@ nutrition:
   inflammation:
     score: 0.9
     band: mildly-pro-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -36
-    nr: 9.8
+    nrf: -35.8
+    nr: 9.9
     lim: 45.7
     penalties:
       satFat: 10

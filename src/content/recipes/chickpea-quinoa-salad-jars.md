@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 85 g quinoa, dry
@@ -122,10 +122,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1637
+    energyKcal: 392
+    energyKj: 1639
     protein_g: 15.6
-    fat_g: 19.4
+    fat_g: 19.3
     satFat_g: 2.3
     carbs_g: 43.9
     fiber_g: 8
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 49.6
+    nrf: 44.8
+    nr: 50.7
     lim: 5.9
     penalties:
       satFat: 2.9
@@ -180,10 +180,10 @@ nutrition:
     phosphorus: 34
     vitC: 28
     zinc: 27
+    vitE: 24
     vitK: 23
     vitB6: 23
-    vitE: 20
-    iron: 20
+    iron: 19
     potassium: 17
     niacin: 15
     riboflavin: 13

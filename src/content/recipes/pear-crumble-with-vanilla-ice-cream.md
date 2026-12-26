@@ -72,7 +72,7 @@ ingredients:
     note: for greasing
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 70 g quick rolled oats
@@ -135,9 +135,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 516
-    energyKj: 2158
+    energyKj: 2161
     protein_g: 7.5
-    fat_g: 23
+    fat_g: 22.8
     satFat_g: 5.3
     carbs_g: 77.3
     fiber_g: 11.9
@@ -159,19 +159,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 28.9
-    lim: 12.2
+    nrf: 17.9
+    nr: 30.1
+    lim: 12.1
     penalties:
       satFat: 5.1
       freeSugar: 6.9
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "pears"
@@ -185,15 +185,15 @@ nutrition:
   micronutrients:
     manganese: 78
     copper: 45
-    vitE: 29
+    vitE: 36
     magnesium: 19
     riboflavin: 18
     vitK: 16
     phosphorus: 14
     zinc: 13
     thiamin: 12
-    iron: 12
     selenium: 12
+    iron: 11
     niacin: 10
     potassium: 10
   processing:

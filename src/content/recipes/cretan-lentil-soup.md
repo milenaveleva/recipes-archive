@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 229.5
     milliliters: 251.3756
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 2 oranges, juiced
@@ -109,10 +109,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2575
+    energyKcal: 616
+    energyKj: 2579
     protein_g: 26.4
-    fat_g: 26.2
+    fat_g: 26
     satFat_g: 3.7
     carbs_g: 72.9
     fiber_g: 12.9
@@ -136,13 +136,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 38.4
+    nrf: 35.6
+    nr: 40.2
     lim: 4.6
     penalties:
       satFat: 3
@@ -161,13 +161,13 @@ nutrition:
     manganese: 69
     folate: 58
     thiamin: 49
-    iron: 40
-    vitE: 31
+    vitE: 43
+    iron: 39
     vitB6: 28
     zinc: 28
     vitC: 27
     pantothenicAcid: 26
-    vitK: 25
+    vitK: 24
     phosphorus: 22
     choline: 19
     potassium: 17
@@ -205,6 +205,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

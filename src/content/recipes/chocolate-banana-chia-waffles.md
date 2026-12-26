@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -98,7 +98,7 @@ nutrition:
     energyKj: 1611
     protein_g: 12.6
     fat_g: 25.6
-    satFat_g: 6.5
+    satFat_g: 6.6
     carbs_g: 30.6
     fiber_g: 8.6
     sugar_g: 14.2
@@ -119,14 +119,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 48.1
+    nrf: 35.3
+    nr: 48.4
     lim: 13.1
     penalties:
       satFat: 8.5
@@ -148,8 +148,8 @@ nutrition:
     phosphorus: 36
     selenium: 33
     magnesium: 27
+    vitE: 25
     iron: 25
-    vitE: 24
     choline: 24
     vitB6: 23
     riboflavin: 22

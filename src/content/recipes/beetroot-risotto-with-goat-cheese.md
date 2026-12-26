@@ -62,7 +62,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 100 g mascarpone
@@ -143,15 +143,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 873
-    energyKj: 3652
+    energyKcal: 874
+    energyKj: 3656
     protein_g: 20.5
-    fat_g: 51.6
+    fat_g: 51.4
     satFat_g: 17.4
     carbs_g: 84.3
     fiber_g: 7.3
     sugar_g: 14.8
-    sodium_mg: 1951
+    sodium_mg: 1950
     availableCarb_g: 77
   glycemic:
     gi: 63
@@ -170,13 +170,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.032
   balance:
     score: 2
     band: poor
-    nrf: 8.7
-    nr: 28.7
+    nrf: 9.8
+    nr: 29.7
     lim: 20
     penalties:
       satFat: 9.9
@@ -194,9 +194,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 159
+    vitE: 48
     copper: 46
     magnesium: 40
-    vitE: 38
     vitB6: 37
     thiamin: 36
     phosphorus: 36
@@ -205,10 +205,10 @@ nutrition:
     vitA: 29
     niacin: 29
     zinc: 27
-    vitK: 26
+    vitK: 25
     riboflavin: 25
     calcium: 22
-    iron: 19
+    iron: 18
     potassium: 18
     vitC: 17
     selenium: 13

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 250 g mozzarella
@@ -132,15 +132,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1261
-    energyKj: 5276
+    energyKcal: 1262
+    energyKj: 5278
     protein_g: 63.5
-    fat_g: 57.9
+    fat_g: 57.7
     satFat_g: 28.9
     carbs_g: 123
     fiber_g: 18.4
     sugar_g: 4.6
-    sodium_mg: 1111
+    sodium_mg: 1110
     availableCarb_g: 104.6
   glycemic:
     gi: 61
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 40
+    nrf: 24.9
+    nr: 40.5
     lim: 15.6
     penalties:
       satFat: 11.5
@@ -178,7 +178,7 @@ nutrition:
       - name: "mozzarella"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,10 +196,10 @@ nutrition:
     vitA: 57
     folate: 56
     vitB6: 44
+    vitE: 41
     iron: 41
-    vitE: 34
-    vitK: 33
     pantothenicAcid: 33
+    vitK: 32
     potassium: 29
     choline: 13
   processing:
@@ -232,6 +232,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

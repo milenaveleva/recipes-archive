@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 egg yolks
@@ -90,15 +90,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1559
+    energyKcal: 375
+    energyKj: 1567
     protein_g: 2.1
-    fat_g: 40.5
+    fat_g: 40.1
     satFat_g: 6.4
     carbs_g: 1
     fiber_g: 0
     sugar_g: 0.3
-    sodium_mg: 48
+    sodium_mg: 47
     availableCarb_g: 0.9
   glycemic:
     gi: 10
@@ -115,14 +115,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.8
-    nr: 14.9
+    nrf: 10.6
+    nr: 19.8
     lim: 9.2
     penalties:
       satFat: 8.5
@@ -137,8 +137,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 38
-    vitK: 19
+    vitE: 57
+    vitK: 18
     choline: 15
     selenium: 13
   processing:

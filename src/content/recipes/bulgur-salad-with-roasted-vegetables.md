@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 l vegetable broth (about 600 ml absorbed)
@@ -154,7 +154,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -167,15 +167,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 884
-    energyKj: 3699
+    energyKcal: 886
+    energyKj: 3708
     protein_g: 26.8
-    fat_g: 50.9
+    fat_g: 50.4
     satFat_g: 10
     carbs_g: 90.5
     fiber_g: 14
     sugar_g: 17.3
-    sodium_mg: 801
+    sodium_mg: 800
     availableCarb_g: 74.8
   glycemic:
     gi: 54
@@ -194,13 +194,13 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.6
-    nr: 54.3
+    score: 7
+    band: high
+    nrf: 46.8
+    nr: 56.5
     lim: 9.7
     penalties:
       satFat: 5.7
@@ -218,11 +218,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 171
-    vitK: 146
+    vitK: 145
     manganese: 92
     copper: 84
+    vitE: 71
     niacin: 50
-    vitE: 49
     phosphorus: 47
     pantothenicAcid: 39
     magnesium: 39
@@ -230,8 +230,8 @@ nutrition:
     zinc: 39
     thiamin: 34
     vitB6: 33
-    iron: 33
     calcium: 32
+    iron: 32
     riboflavin: 31
     folate: 31
     selenium: 23

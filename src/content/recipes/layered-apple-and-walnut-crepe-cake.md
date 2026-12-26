@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 600 g apples
@@ -132,9 +132,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 665
-    energyKj: 2781
+    energyKj: 2783
     protein_g: 15.9
-    fat_g: 30.5
+    fat_g: 30.4
     satFat_g: 3.9
     carbs_g: 85.8
     fiber_g: 8.2
@@ -156,14 +156,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 23.9
+    nrf: 12.8
+    nr: 24.5
     lim: 11.7
     penalties:
       satFat: 2.9
@@ -184,11 +184,11 @@ nutrition:
     copper: 36
     selenium: 34
     magnesium: 26
-    iron: 25
+    iron: 24
+    vitE: 20
     phosphorus: 20
     thiamin: 18
     zinc: 18
-    vitE: 16
     riboflavin: 16
     niacin: 14
     choline: 14

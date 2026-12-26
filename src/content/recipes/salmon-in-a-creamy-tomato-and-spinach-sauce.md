@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9.8
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp rapeseed oil
@@ -120,14 +120,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 650
-    energyKj: 2718
+    energyKj: 2719
     protein_g: 44.9
-    fat_g: 46.4
+    fat_g: 46.3
     satFat_g: 8.2
     carbs_g: 12.1
     fiber_g: 2.5
     sugar_g: 6
-    sodium_mg: 596
+    sodium_mg: 595
     availableCarb_g: 9.6
   glycemic:
     gi: 20
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 45.1
+    nrf: 35
+    nr: 45.4
     lim: 10.5
     penalties:
       satFat: 6.3
@@ -175,7 +175,7 @@ nutrition:
     vitD: 88
     vitK: 81
     vitB6: 81
-    vitE: 74
+    vitE: 76
     pantothenicAcid: 56
     phosphorus: 45
     thiamin: 38
@@ -222,6 +222,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

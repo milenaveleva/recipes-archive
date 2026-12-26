@@ -34,7 +34,7 @@ ingredients:
     note: for the fish
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil, for the sauce
@@ -45,7 +45,7 @@ ingredients:
     note: for the sauce
     grams: 30
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: fried
   - raw: 60 g whole-wheat flour, for dusting
@@ -99,10 +99,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2425
+    energyKcal: 581
+    energyKj: 2430
     protein_g: 39.4
-    fat_g: 41
+    fat_g: 40.8
     satFat_g: 6.2
     carbs_g: 13.3
     fiber_g: 2.8
@@ -124,15 +124,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 54.3
-    nr: 60.5
+    nrf: 56.1
+    nr: 62.3
     lim: 6.2
     penalties:
       satFat: 5.3
@@ -153,7 +152,7 @@ nutrition:
     vitB12: 108
     vitC: 103
     phosphorus: 73
-    vitE: 59
+    vitE: 71
     selenium: 49
     vitB6: 39
     zinc: 33
@@ -164,7 +163,7 @@ nutrition:
     thiamin: 26
     choline: 25
     manganese: 25
-    iron: 23
+    iron: 22
     magnesium: 22
     riboflavin: 21
     potassium: 21
@@ -199,11 +198,11 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

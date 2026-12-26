@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -51,7 +51,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 123
-    energyKj: 515
+    energyKj: 516
     protein_g: 2.5
     fat_g: 9.9
     satFat_g: 1.1
@@ -75,14 +75,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 36.1
+    nrf: 29
+    nr: 37.8
     lim: 8.8
     penalties:
       satFat: 4.3
@@ -91,7 +91,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 32
       - name: "brown rice flour"
@@ -99,7 +99,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 22
+    vitE: 24
     manganese: 14
     copper: 12
   processing:
@@ -129,8 +129,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.5
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 ml plant-based cooking cream
@@ -125,9 +125,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 728
-    energyKj: 3045
+    energyKj: 3046
     protein_g: 52
-    fat_g: 35.4
+    fat_g: 35.3
     satFat_g: 7.5
     carbs_g: 53
     fiber_g: 7.5
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 52.5
+    nrf: 45.3
+    nr: 52.8
     lim: 7.5
     penalties:
       satFat: 5.2
@@ -174,7 +174,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 58
+    vitE: 61
     vitB6: 50
     copper: 47
     vitC: 45
@@ -184,7 +184,7 @@ nutrition:
     manganese: 35
     iron: 32
     phosphorus: 29
-    calcium: 28
+    calcium: 27
     zinc: 21
     thiamin: 19
     riboflavin: 16
@@ -222,6 +222,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

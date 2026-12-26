@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -89,13 +89,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 44.7
-    lim: 24.3
+    nrf: 20.7
+    nr: 44.9
+    lim: 24.2
     penalties:
       satFat: 14.8
       freeSugar: 9.3
@@ -114,8 +114,8 @@ nutrition:
     copper: 25
     manganese: 17
   processing:
-    minimallyProcessedPct: 31.1
-    ultraProcessedPct: 68.9
+    minimallyProcessedPct: 31.2
+    ultraProcessedPct: 68.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -140,6 +140,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 175.5
     milliliters: 192.2284
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 75 ml sherry vinegar
@@ -51,15 +51,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 828
+    energyKcal: 199
+    energyKj: 833
     protein_g: 0.1
-    fat_g: 22.1
-    satFat_g: 3
+    fat_g: 21.8
+    satFat_g: 3.1
     carbs_g: 0.2
     fiber_g: 0.1
     sugar_g: 0.1
-    sodium_mg: 30
+    sodium_mg: 29
     availableCarb_g: 0.1
   glycemic:
     gi: 12
@@ -76,20 +76,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.5
-    nr: 11.9
+    nrf: 9
+    nr: 17.3
     lim: 8.3
     penalties:
       satFat: 7.7
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -97,7 +97,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 21
+    vitE: 33
     vitK: 11
   processing:
     minimallyProcessedPct: 100
@@ -128,6 +128,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

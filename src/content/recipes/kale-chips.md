@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 16 g pecorino, finely grated
@@ -52,9 +52,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 66
-    energyKj: 276
+    energyKj: 277
     protein_g: 2.9
-    fat_g: 5.1
+    fat_g: 5
     satFat_g: 1.3
     carbs_g: 3.6
     fiber_g: 2.9
@@ -76,15 +76,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 9
     band: excellent
-    nrf: 133.3
-    nr: 150.7
+    nrf: 135.5
+    nr: 152.8
     lim: 17.3
     penalties:
       satFat: 9.8
@@ -133,6 +133,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

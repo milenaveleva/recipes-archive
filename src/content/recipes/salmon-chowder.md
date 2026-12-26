@@ -22,7 +22,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 64 g spring onion greens, chopped
@@ -124,10 +124,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 539
-    energyKj: 2255
+    energyKj: 2256
     protein_g: 31
     fat_g: 27.4
-    satFat_g: 8.2
+    satFat_g: 8.3
     carbs_g: 42.6
     fiber_g: 6.3
     sugar_g: 8.4
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 51.5
+    nrf: 39.9
+    nr: 52.1
     lim: 12.2
     penalties:
       satFat: 7.7
@@ -183,8 +183,8 @@ nutrition:
     copper: 43
     phosphorus: 40
     pantothenicAcid: 36
+    vitE: 35
     vitC: 34
-    vitE: 32
     potassium: 31
     thiamin: 29
     folate: 26
@@ -226,6 +226,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

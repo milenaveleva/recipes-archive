@@ -124,7 +124,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2½ cups pecan halves
@@ -151,7 +151,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 925
-    energyKj: 3871
+    energyKj: 3872
     protein_g: 15.2
     fat_g: 66.5
     satFat_g: 14.9
@@ -175,14 +175,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.5
-    nr: 24.9
+    nrf: 5.8
+    nr: 25.2
     lim: 19.4
     penalties:
       satFat: 8
@@ -201,7 +201,7 @@ nutrition:
   micronutrients:
     manganese: 152
     copper: 118
-    vitE: 74
+    vitE: 76
     magnesium: 45
     zinc: 34
     thiamin: 28
@@ -240,10 +240,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

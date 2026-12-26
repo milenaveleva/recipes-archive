@@ -18,7 +18,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 100 g almond butter
@@ -58,9 +58,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 92
-    energyKj: 384
+    energyKj: 385
     protein_g: 2.4
-    fat_g: 7.7
+    fat_g: 7.6
     satFat_g: 1.6
     carbs_g: 4.9
     fiber_g: 1.6
@@ -82,14 +82,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 48
+    nrf: 35.7
+    nr: 48.9
     lim: 13.2
     penalties:
       satFat: 8.6
@@ -107,10 +107,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 22
-    vitE: 15
+    vitE: 16
     manganese: 14
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -136,6 +136,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

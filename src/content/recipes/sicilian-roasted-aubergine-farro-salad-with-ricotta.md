@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp balsamic vinegar
@@ -120,15 +120,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 742
-    energyKj: 3104
+    energyKcal: 743
+    energyKj: 3108
     protein_g: 22.7
-    fat_g: 40.6
-    satFat_g: 8.7
+    fat_g: 40.3
+    satFat_g: 8.8
     carbs_g: 81.1
     fiber_g: 15.9
     sugar_g: 17.2
-    sodium_mg: 108
+    sodium_mg: 107
     availableCarb_g: 64.9
   glycemic:
     gi: 50
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 43.9
+    nrf: 38.6
+    nr: 45.2
     lim: 6.5
     penalties:
       satFat: 5.9
@@ -174,10 +174,10 @@ nutrition:
     copper: 91
     vitK: 64
     magnesium: 51
+    vitE: 50
     niacin: 48
     phosphorus: 46
     zinc: 42
-    vitE: 39
     vitB6: 37
     vitC: 36
     pantothenicAcid: 35
@@ -191,7 +191,7 @@ nutrition:
     calcium: 20
     vitA: 17
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,6 +221,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

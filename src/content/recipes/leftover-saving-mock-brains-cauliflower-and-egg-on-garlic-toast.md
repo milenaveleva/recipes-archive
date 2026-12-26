@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -109,11 +109,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1966
+    energyKcal: 471
+    energyKj: 1969
     protein_g: 21.8
-    fat_g: 22.4
-    satFat_g: 4.6
+    fat_g: 22.3
+    satFat_g: 4.7
     carbs_g: 51.9
     fiber_g: 10.2
     sugar_g: 9.2
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 57.3
-    nr: 66.2
+    nrf: 58.7
+    nr: 67.5
     lim: 8.8
     penalties:
       satFat: 4.9
@@ -153,13 +153,13 @@ nutrition:
       - name: "slices whole-wheat bread"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "eggs"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 138
+    vitK: 137
     vitC: 102
     selenium: 94
     manganese: 74
@@ -169,10 +169,10 @@ nutrition:
     copper: 42
     riboflavin: 41
     folate: 37
+    vitE: 31
     thiamin: 30
     phosphorus: 30
     iron: 29
-    vitE: 24
     vitB12: 24
     zinc: 24
     magnesium: 21
@@ -212,6 +212,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

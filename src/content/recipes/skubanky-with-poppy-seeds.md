@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 5 tbsp ground poppy seeds
@@ -69,11 +69,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2909
+    energyKcal: 696
+    energyKj: 2911
     protein_g: 20.4
-    fat_g: 17.4
-    satFat_g: 2.3
+    fat_g: 17.3
+    satFat_g: 2.4
     carbs_g: 117.4
     fiber_g: 16.7
     sugar_g: 11
@@ -96,12 +96,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 41.8
+    nrf: 38.3
+    nr: 42.5
     lim: 4.2
     penalties:
       satFat: 1.7
@@ -130,12 +130,12 @@ nutrition:
     zinc: 41
     iron: 36
     potassium: 29
+    vitE: 21
     pantothenicAcid: 21
     calcium: 17
     folate: 16
-    vitE: 15
     riboflavin: 15
-    vitK: 11
+    vitK: 10
     choline: 10
   processing:
     minimallyProcessedPct: 100
@@ -165,6 +165,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

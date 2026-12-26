@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g feta cheese
@@ -130,9 +130,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 488
-    energyKj: 2040
+    energyKj: 2041
     protein_g: 24.9
-    fat_g: 20.9
+    fat_g: 20.8
     satFat_g: 8.9
     carbs_g: 62
     fiber_g: 15.3
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 10
     band: excellent
-    nrf: 188.2
-    nr: 206
+    nrf: 188.8
+    nr: 206.7
     lim: 17.8
     penalties:
       satFat: 9.1
@@ -187,7 +187,7 @@ nutrition:
     copper: 87
     folate: 80
     manganese: 80
-    vitE: 68
+    vitE: 71
     potassium: 64
     pantothenicAcid: 59
     thiamin: 54

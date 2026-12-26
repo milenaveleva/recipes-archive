@@ -33,7 +33,7 @@ ingredients:
     note: about a tenth stays on the fish
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     eatenFraction: 0.1
     cooking: baked
@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic
@@ -152,10 +152,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2570
+    energyKcal: 615
+    energyKj: 2573
     protein_g: 32.5
-    fat_g: 41.8
+    fat_g: 41.6
     satFat_g: 6.1
     carbs_g: 34.6
     fiber_g: 10.6
@@ -177,20 +177,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 9
     band: excellent
-    nrf: 121.7
-    nr: 133.4
+    nrf: 122.7
+    nr: 134.3
     lim: 11.6
     penalties:
       satFat: 5
       freeSugar: 0.9
-      sodium: 5.8
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "black olives"
@@ -204,10 +204,10 @@ nutrition:
   micronutrients:
     vitC: 447
     vitK: 119
-    vitE: 103
+    vitE: 110
     selenium: 101
     vitB6: 91
-    iron: 61
+    iron: 60
     copper: 44
     riboflavin: 43
     vitA: 42
@@ -225,7 +225,7 @@ nutrition:
     zinc: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 71.8
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

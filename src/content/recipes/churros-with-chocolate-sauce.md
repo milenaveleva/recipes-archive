@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -106,15 +106,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2688
+    energyKcal: 643
+    energyKj: 2691
     protein_g: 11.9
-    fat_g: 46.4
-    satFat_g: 10.9
+    fat_g: 46.2
+    satFat_g: 11
     carbs_g: 46.2
     fiber_g: 7.4
     sugar_g: 12.9
-    sodium_mg: 51
+    sodium_mg: 50
     availableCarb_g: 38.8
   glycemic:
     gi: 61
@@ -131,14 +131,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 30
+    nrf: 18.4
+    nr: 31.1
     lim: 12.6
     penalties:
       satFat: 8.5
@@ -157,7 +157,7 @@ nutrition:
   micronutrients:
     manganese: 92
     copper: 75
-    vitE: 65
+    vitE: 73
     selenium: 33
     iron: 29
     magnesium: 28
@@ -171,8 +171,8 @@ nutrition:
     vitK: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 69.1
+    ultraProcessedPct: 30.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

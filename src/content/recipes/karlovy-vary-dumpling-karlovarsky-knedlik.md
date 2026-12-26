@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 5 eggs
@@ -74,15 +74,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 906
-    energyKj: 3792
+    energyKcal: 907
+    energyKj: 3796
     protein_g: 26.1
-    fat_g: 38.5
+    fat_g: 38.3
     satFat_g: 6.7
     carbs_g: 117.6
     fiber_g: 10.5
     sugar_g: 18.3
-    sodium_mg: 962
+    sodium_mg: 961
     availableCarb_g: 107.1
   glycemic:
     gi: 62
@@ -99,19 +99,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 34.5
-    lim: 9.8
+    nrf: 24.5
+    nr: 35.5
+    lim: 11
     penalties:
       satFat: 3.7
-      freeSugar: 1.5
+      freeSugar: 2.7
       sodium: 4.6
     coverage: 1
     energySources:
@@ -124,10 +124,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 88
+    vitE: 98
     vitK: 56
     magnesium: 39
-    iron: 36
+    iron: 35
     selenium: 35
     calcium: 28
     choline: 27

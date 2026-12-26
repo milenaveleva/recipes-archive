@@ -90,7 +90,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 50
-    energyKj: 209
+    energyKj: 210
     protein_g: 1.3
     fat_g: 3.6
     satFat_g: 0.5
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 9
     band: excellent
-    nrf: 135
-    nr: 141.3
+    nrf: 137.8
+    nr: 144.2
     lim: 6.3
     penalties:
       satFat: 5
@@ -187,6 +187,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

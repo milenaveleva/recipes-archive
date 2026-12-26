@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 40 g walnuts
@@ -112,10 +112,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2424
+    energyKcal: 580
+    energyKj: 2428
     protein_g: 16.2
-    fat_g: 34.6
+    fat_g: 34.3
     satFat_g: 5.9
     carbs_g: 55.6
     fiber_g: 5.3
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 31
+    nrf: 24.1
+    nr: 32.7
     lim: 8.6
     penalties:
       satFat: 5.1
@@ -166,8 +166,8 @@ nutrition:
     copper: 86
     selenium: 57
     riboflavin: 50
+    vitE: 43
     manganese: 37
-    vitE: 33
     pantothenicAcid: 32
     niacin: 26
     phosphorus: 23
@@ -215,6 +215,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

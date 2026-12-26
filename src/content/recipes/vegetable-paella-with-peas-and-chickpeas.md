@@ -29,7 +29,7 @@ ingredients:
     note: optional
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 160 g onion, diced
@@ -185,15 +185,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 51
+    nrf: 43.9
+    nr: 51.2
     lim: 7.3
     penalties:
       satFat: 1.1
@@ -221,7 +221,7 @@ nutrition:
     vitA: 13
     riboflavin: 13
     potassium: 13
-    vitE: 11
+    vitE: 12
     niacin: 10
     pantothenicAcid: 10
   processing:
@@ -255,6 +255,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

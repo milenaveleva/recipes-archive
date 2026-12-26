@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp lemon zest
@@ -96,9 +96,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 241
-    energyKj: 1007
+    energyKj: 1010
     protein_g: 6.2
-    fat_g: 16.2
+    fat_g: 16.1
     satFat_g: 5.1
     carbs_g: 19.6
     fiber_g: 5.8
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 9
     band: excellent
-    nrf: 96.6
-    nr: 118
+    nrf: 98.4
+    nr: 119.8
     lim: 21.4
     penalties:
       satFat: 10.6
@@ -148,8 +148,8 @@ nutrition:
     vitA: 180
     vitK: 32
     riboflavin: 25
+    vitE: 24
     vitB6: 22
-    vitE: 19
     vitB12: 18
     pantothenicAcid: 15
     thiamin: 14

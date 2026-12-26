@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 230 g salmon fillets (2 fillets)
@@ -71,10 +71,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1869
+    energyKcal: 448
+    energyKj: 1874
     protein_g: 24.8
-    fat_g: 35.8
+    fat_g: 35.5
     satFat_g: 6.3
     carbs_g: 6.5
     fiber_g: 2.3
@@ -96,15 +96,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 41.5
+    score: 5
+    band: moderate
+    nrf: 33.9
+    nr: 43.7
     lim: 9.8
     penalties:
       satFat: 7.1
@@ -113,7 +113,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 54
+        pct: 53
       - name: "extra-virgin olive oil"
         pct: 40
       - name: "cherry tomatoes"
@@ -123,9 +123,9 @@ nutrition:
   micronutrients:
     vitB12: 116
     niacin: 66
+    vitE: 54
     vitD: 51
     selenium: 50
-    vitE: 43
     vitB6: 43
     vitC: 36
     pantothenicAcid: 33
@@ -171,6 +171,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

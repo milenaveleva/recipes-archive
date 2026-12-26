@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 160 g quinoa
@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -86,9 +86,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 567
-    energyKj: 2371
+    energyKj: 2373
     protein_g: 25.2
-    fat_g: 22
+    fat_g: 21.9
     satFat_g: 4.8
     carbs_g: 70.1
     fiber_g: 7.4
@@ -110,20 +110,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 48
+    nrf: 40.4
+    nr: 48.6
     lim: 8.3
     penalties:
       satFat: 4.2
       freeSugar: 0.1
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -147,8 +147,8 @@ nutrition:
     vitB6: 42
     folate: 37
     zinc: 37
+    vitE: 34
     vitB12: 32
-    vitE: 30
     iron: 30
     thiamin: 29
     potassium: 20

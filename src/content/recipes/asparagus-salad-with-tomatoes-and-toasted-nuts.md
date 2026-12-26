@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g honey
@@ -154,10 +154,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 406
-    energyKj: 1697
+    energyKj: 1700
     protein_g: 6.6
-    fat_g: 30.5
-    satFat_g: 3.4
+    fat_g: 30.3
+    satFat_g: 3.5
     carbs_g: 31.5
     fiber_g: 6.1
     sugar_g: 21.6
@@ -178,14 +178,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 44.6
+    nrf: 38.8
+    nr: 46.6
     lim: 7.8
     penalties:
       satFat: 4.3
@@ -204,9 +204,9 @@ nutrition:
   micronutrients:
     manganese: 57
     copper: 55
-    vitE: 45
+    vitE: 54
     vitC: 44
-    vitK: 34
+    vitK: 33
     thiamin: 18
     magnesium: 17
     riboflavin: 16
@@ -251,6 +251,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

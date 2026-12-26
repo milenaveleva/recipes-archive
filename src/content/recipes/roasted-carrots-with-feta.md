@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp garlic granules
@@ -117,14 +117,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 387
-    energyKj: 1617
+    energyKj: 1620
     protein_g: 13
-    fat_g: 25.5
+    fat_g: 25.4
     satFat_g: 9.3
     carbs_g: 29.6
     fiber_g: 7.7
     sugar_g: 15.1
-    sodium_mg: 1831
+    sodium_mg: 1830
     availableCarb_g: 21.9
   glycemic:
     gi: 39
@@ -141,16 +141,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 8
     band: high
-    nrf: 70.5
-    nr: 104.6
-    lim: 34.1
+    nrf: 72.1
+    nr: 106.2
+    lim: 34
     penalties:
       satFat: 12
       freeSugar: 1.5
@@ -162,7 +162,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "carrots"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     riboflavin: 48
     vitB6: 36
     vitB12: 35
-    vitE: 27
+    vitE: 34
     manganese: 26
     pantothenicAcid: 25
     phosphorus: 24
@@ -187,7 +187,7 @@ nutrition:
     magnesium: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 62.1
+    minimallyProcessedPct: 62.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -216,6 +216,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

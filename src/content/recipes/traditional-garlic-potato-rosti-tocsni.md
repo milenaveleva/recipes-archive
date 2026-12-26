@@ -79,7 +79,7 @@ ingredients:
     note: for frying
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -94,15 +94,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2014
+    energyKcal: 482
+    energyKj: 2017
     protein_g: 12.4
-    fat_g: 20.4
+    fat_g: 20.1
     satFat_g: 3.3
     carbs_g: 63.9
     fiber_g: 8.3
     sugar_g: 2.8
-    sodium_mg: 57
+    sodium_mg: 56
     availableCarb_g: 55.7
   glycemic:
     gi: 75
@@ -121,16 +121,16 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 41.3
+    nrf: 39
+    nr: 43
     lim: 4
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -148,6 +148,7 @@ nutrition:
     vitB6: 50
     copper: 47
     vitC: 44
+    vitE: 28
     selenium: 27
     potassium: 26
     niacin: 24
@@ -155,12 +156,11 @@ nutrition:
     pantothenicAcid: 23
     magnesium: 23
     phosphorus: 23
-    iron: 22
-    vitE: 19
+    iron: 21
     choline: 18
     zinc: 18
     riboflavin: 17
-    vitK: 16
+    vitK: 15
     folate: 11
   processing:
     minimallyProcessedPct: 98.8

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice, plus the zest of 1 lemon
@@ -123,10 +123,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
+    energyKcal: 624
+    energyKj: 2609
     protein_g: 24.8
-    fat_g: 27
+    fat_g: 26.9
     satFat_g: 4.8
     carbs_g: 80.4
     fiber_g: 13.4
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 52.2
-    nr: 57.4
+    nrf: 53.2
+    nr: 58.5
     lim: 5.3
     penalties:
       satFat: 3.9
@@ -177,13 +177,13 @@ nutrition:
     selenium: 123
     copper: 95
     vitC: 87
-    vitK: 53
+    vitK: 52
     niacin: 47
     magnesium: 47
+    vitE: 44
     pantothenicAcid: 43
     phosphorus: 42
     folate: 38
-    vitE: 37
     zinc: 37
     thiamin: 36
     riboflavin: 36
@@ -224,6 +224,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

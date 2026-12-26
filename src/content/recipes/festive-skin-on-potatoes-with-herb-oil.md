@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 10 g dill, fresh
@@ -84,9 +84,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 462
-    energyKj: 1931
+    energyKj: 1935
     protein_g: 8.2
-    fat_g: 19.2
+    fat_g: 19
     satFat_g: 2.7
     carbs_g: 67
     fiber_g: 8.4
@@ -108,15 +108,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 49.9
+    nrf: 48.6
+    nr: 51.8
     lim: 3.2
     penalties:
       satFat: 2.9
@@ -125,7 +125,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "roasting potatoes"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
         pct: 36
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,13 +136,13 @@ nutrition:
     vitB6: 64
     copper: 49
     potassium: 36
+    vitE: 29
     manganese: 28
     niacin: 25
     thiamin: 22
     magnesium: 22
     pantothenicAcid: 21
-    iron: 21
-    vitE: 19
+    iron: 20
     phosphorus: 18
     folate: 17
     zinc: 11

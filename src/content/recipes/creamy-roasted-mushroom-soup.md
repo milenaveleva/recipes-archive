@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 720 ml vegetable broth, low-sodium
@@ -117,10 +117,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1864
+    energyKcal: 446
+    energyKj: 1866
     protein_g: 17.1
-    fat_g: 25.7
+    fat_g: 25.6
     satFat_g: 4.1
     carbs_g: 44
     fiber_g: 8.3
@@ -142,19 +142,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 42.6
-    lim: 7.7
+    nrf: 36
+    nr: 44
+    lim: 8.1
     penalties:
       satFat: 4.6
-      freeSugar: 0.4
+      freeSugar: 0.7
       sodium: 2.8
     coverage: 1
     energySources:
@@ -181,7 +181,7 @@ nutrition:
     potassium: 35
     iron: 27
     folate: 26
-    vitE: 16
+    vitE: 23
     vitK: 16
     choline: 14
     vitB12: 10

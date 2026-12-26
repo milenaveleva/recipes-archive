@@ -57,7 +57,7 @@ ingredients:
     note: for the dough and the top
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil, for the tin
@@ -67,7 +67,7 @@ ingredients:
     note: for the tin
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -114,14 +114,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 338
-    energyKj: 1414
+    energyKj: 1415
     protein_g: 11.2
-    fat_g: 10.4
+    fat_g: 10.3
     satFat_g: 1.5
     carbs_g: 51.4
     fiber_g: 8.2
     sugar_g: 3.6
-    sodium_mg: 61
+    sodium_mg: 60
     availableCarb_g: 43.2
   glycemic:
     gi: 69
@@ -138,15 +138,14 @@ nutrition:
     version: "2023"
     coverage: 0.89
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 38.9
+    nrf: 36.6
+    nr: 40
     lim: 3.5
     penalties:
       satFat: 2.2
@@ -173,8 +172,8 @@ nutrition:
     iron: 21
     phosphorus: 21
     zinc: 21
+    vitE: 16
     folate: 15
-    vitE: 12
     vitB6: 12
     riboflavin: 11
     potassium: 11
@@ -208,13 +207,13 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

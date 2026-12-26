@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice (from 1 lemon)
@@ -83,10 +83,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2646
+    energyKcal: 633
+    energyKj: 2649
     protein_g: 28.5
-    fat_g: 53.5
+    fat_g: 53.4
     satFat_g: 24.5
     carbs_g: 11.5
     fiber_g: 2.9
@@ -110,14 +110,14 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 48.2
-    lim: 30.6
+    nrf: 18.7
+    nr: 49.2
+    lim: 30.5
     penalties:
       satFat: 19.3
       freeSugar: 0.1
@@ -136,12 +136,12 @@ nutrition:
     calcium: 72
     phosphorus: 61
     vitC: 56
+    vitE: 48
     selenium: 48
-    vitE: 41
     zinc: 36
-    vitK: 32
     riboflavin: 32
     vitA: 31
+    vitK: 31
     copper: 25
     vitB12: 23
     manganese: 19
@@ -150,7 +150,7 @@ nutrition:
     potassium: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 24.8
+    minimallyProcessedPct: 24.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -176,8 +176,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

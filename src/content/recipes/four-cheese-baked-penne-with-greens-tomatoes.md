@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 g Parmigiano Reggiano, grated, divided
@@ -132,9 +132,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 650
-    energyKj: 2719
+    energyKj: 2720
     protein_g: 30.3
-    fat_g: 27.8
+    fat_g: 27.7
     satFat_g: 12
     carbs_g: 74.8
     fiber_g: 8.1
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 32.7
+    nrf: 19.1
+    nr: 33.2
     lim: 14.1
     penalties:
       satFat: 9.2
@@ -194,9 +194,9 @@ nutrition:
     thiamin: 27
     pantothenicAcid: 23
     vitB6: 19
+    vitE: 17
     iron: 17
     folate: 15
-    vitE: 13
     vitB12: 12
     vitC: 11
   processing:

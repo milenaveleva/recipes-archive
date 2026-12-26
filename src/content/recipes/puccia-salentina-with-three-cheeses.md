@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 250 g mozzarella
@@ -104,10 +104,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2956
+    energyKcal: 707
+    energyKj: 2957
     protein_g: 35.2
-    fat_g: 29.6
+    fat_g: 29.5
     satFat_g: 14.6
     carbs_g: 75.5
     fiber_g: 11.3
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 37.6
+    nrf: 24.7
+    nr: 38.1
     lim: 13.4
     penalties:
       satFat: 10.3
@@ -171,7 +171,7 @@ nutrition:
     pantothenicAcid: 22
     folate: 22
     vitK: 19
-    vitE: 13
+    vitE: 17
     potassium: 11
   processing:
     minimallyProcessedPct: 62
@@ -203,6 +203,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

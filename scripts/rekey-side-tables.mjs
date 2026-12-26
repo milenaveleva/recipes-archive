@@ -19,8 +19,8 @@
  *     ingredient-images.json (and its picture files, renamed with `git mv`),
  *     scripts/nutrient-gap-crosswalk.json, nutrient-gap-estimates.json and ingredient-images.json
  *     — a clash keeps the merged food's own entry, else the first.
- * Tables built from scratch by a script (polyphenols, FII food classes, FODMAP, inflammation
- * reference) are rebuilt instead, and the cooking-factor tables keep the USDA raw/cooked record
+ * Tables built from scratch by a script (polyphenols, beta-carotene, FII food classes, FODMAP,
+ * inflammation reference) are rebuilt instead, and the cooking-factor tables keep the USDA raw/cooked record
  * pairs they cite as evidence.
  */
 import { execFileSync } from 'node:child_process';

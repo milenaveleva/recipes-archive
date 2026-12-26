@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -88,10 +88,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 321
-    energyKj: 1344
+    energyKj: 1345
     protein_g: 2.9
     fat_g: 15.4
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 52.9
     fiber_g: 12.3
     sugar_g: 38.1
@@ -112,14 +112,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 42.1
+    nrf: 29.2
+    nr: 42.9
     lim: 13.6
     penalties:
       satFat: 2.6
@@ -139,7 +139,7 @@ nutrition:
     copper: 56
     vitC: 39
     manganese: 28
-    vitE: 20
+    vitE: 23
     zinc: 14
     vitB6: 10
   processing:

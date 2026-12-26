@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cumin
@@ -160,11 +160,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3477
+    energyKcal: 832
+    energyKj: 3483
     protein_g: 28.9
-    fat_g: 61.2
-    satFat_g: 13.6
+    fat_g: 60.9
+    satFat_g: 13.7
     carbs_g: 50.6
     fiber_g: 13
     sugar_g: 10.8
@@ -185,15 +185,15 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 47.9
+    nrf: 36.1
+    nr: 49.4
     lim: 13.4
     penalties:
       satFat: 8.2
@@ -213,9 +213,9 @@ nutrition:
     vitK: 174
     copper: 116
     manganese: 86
+    vitE: 76
     vitC: 63
     riboflavin: 63
-    vitE: 62
     thiamin: 54
     phosphorus: 51
     zinc: 48
@@ -226,7 +226,7 @@ nutrition:
     vitB12: 35
     vitB6: 34
     pantothenicAcid: 33
-    potassium: 31
+    potassium: 30
     selenium: 26
     niacin: 22
     vitA: 17

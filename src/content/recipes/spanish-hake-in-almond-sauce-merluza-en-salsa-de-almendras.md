@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -123,14 +123,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 318
-    energyKj: 1330
+    energyKj: 1332
     protein_g: 29.3
-    fat_g: 18.5
+    fat_g: 18.3
     satFat_g: 2.2
     carbs_g: 10.5
     fiber_g: 3
     sugar_g: 2.4
-    sodium_mg: 346
+    sodium_mg: 345
     availableCarb_g: 7.5
   glycemic:
     gi: 25
@@ -149,13 +149,13 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 7
     band: high
-    nrf: 47.3
-    nr: 55.6
+    nrf: 48.8
+    nr: 57.1
     lim: 8.3
     penalties:
       satFat: 3.4
@@ -164,7 +164,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hake fillet"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 28
       - name: "flaked almonds"
@@ -173,7 +173,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 57
-    vitE: 40
+    vitE: 45
     manganese: 24
     copper: 23
     magnesium: 20
@@ -211,6 +211,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -80,9 +80,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 137
-    energyKj: 572
+    energyKj: 573
     protein_g: 2.5
-    fat_g: 7
+    fat_g: 6.9
     satFat_g: 1.1
     carbs_g: 16.6
     fiber_g: 1.1
@@ -104,23 +104,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 27.1
-    lim: 9.7
+    nrf: 19.5
+    nr: 29
+    lim: 9.6
     penalties:
       satFat: 4.1
-      freeSugar: 1.5
+      freeSugar: 1.4
       sodium: 4.1
     coverage: 0.81
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "fine stone-ground blue cornmeal"
         pct: 25
       - name: "brown rice flour"
@@ -130,6 +130,7 @@ nutrition:
   micronutrients:
     manganese: 20
     phosphorus: 18
+    vitE: 10
   processing:
     minimallyProcessedPct: 95
     ultraProcessedPct: 5

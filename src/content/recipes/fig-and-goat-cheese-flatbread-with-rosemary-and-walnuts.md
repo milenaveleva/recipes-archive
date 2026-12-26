@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 180 g fresh goat cheese
@@ -130,10 +130,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 633
-    energyKj: 2647
+    energyKj: 2648
     protein_g: 21.8
-    fat_g: 24
-    satFat_g: 6.3
+    fat_g: 23.9
+    satFat_g: 6.4
     carbs_g: 84.6
     fiber_g: 12.3
     sugar_g: 17.6
@@ -156,13 +156,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 32.7
+    nrf: 23.9
+    nr: 33.2
     lim: 9.3
     penalties:
       satFat: 5
@@ -191,9 +191,9 @@ nutrition:
     iron: 24
     vitB6: 22
     calcium: 20
+    vitE: 18
     riboflavin: 17
     pantothenicAcid: 15
-    vitE: 14
     potassium: 13
   processing:
     minimallyProcessedPct: 87.1

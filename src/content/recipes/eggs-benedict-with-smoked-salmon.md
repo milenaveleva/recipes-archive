@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g smoked salmon
@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp lemon juice
@@ -105,15 +105,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2250
+    energyKcal: 539
+    energyKj: 2257
     protein_g: 24.6
-    fat_g: 42.5
+    fat_g: 42.1
     satFat_g: 7.5
     carbs_g: 15.6
     fiber_g: 2.4
     sugar_g: 2.5
-    sodium_mg: 1505
+    sodium_mg: 1504
     availableCarb_g: 13.1
   glycemic:
     gi: 42
@@ -130,19 +130,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 29.8
+    nrf: 12.9
+    nr: 32.7
     lim: 19.8
     penalties:
       satFat: 7
       freeSugar: 0.7
-      sodium: 12.2
+      sodium: 12.1
     coverage: 0.74
     energySources:
       - name: "extra virgin olive oil"
@@ -154,8 +154,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 59
     selenium: 51
-    vitE: 42
     choline: 33
     manganese: 31
     vitK: 30
@@ -164,15 +164,15 @@ nutrition:
     pantothenicAcid: 21
     copper: 20
     phosphorus: 16
-    iron: 15
     vitA: 14
+    iron: 14
     thiamin: 13
     zinc: 13
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 71.6
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 71.7
+    ultraProcessedPct: 14
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

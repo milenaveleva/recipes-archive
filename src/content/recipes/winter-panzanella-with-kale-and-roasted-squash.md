@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g lacinato kale, stems removed, finely sliced
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -153,15 +153,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2096
+    energyKcal: 503
+    energyKj: 2103
     protein_g: 7.1
-    fat_g: 36.3
+    fat_g: 35.9
     satFat_g: 5.1
     carbs_g: 41.1
     fiber_g: 6.8
     sugar_g: 16.3
-    sodium_mg: 333
+    sodium_mg: 332
     availableCarb_g: 34.4
   glycemic:
     gi: 51
@@ -178,15 +178,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 41.7
+    score: 5
+    band: moderate
+    nrf: 34.6
+    nr: 44.9
     lim: 10.3
     penalties:
       satFat: 5.1
@@ -203,10 +203,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 146
+    vitK: 145
+    vitE: 62
     manganese: 62
     vitC: 51
-    vitE: 44
     vitB6: 29
     copper: 27
     riboflavin: 21
@@ -219,12 +219,12 @@ nutrition:
     potassium: 15
     magnesium: 14
     calcium: 13
-    iron: 13
+    iron: 12
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 15
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

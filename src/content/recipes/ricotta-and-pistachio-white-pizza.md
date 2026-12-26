@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g ricotta
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1033
-    energyKj: 4320
+    energyKj: 4323
     protein_g: 47.6
-    fat_g: 48.7
+    fat_g: 48.6
     satFat_g: 20.6
     carbs_g: 102.7
     fiber_g: 15.3
@@ -139,12 +139,12 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 36.5
+    nrf: 24.1
+    nr: 37
     lim: 12.9
     penalties:
       satFat: 10
@@ -173,12 +173,12 @@ nutrition:
     vitB12: 49
     niacin: 47
     vitA: 38
-    iron: 36
+    iron: 35
+    vitE: 29
     pantothenicAcid: 29
     folate: 29
     vitB6: 28
-    vitK: 26
-    vitE: 23
+    vitK: 25
     potassium: 20
     choline: 10
   processing:
@@ -210,6 +210,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

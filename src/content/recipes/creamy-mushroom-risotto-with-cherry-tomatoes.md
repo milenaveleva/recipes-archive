@@ -70,20 +70,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2369
+    energyKcal: 567
+    energyKj: 2372
     protein_g: 19.2
-    fat_g: 23.2
+    fat_g: 23.1
     satFat_g: 6.3
     carbs_g: 71.5
     fiber_g: 5.7
     sugar_g: 4.8
-    sodium_mg: 903
+    sodium_mg: 902
     availableCarb_g: 63.8
   glycemic:
     gi: 65
@@ -100,14 +100,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 35.2
+    nrf: 23.7
+    nr: 36.3
     lim: 12.6
     penalties:
       satFat: 5.6
@@ -133,10 +133,10 @@ nutrition:
     magnesium: 36
     thiamin: 34
     vitB6: 28
+    vitE: 27
     calcium: 26
     zinc: 26
     potassium: 21
-    vitE: 20
     vitD: 18
     vitC: 15
     iron: 14
@@ -144,9 +144,8 @@ nutrition:
     vitB12: 13
     riboflavin: 12
     vitA: 10
-    vitK: 10
   processing:
-    minimallyProcessedPct: 80.9
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,8 +171,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

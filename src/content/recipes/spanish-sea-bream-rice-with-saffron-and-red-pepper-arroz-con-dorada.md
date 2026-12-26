@@ -39,7 +39,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 36.5
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 red onion
@@ -137,15 +137,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2303
+    energyKcal: 551
+    energyKj: 2305
     protein_g: 28.2
-    fat_g: 17
+    fat_g: 16.9
     satFat_g: 3.6
     carbs_g: 73.2
     fiber_g: 5.4
     sugar_g: 6.8
-    sodium_mg: 868
+    sodium_mg: 867
     availableCarb_g: 67.5
   glycemic:
     gi: 63
@@ -162,20 +162,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.026
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 47.3
+    nrf: 37.7
+    nr: 48
     lim: 10.4
     penalties:
       satFat: 3.3
       freeSugar: 0.3
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -198,8 +198,8 @@ nutrition:
     copper: 43
     thiamin: 42
     magnesium: 40
+    vitE: 34
     pantothenicAcid: 33
-    vitE: 29
     zinc: 24
     riboflavin: 22
     iron: 19
@@ -237,6 +237,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

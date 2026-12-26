@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chopped fresh parsley
@@ -83,8 +83,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
+    energyKcal: 233
+    energyKj: 973
     protein_g: 13.4
     fat_g: 4.1
     satFat_g: 0.6
@@ -108,15 +108,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 40.7
+    nrf: 23.9
+    nr: 41.4
     lim: 17.5
     penalties:
       satFat: 1.4
@@ -175,6 +175,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

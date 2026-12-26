@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 43.9
     milliliters: 48.0571
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp garlic-infused olive oil
@@ -132,10 +132,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 359
-    energyKj: 1503
+    energyKj: 1504
     protein_g: 16.4
-    fat_g: 23.2
-    satFat_g: 9.3
+    fat_g: 23.1
+    satFat_g: 9.4
     carbs_g: 22.1
     fiber_g: 2.1
     sugar_g: 3
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 38
+    nrf: 12
+    nr: 38.8
     lim: 26.8
     penalties:
       satFat: 13
@@ -190,14 +190,14 @@ nutrition:
     riboflavin: 20
     zinc: 20
     vitB12: 16
+    vitE: 15
     folate: 15
     copper: 15
-    vitE: 12
     niacin: 10
     vitB6: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 27.9
+    minimallyProcessedPct: 28
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -227,6 +227,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

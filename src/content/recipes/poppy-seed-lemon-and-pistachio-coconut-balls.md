@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 45 ml coconut cream
@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 663
+    energyKcal: 159
+    energyKj: 664
     protein_g: 1.7
     fat_g: 13.3
     satFat_g: 6.4
@@ -136,25 +136,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 19.1
+    nrf: -7.7
+    nr: 20.6
     lim: 28.3
     penalties:
       satFat: 20.1
-      freeSugar: 8.2
+      freeSugar: 8.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "desiccated coconut"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

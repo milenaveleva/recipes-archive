@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 82
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 110 g whole-wheat flour
@@ -123,10 +123,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1867
+    energyKcal: 447
+    energyKj: 1870
     protein_g: 7.5
-    fat_g: 27.9
+    fat_g: 27.8
     satFat_g: 7.2
     carbs_g: 42.8
     fiber_g: 4
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 25.1
-    lim: 20
+    nrf: 6.7
+    nr: 26.6
+    lim: 19.9
     penalties:
       satFat: 8.1
       freeSugar: 11
@@ -174,7 +174,7 @@ nutrition:
   micronutrients:
     copper: 52
     manganese: 48
-    vitE: 27
+    vitE: 35
     selenium: 20
     iron: 19
     phosphorus: 19
@@ -182,8 +182,8 @@ nutrition:
     zinc: 15
     vitK: 10
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 33.7
+    minimallyProcessedPct: 66.4
+    ultraProcessedPct: 33.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,6 +209,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

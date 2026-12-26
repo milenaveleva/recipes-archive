@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 72 g white peaches, sliced
@@ -79,10 +79,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 722
+    energyKcal: 173
+    energyKj: 723
     protein_g: 4.8
-    fat_g: 8.3
+    fat_g: 8.2
     satFat_g: 1.6
     carbs_g: 20.3
     fiber_g: 1
@@ -104,15 +104,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 24.3
+    nrf: 17.5
+    nr: 25.7
     lim: 8.2
     penalties:
       satFat: 4.8
@@ -131,6 +131,7 @@ nutrition:
   micronutrients:
     manganese: 34
     selenium: 14
+    vitE: 12
     pantothenicAcid: 11
     choline: 11
     riboflavin: 10

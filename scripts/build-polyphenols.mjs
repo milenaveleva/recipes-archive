@@ -3,7 +3,7 @@
  * Build src/data/polyphenols.json — the polyphenol SUBCLASS contents (mg aglycone per 100 g)
  * per fdcId that the inflammation score reads (src/core/fii.ts). The randomised-trial signal
  * for polyphenols is subclass-specific (anthocyanins lower CRP, IL-6 and TNF-α across 32 RCTs,
- * Fallah 2020; cocoa and green-tea flavan-3-ols do not, Behzadi 2024, Haghighatdoost 2019;
+ * Fallah 2020; cocoa and green-tea flavan-3-ols do not, Behzadi 2024, Dehzad 2025;
  * olive-oil phenolics lower CRP against oleic-matched low-phenolic oil, Damasceno 2026), so
  * the score credits subclasses, not a Folin-Ciocalteu total.
  *
@@ -17,15 +17,22 @@
  *     merged food first, then the merged food a folded USDA record lives in
  *     (scripts/lib/tables/id-map.json) — and otherwise by
  *     an identical USDA description (the food's own, then a folded USDA record's: the same food
- *     in the same state), and finally by the
- *     hand-reviewed src/data/flavonoid-crosswalk.json.
+ *     in the same state), then by the hand-reviewed src/data/flavonoid-crosswalk.json, and
+ *     last, for recipe-used foods the database measures only in another form or state of the
+ *     same species, by the hand-reviewed same-species borrowing of
+ *     src/data/flavonoid-borrow.json (dry-matter basis, marked `borrowed`).
  *   - Phenol-Explorer (Neveu 2010) "Complete composition data": the tyrosols (hydroxytyrosol,
- *     tyrosol and their secoiridoid conjugates — the olive phenolics), summed per food from
- *     the chromatography rows and joined through the hand-audited src/data/phenol-crosswalk.json.
+ *     tyrosol and their secoiridoid conjugates — the olive phenolics), each compound converted
+ *     by molecular weight to the hydroxytyrosol or tyrosol it carries and summed per food (the
+ *     free + bound basis of the EFSA olive-polyphenol claim), and the soy isoflavones as
+ *     aglycone equivalents, from the chromatography rows, joined through the hand-audited
+ *     src/data/phenol-crosswalk.json; for olive foods Phenol-Explorer does not describe as eaten
+ *     (refined and blended oil, cured table olives), the reviewed literature values of
+ *     src/data/olive-phenolics.json.
  *     Its `_absent` rules (animal products, minerals) record a measured-by-rule zero.
  *
- * A food absent from the output has no subclass data; the score treats it as carrying none
- * (a carrier signal is credited only where measured).
+ * A food absent from the output has no subclass data; the score treats its subclasses as
+ * unknown (fii.ts credits a carrier only for what the reporting ingredients carry).
  *
  * Usage: node scripts/build-polyphenols.mjs
  *   (needs scripts/data-raw/usda-flavonoid/{FLAV_DAT,FOOD_DES,NUTR_DEF}.csv,
@@ -160,7 +167,52 @@ for (const [id, { ndb, note }] of Object.entries(flavCrosswalk)) {
 }
 log(`  ${ndbJoined} foods joined by NDB number, ${twinJoined} by identical description, ${reviewedJoined} by the reviewed crosswalk`);
 
-// ---- Phenol-Explorer tyrosols (olive phenolics) ----
+// Same-species borrowing (src/data/flavonoid-borrow.json) for foods no measured route reached,
+// carried on dry matter (or on energy, for a record weighed with inedible parts).
+const srByNdb = new Map(srFoods.filter((f) => f.ndbNumber != null).map((f) => [String(f.ndbNumber).padStart(5, '0'), f]));
+const srValue = (ndb, number) => srByNdb.get(ndb)?.foodNutrients?.find((n) => String(n.nutrient?.number) === number)?.amount;
+const borrow = read('src/data/flavonoid-borrow.json');
+let borrowed = 0;
+for (const [id, b] of Object.entries(borrow)) {
+  if (id.startsWith('_')) continue;
+  const target = corpus.get(Number(id));
+  if (!target) die(`flavonoid-borrow.json: fdcId ${id} is not in usda-foods.json`);
+  if (owner.has(Number(id))) continue;
+  const parts = b.components ?? { [b.from]: 1 };
+  const shares = Object.values(parts).reduce((s, x) => s + x, 0);
+  if (Math.abs(shares - 1) > 1e-9) die(`flavonoid-borrow.json ${id}: component shares sum to ${shares}`);
+  const vals = {};
+  for (const [ndb, share] of Object.entries(parts)) {
+    const src = byNdb.get(ndb);
+    if (!src) die(`flavonoid-borrow.json ${id}: NDB ${ndb} has no flavonoid values`);
+    let scale = 1;
+    if (b.basis === 'energy') {
+      const e = srValue(ndb, '208');
+      if (!(e > 0) || !(target.n?.energyKcal > 0)) die(`flavonoid-borrow.json ${id}: energy basis needs both energies`);
+      scale = target.n.energyKcal / e;
+    } else {
+      const w = srValue(ndb, '255');
+      if (Number.isFinite(w) && Number.isFinite(target.n?.water_g) && w < 100) scale = (100 - target.n.water_g) / (100 - w);
+    }
+    for (const [k, v] of Object.entries(src)) vals[k] = (vals[k] ?? 0) + v * share * scale;
+  }
+  const from = Object.keys(parts).map((ndb) => `${ndb} (${flavDesc.get(ndb)})`).join(' + ');
+  if (place(Number(id), { ...entryOf(vals, `USDA Flavonoid R3.3 NDB ${from}; borrowed: ${b.note}`), borrowed: true }, `borrowed:${id}`)) borrowed++;
+}
+log(`  ${borrowed} foods borrowed from the same species (flavonoid-borrow.json)`);
+
+// ---- Phenol-Explorer tyrosols (olive phenolics), as hydroxytyrosol + tyrosol ----
+// Each secoiridoid, ester and glycoside is converted by molecular weight to the hydroxytyrosol or
+// tyrosol it carries, the free + bound basis of the EFSA olive-polyphenol claim (the forms an
+// acid hydrolysis releases), so the compounds add as hydroxytyrosol + tyrosol.
+const HT = 154.16, TY = 138.16;
+const PHENOL_EQ = {
+  Hydroxytyrosol: 1, Tyrosol: 1,
+  '3,4-DHPEA-EA': HT / 378.37, 'Oleuropein-aglycone': HT / 378.37, '3,4-DHPEA-EDA': HT / 320.34,
+  Oleuropein: HT / 540.51, Demethyloleuropein: HT / 526.49, '3,4-DHPEA-AC': HT / 196.2, 'Hydroxytyrosol 4-O-glucoside': HT / 316.3,
+  'p-HPEA-EA': TY / 362.37, 'Ligstroside-aglycone': TY / 362.37, 'p-HPEA-EDA': TY / 304.34,
+  Ligstroside: TY / 524.51, 'p-HPEA-AC': TY / 180.2,
+};
 log('→ reading Phenol-Explorer tyrosols…');
 const crosswalk = read('src/data/phenol-crosswalk.json');
 let tyrosolFoods = 0;
@@ -170,21 +222,62 @@ if (existsSync(PE_CSV)) {
   for (const r of parseCSV(readFileSync(PE_CSV, 'utf8'))) {
     if (r.compound_sub_group !== 'Tyrosols' || r.experimental_method_group !== 'Chromatography') continue;
     if (!/mg\/100\s*(g|ml)/i.test(r.units) || /dry/i.test(r.units)) continue;
+    const f = PHENOL_EQ[r.compound];
     const v = num(r.mean);
-    if (Number.isFinite(v)) tyr.set(r.food, (tyr.get(r.food) ?? 0) + v);
+    if (f != null && Number.isFinite(v)) tyr.set(r.food, (tyr.get(r.food) ?? 0) + v * f);
   }
   for (const [food, mg] of tyr) {
     for (const id of [crosswalk[food] ?? []].flat()) {
       const key = String(id);
       if (!corpus.has(Number(id))) continue;
-      out[key] = { ...(out[key] ?? {}), tyrosols_mg: round(mg), source: [out[key]?.source, `Phenol-Explorer tyrosols (${food})`].filter(Boolean).join('; ') };
+      out[key] = { ...(out[key] ?? {}), tyrosols_mg: round(mg), source: [out[key]?.source, `Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (${food})`].filter(Boolean).join('; ') };
       tyrosolFoods++;
     }
   }
 } else {
   log(`  (no ${PE_CSV} — tyrosols skipped)`);
 }
+// Reviewed literature values for olive foods Phenol-Explorer does not describe as eaten
+// (refined and blended oil, cured table olives): src/data/olive-phenolics.json.
+for (const [id, e] of Object.entries(read('src/data/olive-phenolics.json').foods)) {
+  if (!corpus.has(Number(id))) die(`olive-phenolics.json: fdcId ${id} is not in usda-foods.json`);
+  if (out[id]?.tyrosols_mg != null) die(`olive-phenolics.json: ${id} already has a Phenol-Explorer value`);
+  out[id] = { ...(out[id] ?? {}), tyrosols_mg: e.tyrosols_mg, source: [out[id]?.source, `olive-phenolics.json: ${e.note}`].filter(Boolean).join('; ') };
+  tyrosolFoods++;
+}
 log(`  ${tyrosolFoods} foods with tyrosols`);
+
+// ---- Phenol-Explorer isoflavones (soy foods), as aglycone equivalents ----
+// Each glycoside, malonyl- and acetyl-glycoside is converted to its aglycone by molecular weight
+// (the USDA Isoflavone Database convention), so the forms add as daidzein + genistein + glycitein.
+const AGLYCONE = {
+  Daidzein: 1, Genistein: 1, Glycitein: 1,
+  Daidzin: 254.24 / 416.38, Genistin: 270.24 / 432.38, Glycitin: 284.26 / 446.4,
+  "6''-O-Malonyldaidzin": 254.24 / 502.43, "6''-O-Malonylgenistin": 270.24 / 518.42, "6''-O-Malonylglycitin": 284.26 / 532.45,
+  "6''-O-Acetyldaidzin": 254.24 / 458.42, "6''-O-Acetylgenistin": 270.24 / 474.41, "6''-O-Acetylglycitin": 284.26 / 488.44,
+};
+log('→ reading Phenol-Explorer isoflavones…');
+let isoFoods = 0;
+if (existsSync(PE_CSV)) {
+  const num = (s) => parseFloat(String(s).replace(',', '.'));
+  const iso = new Map();
+  for (const r of parseCSV(readFileSync(PE_CSV, 'utf8'))) {
+    if (r.compound_sub_group !== 'Isoflavonoids' || r.experimental_method_group !== 'Chromatography') continue;
+    if (!/mg\/100\s*(g|ml)/i.test(r.units) || /dry/i.test(r.units)) continue;
+    const f = AGLYCONE[r.compound];
+    const v = num(r.mean);
+    if (f != null && Number.isFinite(v)) iso.set(r.food, (iso.get(r.food) ?? 0) + v * f);
+  }
+  for (const [food, mg] of iso) {
+    for (const id of [crosswalk[food] ?? []].flat()) {
+      const key = String(id);
+      if (!corpus.has(Number(id))) continue;
+      out[key] = { ...(out[key] ?? {}), isoflavones_mg: round(mg), source: [out[key]?.source, `Phenol-Explorer isoflavones as aglycones (${food})`].filter(Boolean).join('; ') };
+      isoFoods++;
+    }
+  }
+}
+log(`  ${isoFoods} foods with isoflavones`);
 
 // ---- rule-based zeros (no plant matter) ----
 let absent = 0;
@@ -192,7 +285,7 @@ for (const [rule, ids] of Object.entries(crosswalk._absent ?? {})) {
   if (rule.startsWith('_')) continue;
   for (const id of ids) {
     if (out[String(id)] || !corpus.has(id)) continue;
-    out[String(id)] = { ...Object.fromEntries(Object.values(CLASS_FIELD).map((k) => [k, 0])), tyrosols_mg: 0, source: `Rule: ${rule} — no plant matter, so no polyphenols` };
+    out[String(id)] = { ...Object.fromEntries(Object.values(CLASS_FIELD).map((k) => [k, 0])), tyrosols_mg: 0, isoflavones_mg: 0, source: `Rule: ${rule} — no plant matter, so no polyphenols` };
     absent++;
   }
 }
@@ -202,7 +295,7 @@ const sorted = Object.fromEntries(Object.entries(out).sort(([a], [b]) => Number(
 writeFileSync(
   join(ROOT, 'src/data/polyphenols.json'),
   JSON.stringify({
-    _doc: 'GENERATED by scripts/build-polyphenols.mjs — do not hand-edit. Polyphenol subclass contents (mg aglycone per 100 g) per USDA fdcId, merged into the nutrient vector and read by the inflammation score (src/core/fii.ts): anthocyanidins, flavan-3-ols, flavanones, flavones and flavonols from the USDA Flavonoid Database R3.3, tyrosols (olive phenolics) from Phenol-Explorer, and rule-based zeros for foods with no plant matter.',
+    _doc: 'GENERATED by scripts/build-polyphenols.mjs — do not hand-edit. Polyphenol subclass contents (mg aglycone per 100 g) per USDA fdcId, merged into the nutrient vector and read by the inflammation score (src/core/fii.ts): anthocyanidins, flavan-3-ols, flavanones, flavones and flavonols from the USDA Flavonoid Database R3.3, tyrosols (olive phenolics) and isoflavones (soy foods, as aglycone equivalents) from Phenol-Explorer, and rule-based zeros for foods with no plant matter. An entry marked `borrowed` carries the R3.3 values of the same species in another form or state (src/data/flavonoid-borrow.json); every other entry is measured for the food itself.',
     ...sorted,
   }, null, 1) + '\n',
 );

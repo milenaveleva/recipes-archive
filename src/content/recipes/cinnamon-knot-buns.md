@@ -120,7 +120,7 @@ ingredients:
     note: dough
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -159,7 +159,7 @@ ingredients:
     note: filling
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -198,7 +198,7 @@ ingredients:
     note: glaze
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.9
     cooking: raw
@@ -215,9 +215,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 351
-    energyKj: 1467
+    energyKj: 1469
     protein_g: 8.9
-    fat_g: 19.8
+    fat_g: 19.7
     satFat_g: 2.8
     carbs_g: 35.3
     fiber_g: 4.5
@@ -239,15 +239,15 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 18.9
-    nr: 26.8
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 28.5
     lim: 7.9
     penalties:
       satFat: 4
@@ -265,9 +265,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 68
+    vitE: 27
     copper: 25
     selenium: 24
-    vitE: 21
     thiamin: 19
     magnesium: 16
     niacin: 14

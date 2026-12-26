@@ -147,7 +147,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground ginger
@@ -169,9 +169,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 792
-    energyKj: 3312
+    energyKj: 3314
     protein_g: 24.4
-    fat_g: 35.7
+    fat_g: 35.6
     satFat_g: 5.9
     carbs_g: 102
     fiber_g: 10.4
@@ -195,13 +195,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 4
     band: low
-    nrf: 31.3
-    nr: 43.2
+    nrf: 31.7
+    nr: 43.6
     lim: 11.9
     penalties:
       satFat: 3.7
@@ -222,8 +222,8 @@ nutrition:
     vitK: 65
     manganese: 51
     copper: 49
+    vitE: 45
     magnesium: 44
-    vitE: 41
     selenium: 37
     riboflavin: 32
     niacin: 30
@@ -271,6 +271,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

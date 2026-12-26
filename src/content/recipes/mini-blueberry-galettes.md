@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 190 g whole-wheat flour
@@ -105,15 +105,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1782
+    energyKcal: 427
+    energyKj: 1787
     protein_g: 6.9
-    fat_g: 23.8
+    fat_g: 23.5
     satFat_g: 3.5
     carbs_g: 49.1
     fiber_g: 5.8
     sugar_g: 17.7
-    sodium_mg: 5
+    sodium_mg: 4
     availableCarb_g: 43.3
   glycemic:
     gi: 64
@@ -130,18 +130,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 23.4
+    nrf: 16.8
+    nr: 25.9
     lim: 9.1
     penalties:
       satFat: 4.1
-      freeSugar: 5
+      freeSugar: 4.9
       sodium: 0
     coverage: 1
     energySources:
@@ -155,16 +155,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 70
-    vitE: 26
+    vitE: 37
     copper: 24
-    vitK: 23
+    vitK: 22
     selenium: 20
     thiamin: 15
     niacin: 14
     magnesium: 13
     phosphorus: 13
     zinc: 13
-    iron: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

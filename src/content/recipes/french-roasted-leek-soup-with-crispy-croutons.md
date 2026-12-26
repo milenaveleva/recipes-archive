@@ -50,7 +50,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 ml vegetable broth (with a squeeze of lemon juice)
@@ -90,7 +90,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp thyme
@@ -124,9 +124,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 529
-    energyKj: 2212
+    energyKj: 2215
     protein_g: 11
-    fat_g: 24.6
+    fat_g: 24.4
     satFat_g: 3.2
     carbs_g: 68.9
     fiber_g: 7.1
@@ -148,18 +148,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 40.6
+    nrf: 31.6
+    nr: 42.2
     lim: 10.6
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.2
       sodium: 7.4
     coverage: 1
@@ -173,13 +173,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 73
+    vitK: 72
     copper: 51
+    vitE: 50
     folate: 44
     thiamin: 43
     vitB6: 43
     manganese: 43
-    vitE: 41
     selenium: 40
     vitC: 30
     iron: 26

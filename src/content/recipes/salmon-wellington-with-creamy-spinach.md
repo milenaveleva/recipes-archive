@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 shallot
@@ -136,7 +136,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 583
-    energyKj: 2439
+    energyKj: 2440
     protein_g: 25.9
     fat_g: 38.1
     satFat_g: 15.6
@@ -160,15 +160,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.009
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 33.1
+    nrf: 15.7
+    nr: 33.3
     lim: 17.6
     penalties:
       satFat: 13.3
@@ -191,7 +191,7 @@ nutrition:
     selenium: 49
     vitD: 44
     vitB6: 39
-    vitE: 35
+    vitE: 36
     vitA: 33
     pantothenicAcid: 27
     thiamin: 26

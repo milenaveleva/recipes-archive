@@ -108,13 +108,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1930
+    energyKcal: 462
+    energyKj: 1931
     protein_g: 35
     fat_g: 13.5
     satFat_g: 3.6
@@ -138,14 +138,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 67.8
+    nrf: 57.9
+    nr: 68.1
     lim: 10.2
     penalties:
       satFat: 3.9
@@ -170,7 +170,7 @@ nutrition:
     vitB6: 40
     copper: 40
     vitC: 36
-    vitE: 34
+    vitE: 36
     phosphorus: 34
     magnesium: 28
     zinc: 27
@@ -184,7 +184,7 @@ nutrition:
     folate: 11
   processing:
     minimallyProcessedPct: 47.8
-    ultraProcessedPct: 23.9
+    ultraProcessedPct: 23.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

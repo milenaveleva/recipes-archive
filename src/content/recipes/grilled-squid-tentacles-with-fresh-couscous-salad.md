@@ -179,7 +179,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 8 g parsley, fresh
@@ -215,15 +215,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2800
+    energyKcal: 670
+    energyKj: 2803
     protein_g: 42.2
-    fat_g: 19
+    fat_g: 18.8
     satFat_g: 3
     carbs_g: 85.6
     fiber_g: 8.7
     sugar_g: 12.6
-    sodium_mg: 239
+    sodium_mg: 238
     availableCarb_g: 76.4
   glycemic:
     gi: 52
@@ -240,20 +240,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.9
-    nr: 70.8
+    nrf: 67.8
+    nr: 71.7
     lim: 3.9
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "couscous"
@@ -272,8 +272,8 @@ nutrition:
     riboflavin: 63
     vitB12: 59
     manganese: 52
+    vitE: 51
     niacin: 46
-    vitE: 44
     phosphorus: 41
     pantothenicAcid: 40
     zinc: 39
@@ -318,6 +318,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -103,7 +103,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 114
-    energyKj: 475
+    energyKj: 476
     protein_g: 3.1
     fat_g: 1.8
     satFat_g: 0.4
@@ -127,14 +127,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 26.9
+    nrf: 7.7
+    nr: 27.3
     lim: 19.6
     penalties:
       satFat: 1.6

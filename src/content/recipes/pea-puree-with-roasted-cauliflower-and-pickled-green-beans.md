@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g green beans
@@ -163,15 +163,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2619
+    energyKcal: 628
+    energyKj: 2627
     protein_g: 11.9
-    fat_g: 42.7
+    fat_g: 42.2
     satFat_g: 5.9
     carbs_g: 53.4
     fiber_g: 11.4
     sugar_g: 33
-    sodium_mg: 201
+    sodium_mg: 200
     availableCarb_g: 39.9
   glycemic:
     gi: 51
@@ -188,15 +188,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.6
-    nr: 50.3
+    nrf: 41.4
+    nr: 53.1
     lim: 11.7
     penalties:
       satFat: 4.7
@@ -214,8 +214,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 119
-    vitK: 75
-    vitE: 50
+    vitK: 74
+    vitE: 70
     manganese: 45
     copper: 40
     vitB6: 35
@@ -223,9 +223,9 @@ nutrition:
     thiamin: 32
     pantothenicAcid: 25
     riboflavin: 23
-    iron: 21
     potassium: 21
     niacin: 20
+    iron: 20
     magnesium: 20
     phosphorus: 19
     zinc: 19

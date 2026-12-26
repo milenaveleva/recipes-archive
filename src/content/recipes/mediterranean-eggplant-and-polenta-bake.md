@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 3 1/2 tbsp extra virgin olive oil
@@ -107,7 +107,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -152,9 +152,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 645
-    energyKj: 2697
+    energyKj: 2700
     protein_g: 22.9
-    fat_g: 34.5
+    fat_g: 34.3
     satFat_g: 12.1
     carbs_g: 66.6
     fiber_g: 11.3
@@ -176,20 +176,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 39.9
+    nrf: 27.4
+    nr: 41.1
     lim: 13.7
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "polenta"
@@ -203,9 +203,9 @@ nutrition:
   micronutrients:
     copper: 53
     manganese: 50
+    vitE: 43
     phosphorus: 37
     riboflavin: 36
-    vitE: 34
     calcium: 32
     thiamin: 31
     vitB6: 31
@@ -217,12 +217,12 @@ nutrition:
     vitB12: 23
     pantothenicAcid: 22
     vitA: 21
-    iron: 21
+    iron: 20
     potassium: 20
     vitC: 16
     folate: 16
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 58.3
     ultraProcessedPct: 8.8
     band: moderately-processed
     method: NOVA (energy-weighted)

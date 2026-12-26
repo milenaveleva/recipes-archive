@@ -71,7 +71,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 112
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml vegetable broth
@@ -106,15 +106,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1995
+    energyKcal: 478
+    energyKj: 2001
     protein_g: 18.5
-    fat_g: 38.8
+    fat_g: 38.5
     satFat_g: 7.4
     carbs_g: 16.8
     fiber_g: 5
     sugar_g: 5.5
-    sodium_mg: 291
+    sodium_mg: 290
     availableCarb_g: 11.5
   glycemic:
     gi: 21
@@ -131,15 +131,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 63.2
-    nr: 73.6
+    nrf: 65.9
+    nr: 76.3
     lim: 10.4
     penalties:
       satFat: 7.7
@@ -159,18 +159,18 @@ nutrition:
     vitK: 273
     vitC: 91
     vitA: 73
+    vitE: 64
     selenium: 64
     riboflavin: 52
     choline: 51
-    vitE: 49
     folate: 37
     pantothenicAcid: 36
     vitB12: 34
     manganese: 34
     vitB6: 33
     copper: 32
-    iron: 25
     phosphorus: 25
+    iron: 24
     magnesium: 23
     potassium: 21
     zinc: 19
@@ -210,6 +210,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

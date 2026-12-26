@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 432
     milliliters: 473.1776
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 medium onion, peeled and quartered
@@ -37,10 +37,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
+    energyKcal: 160
+    energyKj: 670
     protein_g: 0
-    fat_g: 18
+    fat_g: 17.8
     satFat_g: 2.5
     carbs_g: 0
     fiber_g: 0
@@ -54,14 +54,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.4
-    nr: 11.2
+    nrf: 8.9
+    nr: 16.7
     lim: 7.8
     penalties:
       satFat: 7.8
@@ -74,7 +74,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 17
+    vitE: 27
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -101,6 +101,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

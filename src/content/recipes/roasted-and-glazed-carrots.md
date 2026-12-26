@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -45,8 +45,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 299
+    energyKcal: 72
+    energyKj: 300
     protein_g: 1.1
     fat_g: 2.8
     satFat_g: 0.4
@@ -70,14 +70,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
   balance:
     score: 10
     band: excellent
-    nrf: 150.1
-    nr: 159.4
+    nrf: 151.7
+    nr: 161
     lim: 9.3
     penalties:
       satFat: 2.7
@@ -88,7 +88,7 @@ nutrition:
       - name: "medium carrots"
         pct: 65
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -121,8 +121,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

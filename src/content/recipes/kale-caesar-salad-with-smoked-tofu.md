@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 g smoked tofu, cut into 1 cm cubes
@@ -136,9 +136,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 266
-    energyKj: 1112
+    energyKj: 1113
     protein_g: 15
-    fat_g: 18.7
+    fat_g: 18.6
     satFat_g: 4.5
     carbs_g: 13.7
     fiber_g: 4
@@ -160,15 +160,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 7
     band: high
-    nrf: 57.8
-    nr: 74.9
+    nrf: 58.4
+    nr: 75.4
     lim: 17
     penalties:
       satFat: 8.5
@@ -201,6 +201,7 @@ nutrition:
     vitB6: 14
     calcium: 12
     potassium: 12
+    vitE: 11
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 55.2

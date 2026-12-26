@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g plant-based sour cream
@@ -104,10 +104,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2633
+    energyKcal: 630
+    energyKj: 2634
     protein_g: 29.4
-    fat_g: 23.1
+    fat_g: 23
     satFat_g: 10.1
     carbs_g: 76.9
     fiber_g: 12.1
@@ -131,13 +131,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 38.9
+    nrf: 29.1
+    nr: 39.4
     lim: 10.3
     penalties:
       satFat: 8
@@ -150,7 +149,7 @@ nutrition:
       - name: "gomolya cheese"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,8 +168,8 @@ nutrition:
     calcium: 22
     vitA: 21
     vitB6: 20
+    vitE: 17
     pantothenicAcid: 15
-    vitE: 14
     potassium: 12
   processing:
     minimallyProcessedPct: 71.8
@@ -201,6 +200,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -208,7 +208,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -104,15 +104,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 921
-    energyKj: 3854
+    energyKcal: 922
+    energyKj: 3860
     protein_g: 36.1
-    fat_g: 48.5
+    fat_g: 48.2
     satFat_g: 9.7
     carbs_g: 102
     fiber_g: 19.2
     sugar_g: 26.3
-    sodium_mg: 543
+    sodium_mg: 542
     availableCarb_g: 82
   glycemic:
     gi: 57
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 63.7
-    nr: 71.6
+    nrf: 65
+    nr: 73
     lim: 7.9
     penalties:
       satFat: 5.3
@@ -158,7 +158,7 @@ nutrition:
     vitC: 201
     manganese: 167
     copper: 142
-    vitE: 77
+    vitE: 92
     magnesium: 71
     phosphorus: 67
     riboflavin: 65
@@ -168,7 +168,7 @@ nutrition:
     potassium: 56
     thiamin: 54
     folate: 51
-    iron: 51
+    iron: 50
     vitB6: 46
     calcium: 44
     selenium: 44
@@ -176,7 +176,7 @@ nutrition:
     choline: 18
     vitB12: 15
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,6 +207,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

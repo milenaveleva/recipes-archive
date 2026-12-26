@@ -649,6 +649,7 @@ export interface NormalizeResult<T> {
 /** Foods the auto-fixes pin. */
 export const HOUSE_FOODS = {
   oliveOil: 171413,
+  extraVirginOliveOil: 92008112,
   oatMilk: 9000103,
   plantCream: 82011214,
   plantSourCream: 82019693,
@@ -713,6 +714,9 @@ export const UNFORTIFIED_PLANT_MILK: Readonly<Record<number, number>> = {
   89030207: HOUSE_FOODS.soyMilk, // Soya drink, calcium
   89031246: HOUSE_FOODS.soyMilk, // Soya drink, vitamins
 };
+
+/** A line that names an extra virgin olive oil. */
+const EXTRA_VIRGIN = /\bextra[\s-]*virgin\b|\bEVOO\b/i;
 
 /** A line that means the green tops of spring onions only. */
 const SPRING_ONION_GREENS = /\b(spring|green) onion (greens?|tops?)\b|\bscallion (greens?|tops?)\b/i;
@@ -945,6 +949,7 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   83140838: 170182, // Pecan nuts → Nuts, pecans
   81017035: 170459, // Tomato paste → Tomato products, canned, paste
   84006177: 171413, // Oil, olive → Oil, olive, salad or cooking
+  91004659: 92008112, // Olive oil extra virgine → Oil, olive, Extra Virgin
   85000628: 171695, // Applesauce, unsweetened, canned → Applesauce, canned, unsweetened
   89000399: 172420, // Lentils, green/brown, dried → Lentils, raw
   82013997: 9000167, // Red berries → Berries, mixed, frozen
@@ -1413,6 +1418,8 @@ export function normalizeIngredient(
   const variant = cur.fdcId != null ? VARIANT_RECORDS[cur.fdcId]?.find((v) => (!v.when || v.when.test(cur.raw)) && !(v.unless && v.unless.test(cur.raw))) : undefined;
   if (variant) set({ fdcId: variant.to }, 'generic record for the line');
   if (cur.fdcId != null && SAME_FOOD_RECORDS[cur.fdcId] != null) set({ fdcId: SAME_FOOD_RECORDS[cur.fdcId] }, 'one record per food');
+  // An extra virgin olive oil keeps the olive phenolics that refining strips: its own record.
+  if (cur.fdcId === HOUSE_FOODS.oliveOil && EXTRA_VIRGIN.test(cur.raw)) set({ fdcId: HOUSE_FOODS.extraVirginOliveOil }, 'extra virgin olive oil record');
 
   // Coconut milk → reduced-fat coconut milk, on its record (the same volume).
   if (isCoconutMilk(p.item, cur.fdcId) && !isReducedFatCoconutMilk(p.item, cur.fdcId)) {
@@ -1538,17 +1545,17 @@ function swapForbidden(
 
   if (why.startsWith('butter')) {
     const butterG = lineGrams(p, 0.959);
-    if (butterG == null) return { raw: lineText(null, 'extra virgin olive oil', oilNote(note)), fdcId: HOUSE_FOODS.oliveOil, grams: null };
+    if (butterG == null) return { raw: lineText(null, 'extra virgin olive oil', oilNote(note)), fdcId: HOUSE_FOODS.extraVirginOliveOil, grams: null };
     const o = oliveOilAmount(butterG * 0.75);
-    return { raw: lineText(o.amount, 'extra virgin olive oil', oilNote(note)), fdcId: HOUSE_FOODS.oliveOil, grams: o.grams, proxyOk: undefined };
+    return { raw: lineText(o.amount, 'extra virgin olive oil', oilNote(note)), fdcId: HOUSE_FOODS.extraVirginOliveOil, grams: o.grams, proxyOk: undefined };
   }
   if (why.startsWith('coconut oil')) {
     // Both are pure fat: the same weight of olive oil, in spoons, without a melted/solid note.
     const keep = note && !COCONUT_OIL_NOTE.test(note) ? note : null;
     const g = lineGrams(p, 0.92);
-    if (g == null) return { raw: lineText(null, 'extra virgin olive oil', keep), fdcId: HOUSE_FOODS.oliveOil, grams: null, proxyOk: undefined };
+    if (g == null) return { raw: lineText(null, 'extra virgin olive oil', keep), fdcId: HOUSE_FOODS.extraVirginOliveOil, grams: null, proxyOk: undefined };
     const o = oliveOilAmount(g);
-    return { raw: lineText(o.amount, 'extra virgin olive oil', keep), fdcId: HOUSE_FOODS.oliveOil, grams: o.grams, proxyOk: undefined };
+    return { raw: lineText(o.amount, 'extra virgin olive oil', keep), fdcId: HOUSE_FOODS.extraVirginOliveOil, grams: o.grams, proxyOk: undefined };
   }
   if (why.startsWith("cow's milk")) return sameAmount('unsweetened oat milk', HOUSE_FOODS.oatMilk, 1.03);
   if (why.startsWith('dairy cream')) {
@@ -1705,7 +1712,7 @@ export function normalizeRecipe(
       const kind = why ? kindOf(why) : null;
       if (kind && !drop) swappedKinds.add(kind);
       if (kind === 'sweetener' && DUSTING.test(fold(line.raw))) swappedKinds.add('dusting');
-      fat = !drop && (kind === 'butter' || kind === 'coconut oil') && value.fdcId === HOUSE_FOODS.oliveOil;
+      fat = !drop && (kind === 'butter' || kind === 'coconut oil') && value.fdcId === HOUSE_FOODS.extraVirginOliveOil;
       const word = drop && kind === 'alcohol' ? ALCOHOL.exec(fold(p.item))?.[1] : null;
       if (word) droppedWords.push(word);
     }

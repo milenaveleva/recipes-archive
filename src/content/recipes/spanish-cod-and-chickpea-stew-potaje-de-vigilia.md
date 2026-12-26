@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -138,10 +138,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1788
+    energyKcal: 428
+    energyKj: 1790
     protein_g: 40.4
-    fat_g: 16
+    fat_g: 15.9
     satFat_g: 2.7
     carbs_g: 33.4
     fiber_g: 7.3
@@ -163,15 +163,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 65.2
+    nrf: 56.6
+    nr: 66.3
     lim: 9.7
     penalties:
       satFat: 3.1
@@ -188,16 +188,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 213
+    vitK: 212
     manganese: 93
     folate: 43
     copper: 41
+    vitE: 37
     vitA: 34
-    vitE: 31
     magnesium: 27
-    iron: 26
     riboflavin: 25
     vitB6: 25
+    iron: 25
     potassium: 25
     choline: 21
     thiamin: 19
@@ -239,6 +239,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

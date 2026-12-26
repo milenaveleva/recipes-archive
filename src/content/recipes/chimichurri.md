@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 283
     milliliters: 310.52279999999996
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground black pepper
@@ -94,15 +94,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 694
+    energyKcal: 167
+    energyKj: 697
     protein_g: 0.4
-    fat_g: 17.7
+    fat_g: 17.5
     satFat_g: 2.5
     carbs_g: 1.8
     fiber_g: 0.5
     sugar_g: 0.6
-    sodium_mg: 4
+    sodium_mg: 3
     availableCarb_g: 1.3
   glycemic:
     gi: 62
@@ -119,15 +119,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 2
     band: poor
-    nrf: 14.8
-    nr: 22.3
+    nrf: 19.9
+    nr: 27.4
     lim: 7.5
     penalties:
       satFat: 7.4
@@ -141,7 +141,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 61
-    vitE: 17
+    vitE: 27
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -174,6 +174,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

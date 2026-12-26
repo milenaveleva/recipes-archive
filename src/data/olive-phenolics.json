@@ -1,0 +1,17 @@
+{
+  "_doc": "Reviewed literature values of the olive phenolics (mg of hydroxytyrosol + tyrosol per 100 g, the free and bound forms after hydrolysis: the basis of the EFSA 2011 olive-polyphenol claim) for olive foods Phenol-Explorer does not describe in their eaten form, read by scripts/build-polyphenols.mjs as `tyrosols_mg`. Refined olive oil carries none: in nine industrially refined lampante oils hydroxytyrosol and tyrosol fell from 43–68 mg/kg to not detected from the neutralisation step on (Lucci 2020); the generic 'olive oil' sold for cooking is refined oil blended with some virgin oil, hydroxytyrosol 5–20 and tyrosol 5–30 mg/kg (Gallardo-Fernández 2022 Table 2), so it takes the midpoint, 2.5 mg/100 g. Table olives take hydroxytyrosol in commercial olives (Johnson 2018; their oleuropein and ligstroside are negligible after curing): Spanish-style green and Greek-style naturally fermented black olives 134 mg/kg, California-style (oxidised) black ripe olives 20 mg/kg; European 'black olives in brine' are the oxidised style.",
+  "foods": {
+    "171413": { "tyrosols_mg": 2.5, "note": "Oil, olive, salad or cooking: refined oil blended with virgin oil (Gallardo-Fernández 2022; Lucci 2020)" },
+    "169096": { "tyrosols_mg": 13.4, "note": "green olives, pickled (Spanish style) (Johnson 2018)" },
+    "332791": { "tyrosols_mg": 13.4, "note": "green Manzanilla olives, stuffed (Spanish style) (Johnson 2018)" },
+    "82013033": { "tyrosols_mg": 13.4, "note": "green olives in brine (Johnson 2018)" },
+    "83140340": { "tyrosols_mg": 13.4, "note": "green olives in brine, drained (Johnson 2018)" },
+    "81007037": { "tyrosols_mg": 13.4, "note": "green olives pickled in brine (Johnson 2018)" },
+    "86000371": { "tyrosols_mg": 13.4, "note": "green olives, marinated (Johnson 2018)" },
+    "82013131": { "tyrosols_mg": 13.4, "note": "black Greek olives in oil (natural fermentation, kalamata) (Johnson 2018)" },
+    "169094": { "tyrosols_mg": 2.0, "note": "ripe black olives, canned (California style) (Johnson 2018)" },
+    "86000251": { "tyrosols_mg": 2.0, "note": "black olives in brine (oxidised style) (Johnson 2018)" },
+    "82013032": { "tyrosols_mg": 2.0, "note": "black olives in brine (oxidised style) (Johnson 2018)" },
+    "81007038": { "tyrosols_mg": 2.0, "note": "ripe black olives pickled in brine (Johnson 2018)" }
+  }
+}

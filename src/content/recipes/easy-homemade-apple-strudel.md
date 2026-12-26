@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, beaten, for brushing
@@ -130,9 +130,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 358
-    energyKj: 1497
+    energyKj: 1500
     protein_g: 5.8
-    fat_g: 14.1
+    fat_g: 14
     satFat_g: 2.1
     carbs_g: 55.5
     fiber_g: 5.2
@@ -149,19 +149,19 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7
-    nr: 22.2
+    nrf: 8.7
+    nr: 23.9
     lim: 15.1
     penalties:
       satFat: 2.9
@@ -179,17 +179,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
+    vitE: 22
     copper: 20
     selenium: 17
-    vitE: 16
     thiamin: 14
     niacin: 12
     magnesium: 11
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.6
+    ultraProcessedPct: 6.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

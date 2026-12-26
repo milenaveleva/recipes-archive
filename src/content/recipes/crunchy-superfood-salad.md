@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp apple cider vinegar
@@ -161,9 +161,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 291
-    energyKj: 1217
+    energyKj: 1219
     protein_g: 8.8
-    fat_g: 21
+    fat_g: 20.9
     satFat_g: 6.6
     carbs_g: 22.9
     fiber_g: 9.7
@@ -185,20 +185,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 91.5
+    nrf: 79
+    nr: 92.5
     lim: 13.5
     penalties:
       satFat: 11.3
       freeSugar: 1
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -210,12 +210,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 334
+    vitK: 333
     vitC: 82
     manganese: 80
     copper: 48
+    vitE: 33
     riboflavin: 31
-    vitE: 29
     vitA: 28
     magnesium: 28
     folate: 23

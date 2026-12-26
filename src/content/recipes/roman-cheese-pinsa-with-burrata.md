@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g mozzarella cheese
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1391
-    energyKj: 5821
+    energyKcal: 1392
+    energyKj: 5824
     protein_g: 65.2
-    fat_g: 60.1
+    fat_g: 59.9
     satFat_g: 29.7
     carbs_g: 148.7
     fiber_g: 20.3
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 34.6
+    nrf: 21.6
+    nr: 35.1
     lim: 13.5
     penalties:
       satFat: 10.7
@@ -174,11 +174,11 @@ nutrition:
     riboflavin: 61
     vitA: 52
     vitB12: 45
-    iron: 45
+    iron: 44
     vitB6: 43
+    vitE: 34
     pantothenicAcid: 34
     folate: 34
-    vitE: 27
     vitK: 27
     potassium: 18
     choline: 10

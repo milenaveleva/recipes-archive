@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 112 g honey
@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 135 g honey
@@ -148,7 +148,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 43.9
     milliliters: 48.0571
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 115 g semisweet chocolate, coarsely chopped
@@ -164,9 +164,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 173
-    energyKj: 724
+    energyKj: 726
     protein_g: 1.2
-    fat_g: 11.8
+    fat_g: 11.7
     satFat_g: 2.6
     carbs_g: 18.1
     fiber_g: 0.6
@@ -188,14 +188,14 @@ nutrition:
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -10.8
-    nr: 13.2
+    nrf: -8.4
+    nr: 15.6
     lim: 24
     penalties:
       satFat: 7.4
@@ -204,16 +204,18 @@ nutrition:
     coverage: 0.76
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 44
       - name: "semisweet chocolate"
         pct: 25
       - name: "honey"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 13
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 25.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

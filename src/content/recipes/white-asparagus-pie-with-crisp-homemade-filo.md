@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 6½ tbsp extra virgin olive oil, for brushing
@@ -43,7 +43,7 @@ ingredients:
     note: for brushing
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 250 ml water
@@ -125,15 +125,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1111
-    energyKj: 4647
+    energyKcal: 1112
+    energyKj: 4654
     protein_g: 39.5
-    fat_g: 62.6
-    satFat_g: 13.2
+    fat_g: 62.1
+    satFat_g: 13.3
     carbs_g: 100
     fiber_g: 16.5
     sugar_g: 6.6
-    sodium_mg: 303
+    sodium_mg: 302
     availableCarb_g: 83.4
   glycemic:
     gi: 67
@@ -150,14 +150,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 30.4
-    nr: 37.5
+    nrf: 31.9
+    nr: 39
     lim: 7.1
     penalties:
       satFat: 6
@@ -177,14 +177,14 @@ nutrition:
     manganese: 212
     copper: 105
     selenium: 100
-    vitE: 77
+    vitE: 96
     vitK: 67
     phosphorus: 67
     zinc: 62
     thiamin: 61
     magnesium: 53
-    iron: 52
     riboflavin: 51
+    iron: 51
     niacin: 48
     pantothenicAcid: 38
     choline: 38
@@ -196,7 +196,7 @@ nutrition:
     potassium: 22
     vitC: 17
   processing:
-    minimallyProcessedPct: 80.9
+    minimallyProcessedPct: 81
     ultraProcessedPct: 9.8
     band: minimally-processed
     method: NOVA (energy-weighted)

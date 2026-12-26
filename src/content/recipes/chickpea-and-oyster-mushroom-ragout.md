@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g onion, finely chopped
@@ -146,10 +146,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 554
-    energyKj: 2319
+    energyKj: 2320
     protein_g: 22.7
     fat_g: 9.4
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 105.5
     fiber_g: 16.5
     sugar_g: 22.9
@@ -170,15 +170,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 47.9
+    nrf: 44.9
+    nr: 48.2
     lim: 3.3
     penalties:
       satFat: 1.1
@@ -208,8 +207,8 @@ nutrition:
     iron: 37
     magnesium: 37
     phosphorus: 37
+    vitE: 27
     potassium: 27
-    vitE: 25
     vitC: 21
     vitK: 20
     choline: 14
@@ -244,6 +243,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -251,7 +251,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

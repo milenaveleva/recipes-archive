@@ -54,7 +54,7 @@ ingredients:
     note: optional
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 large avocados, mashed
@@ -120,7 +120,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 382
-    energyKj: 1596
+    energyKj: 1597
     protein_g: 5.7
     fat_g: 23.6
     satFat_g: 3.8
@@ -144,14 +144,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 37.4
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 37.8
     lim: 5.5
     penalties:
       satFat: 4.9
@@ -169,7 +169,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 40
-    vitE: 34
+    vitE: 35
     vitK: 34
     pantothenicAcid: 29
     folate: 26
@@ -210,6 +210,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 121.5
     milliliters: 133.0812
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 130 g onion
@@ -76,15 +76,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1686
+    energyKcal: 404
+    energyKj: 1692
     protein_g: 2.5
-    fat_g: 31
+    fat_g: 30.6
     satFat_g: 4.2
     carbs_g: 33.3
     fiber_g: 6.8
     sugar_g: 19.2
-    sodium_mg: 23
+    sodium_mg: 22
     availableCarb_g: 25.2
   glycemic:
     gi: 48
@@ -101,19 +101,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.12
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 16.9
-    nr: 25.4
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 29.1
     lim: 8.5
     penalties:
-      satFat: 5.2
-      freeSugar: 3.1
+      satFat: 5.3
+      freeSugar: 3
       sodium: 0.2
     coverage: 1
     energySources:
@@ -126,8 +125,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 40
-    vitE: 30
+    vitE: 47
+    vitK: 39
     folate: 16
     vitC: 13
     potassium: 13
@@ -167,11 +166,11 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

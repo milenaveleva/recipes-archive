@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g whole-wheat flour
@@ -143,15 +143,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
+    energyKcal: 254
+    energyKj: 1062
     protein_g: 6.7
-    fat_g: 16.4
+    fat_g: 16.2
     satFat_g: 2.3
     carbs_g: 24.4
     fiber_g: 6.8
     sugar_g: 5.2
-    sodium_mg: 25
+    sodium_mg: 24
     availableCarb_g: 17.2
   glycemic:
     gi: 37
@@ -170,14 +170,14 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.44
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.8
-    nr: 48.7
-    lim: 4.9
+    score: 7
+    band: high
+    nrf: 46.6
+    nr: 51.5
+    lim: 5
     penalties:
       satFat: 4.5
       freeSugar: 0
@@ -185,7 +185,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 53
       - name: "onions"
         pct: 14
       - name: "oyster mushrooms"
@@ -197,12 +197,12 @@ nutrition:
     niacin: 33
     manganese: 33
     riboflavin: 32
-    vitK: 27
+    vitE: 28
+    vitK: 26
     pantothenicAcid: 23
     vitB6: 22
-    vitE: 20
-    iron: 18
     thiamin: 17
+    iron: 17
     phosphorus: 15
     potassium: 14
     zinc: 13

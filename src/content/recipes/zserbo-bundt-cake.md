@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 188
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1645
-    energyKj: 6884
+    energyKcal: 1648
+    energyKj: 6894
     protein_g: 27.3
-    fat_g: 108.5
-    satFat_g: 23.6
+    fat_g: 108
+    satFat_g: 23.7
     carbs_g: 149.2
     fiber_g: 15.7
     sugar_g: 76.7
-    sodium_mg: 343
+    sodium_mg: 342
     availableCarb_g: 133.5
   glycemic:
     gi: 60
@@ -128,14 +128,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.1
-    nr: 22.3
+    nrf: 6.5
+    nr: 23.6
     lim: 17.2
     penalties:
       satFat: 7.2
@@ -154,18 +154,18 @@ nutrition:
   micronutrients:
     copper: 230
     manganese: 217
+    vitE: 82
     phosphorus: 73
     selenium: 68
     magnesium: 67
-    iron: 64
-    vitE: 57
+    iron: 63
     zinc: 55
     thiamin: 36
     riboflavin: 33
     vitB6: 31
-    vitK: 29
     pantothenicAcid: 29
     choline: 29
+    vitK: 28
     calcium: 28
     niacin: 27
     vitB12: 21
@@ -174,7 +174,7 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 74.5
-    ultraProcessedPct: 18.2
+    ultraProcessedPct: 18.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -204,6 +204,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database

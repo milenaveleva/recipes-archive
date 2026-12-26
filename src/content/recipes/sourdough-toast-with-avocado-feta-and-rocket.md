@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp black sesame seeds
@@ -164,9 +164,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 796
-    energyKj: 3328
+    energyKj: 3330
     protein_g: 33.3
-    fat_g: 58.4
+    fat_g: 58.3
     satFat_g: 20.3
     carbs_g: 37.3
     fiber_g: 9.3
@@ -188,15 +188,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
-    nr: 40.2
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 40.8
     lim: 20.3
     penalties:
       satFat: 12.7
@@ -213,7 +213,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 86
+    vitK: 85
     manganese: 80
     selenium: 78
     riboflavin: 69
@@ -223,10 +223,10 @@ nutrition:
     phosphorus: 50
     folate: 45
     calcium: 45
+    vitE: 42
     vitB6: 41
     zinc: 41
     vitA: 37
-    vitE: 37
     thiamin: 36
     choline: 32
     magnesium: 31
@@ -235,7 +235,7 @@ nutrition:
     iron: 23
     potassium: 21
   processing:
-    minimallyProcessedPct: 50.4
+    minimallyProcessedPct: 50.5
     ultraProcessedPct: 15.8
     band: moderately-processed
     method: NOVA (energy-weighted)

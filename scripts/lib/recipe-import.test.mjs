@@ -9,7 +9,7 @@ const en = (ingredients, extra = {}) => ({ title: 'Fried fish', course: 'Main Co
 describe('normalizeEn keeps the entry fields on a line the house rules rewrite', () => {
   it('carries eatenFraction, cooking, exclude and the weight through a swap', () => {
     const out = normalizeEn(en([{ en: '100 g butter, for frying', eatenFraction: 0.25, cooking: 'fried', hu: '10 dkg vaj' }]), house, foodById, null).en;
-    expect(out.ingredients[0]).toMatchObject({ hu: '10 dkg vaj', fdcId: house.HOUSE_FOODS.oliveOil, eatenFraction: 0.25, cooking: 'fried' });
+    expect(out.ingredients[0]).toMatchObject({ hu: '10 dkg vaj', fdcId: house.HOUSE_FOODS.extraVirginOliveOil, eatenFraction: 0.25, cooking: 'fried' });
     expect(out.ingredients[0].forceGrams).toBeGreaterThan(0);
   });
 

@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -105,9 +105,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 189
-    energyKj: 791
+    energyKj: 793
     protein_g: 6
-    fat_g: 10.8
+    fat_g: 10.7
     satFat_g: 1.5
     carbs_g: 18
     fiber_g: 4.5
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.5
-    nr: 50.4
+    score: 7
+    band: high
+    nrf: 47
+    nr: 52.9
     lim: 5.9
     penalties:
       satFat: 3.9
@@ -146,7 +146,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "red kidney beans"
         pct: 39
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,10 +154,10 @@ nutrition:
   micronutrients:
     vitK: 141
     vitC: 17
+    vitE: 17
     folate: 16
     copper: 16
     manganese: 16
-    vitE: 12
     iron: 12
   processing:
     minimallyProcessedPct: 100
@@ -189,6 +189,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 21 g Dutch-process cocoa powder, sifted
@@ -106,7 +106,7 @@ nutrition:
     carbs_g: 21.7
     fiber_g: 2.1
     sugar_g: 12.4
-    sodium_mg: 8
+    sodium_mg: 7
     availableCarb_g: 19.6
   glycemic:
     gi: 58
@@ -123,14 +123,14 @@ nutrition:
     version: "2023"
     coverage: 0.79
   inflammation:
-    score: 0.7
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.2
-    nr: 24.8
+    nrf: -2.7
+    nr: 25.3
     lim: 28
     penalties:
       satFat: 11.7
@@ -152,8 +152,8 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 38.9
+    minimallyProcessedPct: 61.2
+    ultraProcessedPct: 38.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -179,6 +179,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

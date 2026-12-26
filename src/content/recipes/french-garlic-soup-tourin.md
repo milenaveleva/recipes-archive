@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -121,9 +121,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 334
-    energyKj: 1397
+    energyKj: 1399
     protein_g: 8.7
-    fat_g: 15.1
+    fat_g: 14.9
     satFat_g: 2.6
     carbs_g: 41.7
     fiber_g: 4.1
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.38
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 26.3
+    nrf: 11.8
+    nr: 28
     lim: 16.3
     penalties:
       satFat: 3.8
@@ -174,11 +174,11 @@ nutrition:
     thiamin: 36
     folate: 24
     copper: 23
+    vitE: 21
     riboflavin: 21
     niacin: 19
     vitB6: 17
     manganese: 16
-    vitE: 14
     phosphorus: 14
     choline: 12
     zinc: 12

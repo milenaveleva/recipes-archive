@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g Parmesan, grated
@@ -94,15 +94,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2898
+    energyKcal: 694
+    energyKj: 2905
     protein_g: 21.3
-    fat_g: 39.8
-    satFat_g: 7.8
+    fat_g: 39.5
+    satFat_g: 7.9
     carbs_g: 70.6
     fiber_g: 12.4
     sugar_g: 4.6
-    sodium_mg: 673
+    sodium_mg: 672
     availableCarb_g: 58.2
   glycemic:
     gi: 47
@@ -114,23 +114,23 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.031
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 35.9
-    lim: 10.1
+    nrf: 28.1
+    nr: 38.1
+    lim: 10
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0.2
       sodium: 4.2
     coverage: 1
@@ -146,21 +146,21 @@ nutrition:
   micronutrients:
     selenium: 122
     manganese: 119
+    vitE: 62
     copper: 55
-    vitE: 45
     phosphorus: 34
     vitC: 32
     niacin: 32
     zinc: 31
     folate: 30
     magnesium: 30
-    vitK: 26
+    vitK: 25
     calcium: 23
     thiamin: 22
     riboflavin: 20
     pantothenicAcid: 19
-    iron: 19
     vitB6: 18
+    iron: 18
     vitB12: 10
   processing:
     minimallyProcessedPct: 83.8

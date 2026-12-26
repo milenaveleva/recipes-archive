@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 66 g black beans, dry
@@ -136,10 +136,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
+    energyKcal: 360
+    energyKj: 1505
     protein_g: 13.6
-    fat_g: 14.7
+    fat_g: 14.6
     satFat_g: 4.9
     carbs_g: 46.4
     fiber_g: 8.2
@@ -161,15 +161,15 @@ nutrition:
     version: "2023"
     coverage: 0.84
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 50
+    nrf: 38.1
+    nr: 50.9
     lim: 12.8
     penalties:
       satFat: 6.8
@@ -199,9 +199,9 @@ nutrition:
     calcium: 19
     vitB12: 18
     zinc: 18
+    vitE: 17
     iron: 17
     potassium: 15
-    vitE: 13
     niacin: 13
     pantothenicAcid: 13
     vitA: 10
@@ -236,6 +236,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

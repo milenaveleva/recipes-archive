@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 egg
@@ -88,9 +88,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 228
-    energyKj: 953
+    energyKj: 954
     protein_g: 3.8
-    fat_g: 7.3
+    fat_g: 7.2
     satFat_g: 1.2
     carbs_g: 37.9
     fiber_g: 1.5
@@ -112,14 +112,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 24.7
+    nrf: 14.9
+    nr: 25.8
     lim: 10.9
     penalties:
       satFat: 2.6
@@ -141,6 +141,7 @@ nutrition:
     vitB6: 15
     calcium: 14
     niacin: 13
+    vitE: 12
     thiamin: 12
     copper: 12
     pantothenicAcid: 11

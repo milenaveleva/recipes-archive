@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 g honey
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 100 g desiccated coconut
@@ -85,9 +85,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 178
-    energyKj: 744
+    energyKj: 745
     protein_g: 1.9
-    fat_g: 12.8
+    fat_g: 12.7
     satFat_g: 4.3
     carbs_g: 14.8
     fiber_g: 2
@@ -109,23 +109,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 20.4
-    lim: 20
+    nrf: 2.7
+    nr: 22.7
+    lim: 19.9
     penalties:
       satFat: 12.1
-      freeSugar: 7.8
+      freeSugar: 7.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "whole-wheat semolina"
         pct: 17
       - name: "dark chocolate"
@@ -135,6 +135,7 @@ nutrition:
   micronutrients:
     manganese: 21
     copper: 17
+    vitE: 13
   processing:
     minimallyProcessedPct: 83.2
     ultraProcessedPct: 16.8
@@ -162,6 +163,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

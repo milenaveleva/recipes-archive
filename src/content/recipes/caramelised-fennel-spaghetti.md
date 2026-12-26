@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -69,7 +69,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 19
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch chilli flakes
@@ -112,11 +112,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2456
+    energyKcal: 588
+    energyKj: 2459
     protein_g: 17.5
-    fat_g: 30.8
-    satFat_g: 6.1
+    fat_g: 30.6
+    satFat_g: 6.2
     carbs_g: 67.6
     fiber_g: 10.8
     sugar_g: 5.5
@@ -139,13 +139,13 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25
-    nr: 33
+    nrf: 26.5
+    nr: 34.5
     lim: 8
     penalties:
       satFat: 5.2
@@ -156,7 +156,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 48
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "aged pecorino"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,9 +166,9 @@ nutrition:
     selenium: 115
     vitK: 79
     copper: 62
+    vitE: 38
     niacin: 35
     magnesium: 30
-    vitE: 29
     zinc: 29
     phosphorus: 27
     thiamin: 21
@@ -213,6 +213,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

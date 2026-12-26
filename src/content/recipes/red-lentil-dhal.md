@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp chili powder
@@ -154,14 +154,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1019
-    energyKj: 4262
+    energyKj: 4264
     protein_g: 36.5
-    fat_g: 49.4
+    fat_g: 49.3
     satFat_g: 33.4
     carbs_g: 120.3
     fiber_g: 19.7
     sugar_g: 12
-    sodium_mg: 419
+    sodium_mg: 418
     availableCarb_g: 100.6
   glycemic:
     gi: 44
@@ -178,15 +178,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.5
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 12.5
-    nr: 31.2
+    nrf: 13
+    nr: 31.7
     lim: 18.7
     penalties:
       satFat: 16.4
@@ -213,9 +213,9 @@ nutrition:
     vitB6: 41
     folate: 35
     magnesium: 34
+    vitE: 30
     niacin: 29
     pantothenicAcid: 27
-    vitE: 24
     vitK: 24
     potassium: 24
     riboflavin: 13
@@ -251,6 +251,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

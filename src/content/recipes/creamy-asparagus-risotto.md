@@ -42,7 +42,7 @@ ingredients:
     note: cold
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g shallot
@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 80 ml vegetable broth
@@ -117,15 +117,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 778
-    energyKj: 3255
+    energyKcal: 780
+    energyKj: 3265
     protein_g: 13.5
-    fat_g: 52.6
+    fat_g: 52
     satFat_g: 9.8
     carbs_g: 64.3
     fiber_g: 3.6
     sugar_g: 2.2
-    sodium_mg: 358
+    sodium_mg: 357
     availableCarb_g: 60.7
   glycemic:
     gi: 69
@@ -142,15 +142,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 22.1
+    nrf: 16.6
+    nr: 24.9
     lim: 8.3
     penalties:
       satFat: 6.3
@@ -168,8 +167,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 133
-    vitE: 52
-    vitK: 34
+    vitE: 76
+    vitK: 33
     magnesium: 31
     copper: 31
     phosphorus: 28
@@ -179,11 +178,11 @@ nutrition:
     pantothenicAcid: 22
     zinc: 22
     calcium: 20
-    iron: 14
+    iron: 12
     riboflavin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,11 +210,11 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

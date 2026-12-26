@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 60 g brown rice, dry
@@ -98,9 +98,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1201
+    energyKj: 1203
     protein_g: 5.1
-    fat_g: 15.7
+    fat_g: 15.6
     satFat_g: 2.2
     carbs_g: 33.1
     fiber_g: 4
@@ -122,16 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 33.2
-    lim: 14.9
+    nrf: 20
+    nr: 34.8
+    lim: 14.8
     penalties:
       satFat: 3.8
       freeSugar: 0.3
@@ -148,7 +147,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 33
-    vitE: 23
+    vitE: 28
     copper: 21
     vitB6: 20
     thiamin: 17
@@ -158,7 +157,7 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 76.1
-    ultraProcessedPct: 19.9
+    ultraProcessedPct: 19.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -197,7 +196,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

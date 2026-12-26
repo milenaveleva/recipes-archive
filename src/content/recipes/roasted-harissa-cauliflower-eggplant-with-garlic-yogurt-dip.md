@@ -62,7 +62,7 @@ ingredients:
     note: divided
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground cumin
@@ -159,9 +159,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 472
-    energyKj: 1973
+    energyKj: 1975
     protein_g: 25.2
-    fat_g: 14.6
+    fat_g: 14.5
     satFat_g: 2.1
     carbs_g: 69
     fiber_g: 19.9
@@ -183,15 +183,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 84.6
-    nr: 88.7
+    nrf: 85.3
+    nr: 89.3
     lim: 4
     penalties:
       satFat: 2.2
@@ -224,7 +224,7 @@ nutrition:
     riboflavin: 29
     zinc: 29
     niacin: 25
-    vitE: 20
+    vitE: 23
     calcium: 13
     selenium: 12
   processing:
@@ -259,6 +259,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

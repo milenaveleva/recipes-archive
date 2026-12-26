@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chives, finely chopped
@@ -142,7 +142,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 308
-    energyKj: 1288
+    energyKj: 1290
     protein_g: 14.9
     fat_g: 21.4
     satFat_g: 9.5
@@ -166,15 +166,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    method: fii v7
+    aromaticAdjustment: -0.018
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 42.2
+    score: 3
+    band: low
+    nrf: 21
+    nr: 43.2
     lim: 22.2
     penalties:
       satFat: 15.3
@@ -191,7 +191,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 37
+    vitK: 36
     manganese: 25
     vitA: 22
     calcium: 21
@@ -202,13 +202,13 @@ nutrition:
     pantothenicAcid: 16
     zinc: 16
     copper: 16
+    vitE: 14
     thiamin: 14
     vitB6: 14
     selenium: 14
     niacin: 13
-    vitE: 10
   processing:
-    minimallyProcessedPct: 32.7
+    minimallyProcessedPct: 32.8
     ultraProcessedPct: 3.6
     band: moderately-processed
     method: NOVA (energy-weighted)

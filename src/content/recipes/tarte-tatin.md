@@ -22,7 +22,7 @@ ingredients:
     note: for the pastry
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 5½ tbsp extra virgin olive oil, for the caramel
@@ -32,7 +32,7 @@ ingredients:
     note: for the caramel
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 300 g whole-wheat flour
@@ -81,11 +81,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2373
+    energyKcal: 569
+    energyKj: 2379
     protein_g: 7.9
-    fat_g: 29.7
-    satFat_g: 4.1
+    fat_g: 29.4
+    satFat_g: 4.2
     carbs_g: 71.5
     fiber_g: 8.2
     sugar_g: 32
@@ -106,17 +106,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 21.2
+    nrf: 12.7
+    nr: 23.6
     lim: 10.9
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 7.2
       sodium: 0
     coverage: 1
@@ -131,7 +131,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 83
-    vitE: 31
+    vitE: 46
     copper: 30
     selenium: 22
     thiamin: 18
@@ -140,7 +140,7 @@ nutrition:
     niacin: 16
     zinc: 16
     phosphorus: 15
-    iron: 13
+    iron: 12
     vitB6: 10
   processing:
     minimallyProcessedPct: 100
@@ -169,6 +169,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

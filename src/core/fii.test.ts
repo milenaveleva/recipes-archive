@@ -9,16 +9,19 @@ import {
   referenceFromParameters,
   PARAMS,
   MIN_KCAL_PER_100G,
+  totalWeight,
   type FiiItem,
 } from './fii';
-import { nutrientsFor, type PolyphenolTable } from './recipeScore';
+import classesData from '../data/fii-food-classes.json';
+import { nutrientsFor, bioactiveTable, type PolyphenolTable } from './recipeScore';
 import type { NutrientVector } from './types';
 import type { FoodRecord } from './match';
 import usdaFoods from '../data/usda-foods.json';
 import polyphenolData from '../data/polyphenols.json';
+import betaCaroteneData from '../data/beta-carotene.json';
 
 const FOODS = usdaFoods as unknown as FoodRecord[];
-const POLY = polyphenolData as unknown as PolyphenolTable;
+const POLY = bioactiveTable(polyphenolData, betaCaroteneData);
 const byDesc = (prefix: string): FoodRecord => {
   const f = FOODS.find((x) => x.description.startsWith(prefix));
   if (!f) throw new Error(`no food ${prefix}`);
@@ -66,7 +69,9 @@ describe('referent (fixed published values, independent of the food database)', 
 describe('foodFII (one food as a one-item dish)', () => {
   it('returns null without energy or any parameter', () => {
     expect(foodFII(null)).toBeNull();
-    expect(foodFII({ fiber_g: 5, sugar_g: 3, sodium_mg: 20 })).toBeNull();
+    expect(foodFII({ fiber_g: 5, sugar_g: 3 })).toBeNull();
+    // Sodium is not a term of this score: a salty energy-bearing food with nothing else reads null.
+    expect(foodFII({ energyKcal: 80, sodium_mg: 2000 })).toBeNull();
     expect(foodFII({ energyKcal: 80, protein_g: 10, carbs_g: 5 })).toBeNull();
   });
 
@@ -94,17 +99,77 @@ describe('foodFII (one food as a one-item dish)', () => {
 
   it('does not let a zero one-sided signal dilute the signals a food carries', () => {
     // Pure sugar: its free-sugar penalty is not averaged down by its absent saturated fat,
-    // trans fat and sodium (absence is their baseline, not a credit).
+    // and trans fat (absence is their baseline, not a credit).
     const sugar: NutrientVector = { energyKcal: 387, sugar_g: 99.8, fiber_g: 0, vitC_mg: 0, vitE_mg: 0, magnesium_mg: 0, satFat_g: 0, transFat_g: 0, sodium_mg: 1 };
     const withZeros = foodFII(sugar, 169655)!.tag; // granulated sugar
-    const without = foodFII({ ...sugar, satFat_g: undefined, transFat_g: undefined, sodium_mg: undefined }, 169655)!.tag;
+    const without = foodFII({ ...sugar, satFat_g: undefined, transFat_g: undefined }, 169655)!.tag;
     expect(withZeros).toBe(without);
   });
 
-  it('shrinks a data-poor food toward neutral below the quorum', () => {
+  it('scores a data-poor food on what it reports: the missing terms sit at their zero point', () => {
     const s = scoreComposition([{ grams: 100, nutrients: { energyKcal: 900, satFat_g: 90 } }])!;
-    expect(s.contributions.length).toBeLessThan(PARAMS.quorum);
-    expect(Math.abs(s.tag)).toBeLessThanOrEqual(2 * (s.contributions.length / PARAMS.quorum) + 1e-9);
+    expect(s.contributions.map((c) => c.key)).toEqual(['saturatedFat']);
+    const c = s.contributions[0];
+    expect(s.raw).toBeCloseTo((c.weight * c.coverage * c.z) / totalWeight(), 12);
+  });
+});
+
+describe('fixed-denominator sum (each term adds exactly its own push)', () => {
+  const base: NutrientVector = { energyKcal: 200, fiber_g: 3, vitC_mg: 10, vitE_mg: 1, magnesium_mg: 40, satFat_g: 4, transFat_g: 0, fat_g: 10, sugar_g: 5, ala_g: 0.2 };
+  const tag = (n: NutrientVector) => scoreComposition([{ grams: 100, nutrients: n }])!.composition;
+  it('never reads more of a protective nutrient or carrier as more pro', () => {
+    for (const k of ['fiber_g', 'vitC_mg', 'vitE_mg', 'magnesium_mg', 'ala_g', 'lycopene_ug', 'anthocyanidins_mg'] as const) {
+      let prev = Infinity;
+      for (let x = 0; x <= 60; x += 3) {
+        const t = tag({ ...base, [k]: x * (k.endsWith('_ug') ? 500 : k === 'magnesium_mg' || k === 'vitC_mg' ? 20 : 1) });
+        expect(t, k).toBeLessThanOrEqual(prev + 1e-12);
+        prev = t;
+      }
+    }
+  });
+
+  it('never reads more of a limit nutrient as less pro', () => {
+    for (const k of ['satFat_g', 'sugar_g', 'transFat_g'] as const) {
+      let prev = -Infinity;
+      for (let x = 0; x <= 40; x += 2) {
+        const t = tag({ ...base, fat_g: 60, [k]: x });
+        expect(t, k).toBeGreaterThanOrEqual(prev - 1e-12);
+        prev = t;
+      }
+    }
+  });
+
+  it('adds a newly reported term without rescaling the others', () => {
+    const without = scoreComposition([{ grams: 100, nutrients: base }])!;
+    const withLyc = scoreComposition([{ grams: 100, nutrients: { ...base, lycopene_ug: 3000 } }])!;
+    const push = (s: typeof without, key: string) => s.contributions.find((c) => c.key === key)?.push ?? 0;
+    for (const c of without.contributions) if (c.key !== 'carotenoids') expect(push(withLyc, c.key)).toBeCloseTo(c.push, 12);
+    expect(withLyc.raw - without.raw).toBeCloseTo(push(withLyc, 'carotenoids') - push(without, 'carotenoids'), 12);
+  });
+
+  it('keeps a near-energy-free carrier’s full credit in a dish (brewed tea with honey)', () => {
+    const tea = FOODS.find((f) => /^Beverages, tea, black, brewed/.test(f.description))!;
+    const teaItem: FiiItem = { grams: 250, nutrients: nutrientsFor(tea, POLY), fdcId: tea.fdcId };
+    const honey = item('Honey', 20);
+    const r = scoreComposition([teaItem, honey])!;
+    const pp = r.contributions.find((c) => c.key === 'polyphenols')!;
+    // Flavan-3-ols over the whole dish's energy, not diluted by the tea's ~0 kcal share.
+    const kcal = (f: FiiItem) => ((f.nutrients.energy_kcal ?? 0) * f.grams) / 100;
+    const energy = Math.max(kcal(teaItem) + kcal(honey), (PARAMS.minKcalPer100g / 100) * 270);
+    const fl = ((teaItem.nutrients.flavan3ols_mg ?? 0) * 250) / 100;
+    expect(fl).toBeGreaterThan(0);
+    const unit = (250 * 100) / 2000; // flavonoid reference, mg per 100 kcal
+    expect(pp.z).toBeGreaterThanOrEqual(Math.min(PARAMS.protectiveCap, (0.99 * 0.25 * ((fl * 100) / energy)) / unit));
+  });
+
+  it('weights a term by the energy share of the ingredients that report it (unknown, not zero)', () => {
+    const known: FiiItem = { grams: 100, nutrients: { energyKcal: 100, fiber_g: 10 } };
+    const unknown: FiiItem = { grams: 100, nutrients: { energyKcal: 100, satFat_g: 0 } };
+    const s = scoreComposition([known, unknown])!;
+    const fiber = s.contributions.find((c) => c.key === 'fiber')!;
+    expect(fiber.coverage).toBeCloseTo(0.5, 12);
+    // Over the reporting half the fibre density is 10 g per 100 kcal, not 5.
+    expect(fiber.z).toBe(scoreComposition([known])!.contributions.find((c) => c.key === 'fiber')!.z);
   });
 });
 
@@ -127,6 +192,16 @@ describe('free sugar by food class (WHO definition, Louie/Wanselius tree)', () =
     expect(freeSugarFraction(banana, 'juiced')).toBe(PARAMS.juicedFreeSugarFraction);
     // A non-produce food is not re-classified by a prep.
     expect(freeSugarFraction(byDesc('Honey').fdcId, 'blended')).toBe(1);
+  });
+
+  it('counts the sugars of sweet sauces, glazes and sweetened fruit sauces as free (reviewed classes)', () => {
+    // Sweet chilli sauce, balsamic glaze, coconut aminos: sugar or reduced must is the sweetener.
+    for (const id of [9000126, 9000127, 9000122]) {
+      expect(foodClassOf(id)?.fsRule).toBe('reviewed');
+      expect(freeSugarFraction(id)).toBe(1);
+    }
+    // Cranberry-orange sauce: all but the fruit's own sugar is added.
+    expect(freeSugarFraction(9000170)).toBeGreaterThanOrEqual(0.8);
   });
 
   it('falls back to half for a food the classifier has not seen (Louie step 10)', () => {
@@ -153,21 +228,44 @@ describe('pooled dish composition', () => {
     expect(spoon).toBeLessThan(cup);
   });
 
-  it('weights saturated fat by chain length: coconut’s lauric fraction penalises less', () => {
-    const veg = [item('Spinach, raw', 200), item('Tomatoes, red, ripe, raw', 300), item('Lentils, raw', 100)];
+  it('reads saturated fat by its amount, whatever its chain length', () => {
     const coconut = item('Oil, coconut', 25);
-    const asLongChain: FiiItem = {
-      ...coconut,
-      nutrients: { ...coconut.nutrients!, fa4_0_g: 0, fa6_0_g: 0, fa8_0_g: 0, fa10_0_g: 0, fa12_0_g: 0 },
-    };
-    const push = (items: FiiItem[]) => scoreComposition(items)!.contributions.find((c) => c.key === 'saturatedFat')!.push;
-    expect(push([...veg, coconut])).toBeLessThan(push([...veg, asLongChain]));
+    const relabelled: FiiItem = { ...coconut, nutrients: { ...coconut.nutrients!, fa12_0_g: 0, fa10_0_g: 0, fa8_0_g: 0 } };
+    const push = (it: FiiItem) => scoreComposition([it])!.contributions.find((c) => c.key === 'saturatedFat')!.push;
+    expect(push(coconut)).toBe(push(relabelled));
   });
 
-  it('applies the dairy matrix correction by energy share', () => {
-    const s = scoreComposition([item('Cheese, cheddar', 100)])!;
-    expect(s.matrixDelta).toBe(PARAMS.matrixDeltas.cheese.delta);
-    expect(s.tag).toBeCloseTo(Math.round((s.composition + s.matrixDelta) * 10) / 10, 5);
+  it('lets the dairy matrix only cancel dairy saturated fat: never a net credit', () => {
+    for (const cls of Object.keys(PARAMS.dairyMatrix)) {
+      expect(PARAMS.dairyMatrix[cls].sfaDiscount).toBeGreaterThanOrEqual(0);
+      expect(PARAMS.dairyMatrix[cls].sfaDiscount).toBeLessThanOrEqual(1);
+    }
+    const cheddar = item('Cheese, cheddar', 100);
+    expect(foodClassOf(cheddar.fdcId)?.matrix).toBe('cheese');
+    const asCheese = scoreComposition([cheddar])!;
+    // The same composition outside the class (its trans fat ruminant and its lactose intact sugar either way).
+    const outside = { ...cheddar.nutrients!, transFat_g: 0, sugar_g: 0 };
+    const noSatFat = scoreComposition([{ ...cheddar, fdcId: null, nutrients: { ...outside, satFat_g: 0 } }])!;
+    const asFood = scoreComposition([{ ...cheddar, fdcId: null, nutrients: outside }])!;
+    expect(asCheese.composition).toBeGreaterThanOrEqual(noSatFat.composition - 1e-12);
+    expect(asCheese.composition).toBeLessThanOrEqual(asFood.composition + 1e-12);
+  });
+
+  it('gives cream cheese, mascarpone, cream and butter no dairy matrix (milk fat, not the trials’ dairy)', () => {
+    for (const prefix of ['Cheese, cream', 'Cheese, Mascarpone', 'Butter, plain, no added salt', 'Cream 30% fat, liquid, UHT']) {
+      expect(foodClassOf(byDesc(prefix).fdcId)?.matrix, prefix).toBeUndefined();
+    }
+    expect(foodClassOf(byDesc('Yogurt, whole milk, plain').fdcId)?.matrix).toBe('fermented-milk');
+  });
+
+  it('caps industrial trans fat at the EU legal share of fat, and counts ruminant trans as none', () => {
+    const n: NutrientVector = { energyKcal: 700, fat_g: 80, transFat_g: 15, satFat_g: 20 };
+    const trans = (fdcId: number | null) => scoreComposition([{ grams: 100, nutrients: n, fdcId }])!.contributions.find((c) => c.key === 'industrialTrans')!;
+    const capped = scoreComposition([{ grams: 100, nutrients: { ...n, transFat_g: PARAMS.industrialTransMaxShareOfFat * 80 } }])!.contributions.find((c) => c.key === 'industrialTrans')!;
+    expect(trans(null).z).toBe(capped.z);
+    const butter = byDesc('Butter, plain, no added salt');
+    expect(foodClassOf(butter.fdcId)?.trans).toBe('natural');
+    expect(trans(butter.fdcId!).z).toBe(0);
   });
 });
 
@@ -195,17 +293,36 @@ describe('evidence-based orderings (face validity, the report’s golden pairs)'
     expect(Math.max(...t) - Math.min(...t)).toBeLessThanOrEqual(0.2);
   });
 
-  it('keeps coconut oil’s saturated-fat penalty no larger than butter’s, and the two fats close', () => {
-    // Both fats saturate the saturated-fat term (≥ 3× the WHO limit density), so what is left
-    // between them is butter's vitamin E (0.32 vs 0.02 mg per 100 kcal), read against the EFSA
-    // adequate intake density (0.6 mg per 100 kcal).
+  it('reads extra virgin olive oil more anti than the generic, mostly refined olive oil: its phenolics', () => {
+    const tyr = (id: number) => nutrientsFor(FOODS.find((f) => f.fdcId === id)!, POLY).tyrosols_mg ?? 0;
+    const score = (id: number) => scoreComposition([{ grams: 100, nutrients: nutrientsFor(FOODS.find((f) => f.fdcId === id)!, POLY), fdcId: id }])!.composition;
+    expect(tyr(92008112)).toBeGreaterThan(20); // extra virgin: hydroxytyrosol + tyrosol, mg/100 g
+    expect(tyr(171413)).toBeLessThan(5); // refined oil blended with some virgin oil
+    expect(score(92008112)).toBeLessThan(score(171413) - 0.2);
+  });
+
+  it('credits whole soy foods through their isoflavones, not a matrix term', () => {
+    const tofu = FOODS.find((f) => f.fdcId === 172475)!;
+    expect(nutrientsFor(tofu, POLY).isoflavones_mg).toBeGreaterThan(10);
+    expect(foodClassOf(172475)?.matrix).toBeUndefined();
+  });
+
+  it('reads coconut oil at least as pro as butter: more saturated fat per kcal, less vitamin E', () => {
     const satPush = (prefix: string) => scoreComposition([item(prefix, 100)])!.contributions.find((c) => c.key === 'saturatedFat')!.push;
-    expect(satPush('Oil, coconut')).toBeLessThanOrEqual(satPush('Butter, plain, no added salt'));
-    expect(tagOf('Oil, coconut')).toBeLessThanOrEqual(tagOf('Butter, plain, no added salt') + 0.4);
+    expect(satPush('Oil, coconut')).toBeGreaterThanOrEqual(satPush('Butter, plain, no added salt'));
+    expect(tagOf('Oil, coconut')).toBeGreaterThanOrEqual(tagOf('Butter, plain, no added salt'));
   });
 });
 
 describe('food classes cover the recipes', () => {
+  it('classifies every recipe-used food that carries sugar by a rule other than the last resort', () => {
+    const classes = (classesData as unknown as { foods: Record<string, { fsRule?: string }> }).foods;
+    const files = import.meta.glob('../content/recipes/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+    const lastResort = new Set<number>();
+    for (const text of Object.values(files)) for (const m of text.matchAll(/fdcId:\s*(\d+)/g)) if (classes[m[1]]?.fsRule === 'last-resort') lastResort.add(Number(m[1]));
+    expect([...lastResort]).toEqual([]);
+  });
+
   it('classifies every recipe-used food that carries sugar (no silent step-10 fallback)', () => {
     const files = import.meta.glob('../content/recipes/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
     const byId = new Map(FOODS.map((f) => [f.fdcId, f]));
@@ -224,8 +341,8 @@ describe('food classes cover the recipes', () => {
 describe('zero point', () => {
   it('reads the average diet (Shivappa 2014 Table 2 global means) as neutral to mildly pro', () => {
     // A day's intake as one composition: 2,056 kcal with the table's global mean fibre,
-    // vitamins C and E, magnesium, saturated and trans fat and n-3 (as ALA). Free sugar,
-    // sodium and carotenoids are not in the table, so they are left unknown.
+    // vitamins C and E, magnesium, saturated and trans fat and n-3 (as ALA). Free sugar
+    // and carotenoids are not in the table, so they are left unknown.
     const day: NutrientVector = {
       energyKcal: 2056, fiber_g: 18.8, vitC_mg: 118.2, vitE_mg: 8.73, magnesium_mg: 310.1,
       satFat_g: 28.6, transFat_g: 3.15, ala_g: 1.06,

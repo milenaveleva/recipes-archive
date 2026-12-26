@@ -45,7 +45,7 @@ ingredients:
     note: for the asparagus
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: steamed
   - raw: 1 tbsp extra virgin olive oil
@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 10 g dill, fresh
@@ -75,10 +75,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
+    energyKcal: 325
+    energyKj: 1361
     protein_g: 7.2
-    fat_g: 20.7
+    fat_g: 20.5
     satFat_g: 2.9
     carbs_g: 31.6
     fiber_g: 6.7
@@ -100,15 +100,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 7
     band: high
-    nrf: 51.4
-    nr: 56.4
+    nrf: 54.3
+    nr: 59.3
     lim: 5
     penalties:
       satFat: 4.5
@@ -125,10 +125,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 73
+    vitK: 72
     copper: 62
-    vitE: 34
-    iron: 31
+    vitE: 45
+    iron: 30
     folate: 29
     thiamin: 28
     vitC: 26
@@ -169,8 +169,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

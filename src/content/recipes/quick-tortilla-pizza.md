@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic, crushed
@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 3.4
     milliliters: 3.69669
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 125 g mozzarella
@@ -141,14 +141,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 935
-    energyKj: 3910
+    energyKj: 3914
     protein_g: 52.3
-    fat_g: 66.9
+    fat_g: 66.8
     satFat_g: 34.7
     carbs_g: 30
     fiber_g: 6.3
     sugar_g: 3.3
-    sodium_mg: 1789
+    sodium_mg: 1788
     availableCarb_g: 23.7
   glycemic:
     gi: 40
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 42.3
+    nrf: 15.9
+    nr: 43
     lim: 27.1
     penalties:
       satFat: 18.6
@@ -200,9 +200,9 @@ nutrition:
     thiamin: 42
     copper: 38
     vitC: 34
+    vitE: 34
     folate: 27
     magnesium: 27
-    vitE: 26
     vitB6: 26
     niacin: 25
     vitK: 19
@@ -211,7 +211,7 @@ nutrition:
     potassium: 12
     manganese: 11
   processing:
-    minimallyProcessedPct: 17
+    minimallyProcessedPct: 17.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -242,6 +242,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

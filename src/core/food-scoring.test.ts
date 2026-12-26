@@ -3,6 +3,10 @@ import foods from '../data/usda-foods.json';
 import scoring from '../data/food-scoring.json';
 import polyphenols from '../data/polyphenols.json';
 import crosswalk from '../data/phenol-crosswalk.json';
+import betaCarotene from '../data/beta-carotene.json';
+import borrow from '../data/flavonoid-borrow.json';
+import bcBorrow from '../../scripts/lib/fii/beta-carotene-borrow.json';
+import olivePhenolics from '../data/olive-phenolics.json';
 
 type Food = { fdcId?: number; description: string };
 type Scoring = { gi?: number; giConfidence?: string; fvl?: boolean };
@@ -47,7 +51,7 @@ describe('food-scoring.json integrity', () => {
 
 describe('polyphenols.json integrity', () => {
   const entries = Object.entries(POLYPHENOLS).filter(([k]) => !k.startsWith('_'));
-  const FIELDS = ['anthocyanidins_mg', 'flavan3ols_mg', 'flavanones_mg', 'flavones_mg', 'flavonols_mg', 'tyrosols_mg'];
+  const FIELDS = ['anthocyanidins_mg', 'flavan3ols_mg', 'flavanones_mg', 'flavones_mg', 'flavonols_mg', 'tyrosols_mg', 'isoflavones_mg'];
 
   it('keys every value to a real food fdcId with non-negative, sourced subclass contents', () => {
     const ids = new Set(FOODS.map((f) => String(f.fdcId)));
@@ -58,6 +62,72 @@ describe('polyphenols.json integrity', () => {
       expect(vals.length, `subclass values ${id}`).toBeGreaterThan(0);
       for (const v of vals) expect(v, `${id}`).toBeGreaterThanOrEqual(0);
       expect(p.source, `source ${id}`).toBeTruthy();
+    }
+  });
+});
+
+/** fdcIds the recipes use. */
+const RECIPE_IDS = (() => {
+  const files = import.meta.glob('../content/recipes/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+  const ids = new Set<string>();
+  for (const text of Object.values(files)) for (const m of text.matchAll(/fdcId:\s*(\d+)/g)) ids.add(m[1]);
+  return ids;
+})();
+
+describe('beta-carotene.json coverage', () => {
+  const BC = betaCarotene as unknown as Record<string, { betaCarotene_ug?: number; source?: string; missing?: string }>;
+  it('gives every food a sourced value or a recorded reason it is missing', () => {
+    for (const f of FOODS) {
+      const e = BC[String(f.fdcId)];
+      expect(e, `beta-carotene ${f.fdcId}`).toBeTruthy();
+      if (e.missing) expect(e.betaCarotene_ug, `${f.fdcId}`).toBeUndefined();
+      else {
+        expect(e.betaCarotene_ug, `${f.fdcId}`).toBeGreaterThanOrEqual(0);
+        expect(e.source, `${f.fdcId}`).toBeTruthy();
+      }
+    }
+  });
+
+  it('covers every food a recipe uses: a value, or a reason from its source', () => {
+    const uncovered = [...RECIPE_IDS].filter((id) => {
+      const e = BC[id];
+      return !e || (!Number.isFinite(e.betaCarotene_ug) && !e.missing);
+    });
+    expect(uncovered).toEqual([]);
+  });
+});
+
+describe('beta-carotene-borrow.json (same-food borrowing)', () => {
+  const bc = betaCarotene as unknown as Record<string, { betaCarotene_ug?: number; borrowed?: boolean; missing?: string }>;
+  it('fills each listed food from a measured record and marks it borrowed', () => {
+    for (const [id, b] of Object.entries(bcBorrow as unknown as Record<string, { from: number }>)) {
+      if (id.startsWith('_')) continue;
+      expect(bc[id]?.borrowed, id).toBe(true);
+      expect(bc[id]?.betaCarotene_ug, id).toBeGreaterThan(0);
+      expect(bc[String(b.from)]?.borrowed, `${id} borrows from a borrowed value`).toBeUndefined();
+    }
+  });
+});
+
+describe('olive-phenolics.json (reviewed olive values)', () => {
+  const olive = olivePhenolics as { foods: Record<string, { tyrosols_mg: number }> };
+  const poly = polyphenols as unknown as Record<string, { tyrosols_mg?: number }>;
+  it('reaches polyphenols.json unchanged for every listed food', () => {
+    for (const [id, e] of Object.entries(olive.foods)) expect(poly[id]?.tyrosols_mg, id).toBe(e.tyrosols_mg);
+  });
+});
+
+describe('flavonoid-borrow.json (same-species borrowing)', () => {
+  const B = borrow as unknown as Record<string, { from?: string; components?: Record<string, number>; note: string }>;
+  it('borrows only for foods without a measured value, and marks every borrowed entry', () => {
+    for (const [id, b] of Object.entries(B)) {
+      if (id.startsWith('_')) continue;
+      expect(b.note, id).toBeTruthy();
+      expect(Boolean(b.from) !== Boolean(b.components), `${id}: from or components`).toBe(true);
+      if (b.components) expect(Object.values(b.components).reduce((a, x) => a + x, 0)).toBeCloseTo(1, 12);
+      const p = POLYPHENOLS[id] as (Record<string, unknown> & { borrowed?: boolean }) | undefined;
+      expect(p, `borrowed ${id} is placed`).toBeTruthy();
+      if (p!.borrowed) expect(String(p!.source)).toContain('borrowed');
     }
   });
 });

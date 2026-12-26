@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan, grated
@@ -101,10 +101,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2473
+    energyKcal: 592
+    energyKj: 2476
     protein_g: 19.2
-    fat_g: 25.1
+    fat_g: 25
     satFat_g: 4.5
     carbs_g: 79.6
     fiber_g: 13.5
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 34.9
+    nrf: 30.8
+    nr: 35.9
     lim: 5.1
     penalties:
       satFat: 3.8
@@ -161,12 +161,12 @@ nutrition:
     zinc: 31
     thiamin: 27
     folate: 27
+    vitE: 23
     vitB6: 23
     riboflavin: 22
     pantothenicAcid: 22
     calcium: 18
-    iron: 18
-    vitE: 16
+    iron: 17
     potassium: 16
     vitC: 15
   processing:

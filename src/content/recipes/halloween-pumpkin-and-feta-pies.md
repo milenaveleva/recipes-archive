@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g feta
@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 egg yolks
@@ -159,15 +159,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2084
+    energyKcal: 499
+    energyKj: 2088
     protein_g: 14.9
-    fat_g: 31.3
+    fat_g: 31.1
     satFat_g: 8.7
     carbs_g: 41.3
     fiber_g: 6.5
     sugar_g: 2.8
-    sodium_mg: 635
+    sodium_mg: 634
     availableCarb_g: 34.9
   glycemic:
     gi: 63
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 43.4
+    nrf: 31.1
+    nr: 45.3
     lim: 14.3
     penalties:
       satFat: 8.8
@@ -211,9 +211,9 @@ nutrition:
   micronutrients:
     manganese: 77
     vitA: 51
+    vitE: 41
     selenium: 39
     riboflavin: 32
-    vitE: 31
     copper: 31
     phosphorus: 27
     thiamin: 25
@@ -224,14 +224,14 @@ nutrition:
     pantothenicAcid: 19
     vitB12: 19
     vitC: 17
-    iron: 17
     calcium: 16
+    iron: 16
     choline: 14
     folate: 13
     vitK: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 81.9
+    minimallyProcessedPct: 82
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

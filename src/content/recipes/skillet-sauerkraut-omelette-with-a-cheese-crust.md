@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1/2 tsp ground caraway
@@ -104,7 +104,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 401
-    energyKj: 1678
+    energyKj: 1679
     protein_g: 27
     fat_g: 28.4
     satFat_g: 11.1
@@ -130,13 +130,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 56.8
+    nrf: 29.1
+    nr: 57.6
     lim: 28.5
     penalties:
       satFat: 13.9
@@ -168,13 +168,13 @@ nutrition:
     iron: 24
     vitB6: 22
     folate: 22
-    vitE: 17
+    vitE: 21
     manganese: 16
     magnesium: 13
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 52.6
+    minimallyProcessedPct: 52.7
     ultraProcessedPct: 5.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,6 +203,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

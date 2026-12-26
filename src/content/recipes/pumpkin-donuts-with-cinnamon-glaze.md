@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ cups gluten-free oat flour
@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -149,9 +149,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 272
-    energyKj: 1138
+    energyKj: 1140
     protein_g: 4.2
-    fat_g: 13.1
+    fat_g: 13
     satFat_g: 2
     carbs_g: 37.6
     fiber_g: 2.3
@@ -173,14 +173,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 29.1
+    nrf: 11.7
+    nr: 30.5
     lim: 18.8
     penalties:
       satFat: 3.8
@@ -201,15 +201,13 @@ nutrition:
     copper: 33
     vitA: 18
     phosphorus: 17
+    vitE: 15
     magnesium: 13
-    vitE: 11
     thiamin: 11
     zinc: 11
     selenium: 11
-    vitK: 10
-    iron: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,6 +233,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

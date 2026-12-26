@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 60 g Parmesan, grated
@@ -121,10 +121,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 668
-    energyKj: 2797
+    energyKcal: 669
+    energyKj: 2800
     protein_g: 21.5
-    fat_g: 33.9
+    fat_g: 33.7
     satFat_g: 6.3
     carbs_g: 76.8
     fiber_g: 11.6
@@ -146,15 +146,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 33.1
+    nrf: 27.1
+    nr: 34.3
     lim: 7.2
     penalties:
       satFat: 4.7
@@ -180,10 +180,10 @@ nutrition:
     magnesium: 35
     zinc: 35
     vitB6: 33
+    vitE: 32
     thiamin: 28
-    iron: 24
-    vitE: 23
     riboflavin: 23
+    iron: 23
     pantothenicAcid: 22
     calcium: 22
     folate: 17

@@ -53,7 +53,7 @@ ingredients:
     note: for greasing
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.3
     cooking: baked
@@ -96,12 +96,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 42
+    nrf: 27.5
+    nr: 42.1
     lim: 14.6
     penalties:
       satFat: 1.7

@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 18
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -112,15 +112,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 980
-    energyKj: 4101
+    energyKcal: 981
+    energyKj: 4104
     protein_g: 27.6
-    fat_g: 60.1
-    satFat_g: 22.4
+    fat_g: 59.9
+    satFat_g: 22.5
     carbs_g: 89.8
     fiber_g: 12.2
     sugar_g: 11.4
-    sodium_mg: 293
+    sodium_mg: 292
     availableCarb_g: 77.5
   glycemic:
     gi: 54
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 3
     band: low
-    nrf: 20.7
-    nr: 33.5
+    nrf: 21.5
+    nr: 34.3
     lim: 12.7
     penalties:
       satFat: 11.4
@@ -167,13 +167,13 @@ nutrition:
     copper: 101
     vitK: 86
     phosphorus: 45
+    vitE: 44
     magnesium: 44
     vitA: 43
     vitB6: 43
-    iron: 41
+    iron: 40
     zinc: 38
     calcium: 36
-    vitE: 35
     niacin: 35
     folate: 34
     thiamin: 32
@@ -215,6 +215,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

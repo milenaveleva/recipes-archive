@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice
@@ -119,15 +119,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2774
+    energyKcal: 664
+    energyKj: 2776
     protein_g: 23.8
-    fat_g: 32.7
+    fat_g: 32.6
     satFat_g: 11.8
     carbs_g: 76
     fiber_g: 9.8
     sugar_g: 9.9
-    sodium_mg: 189
+    sodium_mg: 188
     availableCarb_g: 65.9
   glycemic:
     gi: 56
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 45.7
+    nrf: 36.3
+    nr: 46.5
     lim: 10.2
     penalties:
       satFat: 8.9
@@ -165,7 +165,7 @@ nutrition:
       - name: "burrata"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,12 +176,12 @@ nutrition:
     niacin: 42
     magnesium: 34
     zinc: 32
-    iron: 27
     phosphorus: 27
     vitA: 26
+    vitE: 26
+    iron: 26
     potassium: 24
     thiamin: 23
-    vitE: 21
     folate: 18
     calcium: 17
     pantothenicAcid: 16

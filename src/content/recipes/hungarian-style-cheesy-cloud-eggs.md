@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g plant-based sour cream
@@ -92,9 +92,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 581
-    energyKj: 2430
+    energyKj: 2432
     protein_g: 33.2
-    fat_g: 33
+    fat_g: 32.9
     satFat_g: 13.4
     carbs_g: 37.5
     fiber_g: 5.8
@@ -118,13 +118,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 42.7
+    nrf: 24.5
+    nr: 43.3
     lim: 18.8
     penalties:
       satFat: 11.6
@@ -152,7 +152,7 @@ nutrition:
     calcium: 38
     vitK: 37
     copper: 35
-    vitE: 31
+    vitE: 34
     thiamin: 30
     vitA: 29
     iron: 26
@@ -191,6 +191,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

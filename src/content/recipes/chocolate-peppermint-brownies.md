@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 55 g chocolate, unsweetened, finely chopped
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 55 g cream cheese
@@ -138,7 +138,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 40 g red and white peppermint candies, crushed
@@ -155,7 +155,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 157
-    energyKj: 658
+    energyKj: 659
     protein_g: 1.9
     fat_g: 9.9
     satFat_g: 2.9
@@ -179,14 +179,14 @@ nutrition:
     version: "2023"
     coverage: 0.81
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 16.9
+    nrf: -6.1
+    nr: 18.1
     lim: 24.2
     penalties:
       satFat: 9.2
@@ -238,6 +238,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

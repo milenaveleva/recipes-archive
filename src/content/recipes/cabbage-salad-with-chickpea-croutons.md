@@ -140,7 +140,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -170,7 +170,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: freshly ground black pepper to taste
@@ -203,9 +203,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 407
-    energyKj: 1702
+    energyKj: 1704
     protein_g: 15.5
-    fat_g: 21.7
+    fat_g: 21.6
     satFat_g: 2.8
     carbs_g: 42.8
     fiber_g: 10.8
@@ -229,18 +229,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 54
+    score: 7
+    band: high
+    nrf: 47.3
+    nr: 55.2
     lim: 7.9
     penalties:
       satFat: 3.5
       freeSugar: 1
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -258,13 +258,13 @@ nutrition:
     vitC: 63
     folate: 54
     copper: 45
+    vitE: 25
     vitB6: 25
     magnesium: 24
     phosphorus: 23
     zinc: 22
     pantothenicAcid: 20
-    iron: 20
-    vitE: 19
+    iron: 19
     riboflavin: 16
     niacin: 15
     potassium: 14
@@ -301,6 +301,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

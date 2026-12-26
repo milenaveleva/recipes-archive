@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 170 g Cheddar, grated
@@ -77,9 +77,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1199
+    energyKj: 1200
     protein_g: 14.1
-    fat_g: 21.2
+    fat_g: 21.1
     satFat_g: 7.9
     carbs_g: 9.7
     fiber_g: 0.7
@@ -103,12 +103,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 33.6
+    nrf: 16.6
+    nr: 34.6
     lim: 18
     penalties:
       satFat: 13.8
@@ -133,9 +133,9 @@ nutrition:
     vitA: 20
     calcium: 18
     zinc: 17
+    vitE: 16
     pantothenicAcid: 15
     manganese: 13
-    vitE: 12
     copper: 10
   processing:
     minimallyProcessedPct: 52

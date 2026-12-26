@@ -134,7 +134,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 slices whole-wheat bread
@@ -165,15 +165,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2758
+    energyKcal: 660
+    energyKj: 2760
     protein_g: 33.9
-    fat_g: 39.6
+    fat_g: 39.5
     satFat_g: 19.3
     carbs_g: 46.2
     fiber_g: 11.3
     sugar_g: 17.6
-    sodium_mg: 1034
+    sodium_mg: 1033
     availableCarb_g: 34.3
   glycemic:
     gi: 41
@@ -190,15 +190,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 63.9
+    nrf: 42
+    nr: 64.5
     lim: 22.6
     penalties:
       satFat: 14.6
@@ -221,13 +221,13 @@ nutrition:
     riboflavin: 62
     vitA: 51
     copper: 50
-    vitK: 48
     calcium: 48
+    vitK: 47
     zinc: 46
     vitB6: 45
     phosphorus: 44
+    vitE: 40
     selenium: 39
-    vitE: 35
     thiamin: 34
     folate: 31
     niacin: 30
@@ -267,6 +267,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

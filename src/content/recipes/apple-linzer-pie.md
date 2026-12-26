@@ -42,7 +42,7 @@ ingredients:
     note: plus extra for the tin
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 60 g cornstarch
@@ -102,9 +102,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 252
-    energyKj: 1054
+    energyKj: 1056
     protein_g: 4.6
-    fat_g: 10.7
+    fat_g: 10.6
     satFat_g: 1.6
     carbs_g: 35.6
     fiber_g: 4.4
@@ -126,14 +126,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 25.8
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 27.6
     lim: 6.1
     penalties:
       satFat: 3.1
@@ -151,10 +151,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
+    vitE: 16
     copper: 15
     selenium: 14
     phosphorus: 13
-    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -185,6 +185,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

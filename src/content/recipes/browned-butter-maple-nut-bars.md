@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 75 g pecans, chopped
@@ -79,10 +79,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 721
+    energyKcal: 173
+    energyKj: 723
     protein_g: 1.7
-    fat_g: 9.5
+    fat_g: 9.4
     satFat_g: 1.2
     carbs_g: 21.9
     fiber_g: 0.9
@@ -104,14 +104,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -4.1
-    nr: 13.9
+    nrf: -2.5
+    nr: 15.5
     lim: 18
     penalties:
       satFat: 3.5
@@ -129,6 +129,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 29
+    vitE: 10
     copper: 10
   processing:
     minimallyProcessedPct: 100
@@ -160,6 +161,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

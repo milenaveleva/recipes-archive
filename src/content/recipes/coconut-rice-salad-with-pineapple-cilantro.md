@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g desiccated coconut, unsweetened
@@ -140,8 +140,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 863
+    energyKcal: 207
+    energyKj: 864
     protein_g: 4.3
     fat_g: 9.3
     satFat_g: 3.7
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 39.6
+    nrf: 27.7
+    nr: 40.4
     lim: 12.7
     penalties:
       satFat: 8.9
@@ -186,7 +186,7 @@ nutrition:
       - name: "desiccated coconut"
         pct: 16
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,8 +196,8 @@ nutrition:
     niacin: 16
     vitK: 14
     magnesium: 14
+    vitE: 13
     selenium: 12
-    vitE: 11
     thiamin: 10
     phosphorus: 10
   processing:

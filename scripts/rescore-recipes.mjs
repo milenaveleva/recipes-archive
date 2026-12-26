@@ -42,12 +42,12 @@ try {
   rmSync(outDir, { recursive: true, force: true });
 }
 
-async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, storedFodmap }) {
+async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, bioactiveTable, storedFodmap }) {
   log('→ loading food data…');
   const foods = read('src/data/usda-foods.json');
   const foodById = new Map(foods.map((f) => [f.fdcId, f]));
   const foodScoring = read('src/data/food-scoring.json');
-  const polyphenols = read('src/data/polyphenols.json');
+  const polyphenols = bioactiveTable(read('src/data/polyphenols.json'), read('src/data/beta-carotene.json'));
   const fodmapTable = read('src/data/fodmap.json');
 
   const dir = join(ROOT, 'src/content/recipes');

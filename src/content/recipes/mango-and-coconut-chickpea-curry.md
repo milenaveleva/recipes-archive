@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown basmati rice, dry
@@ -149,10 +149,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2378
+    energyKcal: 569
+    energyKj: 2380
     protein_g: 14.4
-    fat_g: 19.9
+    fat_g: 19.8
     satFat_g: 9.3
     carbs_g: 88.8
     fiber_g: 8.6
@@ -174,15 +174,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 38.1
+    nrf: 30.1
+    nr: 38.7
     lim: 8.5
     penalties:
       satFat: 8.2
@@ -210,9 +210,9 @@ nutrition:
     phosphorus: 29
     selenium: 28
     vitC: 25
+    vitE: 25
     zinc: 24
     pantothenicAcid: 22
-    vitE: 21
     vitB6: 21
     vitA: 16
     potassium: 15
@@ -247,6 +247,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

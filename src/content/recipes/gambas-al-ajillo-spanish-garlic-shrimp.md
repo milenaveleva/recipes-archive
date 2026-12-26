@@ -49,7 +49,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 114.1
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: fresh parsley, to garnish
@@ -68,15 +68,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1538
+    energyKcal: 369
+    energyKj: 1544
     protein_g: 25.6
-    fat_g: 29.2
+    fat_g: 28.9
     satFat_g: 4.1
     carbs_g: 1.9
     fiber_g: 0.4
     sugar_g: 0.2
-    sodium_mg: 151
+    sodium_mg: 150
     availableCarb_g: 1.5
   glycemic:
     gi: 48
@@ -93,18 +93,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 34.1
+    nrf: 30.5
+    nr: 37.8
     lim: 7.3
     penalties:
-      satFat: 5.5
+      satFat: 5.6
       freeSugar: 0
       sodium: 1.8
     coverage: 1
@@ -117,8 +117,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 57
-    vitE: 36
-    vitK: 32
+    vitE: 51
+    vitK: 31
     phosphorus: 22
     zinc: 16
     magnesium: 11
@@ -153,6 +153,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

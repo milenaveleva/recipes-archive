@@ -41,7 +41,7 @@ ingredients:
     note: for frying
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil, for the brown butter
@@ -52,7 +52,7 @@ ingredients:
     note: for the brown butter
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 lemon (juice of half, the rest in wedges)
@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.7
     cooking: fried
@@ -109,15 +109,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 699
-    energyKj: 2925
+    energyKcal: 701
+    energyKj: 2932
     protein_g: 42.4
-    fat_g: 55.1
-    satFat_g: 7.7
+    fat_g: 54.7
+    satFat_g: 7.8
     carbs_g: 7.9
     fiber_g: 1
     sugar_g: 1.7
-    sodium_mg: 102
+    sodium_mg: 101
     availableCarb_g: 6.9
   glycemic:
     gi: 29
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 43.2
+    nrf: 38.9
+    nr: 45.2
     lim: 6.3
     penalties:
       satFat: 5.5
@@ -160,9 +160,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 242
-    vitK: 152
+    vitK: 151
     vitD: 114
-    vitE: 92
+    vitE: 107
     selenium: 81
     niacin: 70
     pantothenicAcid: 52
@@ -178,8 +178,8 @@ nutrition:
     potassium: 21
     vitA: 19
     zinc: 17
-    iron: 13
     folate: 12
+    iron: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -210,6 +210,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

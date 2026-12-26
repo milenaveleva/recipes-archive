@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 400 g Hokkaido squash
@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2000 ml vegetable broth
@@ -153,9 +153,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 289
-    energyKj: 1207
+    energyKj: 1208
     protein_g: 9.9
-    fat_g: 6.6
+    fat_g: 6.5
     satFat_g: 1
     carbs_g: 50.4
     fiber_g: 8.8
@@ -177,15 +177,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.026
   balance:
     score: 8
     band: high
-    nrf: 77.5
-    nr: 95.3
+    nrf: 78.2
+    nr: 96
     lim: 17.8
     penalties:
       satFat: 1.8
@@ -213,11 +213,11 @@ nutrition:
     phosphorus: 22
     pantothenicAcid: 21
     potassium: 21
+    vitE: 20
     magnesium: 20
     zinc: 20
     selenium: 20
     vitC: 18
-    vitE: 17
     iron: 16
     folate: 14
   processing:
@@ -252,6 +252,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

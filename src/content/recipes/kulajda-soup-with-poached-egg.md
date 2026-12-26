@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g honey
@@ -111,10 +111,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2088
+    energyKcal: 500
+    energyKj: 2092
     protein_g: 12.9
-    fat_g: 31.5
+    fat_g: 31.3
     satFat_g: 5.1
     carbs_g: 42.9
     fiber_g: 5.1
@@ -130,21 +130,21 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
-    nr: 35.4
+    nrf: 27.2
+    nr: 37.2
     lim: 10
     penalties:
       satFat: 5.1
@@ -161,8 +161,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 50
     copper: 45
-    vitE: 40
     selenium: 35
     manganese: 35
     vitB6: 30
@@ -172,8 +172,8 @@ nutrition:
     vitC: 23
     phosphorus: 21
     niacin: 20
-    iron: 18
     potassium: 18
+    iron: 17
     zinc: 17
     vitB12: 16
     vitD: 15
@@ -212,6 +212,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 ml cold water
@@ -146,15 +146,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
+    energyKcal: 519
+    energyKj: 2173
     protein_g: 16.8
-    fat_g: 35.5
-    satFat_g: 5
+    fat_g: 35.2
+    satFat_g: 5.1
     carbs_g: 38
     fiber_g: 4.7
     sugar_g: 1.6
-    sodium_mg: 113
+    sodium_mg: 112
     availableCarb_g: 33.3
   glycemic:
     gi: 61
@@ -171,15 +171,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.9
-    nr: 43.7
+    nrf: 39.8
+    nr: 45.7
     lim: 5.9
     penalties:
       satFat: 4.9
@@ -188,35 +188,35 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "brown rice flour"
         pct: 29
       - name: "extra-firm tofu"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 115
+    vitE: 50
     thiamin: 46
     copper: 45
     calcium: 41
-    vitE: 39
     vitK: 32
     magnesium: 25
     phosphorus: 25
     zinc: 24
     vitB6: 23
     vitC: 22
-    iron: 21
     selenium: 21
     niacin: 20
+    iron: 20
     vitA: 18
     pantothenicAcid: 15
     folate: 14
     riboflavin: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -244,6 +244,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

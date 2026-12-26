@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -61,10 +61,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1707
+    energyKcal: 409
+    energyKj: 1712
     protein_g: 42.3
-    fat_g: 26.2
+    fat_g: 25.9
     satFat_g: 3.8
     carbs_g: 1.3
     fiber_g: 0.4
@@ -86,15 +86,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
-    nr: 49.4
+    nrf: 43.6
+    nr: 52.1
     lim: 8.5
     penalties:
       satFat: 4.6
@@ -110,8 +110,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 63
-    vitE: 37
-    iron: 21
+    vitE: 49
+    iron: 20
     magnesium: 17
     potassium: 17
     vitC: 16
@@ -144,6 +144,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

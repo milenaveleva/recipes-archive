@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 500 g potato gnocchi
@@ -69,15 +69,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 674
-    energyKj: 2822
+    energyKcal: 675
+    energyKj: 2826
     protein_g: 17.6
-    fat_g: 26.2
+    fat_g: 26
     satFat_g: 5.7
     carbs_g: 95.9
     fiber_g: 6.6
     sugar_g: 8
-    sodium_mg: 763
+    sodium_mg: 762
     availableCarb_g: 89.3
   glycemic:
     gi: 59
@@ -89,20 +89,20 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 19.4
+    nrf: 11.6
+    nr: 20.8
     lim: 9.1
     penalties:
       satFat: 4.2
@@ -119,13 +119,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
+    vitE: 29
     manganese: 19
     calcium: 16
     vitK: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 26
+    minimallyProcessedPct: 26.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -155,6 +155,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

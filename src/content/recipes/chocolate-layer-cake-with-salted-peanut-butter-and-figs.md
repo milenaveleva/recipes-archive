@@ -107,7 +107,7 @@ ingredients:
     note: 3½ tbsp for the chocolate layer, 3 tbsp for the peanut layer
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 150 g crunchy peanut butter
@@ -194,16 +194,16 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2043
+    energyKcal: 489
+    energyKj: 2044
     protein_g: 12.7
-    fat_g: 32
+    fat_g: 31.9
     satFat_g: 11
     carbs_g: 40.9
     fiber_g: 5.2
@@ -225,14 +225,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 31.7
+    nrf: 11.1
+    nr: 32.5
     lim: 21.4
     penalties:
       satFat: 11.2
@@ -252,8 +252,8 @@ nutrition:
     copper: 72
     manganese: 48
     selenium: 32
+    vitE: 26
     magnesium: 25
-    vitE: 22
     iron: 22
     phosphorus: 21
     riboflavin: 20
@@ -267,7 +267,7 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 66.2
-    ultraProcessedPct: 24.6
+    ultraProcessedPct: 24.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

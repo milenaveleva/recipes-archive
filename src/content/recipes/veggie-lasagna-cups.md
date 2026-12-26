@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic, unpeeled
@@ -125,7 +125,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 344
-    energyKj: 1437
+    energyKj: 1438
     protein_g: 10.4
     fat_g: 18.1
     satFat_g: 3.2
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 52.2
+    nrf: 45.9
+    nr: 52.5
     lim: 6.6
     penalties:
       satFat: 4.6
@@ -222,6 +222,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

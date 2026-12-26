@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 ml lime juice (from 1 lime), divided
@@ -138,9 +138,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 491
-    energyKj: 2054
+    energyKj: 2056
     protein_g: 10.4
-    fat_g: 33.3
+    fat_g: 33.2
     satFat_g: 5.5
     carbs_g: 42.6
     fiber_g: 8.7
@@ -162,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.7
-    nr: 45.9
+    nrf: 39.7
+    nr: 46.9
     lim: 7.2
     penalties:
       satFat: 5.6
@@ -191,11 +191,11 @@ nutrition:
     vitK: 74
     vitB6: 31
     pantothenicAcid: 30
+    vitE: 28
     copper: 27
     folate: 26
     riboflavin: 25
     manganese: 23
-    vitE: 22
     potassium: 21
     magnesium: 19
     niacin: 14

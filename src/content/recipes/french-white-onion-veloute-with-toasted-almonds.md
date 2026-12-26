@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 sprigs thyme, fresh
@@ -116,9 +116,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 292
-    energyKj: 1220
+    energyKj: 1223
     protein_g: 5.6
-    fat_g: 22.6
+    fat_g: 22.5
     satFat_g: 2.8
     carbs_g: 19.4
     fiber_g: 3.9
@@ -140,15 +140,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 39.2
+    nrf: 27.5
+    nr: 41.1
     lim: 13.6
     penalties:
       satFat: 4.7
@@ -165,7 +165,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 42
+    vitE: 48
     copper: 25
     manganese: 22
     riboflavin: 15
@@ -173,9 +173,8 @@ nutrition:
     magnesium: 12
     vitC: 11
     thiamin: 11
-    vitK: 10
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,6 +203,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

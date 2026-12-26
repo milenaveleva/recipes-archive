@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 l vegetable stock
@@ -126,10 +126,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1345
+    energyKcal: 322
+    energyKj: 1346
     protein_g: 15
-    fat_g: 8.5
+    fat_g: 8.4
     satFat_g: 1.3
     carbs_g: 49.8
     fiber_g: 8.8
@@ -153,13 +153,13 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.026
   balance:
     score: 7
     band: high
-    nrf: 57.2
-    nr: 70.7
+    nrf: 58.2
+    nr: 71.6
     lim: 13.4
     penalties:
       satFat: 2
@@ -183,13 +183,13 @@ nutrition:
     vitB6: 28
     vitA: 27
     thiamin: 25
-    iron: 23
+    iron: 22
+    vitE: 19
     folate: 19
     phosphorus: 19
     zinc: 19
-    potassium: 17
-    vitE: 16
     riboflavin: 16
+    potassium: 16
     niacin: 13
     magnesium: 13
     pantothenicAcid: 11

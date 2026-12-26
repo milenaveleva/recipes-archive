@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -120,10 +120,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 858
-    energyKj: 3590
+    energyKcal: 859
+    energyKj: 3595
     protein_g: 52.3
-    fat_g: 42.2
+    fat_g: 41.9
     satFat_g: 6.7
     carbs_g: 71.2
     fiber_g: 9.5
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.1
-    nr: 45.9
+    nrf: 40.6
+    nr: 47.4
     lim: 6.8
     penalties:
       satFat: 3.9
@@ -177,9 +177,9 @@ nutrition:
     vitC: 76
     manganese: 67
     phosphorus: 61
+    vitE: 59
     potassium: 50
     copper: 50
-    vitE: 45
     thiamin: 44
     magnesium: 40
     selenium: 35
@@ -192,7 +192,7 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 88.5
-    ultraProcessedPct: 11.3
+    ultraProcessedPct: 11.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -221,6 +221,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

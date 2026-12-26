@@ -55,7 +55,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 25
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp fresh thyme
@@ -122,15 +122,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2599
+    energyKcal: 622
+    energyKj: 2604
     protein_g: 20.1
-    fat_g: 49
+    fat_g: 48.7
     satFat_g: 11.7
     carbs_g: 29.7
     fiber_g: 9.7
     sugar_g: 20.2
-    sodium_mg: 503
+    sodium_mg: 502
     availableCarb_g: 19.7
   glycemic:
     gi: 28
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.09
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 32.6
+    score: 3
+    band: low
+    nrf: 21.7
+    nr: 34.6
     lim: 12.9
     penalties:
       satFat: 9.4
@@ -173,8 +173,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 76
+    vitE: 59
     copper: 47
-    vitE: 46
     vitD: 43
     vitK: 39
     selenium: 39
@@ -191,7 +191,6 @@ nutrition:
     choline: 14
     thiamin: 13
     calcium: 10
-    iron: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 73.1

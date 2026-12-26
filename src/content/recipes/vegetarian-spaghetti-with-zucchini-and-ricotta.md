@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 clove garlic
@@ -101,9 +101,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 615
-    energyKj: 2572
+    energyKj: 2575
     protein_g: 23
-    fat_g: 22.9
+    fat_g: 22.8
     satFat_g: 5.9
     carbs_g: 87.4
     fiber_g: 13.6
@@ -125,15 +125,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.9
-    nr: 52.6
+    score: 7
+    band: high
+    nrf: 47
+    nr: 53.7
     lim: 6.7
     penalties:
       satFat: 4.8
@@ -144,13 +144,13 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 46
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "ricotta cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 282
+    vitK: 281
     manganese: 161
     selenium: 134
     copper: 72
@@ -162,10 +162,10 @@ nutrition:
     thiamin: 40
     phosphorus: 39
     zinc: 38
+    vitE: 33
     pantothenicAcid: 32
     folate: 31
     iron: 31
-    vitE: 26
     potassium: 22
     calcium: 21
     vitA: 20

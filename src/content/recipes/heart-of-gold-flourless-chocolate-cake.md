@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 120 ml plant-based cooking cream
@@ -67,10 +67,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 817
+    energyKcal: 196
+    energyKj: 818
     protein_g: 2.8
-    fat_g: 15.6
+    fat_g: 15.5
     satFat_g: 4.5
     carbs_g: 14.8
     fiber_g: 1.2
@@ -92,15 +92,15 @@ nutrition:
     version: "2023"
     coverage: 0.48
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.2
+    band: neutral
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.8
-    nr: 19.7
-    lim: 11.9
+    nrf: 9.5
+    nr: 21.3
+    lim: 11.8
     penalties:
       satFat: 11.4
       freeSugar: 0
@@ -115,9 +115,11 @@ nutrition:
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 12
   processing:
-    minimallyProcessedPct: 39.4
-    ultraProcessedPct: 60.6
+    minimallyProcessedPct: 39.5
+    ultraProcessedPct: 60.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -142,6 +144,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -114,15 +114,15 @@ ingredients:
     note: optional
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 121
-    energyKj: 505
+    energyKj: 506
     protein_g: 3.5
-    fat_g: 5.2
+    fat_g: 5.1
     satFat_g: 0.8
     carbs_g: 17.6
     fiber_g: 4.2
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 9
     band: excellent
-    nrf: 136.9
-    nr: 141.3
+    nrf: 138.5
+    nr: 142.9
     lim: 4.3
     penalties:
       satFat: 3.1
@@ -174,9 +174,9 @@ nutrition:
     copper: 25
     vitB6: 21
     manganese: 20
+    vitE: 18
     potassium: 18
     vitA: 16
-    vitE: 16
     folate: 16
     thiamin: 13
     pantothenicAcid: 12
@@ -214,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

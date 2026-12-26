@@ -47,7 +47,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g parmesan cheese
@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -95,15 +95,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2755
+    energyKcal: 660
+    energyKj: 2761
     protein_g: 20.8
-    fat_g: 36.7
+    fat_g: 36.4
     satFat_g: 7.8
     carbs_g: 68.6
     fiber_g: 10.5
     sugar_g: 5.2
-    sodium_mg: 359
+    sodium_mg: 358
     availableCarb_g: 58.1
   glycemic:
     gi: 47
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 35
+    nrf: 28.8
+    nr: 37.1
     lim: 8.3
     penalties:
       satFat: 5.9
@@ -149,16 +149,16 @@ nutrition:
     selenium: 124
     manganese: 114
     copper: 52
-    vitE: 34
+    vitE: 49
     phosphorus: 34
     niacin: 32
     zinc: 31
     magnesium: 28
     calcium: 27
     thiamin: 24
-    iron: 23
     riboflavin: 22
     folate: 22
+    iron: 22
     vitC: 21
     vitB6: 18
     pantothenicAcid: 17

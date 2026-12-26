@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 60 g whole-wheat flour, for dusting
@@ -91,10 +91,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1883
+    energyKcal: 451
+    energyKj: 1887
     protein_g: 36.9
-    fat_g: 30.2
+    fat_g: 30
     satFat_g: 4.8
     carbs_g: 6
     fiber_g: 0.9
@@ -116,17 +116,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 36.4
+    nrf: 31.4
+    nr: 38.4
     lim: 7
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0.1
       sodium: 1.6
     coverage: 1
@@ -144,8 +144,8 @@ nutrition:
     vitB12: 108
     phosphorus: 69
     selenium: 49
+    vitE: 35
     zinc: 29
-    vitE: 25
     pantothenicAcid: 25
     choline: 24
     niacin: 23
@@ -187,6 +187,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g shallot
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch freshly ground black pepper
@@ -102,15 +102,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 794
-    energyKj: 3320
+    energyKcal: 796
+    energyKj: 3330
     protein_g: 15.3
-    fat_g: 52.6
-    satFat_g: 9.4
+    fat_g: 52
+    satFat_g: 9.5
     carbs_g: 66.8
     fiber_g: 4.8
     sugar_g: 2.6
-    sodium_mg: 287
+    sodium_mg: 286
     availableCarb_g: 61.6
   glycemic:
     gi: 68
@@ -127,18 +127,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 23.3
+    nrf: 18.6
+    nr: 26.1
     lim: 7.6
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -153,8 +152,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 137
+    vitE: 74
     pantothenicAcid: 53
-    vitE: 50
     copper: 47
     niacin: 44
     thiamin: 36
@@ -162,15 +161,15 @@ nutrition:
     phosphorus: 34
     magnesium: 32
     riboflavin: 28
-    vitK: 25
+    vitK: 24
     zinc: 22
     calcium: 20
-    iron: 15
     vitD: 14
+    iron: 14
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,11 +197,11 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

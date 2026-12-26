@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 1 tsp dried oregano
@@ -85,9 +85,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 616
-    energyKj: 2577
+    energyKj: 2578
     protein_g: 29.4
-    fat_g: 26
+    fat_g: 25.9
     satFat_g: 12.6
     carbs_g: 66.5
     fiber_g: 5.9
@@ -109,15 +109,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 32.9
+    nrf: 16.6
+    nr: 33.4
     lim: 16.8
     penalties:
       satFat: 10.2
@@ -126,7 +126,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 49
+        pct: 48
       - name: "provolone"
         pct: 40
       - name: "extra virgin olive oil"
@@ -147,10 +147,10 @@ nutrition:
     vitA: 22
     magnesium: 21
     vitB6: 19
-    vitE: 13
-    iron: 11
+    vitE: 16
+    iron: 10
   processing:
-    minimallyProcessedPct: 11.3
+    minimallyProcessedPct: 11.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,6 +180,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

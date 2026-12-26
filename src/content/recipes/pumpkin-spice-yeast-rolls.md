@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 105
     milliliters: 114.5977
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 25 g fresh yeast
@@ -130,9 +130,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 224
-    energyKj: 937
+    energyKj: 938
     protein_g: 5.2
-    fat_g: 7.7
+    fat_g: 7.6
     satFat_g: 1.1
     carbs_g: 35.1
     fiber_g: 3.3
@@ -154,14 +154,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 29.6
+    nrf: 17.1
+    nr: 30.8
     lim: 13.7
     penalties:
       satFat: 2.5
@@ -181,11 +181,11 @@ nutrition:
     manganese: 49
     copper: 19
     selenium: 14
+    vitE: 13
     thiamin: 13
     niacin: 11
     magnesium: 11
     zinc: 11
-    vitE: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 96.8

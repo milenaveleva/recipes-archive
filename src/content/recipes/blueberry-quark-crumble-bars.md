@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 114.8
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -91,10 +91,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1441
+    energyKj: 1444
     protein_g: 12.3
-    fat_g: 14.6
-    satFat_g: 2.3
+    fat_g: 14.5
+    satFat_g: 2.4
     carbs_g: 44
     fiber_g: 4.4
     sugar_g: 12.6
@@ -115,14 +115,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
-    nr: 29.7
+    score: 3
+    band: low
+    nrf: 21.9
+    nr: 31.3
     lim: 9.4
     penalties:
       satFat: 3.4
@@ -133,13 +133,13 @@ nutrition:
       - name: "whole-grain spelt flour"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "low-fat quark"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 15
+    vitE: 21
     magnesium: 13
     iron: 12
     calcium: 10

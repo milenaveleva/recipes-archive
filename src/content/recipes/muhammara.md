@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 50 g walnuts
@@ -148,15 +148,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
+    energyKcal: 335
+    energyKj: 1402
     protein_g: 4.1
-    fat_g: 26.3
+    fat_g: 26.1
     satFat_g: 3.3
     carbs_g: 22.8
     fiber_g: 3.8
     sugar_g: 13.3
-    sodium_mg: 66
+    sodium_mg: 65
     availableCarb_g: 18.3
   glycemic:
     gi: 49
@@ -173,20 +173,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 66.8
+    nrf: 59.1
+    nr: 69.1
     lim: 10.1
     penalties:
       satFat: 4.9
       freeSugar: 4.3
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -200,18 +200,18 @@ nutrition:
   micronutrients:
     vitC: 111
     vitK: 49
+    vitE: 41
     copper: 34
     manganese: 33
-    vitE: 32
     vitB6: 23
     vitA: 19
-    iron: 15
     riboflavin: 14
+    iron: 14
     folate: 13
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 85.8
     ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,6 +243,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

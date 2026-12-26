@@ -89,7 +89,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 105
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 50 g baby spinach
@@ -120,11 +120,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
+    energyKcal: 303
+    energyKj: 1269
     protein_g: 4.9
-    fat_g: 26.8
-    satFat_g: 3.7
+    fat_g: 26.5
+    satFat_g: 3.8
     carbs_g: 13
     fiber_g: 5
     sugar_g: 5.5
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.015
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 49.1
+    nrf: 45.5
+    nr: 53.2
     lim: 7.7
     penalties:
       satFat: 6.2
@@ -168,17 +168,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 118
+    vitK: 117
     vitC: 44
-    vitE: 29
+    vitE: 43
     manganese: 24
     copper: 20
     folate: 17
     thiamin: 16
     riboflavin: 14
     vitB6: 14
-    iron: 12
     vitA: 11
+    iron: 11
     magnesium: 11
     niacin: 10
     potassium: 10
@@ -214,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

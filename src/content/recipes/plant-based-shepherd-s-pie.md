@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 21
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 245 ml oat milk, unsweetened
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic, finely chopped
@@ -170,9 +170,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 452
-    energyKj: 1890
+    energyKj: 1892
     protein_g: 10.6
-    fat_g: 10.4
+    fat_g: 10.3
     satFat_g: 1.5
     carbs_g: 82.5
     fiber_g: 11.3
@@ -196,13 +196,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 62.2
-    nr: 67.6
+    nrf: 63.1
+    nr: 68.5
     lim: 5.5
     penalties:
       satFat: 1.7
@@ -230,15 +230,15 @@ nutrition:
     niacin: 28
     magnesium: 27
     iron: 25
+    vitE: 23
     pantothenicAcid: 22
     phosphorus: 21
-    vitE: 18
     folate: 16
     riboflavin: 15
     zinc: 14
   processing:
     minimallyProcessedPct: 92.9
-    ultraProcessedPct: 6.2
+    ultraProcessedPct: 6.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

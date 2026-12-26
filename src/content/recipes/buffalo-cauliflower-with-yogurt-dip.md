@@ -92,7 +92,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp honey
@@ -129,10 +129,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1901
+    energyKcal: 455
+    energyKj: 1904
     protein_g: 14.6
-    fat_g: 19.6
+    fat_g: 19.4
     satFat_g: 3.8
     carbs_g: 59.6
     fiber_g: 10.6
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 49.2
-    nr: 60.9
+    nrf: 50.8
+    nr: 62.5
     lim: 11.7
     penalties:
       satFat: 4.2
@@ -183,9 +183,9 @@ nutrition:
     manganese: 101
     vitC: 85
     copper: 41
+    vitE: 38
     vitB6: 37
     pantothenicAcid: 32
-    vitE: 30
     thiamin: 28
     selenium: 28
     folate: 27
@@ -194,7 +194,7 @@ nutrition:
     riboflavin: 25
     zinc: 25
     niacin: 24
-    iron: 23
+    iron: 22
     potassium: 20
     choline: 17
     vitA: 14
@@ -230,6 +230,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -1,22 +1,20 @@
 /**
  * Recipe inflammatory-potential estimate: the score of the dish's pooled, cooked composition
  * (fii.ts scoreComposition — every ingredient's nutrients summed and read per 100 kcal, the
- * way the energy-adjusted DII scores a whole diet), plus a bounded aromatic credit
- * (aromatics.ts) for the spices whose bioactives no composition column carries, and small
- * capped penalties for dietary AGEs and ultra-processing (fii.ts ageAdjustment, upfAdjustment).
+ * way the energy-adjusted DII scores a whole diet), plus the aromatic term (aromatics.ts) for
+ * the spices whose bioactives no composition column carries, on the same weighted-sum scale.
  *
  * The five bands are fixed edges on the score axis (fii-parameters.json `bands`), symmetric
- * about its zero point: protective nutrients at the
- * average diet's density (Shivappa 2014 global means, approximated per kcal) and no free
- * sugar, saturated or industrial trans fat or sodium. The average diet itself reads about
- * +0.5 (mildly pro), because it exceeds the WHO saturated- and trans-fat limits. Labels are
- * relative — "anti-inflammatory" means a clearly better profile than that reference, never a
- * clinical category. Diet-level inflammation scores explain at most ~2 % of biomarker
- * variance (Lécuyer 2023), so this is an estimate for comparing dishes, not a prediction of
- * anyone's CRP.
+ * about its zero point: protective nutrients at the average diet's density (Shivappa 2014
+ * global means, approximated per kcal) and no free sugar, saturated or industrial trans fat.
+ * The average diet itself reads mildly pro, because it exceeds the WHO saturated- and
+ * trans-fat limits. Labels are relative — "anti-inflammatory" means a clearly better profile
+ * than that reference, never a clinical category. Diet-level inflammation scores explain at
+ * most ~2 % of biomarker variance (Lécuyer 2023), so this is an estimate for comparing dishes,
+ * not a prediction of anyone's CRP.
  */
 import { round, clamp } from './num';
-import { scoreComposition, ageAdjustment, upfAdjustment, bundledReference, PARAMS, type FiiItem, type FiiReference, type FiiParameters, type ParamContribution } from './fii';
+import { scoreComposition, bundledReference, PARAMS, type FiiItem, type FiiReference, type FiiParameters, type ParamContribution } from './fii';
 
 /** The five band edges on the score axis (fii-parameters.json `bands`). */
 export interface InflammationBandEdges {
@@ -37,7 +35,7 @@ export type InflammationBand =
   | 'pro-inflammatory';
 
 export interface Inflammation {
-  /** Pooled-composition score plus matrix and aromatic adjustments, rounded to 0.1, within −2…+2. */
+  /** Pooled-composition score plus the aromatic term, rounded to 0.1, within −2…+2. */
   score: number;
   band: InflammationBand;
   /** The aromatic adjustment already included in `score` (score units, < 0); absent when 0. */
@@ -47,11 +45,8 @@ export interface Inflammation {
 /** A dish score with the per-parameter breakdown behind it, for explanation and diagnostics. */
 export interface InflammationDetail extends Inflammation {
   contributions: ParamContribution[];
-  matrixDelta: number;
-  /** Dietary-AGE penalty included in `score` (fii.ts ageAdjustment). */
-  ageAdjustment: number;
-  /** Ultra-processing penalty included in `score` (fii.ts upfAdjustment). */
-  upfAdjustment: number;
+  /** The composition score before the aromatic term (fii.ts scoreComposition). */
+  composition: number;
   coverage: number;
 }
 
@@ -81,16 +76,12 @@ export function computeInflammationDetail(
   const s = scoreComposition(items, ref, params);
   if (!s) return null;
   const adj = Number.isFinite(aromaticAdjustment) && aromaticAdjustment < 0 ? aromaticAdjustment : 0;
-  const age = ageAdjustment(items, params);
-  const upf = upfAdjustment(items, params);
-  const score = clamp(round(s.composition + s.matrixDelta + age + upf + adj, 1), -2, 2) || 0;
+  const score = clamp(round(s.composition + adj, 1), -2, 2) || 0;
   const result: InflammationDetail = {
     score,
     band: inflammationBandOf(score),
     contributions: s.contributions,
-    matrixDelta: s.matrixDelta,
-    ageAdjustment: age,
-    upfAdjustment: upf,
+    composition: s.composition,
     coverage: s.coverage,
   };
   if (adj < 0) result.aromaticAdjustment = adj;

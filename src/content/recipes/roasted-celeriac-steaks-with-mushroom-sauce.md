@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp sunflower oil
@@ -122,15 +122,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1663
+    energyKcal: 398
+    energyKj: 1665
     protein_g: 8
-    fat_g: 28.7
+    fat_g: 28.6
     satFat_g: 3.5
     carbs_g: 31.6
     fiber_g: 5.8
     sugar_g: 7.7
-    sodium_mg: 444
+    sodium_mg: 443
     availableCarb_g: 20.3
   glycemic:
     gi: 17
@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.34
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 50.5
+    nrf: 42.4
+    nr: 51.7
     lim: 9.3
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "celeriac roots"
@@ -174,7 +174,7 @@ nutrition:
   micronutrients:
     vitK: 149
     copper: 71
-    vitE: 62
+    vitE: 67
     riboflavin: 40
     selenium: 40
     pantothenicAcid: 39
@@ -186,12 +186,12 @@ nutrition:
     vitC: 25
     thiamin: 18
     zinc: 18
-    iron: 17
     magnesium: 17
+    iron: 16
     folate: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 80.1
+    minimallyProcessedPct: 80.2
     ultraProcessedPct: 19.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,6 +221,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

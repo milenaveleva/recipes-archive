@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g smoked parenyica cheese, finely grated
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 726
-    energyKj: 3036
+    energyKj: 3039
     protein_g: 34.4
-    fat_g: 31.7
+    fat_g: 31.6
     satFat_g: 10.4
     carbs_g: 76.6
     fiber_g: 10.4
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 47.5
+    nrf: 35.4
+    nr: 48.4
     lim: 13.1
     penalties:
       satFat: 7.2
@@ -193,12 +193,12 @@ nutrition:
     riboflavin: 35
     magnesium: 35
     zinc: 35
+    vitE: 34
     thiamin: 34
     niacin: 33
     pantothenicAcid: 31
     iron: 29
     potassium: 28
-    vitE: 26
     choline: 25
     vitB12: 23
     folate: 22
@@ -235,6 +235,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

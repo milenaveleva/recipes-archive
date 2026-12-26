@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground rosemary
@@ -112,15 +112,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 833
-    energyKj: 3484
+    energyKcal: 834
+    energyKj: 3489
     protein_g: 29.7
-    fat_g: 50.1
+    fat_g: 49.8
     satFat_g: 20
     carbs_g: 72.2
     fiber_g: 11.3
     sugar_g: 10.3
-    sodium_mg: 611
+    sodium_mg: 610
     availableCarb_g: 60.3
   glycemic:
     gi: 65
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 47.4
+    nrf: 33.4
+    nr: 48.7
     lim: 15.3
     penalties:
       satFat: 12
@@ -174,17 +174,17 @@ nutrition:
     potassium: 52
     folate: 45
     zinc: 43
+    vitE: 41
     calcium: 40
     thiamin: 39
     manganese: 39
     selenium: 36
-    iron: 33
+    iron: 32
     magnesium: 32
-    vitE: 29
     vitB12: 27
     choline: 26
   processing:
-    minimallyProcessedPct: 64.2
+    minimallyProcessedPct: 64.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

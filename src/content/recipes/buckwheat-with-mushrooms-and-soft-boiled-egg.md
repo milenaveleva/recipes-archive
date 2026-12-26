@@ -26,7 +26,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -95,7 +95,7 @@ nutrition:
     energyKcal: 396
     energyKj: 1656
     protein_g: 14.4
-    fat_g: 11
+    fat_g: 10.9
     satFat_g: 2.1
     carbs_g: 65.8
     fiber_g: 9.3
@@ -117,18 +117,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 38.4
-    nr: 42.4
+    nrf: 38.8
+    nr: 42.8
     lim: 4
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -154,7 +154,7 @@ nutrition:
     vitB6: 24
     choline: 21
     thiamin: 20
-    vitE: 16
+    vitE: 18
     iron: 16
     folate: 15
     potassium: 12
@@ -188,6 +188,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

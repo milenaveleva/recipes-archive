@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 3.5
     milliliters: 3.69669
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tomato
@@ -100,9 +100,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 401
-    energyKj: 1676
+    energyKj: 1677
     protein_g: 15.2
-    fat_g: 26.3
+    fat_g: 26.2
     satFat_g: 7.5
     carbs_g: 28.2
     fiber_g: 7.6
@@ -124,15 +124,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 50.5
+    nrf: 37.5
+    nr: 50.9
     lim: 13.4
     penalties:
       satFat: 9.4
@@ -154,8 +154,8 @@ nutrition:
     pantothenicAcid: 42
     copper: 39
     riboflavin: 34
+    vitE: 31
     vitC: 30
-    vitE: 29
     folate: 29
     choline: 29
     vitB6: 28

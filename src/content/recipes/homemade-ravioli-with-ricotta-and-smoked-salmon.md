@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 250 g ricotta
@@ -118,10 +118,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3048
+    energyKcal: 729
+    energyKj: 3049
     protein_g: 44.9
-    fat_g: 30.9
+    fat_g: 30.8
     satFat_g: 12.1
     carbs_g: 70.9
     fiber_g: 9.9
@@ -143,15 +143,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 66.4
+    nrf: 51.3
+    nr: 66.8
     lim: 15.5
     penalties:
       satFat: 8.3
@@ -181,9 +181,9 @@ nutrition:
     phosphorus: 43
     choline: 42
     vitC: 41
+    vitE: 39
     calcium: 37
     potassium: 36
-    vitE: 35
     vitB6: 35
     pantothenicAcid: 33
     zinc: 33

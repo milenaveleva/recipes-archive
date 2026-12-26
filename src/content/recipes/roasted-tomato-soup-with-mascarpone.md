@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 g basil, fresh
@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g mascarpone
@@ -148,15 +148,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 914
-    energyKj: 3823
+    energyKcal: 916
+    energyKj: 3833
     protein_g: 19
-    fat_g: 75.9
-    satFat_g: 23.2
+    fat_g: 75.3
+    satFat_g: 23.3
     carbs_g: 44.4
     fiber_g: 8.1
     sugar_g: 22.9
-    sodium_mg: 506
+    sodium_mg: 505
     availableCarb_g: 36.3
   glycemic:
     gi: 47
@@ -173,16 +173,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 37.8
-    lim: 17.2
+    nrf: 23.3
+    nr: 40.4
+    lim: 17.1
     penalties:
       satFat: 12.7
       freeSugar: 2
@@ -198,8 +198,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 113
-    vitE: 71
+    vitK: 112
+    vitE: 98
     manganese: 63
     vitC: 60
     copper: 50
@@ -213,13 +213,13 @@ nutrition:
     niacin: 24
     magnesium: 24
     riboflavin: 23
-    iron: 22
     zinc: 21
     pantothenicAcid: 20
     vitB12: 20
+    iron: 20
     folate: 18
   processing:
-    minimallyProcessedPct: 61.2
+    minimallyProcessedPct: 61.3
     ultraProcessedPct: 8.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -250,6 +250,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

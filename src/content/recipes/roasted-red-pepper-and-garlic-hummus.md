@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp Greek yogurt
@@ -105,10 +105,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 950
+    energyKcal: 228
+    energyKj: 953
     protein_g: 6.9
-    fat_g: 14
+    fat_g: 13.9
     satFat_g: 2
     carbs_g: 20.5
     fiber_g: 3.9
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 58.5
+    nrf: 55.7
+    nr: 60.6
     lim: 4.9
     penalties:
       satFat: 4.4
@@ -147,7 +147,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "chickpeas"
         pct: 36
       - name: "tahini"
@@ -158,11 +158,11 @@ nutrition:
     vitC: 55
     manganese: 51
     copper: 23
+    vitE: 21
     folate: 19
     vitB6: 17
-    vitE: 15
     thiamin: 13
-    iron: 12
+    iron: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 100
@@ -195,6 +195,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

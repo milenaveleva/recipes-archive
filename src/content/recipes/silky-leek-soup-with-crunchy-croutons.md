@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 slices whole-wheat sandwich bread
@@ -76,9 +76,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 214
-    energyKj: 895
+    energyKj: 897
     protein_g: 4.4
-    fat_g: 12.4
+    fat_g: 12.3
     satFat_g: 1.7
     carbs_g: 22.9
     fiber_g: 2.8
@@ -100,15 +100,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.5
-    nr: 46.3
+    nrf: 27.6
+    nr: 48.3
     lim: 20.8
     penalties:
       satFat: 4.1
@@ -127,7 +126,7 @@ nutrition:
   micronutrients:
     vitK: 43
     manganese: 34
-    vitE: 22
+    vitE: 27
     copper: 20
     vitB6: 17
     iron: 14
@@ -137,8 +136,8 @@ nutrition:
     vitC: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 67.5
+    ultraProcessedPct: 27.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -166,11 +165,11 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

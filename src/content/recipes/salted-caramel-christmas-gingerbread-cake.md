@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 49
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -118,7 +118,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 150 g honey
@@ -162,15 +162,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2915
+    energyKcal: 698
+    energyKj: 2918
     protein_g: 10.5
-    fat_g: 39.8
+    fat_g: 39.6
     satFat_g: 11.9
     carbs_g: 78.8
     fiber_g: 3.9
     sugar_g: 53.8
-    sodium_mg: 118
+    sodium_mg: 117
     availableCarb_g: 74.9
   glycemic:
     gi: 62
@@ -187,14 +187,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.3
-    nr: 20.7
+    nrf: -2.2
+    nr: 21.8
     lim: 24
     penalties:
       satFat: 8.5
@@ -212,22 +212,22 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 64
-    vitE: 46
+    vitE: 54
     copper: 32
     phosphorus: 21
     vitA: 19
     selenium: 19
     magnesium: 17
     zinc: 16
-    vitK: 13
     thiamin: 13
-    iron: 13
+    vitK: 12
+    iron: 12
     riboflavin: 11
     niacin: 11
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 67.1
-    ultraProcessedPct: 16.4
+    ultraProcessedPct: 16.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -254,6 +254,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

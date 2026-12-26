@@ -48,7 +48,7 @@ ingredients:
     note: for greasing the dish
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -122,14 +122,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.8
-    nr: 30.3
+    nrf: 9.9
+    nr: 30.4
     lim: 20.5
     penalties:
       satFat: 3.7
@@ -146,7 +146,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 15
+    vitE: 16
     manganese: 15
     selenium: 14
     choline: 11

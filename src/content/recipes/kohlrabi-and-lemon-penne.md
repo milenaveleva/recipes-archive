@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch chilli flakes
@@ -111,10 +111,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2018
+    energyKcal: 483
+    energyKj: 2021
     protein_g: 18.5
-    fat_g: 18
+    fat_g: 17.9
     satFat_g: 3.9
     carbs_g: 68
     fiber_g: 10.2
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 49.2
+    nrf: 44.7
+    nr: 50.5
     lim: 5.7
     penalties:
       satFat: 4.1
@@ -172,15 +172,15 @@ nutrition:
     zinc: 26
     vitB6: 24
     thiamin: 23
+    vitE: 22
     pantothenicAcid: 18
     iron: 17
     riboflavin: 16
     calcium: 16
-    vitE: 15
     folate: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 89.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,6 +212,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

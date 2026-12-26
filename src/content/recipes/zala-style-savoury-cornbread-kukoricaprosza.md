@@ -58,7 +58,7 @@ ingredients:
     note: for greasing the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 533
-    energyKj: 2229
+    energyKj: 2230
     protein_g: 22.2
-    fat_g: 23.4
+    fat_g: 23.3
     satFat_g: 9.4
     carbs_g: 60.3
     fiber_g: 7.3
@@ -139,12 +139,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.7
-    nr: 33.9
+    nrf: 19.3
+    nr: 34.5
     lim: 15.2
     penalties:
       satFat: 8.8
@@ -177,9 +177,9 @@ nutrition:
     vitK: 19
     iron: 19
     choline: 17
+    vitE: 15
     vitA: 13
     folate: 13
-    vitE: 12
     potassium: 11
   processing:
     minimallyProcessedPct: 76.8
@@ -211,6 +211,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

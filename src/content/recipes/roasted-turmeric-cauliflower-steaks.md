@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground turmeric
@@ -78,7 +78,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 101
-    energyKj: 422
+    energyKj: 423
     protein_g: 6.2
     fat_g: 3.8
     satFat_g: 0.6
@@ -102,15 +102,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.46
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 10
     band: excellent
-    nrf: 182.3
-    nr: 186.1
+    nrf: 183.7
+    nr: 187.4
     lim: 3.7
     penalties:
       satFat: 2.9
@@ -126,7 +126,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 130
-    vitK: 42
+    vitK: 41
     pantothenicAcid: 34
     folate: 34
     vitB6: 30
@@ -171,6 +171,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

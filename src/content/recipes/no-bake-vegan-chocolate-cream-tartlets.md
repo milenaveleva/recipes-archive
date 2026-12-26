@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: microwaved
   - raw: 400 ml coconut cream
@@ -108,7 +108,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 304
-    energyKj: 1271
+    energyKj: 1272
     protein_g: 4.7
     fat_g: 23.5
     satFat_g: 13.7
@@ -132,14 +132,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.3
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.6
-    nr: 24.4
+    nrf: -0.2
+    nr: 24.9
     lim: 25
     penalties:
       satFat: 22.6
@@ -161,7 +161,7 @@ nutrition:
     manganese: 34
     magnesium: 16
     iron: 14
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 66.7
     ultraProcessedPct: 16.4
@@ -188,6 +188,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

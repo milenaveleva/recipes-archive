@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 75 g honey
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 183
-    energyKj: 765
+    energyKj: 766
     protein_g: 1.8
-    fat_g: 5.7
+    fat_g: 5.6
     satFat_g: 0.8
     carbs_g: 34
     fiber_g: 3.1
@@ -137,14 +137,14 @@ nutrition:
     version: "2023"
     coverage: 0.73
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 39.3
+    nrf: 24.5
+    nr: 40.6
     lim: 16.1
     penalties:
       satFat: 3
@@ -152,17 +152,18 @@ nutrition:
       sodium: 0
     coverage: 0.73
     energySources:
+      - name: "extra virgin olive oil"
+        pct: 25
       - name: "honey"
         pct: 24
-      - name: "extra virgin olive oil"
-        pct: 24
       - name: "navel oranges"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 33
     manganese: 14
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -190,6 +191,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

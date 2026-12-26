@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g feta
@@ -96,14 +96,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 219
-    energyKj: 916
+    energyKj: 917
     protein_g: 8.8
     fat_g: 13.3
     satFat_g: 4.6
     carbs_g: 20.1
     fiber_g: 3.4
     sugar_g: 9.8
-    sodium_mg: 468
+    sodium_mg: 467
     availableCarb_g: 16.8
   glycemic:
     gi: 63
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 0.37
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 1
     band: poor
-    nrf: -2.6
-    nr: 34.8
+    nrf: -1.5
+    nr: 35.9
     lim: 37.4
     penalties:
       satFat: 28
@@ -141,7 +141,7 @@ nutrition:
       - name: "feta"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,7 +156,7 @@ nutrition:
     copper: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 67.7
     ultraProcessedPct: 1.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,6 +186,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 1 tsp dried oregano
@@ -108,11 +108,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
+    energyKcal: 591
+    energyKj: 2473
     protein_g: 47.4
-    fat_g: 22.4
-    satFat_g: 5.8
+    fat_g: 22.2
+    satFat_g: 5.9
     carbs_g: 55.3
     fiber_g: 5.4
     sugar_g: 16.8
@@ -133,15 +133,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 54
+    nrf: 43.1
+    nr: 55.1
     lim: 12
     penalties:
       satFat: 5
@@ -160,10 +160,10 @@ nutrition:
   micronutrients:
     selenium: 76
     manganese: 63
+    vitE: 44
     vitB12: 39
     iron: 38
     magnesium: 38
-    vitE: 37
     riboflavin: 37
     calcium: 35
     copper: 34
@@ -208,6 +208,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

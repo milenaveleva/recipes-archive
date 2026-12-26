@@ -74,7 +74,7 @@ ingredients:
     note: for the squash and the pesto
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 140 g sun-dried tomatoes in oil, drained
@@ -116,10 +116,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2576
+    energyKcal: 617
+    energyKj: 2580
     protein_g: 12.2
-    fat_g: 46.9
+    fat_g: 46.6
     satFat_g: 7.4
     carbs_g: 46.6
     fiber_g: 10.3
@@ -143,18 +143,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 45
+    nrf: 38
+    nr: 46.6
     lim: 8.5
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -168,7 +168,7 @@ nutrition:
   micronutrients:
     manganese: 92
     copper: 67
-    vitE: 54
+    vitE: 65
     vitC: 50
     niacin: 40
     pantothenicAcid: 39
@@ -181,11 +181,11 @@ nutrition:
     phosphorus: 23
     zinc: 23
     calcium: 21
-    iron: 21
+    iron: 20
     folate: 18
     vitA: 11
   processing:
-    minimallyProcessedPct: 51.8
+    minimallyProcessedPct: 51.7
     ultraProcessedPct: 12.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

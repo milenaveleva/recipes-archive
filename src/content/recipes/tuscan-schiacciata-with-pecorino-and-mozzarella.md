@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for the tin
@@ -90,7 +90,7 @@ ingredients:
     note: for the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -105,15 +105,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3374
+    energyKcal: 807
+    energyKj: 3377
     protein_g: 32.3
-    fat_g: 34.7
-    satFat_g: 12.6
+    fat_g: 34.5
+    satFat_g: 12.7
     carbs_g: 91.3
     fiber_g: 13.9
     sugar_g: 2
-    sodium_mg: 790
+    sodium_mg: 789
     availableCarb_g: 77.4
   glycemic:
     gi: 70
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.8
-    nr: 33.3
+    nrf: 21.8
+    nr: 34.2
     lim: 12.5
     penalties:
       satFat: 7.8
@@ -163,16 +163,15 @@ nutrition:
     phosphorus: 43
     niacin: 42
     calcium: 34
-    iron: 29
+    vitE: 30
     folate: 28
+    iron: 28
     riboflavin: 26
-    vitE: 22
     vitB6: 21
     pantothenicAcid: 15
     vitA: 13
     vitB12: 12
     potassium: 12
-    vitK: 10
   processing:
     minimallyProcessedPct: 75.4
     ultraProcessedPct: 0

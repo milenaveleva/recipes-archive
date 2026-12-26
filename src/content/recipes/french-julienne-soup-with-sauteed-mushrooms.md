@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp extra virgin olive oil
@@ -106,7 +106,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 13.7
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp thyme
@@ -131,10 +131,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
+    energyKcal: 158
+    energyKj: 660
     protein_g: 4.5
-    fat_g: 9.5
+    fat_g: 9.4
     satFat_g: 1.4
     carbs_g: 16.5
     fiber_g: 2.8
@@ -156,20 +156,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.015
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 80
+    nrf: 55.2
+    nr: 82.6
     lim: 27.5
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 0.7
-      sodium: 22.5
+      sodium: 22.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -190,16 +190,16 @@ nutrition:
     niacin: 27
     manganese: 19
     vitC: 18
+    vitE: 18
     vitB6: 17
     thiamin: 16
     potassium: 16
     folate: 14
-    vitE: 13
     phosphorus: 13
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

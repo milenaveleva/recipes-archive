@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 49 g honey
@@ -71,7 +71,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 84
-    energyKj: 351
+    energyKj: 352
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.1
@@ -95,14 +95,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 4.5
-    nr: 27.6
+    nrf: 6.1
+    nr: 29.3
     lim: 23.2
     penalties:
       satFat: 6.3
@@ -148,6 +148,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

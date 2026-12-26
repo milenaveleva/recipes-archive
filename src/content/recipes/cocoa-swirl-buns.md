@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 90 g honey
@@ -137,8 +137,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 805
+    energyKcal: 193
+    energyKj: 806
     protein_g: 4.7
     fat_g: 7.1
     satFat_g: 1.4
@@ -162,14 +162,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 27.7
+    nrf: 16.8
+    nr: 29
     lim: 12.2
     penalties:
       satFat: 3.6

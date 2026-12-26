@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 266 g honey
@@ -86,7 +86,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 203
-    energyKj: 848
+    energyKj: 849
     protein_g: 2
     fat_g: 12.2
     satFat_g: 4.1
@@ -110,14 +110,14 @@ nutrition:
     version: "2023"
     coverage: 0.8
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 15.3
+    nrf: -4.1
+    nr: 17
     lim: 21.1
     penalties:
       satFat: 10.1
@@ -126,7 +126,7 @@ nutrition:
     coverage: 0.8
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "semisweet chocolate chunks"
         pct: 21
       - name: "brown rice flour"
@@ -135,6 +135,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 22
+    vitE: 11
   processing:
     minimallyProcessedPct: 78.9
     ultraProcessedPct: 21.1

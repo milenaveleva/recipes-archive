@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 27 g brown rice flour
@@ -128,7 +128,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 120 ml almond milk, unsweetened, at room temperature
@@ -164,14 +164,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 258
-    energyKj: 1078
+    energyKj: 1080
     protein_g: 3
-    fat_g: 14
+    fat_g: 13.8
     satFat_g: 2.2
     carbs_g: 31.8
     fiber_g: 1.7
     sugar_g: 12.2
-    sodium_mg: 84
+    sodium_mg: 83
     availableCarb_g: 30
   glycemic:
     gi: 63
@@ -188,23 +188,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 27.5
+    nrf: 15.4
+    nr: 29.8
     lim: 14.4
     penalties:
       satFat: 4.2
-      freeSugar: 8.8
+      freeSugar: 8.7
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "brown rice flour"
         pct: 32
       - name: "honey"
@@ -213,8 +213,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 45
+    vitE: 23
     vitA: 19
-    vitE: 16
     phosphorus: 14
     vitB6: 11
     copper: 10

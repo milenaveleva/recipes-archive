@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 g plant-based sour cream
@@ -111,14 +111,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 200
-    energyKj: 836
+    energyKj: 838
     protein_g: 7.8
-    fat_g: 8.1
+    fat_g: 8
     satFat_g: 1.1
     carbs_g: 27.1
     fiber_g: 7.2
     sugar_g: 10.6
-    sodium_mg: 434
+    sodium_mg: 433
     availableCarb_g: 19.5
   glycemic:
     gi: 31
@@ -135,18 +135,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 9
     band: excellent
-    nrf: 116.4
-    nr: 128.9
+    nrf: 117.8
+    nr: 130.3
     lim: 12.5
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.3
       sodium: 9.4
     coverage: 1
@@ -169,9 +169,9 @@ nutrition:
     potassium: 20
     thiamin: 15
     magnesium: 15
+    vitE: 14
     folate: 12
     phosphorus: 12
-    vitE: 11
     niacin: 11
     iron: 10
   processing:
@@ -207,6 +207,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

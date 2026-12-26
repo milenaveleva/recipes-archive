@@ -24,7 +24,7 @@ ingredients:
     note: about 24
     grams: 202.5
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -34,7 +34,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -125,11 +125,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1304
+    energyKcal: 313
+    energyKj: 1308
     protein_g: 4.4
-    fat_g: 27.3
-    satFat_g: 4.7
+    fat_g: 27.1
+    satFat_g: 4.8
     carbs_g: 14.6
     fiber_g: 0.9
     sugar_g: 7.2
@@ -150,14 +150,14 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.2
-    nr: 18.3
+    nrf: 10
+    nr: 21
     lim: 11
     penalties:
       satFat: 7.6
@@ -174,13 +174,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 27
+    vitE: 36
     manganese: 12
     copper: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 13
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

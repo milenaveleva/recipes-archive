@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -140,10 +140,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1014
+    energyKcal: 243
+    energyKj: 1015
     protein_g: 7.7
-    fat_g: 10.8
+    fat_g: 10.7
     satFat_g: 1.7
     carbs_g: 31.8
     fiber_g: 8
@@ -165,20 +165,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 9
     band: excellent
-    nrf: 116.1
-    nr: 131.3
-    lim: 15.2
+    nrf: 117.1
+    nr: 132.2
+    lim: 15.1
     penalties:
       satFat: 3.4
       freeSugar: 0.4
-      sodium: 11.4
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "carrots"
@@ -197,9 +197,9 @@ nutrition:
     vitC: 26
     vitB6: 22
     magnesium: 22
+    vitE: 19
     thiamin: 18
     niacin: 18
-    vitE: 17
     potassium: 17
     phosphorus: 16
     riboflavin: 14

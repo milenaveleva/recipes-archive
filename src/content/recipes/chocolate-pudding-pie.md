@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -176,9 +176,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 286
-    energyKj: 1195
+    energyKj: 1196
     protein_g: 4.3
-    fat_g: 19.8
+    fat_g: 19.7
     satFat_g: 3.6
     carbs_g: 24.2
     fiber_g: 1.5
@@ -200,14 +200,14 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 25.3
+    nrf: 16.8
+    nr: 26.5
     lim: 9.7
     penalties:
       satFat: 6.3
@@ -220,17 +220,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "brown rice flour"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
-    vitE: 30
+    vitE: 34
     copper: 21
     magnesium: 11
   processing:
-    minimallyProcessedPct: 54.5
-    ultraProcessedPct: 45.5
+    minimallyProcessedPct: 54.6
+    ultraProcessedPct: 45.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -257,6 +257,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

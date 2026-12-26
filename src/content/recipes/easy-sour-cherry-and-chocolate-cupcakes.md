@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 280 g whole-wheat flour
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 297
-    energyKj: 1242
+    energyKj: 1243
     protein_g: 5.2
-    fat_g: 16
+    fat_g: 15.9
     satFat_g: 6.2
     carbs_g: 34.4
     fiber_g: 4
@@ -137,18 +137,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 28.2
+    nrf: 5.6
+    nr: 28.9
     lim: 23.3
     penalties:
       satFat: 10.4
-      freeSugar: 11.7
+      freeSugar: 11.6
       sodium: 1.2
     coverage: 1
     energySources:
@@ -165,10 +165,10 @@ nutrition:
     manganese: 42
     iron: 18
     magnesium: 17
+    vitE: 13
     zinc: 12
     selenium: 12
     phosphorus: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 52.1
     ultraProcessedPct: 47.9
@@ -198,6 +198,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

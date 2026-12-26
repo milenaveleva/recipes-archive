@@ -19,6 +19,7 @@ import {
   dataSourcesFor as dataSourcesForShared,
   fodmapFor,
   NATIONAL_TABLE_CREDITS,
+  bioactiveTable,
 } from '../../core/recipeScore';
 import { PARAMS, type Prep } from '../../core/fii';
 import { linePrep, recipePrep, takesPrep } from '../../core/prep';
@@ -35,6 +36,7 @@ import type { ExtractedRecipe } from '../../core/types';
 import foodsUrl from '../../data/usda-foods.json?url';
 import foodScoringData from '../../data/food-scoring.json';
 import polyphenolData from '../../data/polyphenols.json';
+import betaCaroteneData from '../../data/beta-carotene.json';
 import fodmapData from '../../data/fodmap.json';
 import { storedFodmap, type FodmapTable } from '../../core/fodmap';
 
@@ -78,10 +80,10 @@ interface FoodScoring {
 }
 const FOOD_SCORING = foodScoringData as Record<string, FoodScoring>;
 
-/** Polyphenol subclasses (mg/100g) per fdcId, merged into nutrients for the inflammation score. */
-const POLYPHENOLS = polyphenolData as unknown as PolyphenolTable;
+/** Polyphenol subclasses (mg/100g) and β-carotene (µg/100g) per fdcId, merged into nutrients for the inflammation score. */
+const POLYPHENOLS = bioactiveTable(polyphenolData, betaCaroteneData);
 
-/** Per-100g nutrients for a matched food, with its polyphenol subclasses merged in.
+/** Per-100g nutrients for a matched food, with its polyphenol subclasses and β-carotene merged in.
  *  The FVL heuristic + polyphenol merge live in core/recipeScore.ts so the authoring
  *  island and the rescorer/reproducibility check assemble every score identically. */
 function nutrientsFor(food: FoodRecord | undefined): NutrientVector | null {

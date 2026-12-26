@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -132,15 +132,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2775
+    energyKcal: 664
+    energyKj: 2778
     protein_g: 24
-    fat_g: 27.8
+    fat_g: 27.7
     satFat_g: 4.9
     carbs_g: 88.5
     fiber_g: 15.3
     sugar_g: 17.3
-    sodium_mg: 195
+    sodium_mg: 194
     availableCarb_g: 73.1
   glycemic:
     gi: 57
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 53.9
-    nr: 59.3
+    nrf: 54.8
+    nr: 60.2
     lim: 5.4
     penalties:
       satFat: 3.7
@@ -174,7 +174,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 18
       - name: "walnuts"
@@ -194,10 +194,10 @@ nutrition:
     thiamin: 35
     vitB6: 32
     iron: 32
+    vitE: 28
     folate: 26
     pantothenicAcid: 25
     riboflavin: 22
-    vitE: 21
     calcium: 21
     selenium: 19
     choline: 14

@@ -41,7 +41,7 @@ ingredients:
     note: for brushing
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 ml water
@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -128,15 +128,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1232
+    energyKcal: 295
+    energyKj: 1236
     protein_g: 7.1
-    fat_g: 25.1
+    fat_g: 24.8
     satFat_g: 3.6
     carbs_g: 16.4
     fiber_g: 6.7
     sugar_g: 5.7
-    sodium_mg: 112
+    sodium_mg: 111
     availableCarb_g: 6.2
   glycemic:
     gi: 14
@@ -153,15 +153,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 77.6
-    nr: 85.6
+    nrf: 80.8
+    nr: 88.8
     lim: 8
     penalties:
       satFat: 6.1
@@ -181,15 +181,15 @@ nutrition:
     vitC: 130
     vitK: 102
     folate: 35
+    vitE: 34
     pantothenicAcid: 32
     vitB6: 28
-    vitE: 24
     copper: 22
     manganese: 22
     choline: 20
     potassium: 18
-    iron: 17
     thiamin: 16
+    iron: 16
     riboflavin: 14
     magnesium: 13
     phosphorus: 12

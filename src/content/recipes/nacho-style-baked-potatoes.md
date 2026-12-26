@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 avocado, diced
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -138,9 +138,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 738
-    energyKj: 3087
+    energyKj: 3088
     protein_g: 17.2
-    fat_g: 26.6
+    fat_g: 26.5
     satFat_g: 4.6
     carbs_g: 115.7
     fiber_g: 17.7
@@ -162,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 57.9
+    nrf: 54.7
+    nr: 58.3
     lim: 3.6
     penalties:
       satFat: 3.1
@@ -201,8 +201,8 @@ nutrition:
     phosphorus: 40
     iron: 35
     zinc: 31
+    vitE: 26
     riboflavin: 24
-    vitE: 23
     choline: 16
     selenium: 12
   processing:

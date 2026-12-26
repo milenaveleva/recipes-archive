@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp toasted sesame oil
@@ -147,10 +147,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 541
-    energyKj: 2263
+    energyKcal: 542
+    energyKj: 2266
     protein_g: 9.2
-    fat_g: 36.7
+    fat_g: 36.5
     satFat_g: 9.2
     carbs_g: 51
     fiber_g: 9.3
@@ -172,19 +172,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.3
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 60.2
-    nr: 74.4
-    lim: 14.2
+    nrf: 61
+    nr: 75.5
+    lim: 14.6
     penalties:
       satFat: 8.5
-      freeSugar: 0.4
+      freeSugar: 0.7
       sodium: 5.3
     coverage: 1
     energySources:
@@ -201,8 +201,8 @@ nutrition:
     thiamin: 72
     manganese: 64
     vitC: 52
+    vitE: 47
     copper: 44
-    vitE: 40
     magnesium: 39
     vitB6: 31
     niacin: 29
@@ -247,6 +247,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

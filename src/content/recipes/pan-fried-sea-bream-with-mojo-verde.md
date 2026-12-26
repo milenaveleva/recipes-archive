@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g coriander, fresh
@@ -112,11 +112,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3013
+    energyKcal: 721
+    energyKj: 3018
     protein_g: 48.4
-    fat_g: 41.1
-    satFat_g: 6.3
+    fat_g: 40.8
+    satFat_g: 6.4
     carbs_g: 41.5
     fiber_g: 4.7
     sugar_g: 1.8
@@ -139,13 +139,13 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 59.4
+    nrf: 55.9
+    nr: 61.1
     lim: 5.2
     penalties:
       satFat: 4.4
@@ -167,15 +167,15 @@ nutrition:
     vitC: 141
     vitB6: 124
     niacin: 117
+    vitE: 57
     phosphorus: 53
     potassium: 52
-    vitE: 43
     magnesium: 33
     thiamin: 32
     folate: 26
     vitD: 25
-    iron: 25
     riboflavin: 24
+    iron: 24
     zinc: 19
     pantothenicAcid: 16
     selenium: 15
@@ -214,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 2.2
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ¼ cup cauliflower mashed potatoes
@@ -103,15 +103,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 9
     band: excellent
-    nrf: 89.3
-    nr: 91.6
+    nrf: 89.7
+    nr: 92
     lim: 2.3
     penalties:
       satFat: 1.4
@@ -141,8 +141,8 @@ nutrition:
     manganese: 17
     zinc: 13
     folate: 12
-    vitK: 11
     choline: 11
+    vitK: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -176,6 +176,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

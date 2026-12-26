@@ -23,7 +23,7 @@ ingredients:
     note: for the layers
     grams: 104.6
     milliliters: 114.5977
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 105 g honey
@@ -89,7 +89,7 @@ ingredients:
     note: for the chocolate filling
     grams: 337.5
     milliliters: 369.66999999999996
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 35 g cocoa powder, for the chocolate filling
@@ -160,15 +160,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3378
+    energyKcal: 809
+    energyKj: 3386
     protein_g: 11.3
-    fat_g: 50
+    fat_g: 49.5
     satFat_g: 9.2
     carbs_g: 82.9
     fiber_g: 7.6
     sugar_g: 42.7
-    sodium_mg: 196
+    sodium_mg: 195
     availableCarb_g: 75.3
   glycemic:
     gi: 63
@@ -185,19 +185,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 4.2
-    nr: 21.3
+    nrf: 6.4
+    nr: 23.6
     lim: 17.1
     penalties:
       satFat: 5.7
       freeSugar: 10.4
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -211,10 +211,10 @@ nutrition:
   micronutrients:
     manganese: 100
     copper: 77
-    vitE: 50
+    vitE: 69
     selenium: 30
     magnesium: 28
-    iron: 24
+    iron: 23
     zinc: 23
     phosphorus: 22
     vitK: 21
@@ -252,6 +252,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

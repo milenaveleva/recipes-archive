@@ -32,7 +32,7 @@ ingredients:
     note: for brushing
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 pinches ground sweet paprika
@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -118,7 +118,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 372
-    energyKj: 1555
+    energyKj: 1556
     protein_g: 13.3
     fat_g: 22.5
     satFat_g: 9.6
@@ -142,15 +142,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 34.3
+    nrf: 15.3
+    nr: 35.1
     lim: 19.8
     penalties:
       satFat: 13
@@ -176,12 +176,12 @@ nutrition:
     folate: 19
     copper: 19
     niacin: 17
+    vitE: 15
     magnesium: 14
     vitA: 13
-    vitE: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 17.2
+    minimallyProcessedPct: 17.3
     ultraProcessedPct: 4.9
     band: moderately-processed
     method: NOVA (energy-weighted)

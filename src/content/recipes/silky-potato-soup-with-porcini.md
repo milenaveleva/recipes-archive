@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1.5 tbsp extra virgin olive oil, for the porcini
@@ -56,7 +56,7 @@ ingredients:
     note: for the porcini
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1000 ml vegetable broth
@@ -97,10 +97,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
+    energyKcal: 334
+    energyKj: 1396
     protein_g: 5.4
-    fat_g: 24.7
+    fat_g: 24.5
     satFat_g: 3.3
     carbs_g: 24.3
     fiber_g: 3.1
@@ -122,16 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 35.8
-    lim: 15.3
+    nrf: 22.9
+    nr: 38.2
+    lim: 15.2
     penalties:
       satFat: 5
       freeSugar: 0.3
@@ -147,12 +146,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 34
+    vitE: 43
     copper: 28
     vitB6: 24
     vitC: 21
     pantothenicAcid: 21
-    vitK: 19
+    vitK: 18
     thiamin: 15
     niacin: 15
     manganese: 15
@@ -160,7 +159,7 @@ nutrition:
     potassium: 13
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 73.4
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 22.8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,7 +199,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

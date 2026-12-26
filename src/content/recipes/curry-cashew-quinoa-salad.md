@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 g fresh ginger, grated
@@ -220,15 +220,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1039
-    energyKj: 4347
+    energyKcal: 1040
+    energyKj: 4349
     protein_g: 29.2
-    fat_g: 53.6
+    fat_g: 53.4
     satFat_g: 8.6
     carbs_g: 129.7
     fiber_g: 23.3
     sugar_g: 44.2
-    sodium_mg: 44
+    sodium_mg: 43
     availableCarb_g: 102.8
   glycemic:
     gi: 49
@@ -245,15 +245,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 7
     band: high
-    nrf: 47.7
-    nr: 52.4
+    nrf: 48.3
+    nr: 53
     lim: 4.8
     penalties:
       satFat: 4.1
@@ -281,8 +281,8 @@ nutrition:
     phosphorus: 59
     thiamin: 58
     pantothenicAcid: 56
-    iron: 53
-    vitE: 47
+    vitE: 54
+    iron: 52
     potassium: 46
     riboflavin: 43
     selenium: 39

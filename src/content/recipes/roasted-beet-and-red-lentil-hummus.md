@@ -130,7 +130,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch smoked paprika
@@ -145,10 +145,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1156
+    energyKcal: 277
+    energyKj: 1157
     protein_g: 11.9
-    fat_g: 9.6
+    fat_g: 9.5
     satFat_g: 1.4
     carbs_g: 38.9
     fiber_g: 6.4
@@ -172,13 +172,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.28
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 37.8
+    nrf: 33.7
+    nr: 38.7
     lim: 5
     penalties:
       satFat: 2.5
@@ -204,10 +204,11 @@ nutrition:
     zinc: 16
     folate: 15
     phosphorus: 15
+    vitE: 11
     niacin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

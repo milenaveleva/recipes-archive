@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch turmeric
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp vinegar
@@ -132,15 +132,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 989
-    energyKj: 4137
+    energyKcal: 991
+    energyKj: 4148
     protein_g: 43.3
-    fat_g: 72.3
-    satFat_g: 13.8
+    fat_g: 71.7
+    satFat_g: 13.9
     carbs_g: 42.6
     fiber_g: 5.5
     sugar_g: 8.5
-    sodium_mg: 1199
+    sodium_mg: 1198
     availableCarb_g: 37.2
   glycemic:
     gi: 49
@@ -159,13 +159,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.3
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
-    score: 2
-    band: poor
-    nrf: 19
-    nr: 31.9
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 34.3
     lim: 12.9
     penalties:
       satFat: 7
@@ -184,8 +184,8 @@ nutrition:
   micronutrients:
     selenium: 133
     vitB12: 129
+    vitE: 106
     manganese: 88
-    vitE: 79
     riboflavin: 72
     pantothenicAcid: 63
     choline: 50
@@ -195,8 +195,8 @@ nutrition:
     thiamin: 41
     copper: 34
     zinc: 33
-    vitK: 31
-    iron: 28
+    vitK: 30
+    iron: 27
     folate: 26
     vitA: 25
     magnesium: 25
@@ -206,7 +206,7 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 71
-    ultraProcessedPct: 20.4
+    ultraProcessedPct: 20.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -235,6 +235,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

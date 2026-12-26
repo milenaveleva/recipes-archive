@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 38
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -112,14 +112,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 510
-    energyKj: 2132
+    energyKj: 2134
     protein_g: 21.7
-    fat_g: 32.6
+    fat_g: 32.5
     satFat_g: 15.4
     carbs_g: 32.9
     fiber_g: 3.3
     sugar_g: 0.5
-    sodium_mg: 744
+    sodium_mg: 743
     availableCarb_g: 29.6
   glycemic:
     gi: 62
@@ -138,13 +138,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 30.4
+    nrf: 9.8
+    nr: 31.3
     lim: 21.4
     penalties:
       satFat: 15.1
@@ -157,7 +157,7 @@ nutrition:
       - name: "whole-wheat baguette"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,9 +171,9 @@ nutrition:
     vitB12: 25
     vitK: 21
     copper: 20
+    vitE: 19
     niacin: 16
     vitA: 15
-    vitE: 14
     magnesium: 14
     vitB6: 10
   processing:

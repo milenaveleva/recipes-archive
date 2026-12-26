@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -127,14 +127,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 626
-    energyKj: 2618
+    energyKj: 2620
     protein_g: 17.8
-    fat_g: 32
+    fat_g: 31.9
     satFat_g: 5.9
     carbs_g: 74.3
     fiber_g: 10.8
     sugar_g: 8.7
-    sodium_mg: 439
+    sodium_mg: 438
     availableCarb_g: 63.1
   glycemic:
     gi: 44
@@ -151,15 +151,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 50.5
+    nrf: 43.5
+    nr: 51.2
     lim: 7.8
     penalties:
       satFat: 4.7
@@ -180,14 +179,14 @@ nutrition:
     selenium: 118
     vitC: 85
     copper: 77
-    vitE: 48
+    vitE: 53
     vitK: 41
     niacin: 37
     magnesium: 35
     zinc: 33
     phosphorus: 32
     riboflavin: 30
-    iron: 29
+    iron: 28
     thiamin: 27
     vitB6: 27
     pantothenicAcid: 24
@@ -227,6 +226,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -234,7 +234,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

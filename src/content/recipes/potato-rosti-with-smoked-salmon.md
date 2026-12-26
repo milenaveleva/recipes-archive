@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g smoked salmon
@@ -83,15 +83,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1209
-    energyKj: 5058
+    energyKcal: 1212
+    energyKj: 5071
     protein_g: 41.3
-    fat_g: 67.4
-    satFat_g: 9.6
+    fat_g: 66.7
+    satFat_g: 9.7
     carbs_g: 115.6
     fiber_g: 14.3
     sugar_g: 10
-    sodium_mg: 1949
+    sodium_mg: 1948
     availableCarb_g: 101.3
   glycemic:
     gi: 72
@@ -108,15 +108,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
-    nr: 40.9
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 43.3
     lim: 11.3
     penalties:
       satFat: 4
@@ -125,7 +125,7 @@ nutrition:
     coverage: 0.85
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "potatoes"
         pct: 38
       - name: "smoked salmon"
@@ -135,15 +135,15 @@ nutrition:
   micronutrients:
     vitC: 138
     vitB6: 106
+    vitE: 93
     copper: 85
     potassium: 69
-    vitE: 61
     manganese: 55
-    vitK: 44
+    vitK: 43
     niacin: 39
-    iron: 38
     magnesium: 38
     pantothenicAcid: 36
+    iron: 36
     thiamin: 35
     phosphorus: 32
     folate: 28
@@ -180,6 +180,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

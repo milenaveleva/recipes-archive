@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -128,9 +128,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 525
-    energyKj: 2195
+    energyKj: 2198
     protein_g: 8.4
-    fat_g: 17.6
+    fat_g: 17.5
     satFat_g: 2.7
     carbs_g: 87.5
     fiber_g: 6.8
@@ -152,14 +152,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 6.8
-    nr: 23.1
+    nrf: 8
+    nr: 24.3
     lim: 16.3
     penalties:
       satFat: 2.6
@@ -170,7 +170,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "raw honey"
-        pct: 23
+        pct: 22
       - name: "gluten-free rolled oats"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,12 +180,12 @@ nutrition:
     copper: 34
     selenium: 30
     phosphorus: 25
+    vitE: 23
     vitB6: 23
     magnesium: 23
     thiamin: 21
-    vitE: 16
     zinc: 16
-    iron: 15
+    iron: 14
     pantothenicAcid: 13
     riboflavin: 11
     potassium: 11
@@ -216,8 +216,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

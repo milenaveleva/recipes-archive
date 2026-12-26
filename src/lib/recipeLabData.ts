@@ -1,22 +1,23 @@
 /**
  * Build-time assembly of the recipe page's live-panel inputs (recipeLab.ts `LabData`): the
- * recipe's scoring options and only the food records, GI/FVL entries, polyphenol and FODMAP
+ * recipe's scoring options and only the food records, GI/FVL entries, polyphenol, β-carotene and FODMAP
  * values its own ingredients use, so each page ships a few kilobytes instead of the whole
  * food database. Imported by the Astro page only (never by a client island).
  */
 import usdaFoods from '../data/usda-foods.json';
 import foodScoringData from '../data/food-scoring.json';
 import polyphenolData from '../data/polyphenols.json';
+import betaCaroteneData from '../data/beta-carotene.json';
 import fodmapData from '../data/fodmap.json';
 import type { FoodRecord } from '../core/match';
-import type { FoodScoring, PolyphenolTable } from '../core/recipeScore';
+import { bioactiveTable, type FoodScoring, type PolyphenolTable } from '../core/recipeScore';
 import type { FodmapTable } from '../core/fodmap';
 import type { NutriCategory } from '../core/nutriscore';
 import type { LabData } from './recipeLab';
 
 const FOODS = new Map<number, FoodRecord>((usdaFoods as unknown as FoodRecord[]).map((f) => [f.fdcId!, f]));
 const SCORING = foodScoringData as unknown as Record<string, FoodScoring>;
-const POLYPHENOLS = polyphenolData as unknown as PolyphenolTable;
+const POLYPHENOLS = bioactiveTable(polyphenolData, betaCaroteneData);
 const FODMAP = fodmapData as unknown as FodmapTable;
 
 interface RecipeLike {

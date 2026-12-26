@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 412
-    energyKj: 1722
+    energyKj: 1725
     protein_g: 13
-    fat_g: 13.8
+    fat_g: 13.6
     satFat_g: 1.9
     carbs_g: 63.3
     fiber_g: 8.7
@@ -157,20 +157,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 43.2
+    nrf: 31.2
+    nr: 44.6
     lim: 13.4
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 10.9
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -196,10 +196,10 @@ nutrition:
     potassium: 24
     iron: 21
     magnesium: 21
+    vitE: 20
     zinc: 20
     manganese: 18
     choline: 15
-    vitE: 14
   processing:
     minimallyProcessedPct: 60.6
     ultraProcessedPct: 0

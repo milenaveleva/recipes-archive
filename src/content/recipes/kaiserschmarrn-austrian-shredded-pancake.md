@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g raisins
@@ -78,15 +78,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1094
-    energyKj: 4578
+    energyKcal: 1095
+    energyKj: 4582
     protein_g: 37.2
-    fat_g: 37.8
+    fat_g: 37.6
     satFat_g: 7.6
     carbs_g: 155.1
     fiber_g: 14.4
     sugar_g: 53.9
-    sodium_mg: 261
+    sodium_mg: 260
     availableCarb_g: 140.6
   glycemic:
     gi: 66
@@ -103,15 +103,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 28.2
-    lim: 9.9
+    nrf: 19.3
+    nr: 29.1
+    lim: 9.8
     penalties:
       satFat: 3.5
       freeSugar: 5.3
@@ -135,12 +135,12 @@ nutrition:
     riboflavin: 58
     zinc: 55
     thiamin: 51
+    vitE: 49
     magnesium: 48
     pantothenicAcid: 46
-    iron: 44
+    iron: 43
     niacin: 42
     vitB12: 39
-    vitE: 38
     vitB6: 34
     vitA: 22
     folate: 20

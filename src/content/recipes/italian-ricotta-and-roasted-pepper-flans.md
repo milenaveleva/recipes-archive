@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for the ramekins
@@ -89,7 +89,7 @@ ingredients:
     note: for the ramekins
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -122,10 +122,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1503
+    energyKcal: 360
+    energyKj: 1505
     protein_g: 17.1
-    fat_g: 25.3
+    fat_g: 25.2
     satFat_g: 9
     carbs_g: 17.3
     fiber_g: 2.1
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 8
     band: high
-    nrf: 78.6
-    nr: 95.7
+    nrf: 79.6
+    nr: 96.7
     lim: 17.1
     penalties:
       satFat: 12.6
@@ -175,17 +175,17 @@ nutrition:
     vitC: 168
     riboflavin: 44
     vitA: 42
+    vitE: 38
     selenium: 36
-    vitE: 34
     vitB6: 31
     vitB12: 27
     calcium: 26
     phosphorus: 26
     vitK: 25
     pantothenicAcid: 23
-    choline: 20
     manganese: 20
     folate: 19
+    choline: 19
     copper: 18
     zinc: 16
     magnesium: 12
@@ -194,7 +194,7 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 44.8
+    minimallyProcessedPct: 44.9
     ultraProcessedPct: 14.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -224,6 +224,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

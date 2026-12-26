@@ -42,7 +42,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 363 g brown rice flour
@@ -111,7 +111,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 200 g Fontina cheese, shredded
@@ -181,19 +181,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 36.1
+    nrf: 22.2
+    nr: 36.5
     lim: 14.3
     penalties:
       satFat: 9.1
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -211,7 +211,7 @@ nutrition:
     thiamin: 23
     niacin: 22
     calcium: 21
-    vitE: 18
+    vitE: 19
     phosphorus: 18
     zinc: 17
     pantothenicAcid: 16
@@ -249,6 +249,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

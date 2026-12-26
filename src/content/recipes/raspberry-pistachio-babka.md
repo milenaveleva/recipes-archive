@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 64
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g pistachio paste
@@ -113,10 +113,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1298
+    energyKcal: 311
+    energyKj: 1299
     protein_g: 9.4
-    fat_g: 15.9
+    fat_g: 15.8
     satFat_g: 2.2
     carbs_g: 34
     fiber_g: 5.4
@@ -138,14 +138,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 28.6
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 29.6
     lim: 8.9
     penalties:
       satFat: 3.6
@@ -169,10 +169,10 @@ nutrition:
     selenium: 21
     phosphorus: 16
     magnesium: 15
+    vitE: 14
     zinc: 14
     niacin: 12
     folate: 12
-    vitE: 11
     iron: 11
     riboflavin: 10
   processing:

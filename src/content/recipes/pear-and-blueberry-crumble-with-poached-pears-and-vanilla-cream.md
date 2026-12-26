@@ -74,7 +74,7 @@ ingredients:
     note: for the crumble
     grams: 112.5
     milliliters: 123.2184044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the dish
@@ -85,7 +85,7 @@ ingredients:
     note: for greasing the dish
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -213,7 +213,7 @@ ingredients:
     note: for the cream
     grams: 18.8
     milliliters: 19.710804399999997
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 200 ml plant-based whipping cream
@@ -306,10 +306,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 837
-    energyKj: 3502
+    energyKcal: 838
+    energyKj: 3506
     protein_g: 11.5
-    fat_g: 36.3
+    fat_g: 36.1
     satFat_g: 5
     carbs_g: 124.3
     fiber_g: 12.4
@@ -331,14 +331,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 24.1
+    nrf: 11.9
+    nr: 25.4
     lim: 13.5
     penalties:
       satFat: 3
@@ -356,13 +356,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 68
-    vitE: 54
+    vitE: 66
     copper: 51
     vitK: 27
     magnesium: 26
-    iron: 18
     selenium: 18
     riboflavin: 17
+    iron: 17
     phosphorus: 17
     zinc: 16
     thiamin: 15

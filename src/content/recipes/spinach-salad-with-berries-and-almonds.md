@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -100,9 +100,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 164
-    energyKj: 685
+    energyKj: 687
     protein_g: 3.7
-    fat_g: 11.8
+    fat_g: 11.7
     satFat_g: 1.3
     carbs_g: 13.6
     fiber_g: 3.8
@@ -124,14 +124,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 83.3
-    nr: 88.9
+    nrf: 85.2
+    nr: 90.7
     lim: 5.6
     penalties:
       satFat: 4.1
@@ -140,7 +140,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "almonds"
         pct: 32
       - name: "blueberries"
@@ -151,7 +151,7 @@ nutrition:
     vitK: 135
     vitC: 41
     manganese: 35
-    vitE: 28
+    vitE: 32
     copper: 21
     folate: 20
     vitA: 16
@@ -189,6 +189,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

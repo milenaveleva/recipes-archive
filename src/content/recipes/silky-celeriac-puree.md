@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 ml plant-based cooking cream
@@ -54,15 +54,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1037
+    energyKcal: 249
+    energyKj: 1040
     protein_g: 3.5
-    fat_g: 21.2
+    fat_g: 21.1
     satFat_g: 2.8
     carbs_g: 12.5
     fiber_g: 2.3
     sugar_g: 2.8
-    sodium_mg: 132
+    sodium_mg: 131
     availableCarb_g: 7.5
   glycemic:
     gi: 15
@@ -79,14 +79,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 35.1
+    nrf: 29.8
+    nr: 37.7
     lim: 7.9
     penalties:
       satFat: 5.6
@@ -104,14 +104,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 52
-    vitE: 34
+    vitE: 41
     copper: 15
     vitB6: 13
     phosphorus: 13
     manganese: 12
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 30.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -139,6 +139,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

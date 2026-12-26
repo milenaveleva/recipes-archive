@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -89,16 +89,16 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 211
-    energyKj: 881
+    energyKj: 883
     protein_g: 4.4
-    fat_g: 9.4
+    fat_g: 9.3
     satFat_g: 1.5
     carbs_g: 28.3
     fiber_g: 3.1
@@ -120,14 +120,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 24.9
+    nrf: 14.9
+    nr: 26.7
     lim: 11.9
     penalties:
       satFat: 3.5
@@ -145,6 +145,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 33
+    vitE: 14
     selenium: 14
     copper: 13
   processing:
@@ -177,6 +178,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

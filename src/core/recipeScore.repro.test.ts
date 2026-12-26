@@ -1,11 +1,12 @@
 /// <reference types="vite/client" />
 import { describe, it, expect } from 'vitest';
 import { parse as parseYaml } from 'yaml';
-import { scoreRecipe, storedScoringFields, type FoodScoring, type PolyphenolTable } from './recipeScore';
+import { scoreRecipe, storedScoringFields, bioactiveTable, type FoodScoring, type PolyphenolTable } from './recipeScore';
 import type { FoodRecord } from './match';
 import usdaFoods from '../data/usda-foods.json';
 import foodScoringData from '../data/food-scoring.json';
 import polyphenolData from '../data/polyphenols.json';
+import betaCaroteneData from '../data/beta-carotene.json';
 import fodmapData from '../data/fodmap.json';
 import { storedFodmap, type FodmapTable } from './fodmap';
 
@@ -28,7 +29,7 @@ const RECIPE_FILES = import.meta.glob('../content/recipes/*.md', {
 const foods = usdaFoods as FoodRecord[];
 const foodById = new Map(foods.map((f) => [f.fdcId as number, f]));
 const foodScoring = foodScoringData as Record<string, FoodScoring>;
-const polyphenols = polyphenolData as unknown as PolyphenolTable;
+const polyphenols = bioactiveTable(polyphenolData, betaCaroteneData);
 
 interface Frontmatter {
   servings?: number;

@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 g basil, fresh
@@ -132,9 +132,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 459
-    energyKj: 1920
+    energyKj: 1922
     protein_g: 21.4
-    fat_g: 32.5
+    fat_g: 32.4
     satFat_g: 12.6
     carbs_g: 23.8
     fiber_g: 4.2
@@ -156,16 +156,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 9
     band: excellent
-    nrf: 90.3
-    nr: 111
-    lim: 20.8
+    nrf: 91.2
+    nr: 111.9
+    lim: 20.7
     penalties:
       satFat: 13.7
       freeSugar: 0.2
@@ -183,9 +183,9 @@ nutrition:
   micronutrients:
     vitC: 284
     manganese: 61
+    vitE: 48
     riboflavin: 46
     vitA: 45
-    vitE: 43
     vitB6: 43
     copper: 35
     vitK: 34
@@ -199,10 +199,10 @@ nutrition:
     thiamin: 18
     magnesium: 18
     pantothenicAcid: 16
-    iron: 16
+    iron: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 42.1
+    minimallyProcessedPct: 42.2
     ultraProcessedPct: 8.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -233,6 +233,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -111,7 +111,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp crushed dried nori
@@ -125,15 +125,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1984
+    energyKcal: 475
+    energyKj: 1986
     protein_g: 10.8
-    fat_g: 28.1
+    fat_g: 28
     satFat_g: 4.4
     carbs_g: 54
     fiber_g: 14.5
     sugar_g: 18.8
-    sodium_mg: 332
+    sodium_mg: 331
     availableCarb_g: 39.2
   glycemic:
     gi: 53
@@ -150,19 +150,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 62.3
-    nr: 70.8
-    lim: 8.5
+    nrf: 63
+    nr: 72.1
+    lim: 9.1
     penalties:
       satFat: 4.6
-      freeSugar: 0.9
+      freeSugar: 1.5
       sodium: 3
     coverage: 1
     energySources:
@@ -185,8 +185,8 @@ nutrition:
     vitB6: 49
     riboflavin: 46
     folate: 38
+    vitE: 36
     potassium: 34
-    vitE: 29
     zinc: 29
     magnesium: 28
     phosphorus: 24

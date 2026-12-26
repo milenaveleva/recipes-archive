@@ -30,7 +30,7 @@ ingredients:
     note: for frying
     grams: 70
     milliliters: 266.1624
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g whole-wheat flour
@@ -86,15 +86,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2218
+    energyKcal: 531
+    energyKj: 2222
     protein_g: 15.8
-    fat_g: 23.5
+    fat_g: 23.3
     satFat_g: 4.2
     carbs_g: 65.5
     fiber_g: 8.3
     sugar_g: 3.3
-    sodium_mg: 97
+    sodium_mg: 96
     availableCarb_g: 57.2
   glycemic:
     gi: 75
@@ -113,13 +113,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 41.2
+    nrf: 38
+    nr: 42.7
     lim: 4.8
     penalties:
       satFat: 4
@@ -141,6 +141,7 @@ nutrition:
     copper: 50
     vitC: 44
     selenium: 42
+    vitE: 31
     choline: 30
     pantothenicAcid: 29
     phosphorus: 28
@@ -150,7 +151,6 @@ nutrition:
     niacin: 24
     iron: 24
     magnesium: 24
-    vitE: 22
     zinc: 21
     vitK: 16
     vitB12: 16

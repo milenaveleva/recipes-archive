@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g cherry tomatoes
@@ -159,10 +159,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3540
+    energyKcal: 848
+    energyKj: 3547
     protein_g: 50.7
-    fat_g: 50.9
+    fat_g: 50.5
     satFat_g: 8.9
     carbs_g: 48.3
     fiber_g: 9.6
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 63.2
-    nr: 72.3
+    nrf: 65.1
+    nr: 74.1
     lim: 9.1
     penalties:
       satFat: 5.3
@@ -203,7 +203,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "bluefin tuna steak"
-        pct: 26
+        pct: 25
       - name: "potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -215,8 +215,8 @@ nutrition:
     niacin: 111
     vitA: 107
     vitB6: 95
+    vitE: 78
     riboflavin: 65
-    vitE: 60
     copper: 59
     pantothenicAcid: 56
     phosphorus: 54
@@ -224,7 +224,7 @@ nutrition:
     thiamin: 49
     choline: 47
     vitD: 44
-    iron: 42
+    iron: 41
     magnesium: 41
     potassium: 36
     manganese: 32
@@ -232,7 +232,7 @@ nutrition:
     zinc: 26
     calcium: 13
   processing:
-    minimallyProcessedPct: 93.8
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -263,6 +263,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

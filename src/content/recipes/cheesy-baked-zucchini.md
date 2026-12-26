@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic powder
@@ -107,7 +107,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 288
-    energyKj: 1205
+    energyKj: 1207
     protein_g: 15.1
     fat_g: 20
     satFat_g: 9.7
@@ -131,15 +131,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 7
     band: high
-    nrf: 59.1
-    nr: 80
+    nrf: 60.2
+    nr: 81
     lim: 20.8
     penalties:
       satFat: 16.8
@@ -166,15 +166,15 @@ nutrition:
     manganese: 23
     calcium: 22
     phosphorus: 22
+    vitE: 18
     folate: 18
     copper: 17
     potassium: 16
-    vitE: 14
     thiamin: 13
     pantothenicAcid: 13
     magnesium: 13
   processing:
-    minimallyProcessedPct: 44.2
+    minimallyProcessedPct: 44.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,6 +203,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

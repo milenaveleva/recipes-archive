@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -110,14 +110,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 398
-    energyKj: 1663
+    energyKj: 1666
     protein_g: 13.6
-    fat_g: 25
+    fat_g: 24.9
     satFat_g: 5
     carbs_g: 33.4
     fiber_g: 6.4
     sugar_g: 10.4
-    sodium_mg: 607
+    sodium_mg: 606
     availableCarb_g: 25.2
   glycemic:
     gi: 48
@@ -136,13 +136,13 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 9
     band: excellent
-    nrf: 108.6
-    nr: 122.2
+    nrf: 109.9
+    nr: 123.5
     lim: 13.6
     penalties:
       satFat: 6.2
@@ -160,9 +160,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 274
-    vitK: 91
+    vitK: 90
     manganese: 82
-    vitE: 45
+    vitE: 51
     vitB6: 41
     vitA: 39
     copper: 35
@@ -179,7 +179,7 @@ nutrition:
     zinc: 19
     potassium: 13
   processing:
-    minimallyProcessedPct: 54.1
+    minimallyProcessedPct: 54.2
     ultraProcessedPct: 24.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -210,6 +210,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

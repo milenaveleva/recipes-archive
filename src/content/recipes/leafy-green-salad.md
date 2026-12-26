@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp black pepper, freshly ground
@@ -63,10 +63,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 223
+    energyKcal: 54
+    energyKj: 224
     protein_g: 0.8
-    fat_g: 5.2
+    fat_g: 5.1
     satFat_g: 0.7
     carbs_g: 1.6
     fiber_g: 1
@@ -88,15 +88,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 62.9
-    nr: 70.5
+    nrf: 67.3
+    nr: 74.9
     lim: 7.6
     penalties:
       satFat: 6.8
@@ -143,7 +143,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

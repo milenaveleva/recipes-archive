@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -136,10 +136,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1487
+    energyKcal: 356
+    energyKj: 1490
     protein_g: 20.5
-    fat_g: 22.7
+    fat_g: 22.5
     satFat_g: 5
     carbs_g: 20.4
     fiber_g: 4.8
@@ -161,14 +161,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 53.7
-    nr: 66.8
+    nrf: 55.5
+    nr: 68.5
     lim: 13
     penalties:
       satFat: 7.1
@@ -181,7 +181,7 @@ nutrition:
       - name: "quinoa"
         pct: 15
       - name: "canned tuna in water"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -195,11 +195,11 @@ nutrition:
     vitC: 30
     folate: 29
     phosphorus: 29
+    vitE: 28
     vitB6: 28
     magnesium: 28
     riboflavin: 24
     zinc: 22
-    vitE: 21
     iron: 20
     thiamin: 17
     pantothenicAcid: 16

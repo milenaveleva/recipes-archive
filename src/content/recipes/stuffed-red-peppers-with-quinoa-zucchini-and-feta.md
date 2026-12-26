@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 zucchini, diced
@@ -92,15 +92,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 10
     band: excellent
-    nrf: 150.2
-    nr: 164.5
+    nrf: 150.4
+    nr: 164.7
     lim: 14.3
     penalties:
       satFat: 7.4
@@ -124,7 +124,7 @@ nutrition:
     vitA: 30
     copper: 30
     folate: 29
-    vitE: 23
+    vitE: 24
     phosphorus: 21
     magnesium: 20
     thiamin: 18

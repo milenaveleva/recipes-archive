@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 75 g oyster mushrooms, cleaned and chopped
@@ -69,10 +69,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1454
+    energyKcal: 349
+    energyKj: 1458
     protein_g: 15.1
-    fat_g: 30
+    fat_g: 29.8
     satFat_g: 6
     carbs_g: 5.6
     fiber_g: 1.9
@@ -94,24 +94,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 33.7
+    nrf: 26
+    nr: 36.5
     lim: 10.5
     penalties:
       satFat: 8.6
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "eggs"
         pct: 41
       - name: "oyster mushrooms"
@@ -123,9 +123,9 @@ nutrition:
     riboflavin: 53
     choline: 51
     pantothenicAcid: 42
+    vitE: 36
     vitB12: 32
     copper: 29
-    vitE: 26
     phosphorus: 23
     niacin: 21
     vitA: 18
@@ -165,6 +165,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 6 eggs, at room temperature
@@ -98,7 +98,7 @@ nutrition:
     energyKcal: 181
     energyKj: 756
     protein_g: 8.5
-    fat_g: 4.1
+    fat_g: 4
     satFat_g: 1
     carbs_g: 29.6
     fiber_g: 3
@@ -122,12 +122,12 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 31.7
+    nrf: 23.3
+    nr: 31.9
     lim: 8.6
     penalties:
       satFat: 2.8

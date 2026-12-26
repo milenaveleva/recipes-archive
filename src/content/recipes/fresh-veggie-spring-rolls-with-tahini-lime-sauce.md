@@ -222,17 +222,17 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.23
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
+    nrf: 32
     nr: 45.4
-    lim: 13.1
+    lim: 13.4
     penalties:
       satFat: 3.8
-      freeSugar: 5
+      freeSugar: 5.3
       sodium: 4.3
     coverage: 1
     energySources:

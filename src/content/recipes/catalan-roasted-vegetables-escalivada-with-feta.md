@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -110,9 +110,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 346
-    energyKj: 1446
+    energyKj: 1448
     protein_g: 11.6
-    fat_g: 24.9
+    fat_g: 24.8
     satFat_g: 7.6
     carbs_g: 22
     fiber_g: 7.3
@@ -134,16 +134,16 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -1.6
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 67.3
-    nr: 87.1
-    lim: 19.8
+    nrf: 68.9
+    nr: 88.6
+    lim: 19.7
     penalties:
       satFat: 10.9
       freeSugar: 0
@@ -161,8 +161,8 @@ nutrition:
   micronutrients:
     vitC: 133
     vitK: 66
+    vitE: 43
     riboflavin: 42
-    vitE: 37
     vitB6: 36
     copper: 34
     manganese: 33
@@ -211,6 +211,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

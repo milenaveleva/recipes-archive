@@ -133,7 +133,7 @@ ingredients:
     note: for frying
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -144,7 +144,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -181,9 +181,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 419
-    energyKj: 1751
+    energyKj: 1753
     protein_g: 16
-    fat_g: 18.9
+    fat_g: 18.8
     satFat_g: 2.6
     carbs_g: 51.1
     fiber_g: 11.2
@@ -205,15 +205,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: high
-    nrf: 47.3
-    nr: 51.2
+    nrf: 48.2
+    nr: 52.1
     lim: 3.9
     penalties:
       satFat: 3.1
@@ -231,7 +231,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 124
-    vitK: 70
+    vitK: 69
     copper: 69
     folate: 46
     thiamin: 37
@@ -244,9 +244,9 @@ nutrition:
     pantothenicAcid: 20
     riboflavin: 19
     potassium: 19
+    vitE: 18
     niacin: 14
     calcium: 14
-    vitE: 13
     vitA: 11
     choline: 10
   processing:
@@ -281,6 +281,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

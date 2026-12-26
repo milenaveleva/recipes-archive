@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp dried thyme
@@ -97,9 +97,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 296
-    energyKj: 1238
+    energyKj: 1240
     protein_g: 9.9
-    fat_g: 8.8
+    fat_g: 8.7
     satFat_g: 1.2
     carbs_g: 47.3
     fiber_g: 6.4
@@ -123,18 +123,18 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 36.4
+    nrf: 34.6
+    nr: 37.5
     lim: 2.9
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -149,7 +149,7 @@ nutrition:
     iron: 18
     magnesium: 17
     vitK: 14
-    vitE: 10
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -179,6 +179,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

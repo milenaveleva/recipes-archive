@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 250 g cornflour (cornstarch)
@@ -182,7 +182,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 ml oat milk, unsweetened
@@ -198,15 +198,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1541
+    energyKcal: 369
+    energyKj: 1543
     protein_g: 3.2
-    fat_g: 6.8
-    satFat_g: 1
+    fat_g: 6.7
+    satFat_g: 1.1
     carbs_g: 76.3
     fiber_g: 3.1
     sugar_g: 33.3
-    sodium_mg: 30
+    sodium_mg: 29
     availableCarb_g: 73.2
   glycemic:
     gi: 62
@@ -223,15 +223,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    score: 0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.02
   balance:
     score: 1
     band: poor
-    nrf: 0.5
-    nr: 15.4
+    nrf: 1.2
+    nr: 16.1
     lim: 14.9
     penalties:
       satFat: 1.4
@@ -244,16 +244,16 @@ nutrition:
       - name: "honey"
         pct: 21
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
     thiamin: 16
     copper: 15
+    vitE: 13
     vitB6: 13
     folate: 13
-    vitE: 10
   processing:
     minimallyProcessedPct: 92.5
     ultraProcessedPct: 2.7

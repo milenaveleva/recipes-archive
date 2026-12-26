@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 7 tbsp olive oil
@@ -133,20 +133,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 448
-    energyKj: 1873
+    energyKj: 1876
     protein_g: 2.8
-    fat_g: 39.7
+    fat_g: 39.5
     satFat_g: 5.8
     carbs_g: 22.3
     fiber_g: 3.2
     sugar_g: 8.9
-    sodium_mg: 103
+    sodium_mg: 102
     availableCarb_g: 19
   glycemic:
     gi: 55
@@ -163,15 +163,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 36.7
+    nrf: 30.7
+    nr: 38.2
     lim: 7.5
     penalties:
       satFat: 6.5
@@ -189,8 +189,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 74
-    vitE: 42
-    vitK: 31
+    vitE: 50
+    vitK: 30
     manganese: 13
     vitB6: 12
     copper: 12

@@ -69,20 +69,20 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 472
-    energyKj: 1974
+    energyKj: 1976
     protein_g: 13.7
-    fat_g: 16.4
+    fat_g: 16.2
     satFat_g: 2.3
     carbs_g: 73.5
     fiber_g: 9.9
     sugar_g: 7.9
-    sodium_mg: 182
+    sodium_mg: 181
     availableCarb_g: 63.6
   glycemic:
     gi: 46
@@ -99,18 +99,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.1
-    nr: 42.8
+    nrf: 39.5
+    nr: 44.2
     lim: 4.7
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.6
       sodium: 1.7
     coverage: 1
@@ -127,8 +127,8 @@ nutrition:
     selenium: 116
     manganese: 116
     copper: 66
+    vitE: 43
     niacin: 38
-    vitE: 36
     magnesium: 30
     vitB6: 27
     thiamin: 25
@@ -172,6 +172,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

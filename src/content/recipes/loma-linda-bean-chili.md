@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch cayenne pepper
@@ -185,10 +185,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1369
+    energyKcal: 328
+    energyKj: 1371
     protein_g: 13.1
-    fat_g: 12
+    fat_g: 11.8
     satFat_g: 1.7
     carbs_g: 47.1
     fiber_g: 9.9
@@ -210,20 +210,20 @@ nutrition:
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.38
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.026
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 59.7
+    nrf: 51.7
+    nr: 61.1
     lim: 9.4
     penalties:
       satFat: 3.3
       freeSugar: 1.4
-      sodium: 4.7
+      sodium: 4.6
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
@@ -240,13 +240,13 @@ nutrition:
     manganese: 43
     folate: 26
     iron: 23
+    vitE: 21
     vitB6: 21
     magnesium: 19
     potassium: 19
     thiamin: 18
     phosphorus: 17
     zinc: 16
-    vitE: 15
     vitK: 15
     riboflavin: 12
   processing:

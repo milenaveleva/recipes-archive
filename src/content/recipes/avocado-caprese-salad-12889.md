@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -79,9 +79,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 381
-    energyKj: 1593
+    energyKj: 1594
     protein_g: 14.8
-    fat_g: 31.1
+    fat_g: 31
     satFat_g: 11.7
     carbs_g: 13.6
     fiber_g: 6.1
@@ -103,26 +103,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 52
+    nrf: 34.6
+    nr: 52.9
     lim: 18.3
     penalties:
       satFat: 15.4
       freeSugar: 0
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 42
       - name: "ripe avocados"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,9 +135,9 @@ nutrition:
     vitK: 27
     folate: 26
     vitA: 25
+    vitE: 25
     vitB6: 23
     zinc: 23
-    vitE: 22
     phosphorus: 21
     calcium: 20
     potassium: 18
@@ -185,7 +184,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 sprigs thyme, fresh
@@ -126,14 +126,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 623
-    energyKj: 2605
+    energyKj: 2607
     protein_g: 23.1
-    fat_g: 26.6
+    fat_g: 26.5
     satFat_g: 7.3
     carbs_g: 78.8
     fiber_g: 11.8
     sugar_g: 9.9
-    sodium_mg: 310
+    sodium_mg: 309
     availableCarb_g: 67
   glycemic:
     gi: 46
@@ -150,15 +150,15 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.23
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: high
-    nrf: 51.7
-    nr: 59.7
+    nrf: 52.5
+    nr: 60.5
     lim: 8
     penalties:
       satFat: 5.9
@@ -179,10 +179,10 @@ nutrition:
     selenium: 125
     manganese: 123
     copper: 62
+    vitE: 41
     niacin: 40
     phosphorus: 40
     riboflavin: 37
-    vitE: 35
     magnesium: 35
     zinc: 34
     vitB6: 29

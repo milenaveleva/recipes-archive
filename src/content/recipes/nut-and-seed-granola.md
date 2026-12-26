@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 30 g natural peanut butter
@@ -128,9 +128,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 153
-    energyKj: 638
+    energyKj: 639
     protein_g: 4
-    fat_g: 10
+    fat_g: 9.9
     satFat_g: 1.3
     carbs_g: 14
     fiber_g: 3.1
@@ -152,14 +152,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 37.4
+    nrf: 29.9
+    nr: 38.8
     lim: 8.8
     penalties:
       satFat: 4.3
@@ -168,7 +168,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "rolled oats"
         pct: 16
       - name: "almonds"
@@ -178,8 +178,8 @@ nutrition:
   micronutrients:
     manganese: 17
     copper: 16
+    vitE: 15
     magnesium: 14
-    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -207,6 +207,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

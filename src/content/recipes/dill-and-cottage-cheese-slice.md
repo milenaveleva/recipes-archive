@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 g dill, fresh
@@ -76,15 +76,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2707
+    energyKcal: 648
+    energyKj: 2711
     protein_g: 30.5
-    fat_g: 36.2
+    fat_g: 35.9
     satFat_g: 12
     carbs_g: 50.7
     fiber_g: 7.1
     sugar_g: 4.7
-    sodium_mg: 303
+    sodium_mg: 302
     availableCarb_g: 43.5
   glycemic:
     gi: 59
@@ -101,14 +101,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 33.5
+    nrf: 23.6
+    nr: 34.9
     lim: 11.3
     penalties:
       satFat: 9.3
@@ -129,12 +129,12 @@ nutrition:
     phosphorus: 44
     selenium: 42
     copper: 39
+    vitE: 33
     calcium: 29
     magnesium: 27
-    vitE: 24
     zinc: 23
     thiamin: 22
-    iron: 22
+    iron: 21
     niacin: 20
     riboflavin: 15
     choline: 14
@@ -144,8 +144,8 @@ nutrition:
     potassium: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -172,6 +172,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

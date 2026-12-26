@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, cold, beaten
@@ -89,10 +89,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
+    energyKcal: 158
+    energyKj: 659
     protein_g: 2.7
-    fat_g: 7.3
+    fat_g: 7.2
     satFat_g: 1.2
     carbs_g: 21
     fiber_g: 1
@@ -114,19 +114,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 22.7
+    nrf: 17
+    nr: 24.5
     lim: 7.5
     penalties:
       satFat: 3.8
       freeSugar: 0.5
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -140,6 +140,7 @@ nutrition:
   micronutrients:
     manganese: 43
     phosphorus: 14
+    vitE: 11
     vitB6: 10
   processing:
     minimallyProcessedPct: 96.5

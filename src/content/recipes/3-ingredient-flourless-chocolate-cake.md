@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 115 g mini marshmallows (optional)
@@ -57,10 +57,10 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 683
+    energyKcal: 164
+    energyKj: 685
     protein_g: 2.4
-    fat_g: 13.3
+    fat_g: 13.2
     satFat_g: 3.7
     carbs_g: 11.4
     fiber_g: 0.9
@@ -82,14 +82,14 @@ nutrition:
     version: "2023"
     coverage: 0.49
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.2
+    band: neutral
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.2
-    nr: 19
+    nrf: 9.2
+    nr: 21
     lim: 11.8
     penalties:
       satFat: 11.3
@@ -102,12 +102,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "eggs"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 11
   processing:
-    minimallyProcessedPct: 47.1
-    ultraProcessedPct: 52.9
+    minimallyProcessedPct: 47.2
+    ultraProcessedPct: 52.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -132,6 +134,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

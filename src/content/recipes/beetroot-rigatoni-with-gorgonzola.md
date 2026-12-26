@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch black pepper
@@ -103,9 +103,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 666
-    energyKj: 2785
+    energyKj: 2787
     protein_g: 25.7
-    fat_g: 33.9
+    fat_g: 33.8
     satFat_g: 10.4
     carbs_g: 70.9
     fiber_g: 11.2
@@ -127,15 +127,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 32.3
+    nrf: 21.9
+    nr: 33.1
     lim: 11.2
     penalties:
       satFat: 7.8
@@ -147,8 +147,8 @@ nutrition:
         pct: 42
       - name: "gorgonzola"
         pct: 18
-      - name: "walnuts"
-        pct: 13
+      - name: "extra virgin olive oil"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,8 +166,8 @@ nutrition:
     pantothenicAcid: 23
     vitB6: 22
     iron: 20
+    vitE: 19
     vitA: 15
-    vitE: 14
     potassium: 11
   processing:
     minimallyProcessedPct: 75.9

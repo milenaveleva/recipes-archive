@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 small pomegranate
@@ -182,10 +182,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 627
-    energyKj: 2623
+    energyKj: 2625
     protein_g: 15.1
-    fat_g: 30.6
-    satFat_g: 7.2
+    fat_g: 30.4
+    satFat_g: 7.3
     carbs_g: 79.9
     fiber_g: 8.8
     sugar_g: 16.7
@@ -206,14 +206,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 27.8
+    nrf: 22.9
+    nr: 28.8
     lim: 5.9
     penalties:
       satFat: 5.8
@@ -232,8 +232,8 @@ nutrition:
   micronutrients:
     manganese: 70
     copper: 65
-    vitE: 38
-    vitK: 36
+    vitE: 46
+    vitK: 35
     pantothenicAcid: 25
     magnesium: 24
     niacin: 23

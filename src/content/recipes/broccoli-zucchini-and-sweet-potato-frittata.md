@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp paprika
@@ -132,10 +132,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1115
+    energyKcal: 267
+    energyKj: 1116
     protein_g: 16
-    fat_g: 16.7
+    fat_g: 16.6
     satFat_g: 5.1
     carbs_g: 17
     fiber_g: 5.7
@@ -157,20 +157,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 9
     band: excellent
-    nrf: 95.4
-    nr: 111
+    nrf: 96.6
+    nr: 112.1
     lim: 15.5
     penalties:
       satFat: 9.5
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -187,8 +187,8 @@ nutrition:
     riboflavin: 37
     vitA: 36
     vitK: 33
+    vitE: 32
     choline: 31
-    vitE: 28
     pantothenicAcid: 26
     vitB12: 25
     vitB6: 21

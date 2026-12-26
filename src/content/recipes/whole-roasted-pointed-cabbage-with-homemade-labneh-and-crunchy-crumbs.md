@@ -48,7 +48,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 150
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp whole-wheat panko breadcrumbs
@@ -109,11 +109,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 594
-    energyKj: 2485
+    energyKcal: 596
+    energyKj: 2493
     protein_g: 20.1
-    fat_g: 46.7
-    satFat_g: 8.2
+    fat_g: 46.3
+    satFat_g: 8.3
     carbs_g: 28.4
     fiber_g: 8.9
     sugar_g: 14.9
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 48.9
+    nrf: 35.2
+    nr: 51.9
     lim: 16.7
     penalties:
       satFat: 6.9
@@ -159,10 +159,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 232
+    vitK: 231
     vitC: 98
+    vitE: 62
     manganese: 48
-    vitE: 42
     riboflavin: 36
     folate: 34
     copper: 32
@@ -176,11 +176,11 @@ nutrition:
     potassium: 19
     thiamin: 18
     zinc: 17
-    iron: 16
+    iron: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 8.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -208,6 +208,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

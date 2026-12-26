@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 100 g sun-dried tomatoes in oil
@@ -95,10 +95,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
+    energyKcal: 573
+    energyKj: 2398
     protein_g: 18.6
-    fat_g: 46.8
+    fat_g: 46.5
     satFat_g: 9.1
     carbs_g: 23.8
     fiber_g: 6
@@ -122,18 +122,18 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 44.8
+    nrf: 35.6
+    nr: 46.7
     lim: 11.1
     penalties:
       satFat: 8
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -148,19 +148,19 @@ nutrition:
     vitC: 63
     copper: 62
     vitB6: 50
+    vitE: 44
     manganese: 36
     phosphorus: 33
-    vitE: 31
     thiamin: 30
     riboflavin: 30
     calcium: 28
     potassium: 26
-    vitK: 25
     magnesium: 25
+    vitK: 24
     zinc: 19
     selenium: 16
     pantothenicAcid: 15
-    iron: 15
+    iron: 14
     niacin: 13
     folate: 13
     vitB12: 13

@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -215,8 +215,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1893
+    energyKcal: 453
+    energyKj: 1894
     protein_g: 7.5
     fat_g: 28
     satFat_g: 8
@@ -240,14 +240,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 4.3
-    nr: 27.3
+    nrf: 4.7
+    nr: 27.7
     lim: 23.1
     penalties:
       satFat: 8.8
@@ -260,12 +260,12 @@ nutrition:
       - name: "sunflower oil"
         pct: 15
       - name: "honey"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 44
     manganese: 43
-    vitE: 42
     copper: 42
     phosphorus: 17
     selenium: 17

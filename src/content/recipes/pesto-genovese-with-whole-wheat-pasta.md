@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 64
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 320 g whole-wheat pasta, dry
@@ -85,10 +85,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2206
+    energyKcal: 528
+    energyKj: 2209
     protein_g: 17.1
-    fat_g: 26.7
+    fat_g: 26.5
     satFat_g: 4.8
     carbs_g: 60.8
     fiber_g: 7.9
@@ -110,15 +110,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 30.4
+    nrf: 26.1
+    nr: 31.9
     lim: 5.8
     penalties:
       satFat: 4.5
@@ -138,14 +138,14 @@ nutrition:
     manganese: 140
     selenium: 119
     copper: 57
-    vitK: 56
+    vitK: 55
+    vitE: 32
     niacin: 31
     phosphorus: 30
     zinc: 30
     magnesium: 28
-    vitE: 23
     thiamin: 21
-    iron: 18
+    iron: 17
     riboflavin: 16
     pantothenicAcid: 15
     calcium: 15
@@ -183,6 +183,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 10 g sunflower oil
@@ -174,7 +174,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 150 g dark chocolate
@@ -193,15 +193,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.8627956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 207
-    energyKj: 865
+    energyKj: 866
     protein_g: 3.2
-    fat_g: 11.1
+    fat_g: 11
     satFat_g: 3.4
     carbs_g: 24.4
     fiber_g: 1.8
@@ -223,14 +223,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 1.3
-    nr: 24.7
+    nrf: 2.5
+    nr: 25.9
     lim: 23.4
     penalties:
       satFat: 8.3
@@ -249,7 +249,7 @@ nutrition:
   micronutrients:
     copper: 24
     manganese: 20
-    iron: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 70.2
     ultraProcessedPct: 29.8

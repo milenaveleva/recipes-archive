@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 57.4
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: fried
   - raw: 100 ml vegetable broth with a squeeze of lemon
@@ -87,15 +87,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2171
+    energyKcal: 520
+    energyKj: 2174
     protein_g: 17.9
-    fat_g: 20.7
+    fat_g: 20.5
     satFat_g: 4.6
     carbs_g: 71
     fiber_g: 8.9
     sugar_g: 5.3
-    sodium_mg: 265
+    sodium_mg: 264
     availableCarb_g: 62
   glycemic:
     gi: 53
@@ -112,15 +112,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 36.1
+    nrf: 30.8
+    nr: 37.4
     lim: 6.7
     penalties:
       satFat: 4.4
@@ -131,7 +131,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 54
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,12 +143,12 @@ nutrition:
     copper: 52
     niacin: 31
     phosphorus: 30
+    vitE: 29
     magnesium: 28
     zinc: 27
     vitB6: 23
     iron: 23
     thiamin: 22
-    vitE: 21
     folate: 19
     calcium: 19
     pantothenicAcid: 17
@@ -156,7 +156,7 @@ nutrition:
     vitC: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,6 +187,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

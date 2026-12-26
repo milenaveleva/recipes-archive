@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -101,10 +101,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2201
+    energyKcal: 527
+    energyKj: 2204
     protein_g: 21.6
-    fat_g: 32.5
+    fat_g: 32.3
     satFat_g: 11.4
     carbs_g: 39.5
     fiber_g: 3
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 62.4
+    nrf: 42.3
+    nr: 63.6
     lim: 21.3
     penalties:
       satFat: 10.8
@@ -154,12 +154,12 @@ nutrition:
     vitC: 161
     riboflavin: 62
     selenium: 41
+    vitE: 36
     vitB12: 36
     vitB6: 35
     vitA: 32
     manganese: 32
     phosphorus: 30
-    vitE: 29
     copper: 24
     zinc: 23
     pantothenicAcid: 22
@@ -172,7 +172,7 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,6 +201,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

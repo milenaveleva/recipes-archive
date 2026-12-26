@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp dried oregano
@@ -136,10 +136,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
+    energyKcal: 552
+    energyKj: 2308
     protein_g: 31.9
-    fat_g: 43
+    fat_g: 42.8
     satFat_g: 7.3
     carbs_g: 9.6
     fiber_g: 1.8
@@ -161,15 +161,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
-    nr: 45.8
+    nrf: 37.9
+    nr: 47.1
     lim: 9.1
     penalties:
       satFat: 6.6
@@ -191,19 +191,19 @@ nutrition:
     niacin: 84
     selenium: 67
     vitD: 66
+    vitE: 63
     vitB6: 57
     vitC: 55
-    vitE: 55
     pantothenicAcid: 41
     phosphorus: 31
     thiamin: 28
-    choline: 23
     riboflavin: 22
+    choline: 22
     folate: 21
     vitA: 20
-    iron: 16
     potassium: 16
     copper: 16
+    iron: 15
     magnesium: 14
   processing:
     minimallyProcessedPct: 100
@@ -237,6 +237,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

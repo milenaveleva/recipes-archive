@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 ml pasta cooking water
@@ -125,10 +125,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 607
-    energyKj: 2538
+    energyKj: 2540
     protein_g: 21.5
-    fat_g: 27.7
-    satFat_g: 7.5
+    fat_g: 27.6
+    satFat_g: 7.6
     carbs_g: 73.9
     fiber_g: 10.8
     sugar_g: 7.3
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 46.1
+    nrf: 38.9
+    nr: 47
     lim: 8.2
     penalties:
       satFat: 6.2
@@ -183,13 +183,13 @@ nutrition:
     zinc: 32
     riboflavin: 30
     magnesium: 30
+    vitE: 26
     thiamin: 26
     vitB6: 25
     pantothenicAcid: 24
     vitB12: 24
     calcium: 24
     vitK: 22
-    vitE: 19
     iron: 18
     folate: 15
     potassium: 12
@@ -226,6 +226,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp sweet paprika
@@ -138,14 +138,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 401
-    energyKj: 1678
+    energyKj: 1679
     protein_g: 21.4
-    fat_g: 9.7
+    fat_g: 9.6
     satFat_g: 1.4
     carbs_g: 60.4
     fiber_g: 11.5
     sugar_g: 6.8
-    sodium_mg: 603
+    sodium_mg: 602
     availableCarb_g: 48.9
   glycemic:
     gi: 31
@@ -164,13 +164,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 7
     band: high
-    nrf: 53
-    nr: 61.6
+    nrf: 53.8
+    nr: 62.4
     lim: 8.6
     penalties:
       satFat: 1.8
@@ -196,8 +196,8 @@ nutrition:
     folate: 24
     vitB6: 22
     phosphorus: 20
+    vitE: 17
     potassium: 16
-    vitE: 14
     magnesium: 14
     riboflavin: 12
     niacin: 11
@@ -233,6 +233,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

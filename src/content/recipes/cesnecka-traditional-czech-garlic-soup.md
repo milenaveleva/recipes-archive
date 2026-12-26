@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried marjoram
@@ -85,7 +85,7 @@ nutrition:
     energyKcal: 110
     energyKj: 460
     protein_g: 2.6
-    fat_g: 3.7
+    fat_g: 3.6
     satFat_g: 0.6
     carbs_g: 17.5
     fiber_g: 1.9
@@ -107,15 +107,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 2
     band: poor
-    nrf: 11.8
-    nr: 48.5
+    nrf: 13.3
+    nr: 50
     lim: 36.7
     penalties:
       satFat: 2.6
@@ -124,7 +124,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
-        pct: 53
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 27
       - name: "vegetable stock"
@@ -138,7 +138,7 @@ nutrition:
     manganese: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,6 +168,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

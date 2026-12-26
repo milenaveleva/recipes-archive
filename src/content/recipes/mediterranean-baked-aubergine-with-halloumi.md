@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -122,9 +122,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 432
-    energyKj: 1807
+    energyKj: 1809
     protein_g: 16.1
-    fat_g: 35.4
+    fat_g: 35.2
     satFat_g: 13.3
     carbs_g: 15.5
     fiber_g: 6.3
@@ -148,22 +148,22 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.18
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 45.4
+    nrf: 17.3
+    nr: 46.8
     lim: 29.6
     penalties:
-      satFat: 15.4
+      satFat: 15.3
       freeSugar: 0
-      sodium: 14.3
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 28
       - name: "pine nuts"
@@ -175,9 +175,9 @@ nutrition:
     calcium: 38
     copper: 36
     phosphorus: 34
+    vitE: 30
     selenium: 26
     vitK: 24
-    vitE: 23
     zinc: 23
     vitC: 21
     riboflavin: 17
@@ -190,7 +190,7 @@ nutrition:
     folate: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 50.3
+    minimallyProcessedPct: 50.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -220,6 +220,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

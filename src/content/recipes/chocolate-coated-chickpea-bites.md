@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 g dark chocolate (at least 70%)
@@ -108,14 +108,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 33.1
+    nrf: 16.7
+    nr: 33.8
     lim: 17
     penalties:
       satFat: 6.7
@@ -134,7 +134,7 @@ nutrition:
   micronutrients:
     manganese: 21
     copper: 19
-    vitE: 11
+    vitE: 12
   processing:
     minimallyProcessedPct: 77.1
     ultraProcessedPct: 22.9
@@ -162,8 +162,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

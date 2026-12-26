@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 11
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 80 g fruit jam, for spreading
@@ -89,7 +89,7 @@ nutrition:
     energyKcal: 372
     energyKj: 1558
     protein_g: 11.6
-    fat_g: 8.9
+    fat_g: 8.8
     satFat_g: 1.7
     carbs_g: 61.7
     fiber_g: 5.5
@@ -111,14 +111,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.2
-    nr: 27.7
+    nrf: 17.5
+    nr: 28.1
     lim: 10.6
     penalties:
       satFat: 2.2
@@ -144,9 +144,9 @@ nutrition:
     magnesium: 18
     niacin: 16
     riboflavin: 15
+    vitE: 14
     choline: 14
     iron: 14
-    vitE: 13
     pantothenicAcid: 12
     vitB6: 10
   processing:

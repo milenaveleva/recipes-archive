@@ -34,7 +34,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g brown rice flour, plus extra for kneading
@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -143,10 +143,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2615
+    energyKcal: 626
+    energyKj: 2618
     protein_g: 9
-    fat_g: 42.3
+    fat_g: 42.1
     satFat_g: 5.2
     carbs_g: 59.3
     fiber_g: 3.9
@@ -168,14 +168,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.3
-    nr: 16.7
+    nrf: 0.7
+    nr: 17.8
     lim: 17
     penalties:
       satFat: 4.2
@@ -194,7 +194,7 @@ nutrition:
   micronutrients:
     manganese: 95
     copper: 52
-    vitE: 28
+    vitE: 35
     zinc: 22
     thiamin: 21
     selenium: 20
@@ -235,6 +235,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -146,13 +146,13 @@ ingredients:
     note: for brushing
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 831
-    energyKj: 3476
+    energyKj: 3477
     protein_g: 13.4
     fat_g: 33.4
     satFat_g: 6.6
@@ -176,14 +176,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 26
+    nrf: 14.1
+    nr: 26.1
     lim: 12
     penalties:
       satFat: 3.9
@@ -202,7 +202,7 @@ nutrition:
   micronutrients:
     manganese: 228
     copper: 162
-    vitE: 45
+    vitE: 47
     magnesium: 45
     thiamin: 39
     iron: 30
@@ -242,9 +242,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

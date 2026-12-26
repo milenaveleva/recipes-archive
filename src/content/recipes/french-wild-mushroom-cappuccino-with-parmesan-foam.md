@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 600 ml vegetable broth
@@ -116,9 +116,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 196
-    energyKj: 820
+    energyKj: 822
     protein_g: 7.5
-    fat_g: 13.2
+    fat_g: 13.1
     satFat_g: 2.6
     carbs_g: 14.3
     fiber_g: 2.9
@@ -140,15 +140,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.09
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 45.1
+    nrf: 28
+    nr: 46.8
     lim: 18.7
     penalties:
       satFat: 6.7
@@ -157,7 +157,7 @@ nutrition:
     coverage: 0.88
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "plant-based cooking cream"
         pct: 19
       - name: "Parmesan"
@@ -170,16 +170,16 @@ nutrition:
     riboflavin: 40
     pantothenicAcid: 34
     niacin: 29
+    vitE: 20
     manganese: 19
     phosphorus: 17
-    vitE: 16
     potassium: 16
     zinc: 15
     vitD: 14
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 53.3
+    minimallyProcessedPct: 53.4
     ultraProcessedPct: 28.1
     band: moderately-processed
     method: NOVA (energy-weighted)

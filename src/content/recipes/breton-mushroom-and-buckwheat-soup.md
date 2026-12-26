@@ -80,7 +80,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 18.3
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 5 g fresh thyme
@@ -124,10 +124,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1215
+    energyKcal: 291
+    energyKj: 1217
     protein_g: 9
-    fat_g: 13.7
+    fat_g: 13.6
     satFat_g: 2
     carbs_g: 38.4
     fiber_g: 7.2
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 44.8
+    nrf: 29.2
+    nr: 46.8
     lim: 17.6
     penalties:
       satFat: 3.5
@@ -183,11 +183,11 @@ nutrition:
     pantothenicAcid: 35
     magnesium: 25
     vitB6: 20
+    vitE: 19
     thiamin: 19
     phosphorus: 19
     zinc: 15
     vitC: 13
-    vitE: 13
     iron: 13
     potassium: 13
     folate: 10

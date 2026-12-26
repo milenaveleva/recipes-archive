@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 202.5
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 280 g honey (about 200 g for the batter, 80 g for the glaze)
@@ -77,9 +77,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 315
-    energyKj: 1317
+    energyKj: 1320
     protein_g: 5.7
-    fat_g: 23.5
+    fat_g: 23.4
     satFat_g: 3.2
     carbs_g: 21.6
     fiber_g: 1.4
@@ -101,14 +101,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.2
-    nr: 17.8
+    nrf: 5.2
+    nr: 19.8
     lim: 14.6
     penalties:
       satFat: 5.1
@@ -119,13 +119,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "ground walnuts"
-        pct: 29
+        pct: 28
       - name: "honey"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 15
+    vitE: 21
     selenium: 14
     manganese: 14
   processing:
@@ -157,6 +157,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

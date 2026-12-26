@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 30 g pine nuts
@@ -104,10 +104,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2603
+    energyKcal: 623
+    energyKj: 2608
     protein_g: 21
-    fat_g: 55.5
+    fat_g: 55.3
     satFat_g: 19.3
     carbs_g: 14.7
     fiber_g: 3.3
@@ -129,16 +129,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 38.5
-    lim: 18
+    nrf: 22.1
+    nr: 40
+    lim: 17.9
     penalties:
       satFat: 15.5
       freeSugar: 0.1
@@ -156,9 +156,9 @@ nutrition:
   micronutrients:
     manganese: 82
     vitC: 49
+    vitE: 43
     vitK: 43
     copper: 39
-    vitE: 32
     vitA: 28
     vitB6: 26
     magnesium: 23
@@ -167,13 +167,13 @@ nutrition:
     potassium: 17
     zinc: 17
     folate: 15
-    iron: 15
     thiamin: 14
+    iron: 14
     phosphorus: 14
     niacin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 52.9
+    minimallyProcessedPct: 53
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

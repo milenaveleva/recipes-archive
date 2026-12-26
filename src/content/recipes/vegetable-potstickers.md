@@ -126,7 +126,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: fried
   - raw: ¼ cup water
@@ -195,7 +195,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 268
-    energyKj: 1120
+    energyKj: 1121
     protein_g: 1.6
     fat_g: 2.3
     satFat_g: 0.4
@@ -221,13 +221,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 29.9
+    nrf: 25.8
+    nr: 30.1
     lim: 4.3
     penalties:
       satFat: 0.7
@@ -281,6 +281,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

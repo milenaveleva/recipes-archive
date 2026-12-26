@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 g whole-wheat breadcrumbs
@@ -119,10 +119,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2826
+    energyKcal: 676
+    energyKj: 2828
     protein_g: 26.4
-    fat_g: 22.5
+    fat_g: 22.4
     satFat_g: 7
     carbs_g: 93.9
     fiber_g: 7.4
@@ -144,14 +144,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.7
-    nr: 28.8
+    nrf: 15.4
+    nr: 29.5
     lim: 14.1
     penalties:
       satFat: 5.2
@@ -173,9 +173,9 @@ nutrition:
     magnesium: 35
     copper: 35
     phosphorus: 31
+    vitE: 28
     thiamin: 28
     niacin: 24
-    vitE: 23
     iron: 21
     zinc: 21
     riboflavin: 19
@@ -187,8 +187,8 @@ nutrition:
     vitK: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 24.8
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 24.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -215,6 +215,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

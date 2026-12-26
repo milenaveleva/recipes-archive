@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 11
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp Dijon mustard
@@ -113,7 +113,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 ml orange juice
@@ -150,15 +150,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 853
-    energyKj: 3571
+    energyKcal: 854
+    energyKj: 3575
     protein_g: 47.9
-    fat_g: 55.6
-    satFat_g: 9.8
+    fat_g: 55.4
+    satFat_g: 9.9
     carbs_g: 39.8
     fiber_g: 4.8
     sugar_g: 5.5
-    sodium_mg: 2408
+    sodium_mg: 2407
     availableCarb_g: 35.1
   glycemic:
     gi: 52
@@ -175,20 +175,20 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 45.1
+    nrf: 27.7
+    nr: 46.2
     lim: 18.5
     penalties:
       satFat: 5.8
       freeSugar: 0.5
-      sodium: 12.3
+      sodium: 12.2
     coverage: 0.99
     energySources:
       - name: "salmon fillet"
@@ -204,8 +204,8 @@ nutrition:
     niacin: 123
     vitB6: 112
     vitD: 110
+    vitE: 97
     selenium: 90
-    vitE: 86
     pantothenicAcid: 76
     vitC: 65
     phosphorus: 52
@@ -251,6 +251,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -142,9 +142,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 142
-    energyKj: 594
+    energyKj: 595
     protein_g: 2.2
-    fat_g: 9.4
+    fat_g: 9.3
     satFat_g: 3.9
     carbs_g: 12.7
     fiber_g: 1
@@ -166,14 +166,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -4
-    nr: 21.4
+    nrf: -2.8
+    nr: 22.6
     lim: 25.4
     penalties:
       satFat: 13.7
@@ -193,7 +193,7 @@ nutrition:
     copper: 19
     manganese: 16
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,6 +222,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

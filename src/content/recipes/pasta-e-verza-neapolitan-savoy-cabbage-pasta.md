@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -85,9 +85,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 497
-    energyKj: 2078
+    energyKj: 2081
     protein_g: 19.1
-    fat_g: 19.7
+    fat_g: 19.6
     satFat_g: 4.5
     carbs_g: 67.5
     fiber_g: 11.4
@@ -111,13 +111,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 43.8
+    nrf: 38.7
+    nr: 45
     lim: 6.4
     penalties:
       satFat: 4.5
@@ -136,7 +136,7 @@ nutrition:
   micronutrients:
     selenium: 122
     manganese: 115
-    vitK: 80
+    vitK: 79
     copper: 50
     vitC: 37
     niacin: 31
@@ -146,9 +146,9 @@ nutrition:
     zinc: 29
     vitB6: 26
     thiamin: 25
+    vitE: 24
     calcium: 19
     pantothenicAcid: 18
-    vitE: 17
     riboflavin: 17
     iron: 16
     vitA: 10
@@ -183,6 +183,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

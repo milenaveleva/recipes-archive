@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 67 g plain Greek yoghurt
@@ -112,9 +112,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 162
-    energyKj: 678
+    energyKj: 679
     protein_g: 3.5
-    fat_g: 8.2
+    fat_g: 8.1
     satFat_g: 2.4
     carbs_g: 20.7
     fiber_g: 1.9
@@ -136,14 +136,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 25.5
+    nrf: 5.3
+    nr: 26.9
     lim: 21.6
     penalties:
       satFat: 7.3
@@ -194,6 +194,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

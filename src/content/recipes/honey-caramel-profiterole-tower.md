@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 5 eggs
@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 250 ml plant-based whipping cream
@@ -154,10 +154,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 934
-    energyKj: 3910
+    energyKcal: 936
+    energyKj: 3915
     protein_g: 19.5
-    fat_g: 49.6
+    fat_g: 49.2
     satFat_g: 7.7
     carbs_g: 104.6
     fiber_g: 5.6
@@ -179,14 +179,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.1
-    nr: 22
+    nrf: 10.5
+    nr: 23.5
     lim: 13
     penalties:
       satFat: 4.1
@@ -195,7 +195,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "whole-wheat flour"
         pct: 20
       - name: "honey"
@@ -204,7 +204,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 95
-    vitE: 67
+    vitE: 82
     selenium: 58
     copper: 48
     phosphorus: 31
@@ -214,7 +214,7 @@ nutrition:
     thiamin: 24
     pantothenicAcid: 24
     magnesium: 24
-    iron: 22
+    iron: 21
     vitK: 20
     vitB12: 19
     vitA: 17

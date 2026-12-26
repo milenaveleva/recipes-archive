@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -137,15 +137,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 947
-    energyKj: 3961
+    energyKcal: 948
+    energyKj: 3966
     protein_g: 38.8
-    fat_g: 55.9
+    fat_g: 55.6
     satFat_g: 15.7
     carbs_g: 79.6
     fiber_g: 18.5
     sugar_g: 20.1
-    sodium_mg: 1635
+    sodium_mg: 1634
     availableCarb_g: 61
   glycemic:
     gi: 44
@@ -162,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
-    nr: 54.7
+    nrf: 39.5
+    nr: 55.8
     lim: 16.3
     penalties:
       satFat: 8.3
@@ -187,20 +187,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 208
+    vitK: 207
     manganese: 117
     vitC: 106
     copper: 106
     riboflavin: 91
+    vitE: 80
     selenium: 80
     thiamin: 77
-    vitE: 68
     zinc: 63
     phosphorus: 60
     vitB6: 57
     vitB12: 53
     magnesium: 53
-    iron: 52
+    iron: 51
     niacin: 48
     folate: 48
     pantothenicAcid: 42
@@ -240,6 +240,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

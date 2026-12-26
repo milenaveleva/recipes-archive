@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 450 g cremini mushrooms, chopped
@@ -89,10 +89,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2173
+    energyKcal: 520
+    energyKj: 2176
     protein_g: 11.1
-    fat_g: 21.1
+    fat_g: 20.9
     satFat_g: 2.6
     carbs_g: 84
     fiber_g: 11
@@ -114,18 +114,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 48.6
-    nr: 54.7
+    nrf: 49.8
+    nr: 55.9
     lim: 6.1
     penalties:
       satFat: 2.5
-      freeSugar: 3.4
+      freeSugar: 3.3
       sodium: 0.2
     coverage: 1
     energySources:
@@ -150,10 +150,10 @@ nutrition:
     vitC: 47
     magnesium: 43
     phosphorus: 38
+    vitE: 32
     zinc: 32
     folate: 28
-    iron: 26
-    vitE: 24
+    iron: 25
     calcium: 17
     vitK: 13
     choline: 10

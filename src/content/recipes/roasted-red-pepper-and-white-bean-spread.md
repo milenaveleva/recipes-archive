@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 14 g garlic (about 2 cloves)
@@ -91,7 +91,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 61
-    energyKj: 253
+    energyKj: 254
     protein_g: 2.4
     fat_g: 2.2
     satFat_g: 0.3
@@ -115,15 +115,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 10
     band: excellent
-    nrf: 169.3
-    nr: 172.1
+    nrf: 170.9
+    nr: 173.7
     lim: 2.8
     penalties:
       satFat: 2.8

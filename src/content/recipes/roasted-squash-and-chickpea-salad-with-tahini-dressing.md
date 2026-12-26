@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice (1 lemon)
@@ -115,9 +115,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 524
-    energyKj: 2191
+    energyKj: 2193
     protein_g: 19.4
-    fat_g: 28.9
+    fat_g: 28.7
     satFat_g: 8.2
     carbs_g: 53.4
     fiber_g: 11
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 55
-    nr: 69.1
+    nrf: 55.9
+    nr: 70
     lim: 14.1
     penalties:
       satFat: 7.8
@@ -171,15 +171,15 @@ nutrition:
     vitC: 48
     thiamin: 45
     riboflavin: 42
+    vitE: 37
     vitB6: 36
-    vitE: 32
     phosphorus: 32
     pantothenicAcid: 30
     zinc: 29
     magnesium: 28
     vitB12: 26
     calcium: 26
-    iron: 25
+    iron: 24
     niacin: 23
     potassium: 22
     selenium: 13
@@ -214,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

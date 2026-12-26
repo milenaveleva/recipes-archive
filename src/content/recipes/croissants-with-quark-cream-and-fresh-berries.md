@@ -32,7 +32,7 @@ ingredients:
     note: for the dough
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 15 tbsp extra virgin olive oil, for laminating
@@ -43,7 +43,7 @@ ingredients:
     note: for laminating
     grams: 202.5
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 300 ml oat milk, unsweetened
@@ -142,15 +142,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1744
+    energyKcal: 418
+    energyKj: 1748
     protein_g: 10.3
-    fat_g: 24.7
+    fat_g: 24.5
     satFat_g: 5.2
     carbs_g: 40
     fiber_g: 5
     sugar_g: 10.4
-    sodium_mg: 43
+    sodium_mg: 42
     availableCarb_g: 35
   glycemic:
     gi: 65
@@ -167,14 +167,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 25.3
+    nrf: 17.2
+    nr: 27.3
     lim: 10.1
     penalties:
       satFat: 6.2
@@ -192,7 +192,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 66
-    vitE: 26
+    vitE: 35
     copper: 24
     thiamin: 20
     selenium: 20
@@ -202,9 +202,9 @@ nutrition:
     zinc: 14
     vitK: 12
     folate: 12
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)

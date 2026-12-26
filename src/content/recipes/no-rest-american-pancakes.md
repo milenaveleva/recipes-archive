@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sunflower oil
@@ -78,14 +78,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 377
-    energyKj: 1577
+    energyKj: 1578
     protein_g: 14.7
-    fat_g: 11.4
+    fat_g: 11.3
     satFat_g: 2.7
     carbs_g: 54
     fiber_g: 6.6
     sugar_g: 5.2
-    sodium_mg: 206
+    sodium_mg: 205
     availableCarb_g: 47.4
   glycemic:
     gi: 68
@@ -102,14 +102,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 36.1
+    nrf: 30.7
+    nr: 36.6
     lim: 5.9
     penalties:
       satFat: 3.5
@@ -137,9 +137,9 @@ nutrition:
     riboflavin: 19
     iron: 17
     choline: 16
+    vitE: 15
     pantothenicAcid: 15
     calcium: 15
-    vitE: 13
     vitB12: 13
     vitB6: 12
   processing:

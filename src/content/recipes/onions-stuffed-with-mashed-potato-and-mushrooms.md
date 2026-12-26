@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp rosemary leaves, fresh
@@ -76,7 +76,7 @@ ingredients:
     note: for the mushrooms
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp poultry seasoning
@@ -99,9 +99,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 395
-    energyKj: 1652
+    energyKj: 1653
     protein_g: 12.6
-    fat_g: 6
+    fat_g: 5.9
     satFat_g: 0.8
     carbs_g: 76.8
     fiber_g: 11.2
@@ -123,15 +123,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 58
+    nrf: 56.9
+    nr: 58.3
     lim: 1.3
     penalties:
       satFat: 1

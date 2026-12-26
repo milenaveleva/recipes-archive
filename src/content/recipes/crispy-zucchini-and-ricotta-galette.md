@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 30 g parmesan, grated
@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic, crushed
@@ -133,10 +133,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2394
+    energyKcal: 573
+    energyKj: 2399
     protein_g: 18.1
-    fat_g: 36.7
+    fat_g: 36.3
     satFat_g: 9.5
     carbs_g: 44.3
     fiber_g: 6.5
@@ -158,20 +158,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 34.5
-    lim: 14.4
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 36.6
+    lim: 14.3
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,12 +184,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 90
+    vitE: 42
     selenium: 39
     copper: 36
     riboflavin: 32
     phosphorus: 32
     vitK: 31
-    vitE: 29
     magnesium: 25
     zinc: 25
     thiamin: 22
@@ -198,8 +198,8 @@ nutrition:
     niacin: 19
     vitC: 18
     vitB12: 18
-    iron: 17
     pantothenicAcid: 16
+    iron: 16
     vitA: 15
     potassium: 13
     choline: 12
@@ -235,6 +235,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

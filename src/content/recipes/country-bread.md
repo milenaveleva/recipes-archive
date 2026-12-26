@@ -40,7 +40,7 @@ ingredients:
     note: for the bowl
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -51,7 +51,7 @@ ingredients:
     note: for the dough and brushing
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3½ tbsp extra virgin olive oil
@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -91,7 +91,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 167
-    energyKj: 699
+    energyKj: 700
     protein_g: 5.5
     fat_g: 5.5
     satFat_g: 0.9
@@ -115,14 +115,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.6
-    nr: 31.1
+    nrf: 27.8
+    nr: 32.3
     lim: 4.5
     penalties:
       satFat: 2.6
@@ -174,6 +174,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

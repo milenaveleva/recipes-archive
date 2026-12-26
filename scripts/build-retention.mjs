@@ -51,6 +51,7 @@ const PROXY_CHAIN = {
 const USDA_NUTRIENTS = {
   vitA_ug: ['392', '318'], // vitamin A RE, else IU
   vitC_mg: ['401'],
+  betaCarotene_ug: ['321'],
   betaCryptoxanthin_ug: ['334'],
   lycopene_ug: ['337'],
   luteinZeaxanthin_ug: ['338'],

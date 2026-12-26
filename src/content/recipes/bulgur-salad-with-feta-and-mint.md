@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 500 ml water
@@ -123,10 +123,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 968
+    energyKcal: 232
+    energyKj: 969
     protein_g: 7.4
-    fat_g: 11.9
+    fat_g: 11.8
     satFat_g: 4
     carbs_g: 26.3
     fiber_g: 3.4
@@ -150,18 +150,17 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 56.2
-    lim: 15.9
+    nrf: 41.8
+    nr: 57.6
+    lim: 15.8
     penalties:
       satFat: 8.6
       freeSugar: 0.3
-      sodium: 7.1
+      sodium: 7
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -178,11 +177,11 @@ nutrition:
     riboflavin: 17
     vitB6: 16
     copper: 16
+    vitE: 14
     vitB12: 14
     zinc: 14
     phosphorus: 13
     niacin: 12
-    vitE: 11
   processing:
     minimallyProcessedPct: 76.7
     ultraProcessedPct: 0
@@ -219,7 +218,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

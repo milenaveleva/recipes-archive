@@ -66,7 +66,7 @@ ingredients:
     note: for the marinade
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -78,7 +78,7 @@ ingredients:
     note: for the chickpeas
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -159,7 +159,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9.8
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 cucumber
@@ -192,10 +192,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 894
-    energyKj: 3742
+    energyKcal: 895
+    energyKj: 3744
     protein_g: 53
-    fat_g: 31.5
+    fat_g: 31.4
     satFat_g: 4.4
     carbs_g: 110.9
     fiber_g: 22.2
@@ -217,15 +217,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 46.2
+    nrf: 38
+    nr: 46.6
     lim: 8.7
     penalties:
       satFat: 2.4
@@ -244,7 +244,7 @@ nutrition:
   micronutrients:
     manganese: 319
     copper: 170
-    vitK: 106
+    vitK: 105
     niacin: 83
     magnesium: 74
     phosphorus: 74
@@ -253,8 +253,8 @@ nutrition:
     zinc: 45
     thiamin: 44
     iron: 42
+    vitE: 39
     folate: 38
-    vitE: 35
     potassium: 33
     pantothenicAcid: 24
     vitC: 20
@@ -292,6 +292,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

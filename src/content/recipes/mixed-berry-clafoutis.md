@@ -34,7 +34,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -85,11 +85,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 667
+    energyKcal: 160
+    energyKj: 668
     protein_g: 5.2
-    fat_g: 5.9
-    satFat_g: 1.2
+    fat_g: 5.8
+    satFat_g: 1.3
     carbs_g: 22.6
     fiber_g: 2
     sugar_g: 10.2
@@ -110,14 +110,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 30.6
+    nrf: 17.5
+    nr: 31.4
     lim: 13.9
     penalties:
       satFat: 3.9
@@ -126,7 +126,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 30
+        pct: 29
       - name: "eggs"
         pct: 22
       - name: "runny honey"

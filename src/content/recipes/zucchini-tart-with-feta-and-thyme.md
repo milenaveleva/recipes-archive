@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 small zucchini (4-5 cm across, about 300 g)
@@ -109,7 +109,7 @@ ingredients:
     note: for frying
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -135,10 +135,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 825
-    energyKj: 3450
+    energyKcal: 826
+    energyKj: 3456
     protein_g: 31.7
-    fat_g: 54.8
+    fat_g: 54.4
     satFat_g: 16.9
     carbs_g: 55.1
     fiber_g: 8.1
@@ -160,15 +160,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 34.8
+    nrf: 18.8
+    nr: 36.5
     lim: 17.7
     penalties:
       satFat: 10.2
@@ -179,22 +179,22 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "whole spelt flour"
-        pct: 29
+        pct: 28
       - name: "feta"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     riboflavin: 69
+    vitE: 54
     selenium: 50
     vitB12: 42
-    vitE: 38
     phosphorus: 35
     calcium: 33
     zinc: 30
     vitC: 29
-    iron: 29
     magnesium: 29
+    iron: 28
     pantothenicAcid: 27
     vitB6: 27
     choline: 24

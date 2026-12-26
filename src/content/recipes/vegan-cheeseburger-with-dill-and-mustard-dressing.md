@@ -143,7 +143,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -158,8 +158,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2231
+    energyKcal: 534
+    energyKj: 2232
     protein_g: 21
     fat_g: 23.5
     satFat_g: 5.9
@@ -183,19 +183,18 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    method: fii v7
   balance:
     score: 4
     band: low
     nrf: 29.1
-    nr: 48.8
-    lim: 19.7
+    nr: 49.4
+    lim: 20.3
     penalties:
       satFat: 5.8
-      freeSugar: 2.4
+      freeSugar: 3
       sodium: 11.4
     coverage: 0.89
     energySources:
@@ -210,9 +209,9 @@ nutrition:
   micronutrients:
     copper: 64
     manganese: 52
-    vitE: 46
+    vitE: 50
     magnesium: 39
-    iron: 29
+    iron: 28
     potassium: 26
     phosphorus: 21
     vitK: 20
@@ -255,12 +254,12 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

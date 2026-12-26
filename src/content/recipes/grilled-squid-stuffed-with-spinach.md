@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -82,10 +82,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1165
+    energyKcal: 279
+    energyKj: 1167
     protein_g: 26.5
-    fat_g: 12.5
+    fat_g: 12.4
     satFat_g: 2
     carbs_g: 15.5
     fiber_g: 2.9
@@ -107,15 +107,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 76
-    nr: 81.5
+    nrf: 77.6
+    nr: 83.2
     lim: 5.6
     penalties:
       satFat: 3.6
@@ -124,7 +124,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "squid tubes"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 32
       - name: "shallots"
@@ -137,11 +137,11 @@ nutrition:
     selenium: 125
     vitB12: 77
     riboflavin: 48
+    vitE: 36
     manganese: 36
     phosphorus: 32
     vitA: 31
     vitC: 30
-    vitE: 30
     folate: 30
     magnesium: 26
     zinc: 26
@@ -183,6 +183,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

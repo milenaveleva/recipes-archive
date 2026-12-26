@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -100,10 +100,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1039
+    energyKcal: 249
+    energyKj: 1040
     protein_g: 6.8
-    fat_g: 20.9
+    fat_g: 20.8
     satFat_g: 4.3
     carbs_g: 11.3
     fiber_g: 4
@@ -125,16 +125,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 40.2
-    lim: 13.3
+    nrf: 28.2
+    nr: 41.5
+    lim: 13.2
     penalties:
       satFat: 8.7
       freeSugar: 0.2
@@ -154,8 +154,8 @@ nutrition:
     vitK: 27
     copper: 23
     riboflavin: 22
+    vitE: 20
     folate: 19
-    vitE: 17
     vitB6: 17
     vitC: 16
     vitB12: 16

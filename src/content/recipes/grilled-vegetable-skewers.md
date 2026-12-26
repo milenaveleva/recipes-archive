@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 1 tbsp lemon juice
@@ -105,14 +105,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 160
-    energyKj: 669
+    energyKj: 671
     protein_g: 2.1
-    fat_g: 12.7
+    fat_g: 12.5
     satFat_g: 1.8
     carbs_g: 11.3
     fiber_g: 2.6
     sugar_g: 6.3
-    sodium_mg: 9
+    sodium_mg: 8
     availableCarb_g: 8.3
   glycemic:
     gi: 19
@@ -129,16 +129,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.34
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
-    score: 8
-    band: high
-    nrf: 82.8
-    nr: 88.8
-    lim: 5.9
+    score: 9
+    band: excellent
+    nrf: 86.3
+    nr: 92.3
+    lim: 6
     penalties:
       satFat: 5.6
       freeSugar: 0.1
@@ -155,9 +155,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 80
-    vitK: 19
+    vitE: 24
+    vitK: 18
     vitB6: 18
-    vitE: 17
     manganese: 14
     copper: 11
     folate: 10
@@ -192,6 +192,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

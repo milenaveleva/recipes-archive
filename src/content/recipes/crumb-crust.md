@@ -30,15 +30,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 163
-    energyKj: 680
+    energyKj: 682
     protein_g: 2.7
-    fat_g: 9.7
+    fat_g: 9.6
     satFat_g: 1.4
     carbs_g: 17.7
     fiber_g: 2.6
@@ -60,19 +60,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.2
-    nr: 22.9
+    nrf: 15
+    nr: 24.7
     lim: 9.7
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "graham crackers"
@@ -84,8 +84,9 @@ nutrition:
   micronutrients:
     manganese: 24
     copper: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 33
+    minimallyProcessedPct: 33.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -110,6 +111,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 medium ripe banana, thinly sliced
@@ -125,9 +125,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 295
-    energyKj: 1233
+    energyKj: 1234
     protein_g: 8.4
-    fat_g: 11
+    fat_g: 10.9
     satFat_g: 2.3
     carbs_g: 43.1
     fiber_g: 3.2
@@ -149,14 +149,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 33.2
+    nrf: 22
+    nr: 34.3
     lim: 12.4
     penalties:
       satFat: 3.8
@@ -179,9 +179,9 @@ nutrition:
     vitB6: 16
     magnesium: 16
     riboflavin: 15
+    vitE: 14
     pantothenicAcid: 14
     selenium: 12
-    vitE: 11
     thiamin: 10
     niacin: 10
     vitB12: 10

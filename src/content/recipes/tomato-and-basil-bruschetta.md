@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 8 slices whole-grain spelt sourdough bread
@@ -77,10 +77,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
+    energyKcal: 299
+    energyKj: 1249
     protein_g: 7
-    fat_g: 15.4
+    fat_g: 15.3
     satFat_g: 2.3
     carbs_g: 36.4
     fiber_g: 6.2
@@ -102,15 +102,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 4
-    band: low
-    nrf: 30
-    nr: 39
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 41.2
     lim: 9
     penalties:
       satFat: 3.8
@@ -127,13 +127,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
+    vitE: 26
     vitC: 18
     vitK: 18
     magnesium: 14
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 48.1
+    minimallyProcessedPct: 48.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -162,6 +162,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp honey
@@ -131,15 +131,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
+    energyKcal: 326
+    energyKj: 1365
     protein_g: 5.7
-    fat_g: 21.2
+    fat_g: 21
     satFat_g: 3
     carbs_g: 33.7
     fiber_g: 12.6
     sugar_g: 19
-    sodium_mg: 596
+    sodium_mg: 595
     availableCarb_g: 20.8
   glycemic:
     gi: 22
@@ -156,20 +156,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 59.8
+    nrf: 49.7
+    nr: 62.7
     lim: 13.1
     penalties:
       satFat: 4.6
       freeSugar: 0.5
-      sodium: 8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,8 +184,8 @@ nutrition:
     vitK: 95
     manganese: 45
     copper: 44
+    vitE: 43
     vitC: 38
-    vitE: 32
     vitB6: 29
     potassium: 26
     folate: 22
@@ -194,8 +194,8 @@ nutrition:
     thiamin: 17
     magnesium: 17
     riboflavin: 14
-    iron: 11
     phosphorus: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 0
@@ -228,6 +228,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp honey
@@ -114,15 +114,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 870
-    energyKj: 3640
+    energyKcal: 871
+    energyKj: 3644
     protein_g: 16.1
-    fat_g: 62.5
+    fat_g: 62.3
     satFat_g: 18.3
     carbs_g: 63.2
     fiber_g: 9.8
     sugar_g: 26
-    sodium_mg: 79
+    sodium_mg: 78
     availableCarb_g: 53.4
   glycemic:
     gi: 58
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.2
-    nr: 29.8
+    nrf: 14.2
+    nr: 30.8
     lim: 16.6
     penalties:
       satFat: 10.5
@@ -165,8 +165,8 @@ nutrition:
   micronutrients:
     copper: 136
     manganese: 106
-    vitE: 69
-    iron: 48
+    vitE: 79
+    iron: 47
     magnesium: 45
     selenium: 43
     zinc: 33
@@ -209,6 +209,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

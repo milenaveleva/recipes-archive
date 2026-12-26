@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs, at room temperature
@@ -121,19 +121,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 26.3
+    nrf: 15.7
+    nr: 27.6
     lim: 11.8
     penalties:
       satFat: 4.4
       freeSugar: 5.2
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "brown rice flour"

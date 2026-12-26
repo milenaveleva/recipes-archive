@@ -64,15 +64,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 470
-    energyKj: 1965
+    energyKj: 1968
     protein_g: 18
-    fat_g: 17
+    fat_g: 16.8
     satFat_g: 2.4
     carbs_g: 66.5
     fiber_g: 9.3
@@ -94,15 +94,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 41.2
+    nrf: 38.6
+    nr: 42.6
     lim: 4
     penalties:
       satFat: 2.6
@@ -113,7 +113,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 60
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "black mussels"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,10 +129,10 @@ nutrition:
     thiamin: 28
     magnesium: 28
     phosphorus: 27
-    iron: 26
+    vitE: 26
+    iron: 25
     riboflavin: 20
     pantothenicAcid: 20
-    vitE: 18
     folate: 18
     vitB6: 17
     potassium: 11

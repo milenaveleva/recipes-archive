@@ -134,7 +134,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 120 g dark chocolate, chopped
@@ -154,7 +154,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 337.5
     milliliters: 369.66999999999996
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 35 g Dutch-process cocoa powder
@@ -187,15 +187,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2474
+    energyKcal: 593
+    energyKj: 2480
     protein_g: 6.3
-    fat_g: 42.7
-    satFat_g: 7.7
+    fat_g: 42.4
+    satFat_g: 7.8
     carbs_g: 49.7
     fiber_g: 4.7
     sugar_g: 30.2
-    sodium_mg: 126
+    sodium_mg: 125
     availableCarb_g: 45.1
   glycemic:
     gi: 60
@@ -212,15 +212,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 6.1
-    nr: 22.6
-    lim: 16.6
+    nrf: 8.2
+    nr: 24.8
+    lim: 16.5
     penalties:
       satFat: 6.5
       freeSugar: 9.1
@@ -236,13 +236,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 55
+    vitE: 69
     copper: 50
     manganese: 48
     magnesium: 19
     vitK: 15
-    iron: 15
     selenium: 15
+    iron: 14
     phosphorus: 13
     zinc: 13
     vitB6: 11
@@ -276,6 +276,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

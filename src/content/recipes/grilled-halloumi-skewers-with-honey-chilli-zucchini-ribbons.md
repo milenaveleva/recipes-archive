@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 1 tsp chilli flakes
@@ -99,10 +99,10 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2906
+    energyKcal: 696
+    energyKj: 2911
     protein_g: 29.4
-    fat_g: 51.9
+    fat_g: 51.6
     satFat_g: 24.5
     carbs_g: 32.6
     fiber_g: 4.6
@@ -126,14 +126,14 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 47.7
-    lim: 31.5
+    nrf: 17.7
+    nr: 49.1
+    lim: 31.4
     penalties:
       satFat: 17.6
       freeSugar: 5.1
@@ -155,21 +155,21 @@ nutrition:
     selenium: 49
     zinc: 39
     riboflavin: 38
+    vitE: 35
     vitA: 34
     manganese: 28
     copper: 26
-    vitE: 25
     vitB6: 25
     vitB12: 23
     magnesium: 22
     potassium: 20
     vitK: 18
     folate: 17
-    iron: 15
     pantothenicAcid: 14
+    iron: 14
     thiamin: 13
   processing:
-    minimallyProcessedPct: 44.6
+    minimallyProcessedPct: 44.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,9 +195,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 5 sprigs thyme, fresh
@@ -142,10 +142,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1866
+    energyKcal: 447
+    energyKj: 1870
     protein_g: 13.3
-    fat_g: 23.5
+    fat_g: 23.3
     satFat_g: 3.1
     carbs_g: 50.1
     fiber_g: 5.5
@@ -167,15 +167,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 36.7
+    nrf: 25.6
+    nr: 38.5
     lim: 12.9
     penalties:
       satFat: 3.4
@@ -184,7 +184,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "whole-wheat baguette"
         pct: 33
       - name: "plant-based cooking cream"
@@ -199,9 +199,9 @@ nutrition:
     niacin: 60
     pantothenicAcid: 58
     thiamin: 49
+    vitE: 40
     folate: 36
     vitB6: 33
-    vitE: 31
     phosphorus: 31
     zinc: 30
     manganese: 27

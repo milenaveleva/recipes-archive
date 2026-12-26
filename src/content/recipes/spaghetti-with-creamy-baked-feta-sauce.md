@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g canned chopped tomatoes
@@ -106,14 +106,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 550
-    energyKj: 2299
+    energyKj: 2301
     protein_g: 21.3
-    fat_g: 23.9
+    fat_g: 23.8
     satFat_g: 9.1
     carbs_g: 68.7
     fiber_g: 10.5
     sugar_g: 7.8
-    sodium_mg: 1018
+    sodium_mg: 1017
     availableCarb_g: 57.7
   glycemic:
     gi: 46
@@ -132,18 +132,17 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 40.3
+    nrf: 24.9
+    nr: 41.2
     lim: 16.3
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -169,10 +168,10 @@ nutrition:
     magnesium: 28
     pantothenicAcid: 27
     folate: 23
+    vitE: 22
     calcium: 21
-    iron: 21
+    iron: 20
     vitB12: 19
-    vitE: 17
     vitA: 12
     potassium: 12
   processing:
@@ -206,12 +205,12 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

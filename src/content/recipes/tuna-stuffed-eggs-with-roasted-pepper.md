@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp chopped chives
@@ -148,10 +148,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1345
+    energyKcal: 322
+    energyKj: 1346
     protein_g: 26.1
-    fat_g: 18.7
+    fat_g: 18.6
     satFat_g: 4.7
     carbs_g: 13.5
     fiber_g: 2.8
@@ -175,13 +175,13 @@ nutrition:
   inflammation:
     score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 74
-    nr: 88.4
+    nrf: 74.9
+    nr: 89.4
     lim: 14.5
     penalties:
       satFat: 7.2
@@ -206,11 +206,11 @@ nutrition:
     vitB6: 38
     choline: 38
     vitA: 29
+    vitE: 29
     pantothenicAcid: 29
     phosphorus: 26
-    vitE: 25
-    vitK: 21
     copper: 21
+    vitK: 20
     manganese: 19
     folate: 18
     iron: 17

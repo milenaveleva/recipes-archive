@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp garlic-infused olive oil
@@ -143,7 +143,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 444
-    energyKj: 1856
+    energyKj: 1858
     protein_g: 11.9
     fat_g: 14.7
     satFat_g: 2.7
@@ -167,15 +167,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.037
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 42.2
+    nrf: 34.7
+    nr: 42.9
     lim: 8.2
     penalties:
       satFat: 3.1
@@ -186,7 +186,7 @@ nutrition:
       - name: "brown basmati rice"
         pct: 64
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
       - name: "garlic-infused olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,9 +201,9 @@ nutrition:
     magnesium: 30
     thiamin: 28
     phosphorus: 26
+    vitE: 23
     pantothenicAcid: 23
     iron: 21
-    vitE: 19
     zinc: 19
     vitB6: 17
     riboflavin: 16

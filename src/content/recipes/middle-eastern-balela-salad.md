@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon (about 40 ml juice)
@@ -129,15 +129,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1335
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 11.1
-    fat_g: 15.3
+    fat_g: 15.2
     satFat_g: 2.1
     carbs_g: 37.2
     fiber_g: 8.3
     sugar_g: 7.7
-    sodium_mg: 18
+    sodium_mg: 17
     availableCarb_g: 28.9
   glycemic:
     gi: 32
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 50.4
+    nrf: 48.7
+    nr: 52.4
     lim: 3.7
     penalties:
       satFat: 3.3
@@ -171,7 +171,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "chickpeas"
         pct: 25
       - name: "red kidney beans"
@@ -184,9 +184,9 @@ nutrition:
     vitC: 34
     folate: 32
     copper: 32
-    iron: 20
+    vitE: 23
     thiamin: 19
-    vitE: 16
+    iron: 19
     vitB6: 16
     magnesium: 15
     potassium: 15
@@ -225,6 +225,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 90
     milliliters: 98.5835956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 45 ml ice-cold water
@@ -108,10 +108,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1121
+    energyKcal: 269
+    energyKj: 1123
     protein_g: 7.4
-    fat_g: 18.4
+    fat_g: 18.3
     satFat_g: 3.8
     carbs_g: 18.8
     fiber_g: 2.7
@@ -133,15 +133,14 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.08
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 31.3
+    nrf: 25
+    nr: 33.4
     lim: 8.4
     penalties:
       satFat: 7.1
@@ -159,7 +158,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
-    vitE: 23
+    vitE: 29
     copper: 17
     selenium: 15
     magnesium: 11
@@ -193,13 +192,13 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

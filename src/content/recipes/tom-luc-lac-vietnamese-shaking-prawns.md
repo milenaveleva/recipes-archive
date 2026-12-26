@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sunflower oil
@@ -144,10 +144,10 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 726
-    energyKj: 3039
+    energyKcal: 727
+    energyKj: 3041
     protein_g: 38.3
-    fat_g: 24.3
+    fat_g: 24.2
     satFat_g: 3.5
     carbs_g: 92.6
     fiber_g: 7.4
@@ -169,15 +169,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.38
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 53.4
+    nrf: 40.7
+    nr: 53.8
     lim: 13.1
     penalties:
       satFat: 2.4
@@ -195,7 +195,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 138
-    vitE: 71
+    vitE: 74
     magnesium: 62
     copper: 46
     vitC: 40
@@ -243,6 +243,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

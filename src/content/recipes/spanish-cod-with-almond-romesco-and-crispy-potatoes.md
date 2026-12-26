@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 54.2231956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp white wine vinegar
@@ -111,15 +111,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 712
-    energyKj: 2978
+    energyKcal: 713
+    energyKj: 2983
     protein_g: 47.3
-    fat_g: 37.2
-    satFat_g: 4.5
+    fat_g: 37
+    satFat_g: 4.6
     carbs_g: 53.4
     fiber_g: 10.4
     sugar_g: 9.4
-    sodium_mg: 151
+    sodium_mg: 150
     availableCarb_g: 41.5
   glycemic:
     gi: 50
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 9
     band: excellent
-    nrf: 86.6
-    nr: 90.7
+    nrf: 88
+    nr: 92.1
     lim: 4.1
     penalties:
       satFat: 3.2
@@ -163,7 +163,7 @@ nutrition:
   micronutrients:
     vitC: 251
     vitK: 159
-    vitE: 94
+    vitE: 106
     vitB6: 67
     copper: 65
     manganese: 51
@@ -172,8 +172,8 @@ nutrition:
     riboflavin: 44
     vitA: 37
     niacin: 29
-    iron: 28
     folate: 27
+    iron: 27
     pantothenicAcid: 24
     thiamin: 23
     phosphorus: 22
@@ -211,6 +211,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

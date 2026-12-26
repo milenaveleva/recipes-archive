@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -122,9 +122,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 551
-    energyKj: 2305
+    energyKj: 2307
     protein_g: 21.4
-    fat_g: 24
+    fat_g: 23.9
     satFat_g: 9.1
     carbs_g: 69
     fiber_g: 10.9
@@ -148,13 +148,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.18
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 37.5
+    nrf: 19.4
+    nr: 38.4
     lim: 19
     penalties:
       satFat: 8.3
@@ -165,7 +165,7 @@ nutrition:
       - name: "whole-wheat orzo"
         pct: 51
       - name: "feta cheese"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,16 +183,16 @@ nutrition:
     thiamin: 27
     vitB6: 27
     vitC: 22
+    vitE: 21
     vitK: 20
     vitB12: 19
     calcium: 19
-    iron: 19
+    iron: 18
     folate: 17
-    vitE: 16
     vitA: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 74.2
+    minimallyProcessedPct: 74.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -223,6 +223,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

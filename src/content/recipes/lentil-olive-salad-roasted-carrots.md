@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -177,10 +177,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2713
+    energyKcal: 649
+    energyKj: 2714
     protein_g: 25.1
-    fat_g: 28.4
+    fat_g: 28.3
     satFat_g: 3.4
     carbs_g: 81.4
     fiber_g: 16.4
@@ -202,20 +202,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 49.2
-    nr: 58
+    nrf: 49.8
+    nr: 58.7
     lim: 8.8
     penalties:
       satFat: 2.6
       freeSugar: 1.8
-      sodium: 4.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "black lentils"
@@ -231,7 +230,7 @@ nutrition:
     vitK: 93
     copper: 86
     manganese: 86
-    vitE: 53
+    vitE: 58
     folate: 50
     thiamin: 46
     iron: 39
@@ -278,6 +277,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -285,7 +285,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

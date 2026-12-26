@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g whole-wheat flour
@@ -130,15 +130,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1897
+    energyKcal: 454
+    energyKj: 1900
     protein_g: 29.5
-    fat_g: 14.8
+    fat_g: 14.6
     satFat_g: 2.2
     carbs_g: 52.8
     fiber_g: 6.6
     sugar_g: 19.5
-    sodium_mg: 265
+    sodium_mg: 264
     availableCarb_g: 45.5
   glycemic:
     gi: 54
@@ -157,13 +157,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 46.3
+    nrf: 39.4
+    nr: 47.7
     lim: 8.3
     penalties:
       satFat: 2.4
@@ -185,9 +185,9 @@ nutrition:
     manganese: 31
     vitB6: 29
     potassium: 28
+    vitE: 26
     copper: 26
     magnesium: 21
-    vitE: 19
     iron: 15
     thiamin: 14
     niacin: 12
@@ -225,6 +225,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

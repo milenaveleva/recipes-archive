@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 bay leaves
@@ -122,10 +122,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
+    energyKcal: 379
+    energyKj: 1586
     protein_g: 36.3
-    fat_g: 21
+    fat_g: 20.9
     satFat_g: 3.8
     carbs_g: 9.6
     fiber_g: 1.8
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 67.6
+    nrf: 62.2
+    nr: 69.3
     lim: 7.1
     penalties:
       satFat: 5
@@ -180,16 +180,16 @@ nutrition:
     vitK: 43
     vitD: 38
     phosphorus: 33
+    vitE: 31
     thiamin: 30
     riboflavin: 30
     pantothenicAcid: 28
-    vitE: 24
     magnesium: 21
     copper: 21
     choline: 19
     vitC: 12
-    iron: 12
     potassium: 12
+    iron: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 99.5
@@ -223,6 +223,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

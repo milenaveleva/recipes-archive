@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 ml lemon juice
@@ -87,9 +87,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 509
-    energyKj: 2129
+    energyKj: 2132
     protein_g: 29.5
-    fat_g: 17.3
+    fat_g: 17.2
     satFat_g: 3.1
     carbs_g: 64.3
     fiber_g: 7.7
@@ -111,15 +111,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 42.9
+    nrf: 37.8
+    nr: 44.2
     lim: 6.4
     penalties:
       satFat: 3
@@ -130,7 +130,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "prawns"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,10 +140,10 @@ nutrition:
     manganese: 107
     vitK: 59
     copper: 43
+    vitE: 35
     magnesium: 34
     niacin: 29
-    vitE: 28
-    iron: 27
+    iron: 26
     zinc: 23
     phosphorus: 21
     thiamin: 19
@@ -186,6 +186,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 250 g fresh spinach
@@ -91,15 +91,15 @@ ingredients:
     note: for brushing
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2232
+    energyKcal: 534
+    energyKj: 2234
     protein_g: 21.6
-    fat_g: 25.4
+    fat_g: 25.2
     satFat_g: 9.3
     carbs_g: 56.3
     fiber_g: 9.4
@@ -121,15 +121,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
-    nrf: 31.2
-    nr: 47.8
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 48.9
     lim: 16.6
     penalties:
       satFat: 8.7
@@ -157,10 +157,10 @@ nutrition:
     vitA: 36
     folate: 34
     thiamin: 32
+    vitE: 30
     niacin: 29
     vitB6: 28
-    iron: 28
-    vitE: 24
+    iron: 27
     calcium: 22
     vitB12: 19
     vitC: 17
@@ -197,6 +197,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -131,15 +131,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2742
+    energyKcal: 657
+    energyKj: 2748
     protein_g: 20.8
-    fat_g: 42.3
+    fat_g: 42
     satFat_g: 12.3
     carbs_g: 49.4
     fiber_g: 7.2
     sugar_g: 1.7
-    sodium_mg: 795
+    sodium_mg: 794
     availableCarb_g: 42.1
   glycemic:
     gi: 65
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 29.9
+    nrf: 17.2
+    nr: 31.9
     lim: 14.7
     penalties:
       satFat: 9.4
@@ -173,7 +173,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
         pct: 35
       - name: "feta"
@@ -184,10 +184,10 @@ nutrition:
     manganese: 103
     selenium: 48
     riboflavin: 46
+    vitE: 45
     copper: 38
     phosphorus: 36
     zinc: 33
-    vitE: 31
     thiamin: 27
     vitB12: 26
     magnesium: 26
@@ -195,7 +195,7 @@ nutrition:
     vitB6: 24
     calcium: 21
     pantothenicAcid: 19
-    iron: 19
+    iron: 18
     vitK: 17
     vitA: 13
     folate: 11

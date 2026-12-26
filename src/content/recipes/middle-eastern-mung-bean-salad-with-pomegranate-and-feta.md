@@ -104,7 +104,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon
@@ -155,10 +155,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 795
-    energyKj: 3324
+    energyKj: 3326
     protein_g: 35.9
-    fat_g: 31.7
-    satFat_g: 8.4
+    fat_g: 31.5
+    satFat_g: 8.5
     carbs_g: 99.3
     fiber_g: 21.1
     sugar_g: 17.2
@@ -179,15 +179,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 47.7
+    nrf: 37.4
+    nr: 48.3
     lim: 10.9
     penalties:
       satFat: 5.3
@@ -210,7 +210,7 @@ nutrition:
     folate: 77
     selenium: 72
     thiamin: 57
-    iron: 52
+    iron: 51
     magnesium: 49
     phosphorus: 47
     pantothenicAcid: 46
@@ -221,12 +221,12 @@ nutrition:
     potassium: 29
     calcium: 28
     vitB12: 26
+    vitE: 25
     niacin: 25
-    vitE: 20
     choline: 20
     vitA: 12
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -258,6 +258,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

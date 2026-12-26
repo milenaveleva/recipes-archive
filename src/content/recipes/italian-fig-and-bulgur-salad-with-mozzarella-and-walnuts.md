@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -92,11 +92,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2596
+    energyKcal: 621
+    energyKj: 2598
     protein_g: 19
-    fat_g: 31.2
-    satFat_g: 8
+    fat_g: 31.1
+    satFat_g: 8.1
     carbs_g: 70.3
     fiber_g: 8.4
     sugar_g: 8.5
@@ -117,19 +117,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 27.7
+    score: 3
+    band: low
+    nrf: 21.1
+    nr: 28.7
     lim: 7.6
     penalties:
       satFat: 6.5
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -149,8 +149,8 @@ nutrition:
     vitK: 28
     vitB12: 27
     magnesium: 26
+    vitE: 24
     vitB6: 19
-    vitE: 17
     thiamin: 17
     calcium: 17
     riboflavin: 16

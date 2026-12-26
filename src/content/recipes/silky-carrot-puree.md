@@ -38,20 +38,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1745
+    energyKcal: 419
+    energyKj: 1753
     protein_g: 2.2
-    fat_g: 38.1
+    fat_g: 37.6
     satFat_g: 5.3
     carbs_g: 19.6
     fiber_g: 5.3
     sugar_g: 9.9
-    sodium_mg: 642
+    sodium_mg: 641
     availableCarb_g: 14.3
   glycemic:
     gi: 36
@@ -68,30 +68,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 63
+    nrf: 54
+    nr: 67.2
     lim: 13.2
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 0.2
       sodium: 6.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 79
+        pct: 80
       - name: "carrots"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 159
-    vitE: 44
+    vitE: 64
     vitK: 40
     vitB6: 16
     thiamin: 12
@@ -126,8 +126,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

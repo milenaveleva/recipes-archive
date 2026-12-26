@@ -30,7 +30,7 @@ ingredients:
     note: optional
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp garlic powder
@@ -82,9 +82,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 379
-    energyKj: 1586
+    energyKj: 1588
     protein_g: 5.6
-    fat_g: 7.5
+    fat_g: 7.4
     satFat_g: 1.1
     carbs_g: 76.4
     fiber_g: 7.5
@@ -106,15 +106,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 82.5
+    nrf: 80.2
+    nr: 83.3
     lim: 3
     penalties:
       satFat: 1.4
@@ -137,12 +137,12 @@ nutrition:
     manganese: 43
     potassium: 25
     thiamin: 21
+    vitE: 20
     riboflavin: 17
-    vitE: 16
     magnesium: 15
     phosphorus: 14
     niacin: 13
-    iron: 12
+    iron: 11
     zinc: 11
     vitK: 10
   processing:

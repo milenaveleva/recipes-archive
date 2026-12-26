@@ -148,7 +148,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground nutmeg
@@ -176,7 +176,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground black pepper
@@ -191,15 +191,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2897
+    energyKcal: 693
+    energyKj: 2899
     protein_g: 27.5
-    fat_g: 27.1
+    fat_g: 26.9
     satFat_g: 8.4
     carbs_g: 93.7
     fiber_g: 16.6
     sugar_g: 18.2
-    sodium_mg: 720
+    sodium_mg: 719
     availableCarb_g: 77
   glycemic:
     gi: 46
@@ -216,15 +216,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 44.3
+    nrf: 34.7
+    nr: 45.3
     lim: 10.6
     penalties:
       satFat: 6
@@ -246,12 +246,12 @@ nutrition:
     copper: 94
     niacin: 47
     phosphorus: 44
+    vitE: 42
     vitK: 42
     magnesium: 41
     zinc: 41
     thiamin: 37
     vitB6: 36
-    vitE: 35
     riboflavin: 34
     pantothenicAcid: 33
     calcium: 31

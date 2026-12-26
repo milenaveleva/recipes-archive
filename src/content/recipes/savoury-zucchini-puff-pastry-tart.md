@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, for brushing
@@ -101,7 +101,7 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 414
+    energyKcal: 415
     energyKj: 1734
     protein_g: 11.4
     fat_g: 29.9
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 29.6
+    nrf: 13.4
+    nr: 30
     lim: 16.7
     penalties:
       satFat: 14.8
@@ -152,7 +152,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 34
-    vitE: 20
+    vitE: 21
     riboflavin: 16
     vitB12: 16
     iron: 14
@@ -161,7 +161,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 12.8
+    minimallyProcessedPct: 12.9
     ultraProcessedPct: 66
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -192,6 +192,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

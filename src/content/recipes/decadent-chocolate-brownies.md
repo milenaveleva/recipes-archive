@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 182.3
     milliliters: 199.6218
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 225 g dark chocolate, finely chopped
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 151
-    energyKj: 630
+    energyKj: 631
     protein_g: 2
-    fat_g: 11.6
+    fat_g: 11.5
     satFat_g: 4
     carbs_g: 10.9
     fiber_g: 1.7
@@ -137,18 +137,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 2.1
-    nr: 25.1
-    lim: 23
+    nrf: 3.6
+    nr: 26.6
+    lim: 22.9
     penalties:
       satFat: 13.1
-      freeSugar: 9.2
+      freeSugar: 9.1
       sodium: 0.7
     coverage: 1
     energySources:
@@ -196,6 +196,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

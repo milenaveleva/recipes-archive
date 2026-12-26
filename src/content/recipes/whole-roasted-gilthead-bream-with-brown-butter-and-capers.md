@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g capers
@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: salt, to taste
@@ -109,15 +109,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2842
+    energyKcal: 681
+    energyKj: 2851
     protein_g: 42.2
-    fat_g: 55.5
+    fat_g: 55
     satFat_g: 8.4
     carbs_g: 7.5
     fiber_g: 2.5
     sugar_g: 1.7
-    sodium_mg: 790
+    sodium_mg: 789
     availableCarb_g: 5
   glycemic:
     gi: 16
@@ -134,20 +134,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 36.8
+    nrf: 28.5
+    nr: 39.7
     lim: 11.2
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 5.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -160,7 +160,7 @@ nutrition:
     vitB12: 198
     vitK: 96
     niacin: 94
-    vitE: 52
+    vitE: 74
     vitB6: 51
     vitC: 43
     phosphorus: 41
@@ -171,7 +171,7 @@ nutrition:
     thiamin: 14
     riboflavin: 13
     pantothenicAcid: 12
-    iron: 11
+    iron: 10
     copper: 10
   processing:
     minimallyProcessedPct: 99.6

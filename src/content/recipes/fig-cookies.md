@@ -114,7 +114,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 cup gluten-free oat flour
@@ -162,7 +162,7 @@ nutrition:
     energyKcal: 109
     energyKj: 457
     protein_g: 1.3
-    fat_g: 3
+    fat_g: 2.9
     satFat_g: 0.4
     carbs_g: 20.7
     fiber_g: 1.8
@@ -184,14 +184,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 6.4
-    nr: 22
+    nrf: 7.4
+    nr: 23
     lim: 15.6
     penalties:
       satFat: 1.9
@@ -204,7 +204,7 @@ nutrition:
       - name: "raw honey"
         pct: 24
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -242,6 +242,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

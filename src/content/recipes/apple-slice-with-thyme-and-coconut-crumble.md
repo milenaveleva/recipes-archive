@@ -33,7 +33,7 @@ ingredients:
     note: 8½ tbsp for the pastry, 6½ tbsp for the crumble
     grams: 202.5
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g potato starch (50 g for the pastry, 50 g for the crumble)
@@ -135,10 +135,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1777
+    energyKcal: 426
+    energyKj: 1780
     protein_g: 5.2
-    fat_g: 20.9
+    fat_g: 20.7
     satFat_g: 5
     carbs_g: 57.4
     fiber_g: 5.8
@@ -160,20 +160,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 29.6
+    nrf: 18
+    nr: 31.6
     lim: 13.6
     penalties:
       satFat: 5.9
       freeSugar: 7.7
-      sodium: 0.1
+      sodium: 0
     coverage: 0.92
     energySources:
       - name: "extra virgin olive oil"
@@ -187,8 +187,8 @@ nutrition:
   micronutrients:
     manganese: 53
     vitC: 48
+    vitE: 28
     copper: 23
-    vitE: 19
     selenium: 16
     magnesium: 12
     thiamin: 11

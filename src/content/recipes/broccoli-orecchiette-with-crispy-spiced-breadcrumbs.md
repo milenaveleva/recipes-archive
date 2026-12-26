@@ -42,7 +42,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves fresh garlic
@@ -101,10 +101,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2385
+    energyKcal: 571
+    energyKj: 2388
     protein_g: 23.2
-    fat_g: 21.2
+    fat_g: 21
     satFat_g: 4.8
     carbs_g: 79
     fiber_g: 12.5
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 55.8
+    nrf: 50
+    nr: 57
     lim: 7
     penalties:
       satFat: 4.2
@@ -153,25 +153,25 @@ nutrition:
   micronutrients:
     manganese: 139
     selenium: 136
-    vitK: 106
+    vitK: 105
     vitC: 102
     copper: 55
     niacin: 40
     phosphorus: 37
+    vitE: 35
     zinc: 34
     thiamin: 33
     magnesium: 33
     vitB6: 30
     riboflavin: 29
-    vitE: 27
     pantothenicAcid: 27
     folate: 26
     calcium: 23
-    iron: 22
+    iron: 21
     potassium: 12
   processing:
     minimallyProcessedPct: 79.5
-    ultraProcessedPct: 10.2
+    ultraProcessedPct: 10.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

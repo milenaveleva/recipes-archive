@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 101
     milliliters: 110.901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g vegan cheddar, grated
@@ -131,15 +131,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2901
+    energyKcal: 695
+    energyKj: 2906
     protein_g: 29.7
-    fat_g: 35.3
+    fat_g: 35
     satFat_g: 9.1
     carbs_g: 67.8
     fiber_g: 14.6
     sugar_g: 7.3
-    sodium_mg: 710
+    sodium_mg: 709
     availableCarb_g: 53.3
   glycemic:
     gi: 59
@@ -156,16 +156,16 @@ nutrition:
     version: "2023"
     coverage: 0.72
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 52.1
-    lim: 12.8
+    nrf: 41.1
+    nr: 53.9
+    lim: 12.7
     penalties:
       satFat: 6.6
       freeSugar: 0
@@ -188,11 +188,11 @@ nutrition:
     magnesium: 50
     vitK: 48
     potassium: 48
-    iron: 43
+    vitE: 45
+    iron: 42
     phosphorus: 40
     pantothenicAcid: 34
     zinc: 33
-    vitE: 31
     folate: 31
     thiamin: 26
     niacin: 23
@@ -229,6 +229,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

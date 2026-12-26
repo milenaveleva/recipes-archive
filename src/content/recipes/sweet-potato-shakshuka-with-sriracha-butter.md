@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 130 g cheddar cheese, grated
@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp sriracha sauce
@@ -144,10 +144,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2882
+    energyKcal: 690
+    energyKj: 2886
     protein_g: 24.7
-    fat_g: 42
+    fat_g: 41.8
     satFat_g: 13.5
     carbs_g: 55.8
     fiber_g: 5.4
@@ -169,15 +169,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 51.7
+    nrf: 36.8
+    nr: 53
     lim: 16.2
     penalties:
       satFat: 9.8
@@ -201,10 +201,10 @@ nutrition:
     copper: 51
     vitC: 49
     vitB6: 47
-    choline: 47
+    choline: 46
+    vitE: 45
     vitB12: 45
     phosphorus: 39
-    vitE: 35
     manganese: 33
     zinc: 32
     calcium: 31
@@ -212,7 +212,7 @@ nutrition:
     thiamin: 21
     potassium: 21
     folate: 19
-    iron: 19
+    iron: 18
     magnesium: 16
     niacin: 11
   processing:

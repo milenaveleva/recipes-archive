@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 23.6
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 250 ml lukewarm water
@@ -115,14 +115,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1254
-    energyKj: 5245
+    energyKj: 5248
     protein_g: 56.5
-    fat_g: 41.4
+    fat_g: 41.3
     satFat_g: 16.5
     carbs_g: 162.9
     fiber_g: 25
     sugar_g: 7.9
-    sodium_mg: 1716
+    sodium_mg: 1715
     availableCarb_g: 137.9
   glycemic:
     gi: 64
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 43.1
+    nrf: 30.5
+    nr: 43.6
     lim: 13.1
     penalties:
       satFat: 6.6
@@ -174,9 +174,9 @@ nutrition:
     calcium: 73
     zinc: 71
     folate: 55
-    iron: 54
+    iron: 53
+    vitE: 52
     vitB6: 51
-    vitE: 46
     potassium: 45
     riboflavin: 42
     vitK: 40
@@ -185,7 +185,7 @@ nutrition:
     vitC: 17
     choline: 17
   processing:
-    minimallyProcessedPct: 69.2
+    minimallyProcessedPct: 69.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

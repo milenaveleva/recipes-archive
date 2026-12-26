@@ -54,20 +54,20 @@ ingredients:
     note: for the cooked dumplings
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 352
-    energyKj: 1472
+    energyKj: 1473
     protein_g: 11.8
-    fat_g: 7.4
+    fat_g: 7.3
     satFat_g: 1.4
     carbs_g: 60.3
     fiber_g: 7.9
     sugar_g: 1.6
-    sodium_mg: 35
+    sodium_mg: 34
     availableCarb_g: 52.4
   glycemic:
     gi: 73
@@ -86,12 +86,12 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 42.9
+    nrf: 41.2
+    nr: 43.6
     lim: 2.4
     penalties:
       satFat: 1.9
@@ -123,6 +123,7 @@ nutrition:
     pantothenicAcid: 16
     riboflavin: 13
     choline: 13
+    vitE: 10
     folate: 10
   processing:
     minimallyProcessedPct: 100

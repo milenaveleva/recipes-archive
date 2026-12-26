@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp finely chopped fresh parsley
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1193
+    energyKcal: 286
+    energyKj: 1195
     protein_g: 9.3
-    fat_g: 21.7
-    satFat_g: 3.7
+    fat_g: 21.5
+    satFat_g: 3.8
     carbs_g: 16.1
     fiber_g: 6.9
     sugar_g: 10
@@ -113,12 +113,12 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    nr: 59.7
+    nrf: 53.8
+    nr: 61.6
     lim: 7.8
     penalties:
       satFat: 6.6
@@ -127,7 +127,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "eggs"
         pct: 25
       - name: "aubergines"
@@ -136,7 +136,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 51
-    vitE: 36
+    vitE: 42
     vitC: 30
     selenium: 29
     copper: 29

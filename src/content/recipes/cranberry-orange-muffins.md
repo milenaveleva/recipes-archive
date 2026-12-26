@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 g dried cranberries
@@ -106,9 +106,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 210
-    energyKj: 879
+    energyKj: 881
     protein_g: 2.2
-    fat_g: 7.9
+    fat_g: 7.8
     satFat_g: 1.1
     carbs_g: 34.9
     fiber_g: 1.8
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 21.2
+    nrf: 7
+    nr: 22.8
     lim: 15.8
     penalties:
       satFat: 2.7
@@ -146,7 +146,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "brown rice flour"
         pct: 23
       - name: "raw honey"
@@ -155,8 +155,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
+    vitE: 14
     phosphorus: 13
-    vitE: 11
     copper: 11
   processing:
     minimallyProcessedPct: 97.6
@@ -185,6 +185,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

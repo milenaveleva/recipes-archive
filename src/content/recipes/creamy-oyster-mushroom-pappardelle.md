@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -115,15 +115,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
+    energyKcal: 538
+    energyKj: 2250
     protein_g: 20.9
-    fat_g: 23.6
+    fat_g: 23.5
     satFat_g: 4.9
     carbs_g: 67.9
     fiber_g: 10.1
     sugar_g: 4.4
-    sodium_mg: 321
+    sodium_mg: 320
     availableCarb_g: 57.4
   glycemic:
     gi: 47
@@ -140,15 +140,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 39.4
+    nrf: 33.3
+    nr: 40.4
     lim: 7.2
     penalties:
       satFat: 4.5
@@ -159,7 +159,7 @@ nutrition:
       - name: "whole-wheat pappardelle"
         pct: 52
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,9 +174,9 @@ nutrition:
     pantothenicAcid: 40
     phosphorus: 38
     zinc: 35
+    vitE: 34
     thiamin: 30
     magnesium: 29
-    vitE: 28
     iron: 24
     vitB6: 21
     folate: 21
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

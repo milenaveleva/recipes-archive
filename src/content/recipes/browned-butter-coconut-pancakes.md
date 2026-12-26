@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 181 g brown rice flour
@@ -89,10 +89,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1884
+    energyKcal: 451
+    energyKj: 1887
     protein_g: 7.3
-    fat_g: 21.2
+    fat_g: 21.1
     satFat_g: 6
     carbs_g: 61.2
     fiber_g: 2.7
@@ -114,14 +114,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 23.9
+    nrf: 6.9
+    nr: 25.4
     lim: 18.5
     penalties:
       satFat: 6.7
@@ -132,7 +132,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 37
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,9 +141,9 @@ nutrition:
     manganese: 90
     phosphorus: 55
     calcium: 28
+    vitE: 27
     vitB6: 22
     copper: 21
-    vitE: 20
     pantothenicAcid: 19
     niacin: 17
     selenium: 16
@@ -152,10 +152,10 @@ nutrition:
     zinc: 15
     riboflavin: 12
     choline: 12
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

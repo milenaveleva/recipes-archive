@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 ml vegetable broth
@@ -173,15 +173,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3010
+    energyKcal: 722
+    energyKj: 3019
     protein_g: 46.1
-    fat_g: 49.4
+    fat_g: 48.9
     satFat_g: 7.4
     carbs_g: 25.2
     fiber_g: 6
     sugar_g: 6.7
-    sodium_mg: 312
+    sodium_mg: 311
     availableCarb_g: 18.6
   glycemic:
     gi: 37
@@ -198,15 +198,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
-    nr: 45.6
+    nrf: 41.5
+    nr: 48.5
     lim: 7.1
     penalties:
       satFat: 5.1
@@ -215,7 +215,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 55
       - name: "whole sea bass (about 400 g each)"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
@@ -223,8 +223,8 @@ nutrition:
   micronutrients:
     selenium: 148
     vitK: 98
+    vitE: 83
     vitB6: 75
-    vitE: 59
     vitD: 55
     vitC: 50
     phosphorus: 41
@@ -237,9 +237,9 @@ nutrition:
     choline: 27
     vitB12: 25
     manganese: 21
-    iron: 20
     copper: 19
     vitA: 18
+    iron: 18
     folate: 17
     zinc: 13
   processing:
@@ -274,6 +274,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

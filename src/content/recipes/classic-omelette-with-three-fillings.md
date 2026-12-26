@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chopped chives, to garnish
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g red bell pepper
@@ -113,15 +113,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2282
+    energyKcal: 546
+    energyKj: 2285
     protein_g: 28.6
-    fat_g: 42.7
+    fat_g: 42.5
     satFat_g: 12.9
     carbs_g: 12.7
     fiber_g: 2.8
     sugar_g: 6.9
-    sodium_mg: 419
+    sodium_mg: 418
     availableCarb_g: 9.4
   glycemic:
     gi: 10
@@ -140,16 +140,16 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 59.3
+    nrf: 45.7
+    nr: 60.8
     lim: 15.2
     penalties:
-      satFat: 11.9
+      satFat: 11.8
       freeSugar: 0
       sodium: 3.3
     coverage: 1
@@ -170,9 +170,9 @@ nutrition:
     vitB12: 56
     pantothenicAcid: 55
     vitA: 52
+    vitE: 48
     phosphorus: 42
     copper: 40
-    vitE: 39
     zinc: 33
     vitB6: 32
     vitK: 27
@@ -186,7 +186,7 @@ nutrition:
     manganese: 14
     magnesium: 13
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

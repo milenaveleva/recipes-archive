@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp ground black pepper
@@ -118,11 +118,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1977
+    energyKcal: 473
+    energyKj: 1978
     protein_g: 21.6
-    fat_g: 15.5
-    satFat_g: 2.2
+    fat_g: 15.4
+    satFat_g: 2.3
     carbs_g: 67.6
     fiber_g: 22.7
     sugar_g: 7.1
@@ -143,15 +143,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 7
     band: high
-    nrf: 65
-    nr: 70.1
+    nrf: 65.9
+    nr: 71
     lim: 5
     penalties:
       satFat: 2.4
@@ -177,8 +177,8 @@ nutrition:
     magnesium: 38
     thiamin: 34
     phosphorus: 31
+    vitE: 30
     potassium: 29
-    vitE: 25
     selenium: 22
     vitB6: 21
     zinc: 19
@@ -187,7 +187,7 @@ nutrition:
     riboflavin: 16
     niacin: 12
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,6 +216,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

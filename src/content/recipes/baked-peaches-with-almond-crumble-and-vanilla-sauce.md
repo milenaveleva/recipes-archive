@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground cinnamon
@@ -125,8 +125,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 918
+    energyKcal: 220
+    energyKj: 919
     protein_g: 3.5
     fat_g: 9.2
     satFat_g: 1.1
@@ -150,14 +150,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 29.9
+    nrf: 19.9
+    nr: 31
     lim: 11.1
     penalties:
       satFat: 2.6
@@ -166,7 +166,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "peaches"
         pct: 16
       - name: "oat milk"
@@ -174,7 +174,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
+    vitE: 23
     copper: 15
     manganese: 13
   processing:

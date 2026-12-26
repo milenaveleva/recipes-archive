@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp lemon juice (5 drops)
@@ -79,9 +79,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 572
-    energyKj: 2393
+    energyKj: 2394
     protein_g: 19
-    fat_g: 39.4
+    fat_g: 39.3
     satFat_g: 21.8
     carbs_g: 36.4
     fiber_g: 7.2
@@ -105,12 +105,12 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 43.4
+    nrf: 17.4
+    nr: 43.6
     lim: 26.2
     penalties:
       satFat: 19.1
@@ -140,11 +140,11 @@ nutrition:
     zinc: 20
     vitK: 19
     vitB12: 18
+    vitE: 17
     magnesium: 17
-    vitE: 16
     pantothenicAcid: 16
     potassium: 12
-    iron: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 11.6
     ultraProcessedPct: 0
@@ -175,6 +175,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

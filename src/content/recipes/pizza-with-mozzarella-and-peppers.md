@@ -84,7 +84,7 @@ ingredients:
     note: plus extra for brushing
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 240 g canned crushed tomatoes
@@ -158,10 +158,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 740
-    energyKj: 3095
+    energyKj: 3098
     protein_g: 22.8
-    fat_g: 31.2
-    satFat_g: 9.3
+    fat_g: 31
+    satFat_g: 9.4
     carbs_g: 96.9
     fiber_g: 6.2
     sugar_g: 6
@@ -184,12 +184,12 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 35.9
+    nrf: 27.5
+    nr: 37
     lim: 9.5
     penalties:
       satFat: 6.3
@@ -213,18 +213,18 @@ nutrition:
     niacin: 49
     vitC: 47
     zinc: 44
+    vitE: 43
     copper: 43
     pantothenicAcid: 40
     riboflavin: 35
-    vitE: 34
     calcium: 34
     magnesium: 34
     selenium: 29
     folate: 28
     vitB12: 22
     vitA: 20
-    vitK: 18
-    iron: 16
+    vitK: 17
+    iron: 15
     potassium: 13
   processing:
     minimallyProcessedPct: 75
@@ -255,6 +255,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

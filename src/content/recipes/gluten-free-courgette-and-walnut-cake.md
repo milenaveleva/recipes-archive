@@ -50,7 +50,7 @@ ingredients:
     note: for the cake
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 74 g almond flour
@@ -140,7 +140,7 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -152,7 +152,7 @@ ingredients:
     note: for the frosting
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 225 g cream cheese
@@ -185,10 +185,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1902
+    energyKcal: 455
+    energyKj: 1904
     protein_g: 8.3
-    fat_g: 34.1
+    fat_g: 34
     satFat_g: 8.8
     carbs_g: 31.3
     fiber_g: 1.9
@@ -210,14 +210,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 22.3
+    nrf: 0.9
+    nr: 23.7
     lim: 22.8
     penalties:
       satFat: 9.7
@@ -234,7 +234,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 31
+    vitE: 38
     copper: 30
     manganese: 27
     riboflavin: 19

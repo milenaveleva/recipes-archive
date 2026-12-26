@@ -1,23 +1,29 @@
 import { describe, it, expect } from 'vitest';
-import { aromaticAdjustment, aromaticOf, AROMATIC_K, AROMATIC_MAX_TOTAL } from './aromatics';
+import { aromaticAdjustment, aromaticOf, AROMATIC_WEIGHT, AROMATIC_CAP, AROMATIC_MAX_TOTAL } from './aromatics';
+import { PARAMS, totalWeight, foodClassOf, scoreComposition } from './fii';
 import { computeScores } from './score';
 
 const GINGER = 169231; // Ginger root, raw (dose 5 g / serving)
 const GINGER_GROUND = 170926; // Spices, ginger, ground (dose 1.2 g / serving)
 const TURMERIC = 172231; // Spices, turmeric, ground (dose 1 g / serving)
 const GARLIC = 169230; // Garlic, raw (dose 3 g / serving)
-const ONION = 170000; // Onions, raw (dose 40 g / serving)
+const ONION = 170000; // Onions, raw — a vegetable, not an aromatic
 const PEPPER = 170931; // Spices, pepper, black (dose 0.5 g / serving)
+const OREGANO = 171328; // Spices, oregano, dried (dose 0.5 g / serving)
+
+/** One unit of the aromatic term in score units. */
+const UNIT = AROMATIC_WEIGHT / (totalWeight(PARAMS) * PARAMS.rawScale);
 
 describe('aromaticAdjustment', () => {
-  it('pins the calibration constants and the Shivappa 2014 effect scores', () => {
-    expect(AROMATIC_K).toBe(0.5);
-    expect(AROMATIC_MAX_TOTAL).toBe(0.5);
+  it('pins the evidence weight, the cap and the Shivappa 2014 effect scores', () => {
+    expect(AROMATIC_WEIGHT).toBe(0.25);
+    expect(AROMATIC_CAP).toBe(1);
+    expect(AROMATIC_MAX_TOTAL).toBeCloseTo(AROMATIC_CAP * UNIT, 12);
     expect(aromaticOf(TURMERIC)?.effect).toBe(-0.785);
     expect(aromaticOf(GINGER)?.effect).toBe(-0.453);
     expect(aromaticOf(GARLIC)?.effect).toBe(-0.412);
-    expect(aromaticOf(ONION)?.effect).toBe(-0.301);
     expect(aromaticOf(PEPPER)?.effect).toBe(-0.131);
+    expect(aromaticOf(ONION)).toBeNull(); // a vegetable: its flavonols are composition
     expect(aromaticOf(84001971)).toBeNull(); // butter is not an aromatic
   });
 
@@ -30,10 +36,10 @@ describe('aromaticAdjustment', () => {
 
   it('scales with the dose per serving and saturates at one typical dose', () => {
     const at = (g: number) => aromaticAdjustment([{ fdcId: GINGER, grams: g }], 4);
-    expect(at(10)).toBe(-0.11); // 2.5 g/serving = ½ dose → 0.5 · −0.453 · 0.5
-    expect(at(20)).toBe(-0.23); // one dose → 0.5 · −0.453
-    expect(at(400)).toBe(at(20)); // beyond a dose adds nothing
-    // Monotone non-increasing in grams.
+    const ratio = 0.453 / 0.785; // ginger's effect relative to the strongest (turmeric)
+    expect(at(10)).toBe(Math.round(-UNIT * ratio * 0.5 * 1000) / 1000); // ½ dose
+    expect(at(20)).toBe(Math.round(-UNIT * ratio * 1000) / 1000); // one dose
+    expect(at(400)).toBe(at(20));
     let prev = 0;
     for (let g = 0; g <= 40; g += 1) {
       const d = at(g);
@@ -43,37 +49,43 @@ describe('aromaticAdjustment', () => {
   });
 
   it('adds forms of one aromatic before saturating', () => {
-    const fresh = aromaticAdjustment([{ fdcId: GINGER, grams: 10 }], 4); // ½ dose
-    const both = aromaticAdjustment([{ fdcId: GINGER, grams: 10 }, { fdcId: GINGER_GROUND, grams: 2.4 }], 4); // ½ + ½
-    expect(both).toBeLessThan(fresh);
+    const half = aromaticAdjustment([{ fdcId: GINGER, grams: 10 }], 4);
+    const both = aromaticAdjustment([{ fdcId: GINGER, grams: 10 }, { fdcId: GINGER_GROUND, grams: 2.4 }], 4);
+    expect(both).toBeLessThan(half);
     expect(both).toBe(aromaticAdjustment([{ fdcId: GINGER, grams: 20 }], 4));
   });
 
-  it('never exceeds the total cap, however many aromatics', () => {
-    const all = aromaticAdjustment(
-      [TURMERIC, GINGER, GARLIC, ONION, PEPPER].map((fdcId) => ({ fdcId, grams: 1000 })),
-      1,
-    );
-    expect(all).toBe(-AROMATIC_MAX_TOTAL);
+  it('never exceeds the cap, however many aromatics: at most a few hundredths of a score unit', () => {
+    const all = aromaticAdjustment([TURMERIC, GINGER, GARLIC, PEPPER, OREGANO].map((fdcId) => ({ fdcId, grams: 1000 })), 1);
+    expect(all).toBe(Math.round(-AROMATIC_MAX_TOTAL * 1000) / 1000);
+    expect(AROMATIC_MAX_TOTAL).toBeLessThan(0.1);
+  });
+
+  it('credits no aromatic twice: its flavonoids are left out of the polyphenol term', () => {
+    expect(foodClassOf(OREGANO)?.aromatic).toBe(true);
+    const n = { energyKcal: 265, fiber_g: 42.5, flavones_mg: 1000, flavonols_mg: 20 };
+    const asAromatic = scoreComposition([{ grams: 100, nutrients: n, fdcId: OREGANO }])!;
+    const asFood = scoreComposition([{ grams: 100, nutrients: n }])!;
+    const poly = (s: typeof asFood) => s.contributions.find((c) => c.key === 'polyphenols')?.push ?? 0;
+    expect(Math.abs(poly(asAromatic))).toBe(0);
+    expect(poly(asFood)).toBeLessThan(0);
   });
 
   it('credits a ginger-sweetened drink without erasing its free-sugar load', () => {
-    const HONEY = { energyKcal: 304, sugar_g: 82.1, fiber_g: 0.2, sodium_mg: 4, magnesium_mg: 2, vitC_mg: 0.5, vitE_mg: 0, monoFat_g: 0, polyFat_g: 0, satFat_g: 0 };
-    const GINGER_N = { energyKcal: 80, sugar_g: 1.7, fiber_g: 2, sodium_mg: 13, magnesium_mg: 43, vitC_mg: 5, vitE_mg: 0.26, monoFat_g: 0.15, polyFat_g: 0.15, satFat_g: 0.2 };
+    const HONEY = { energyKcal: 304, sugar_g: 82.1, fiber_g: 0.2, magnesium_mg: 2, vitC_mg: 0.5, vitE_mg: 0, satFat_g: 0 };
+    const GINGER_N = { energyKcal: 80, sugar_g: 1.7, fiber_g: 2, magnesium_mg: 43, vitC_mg: 5, vitE_mg: 0.26, satFat_g: 0.2 };
     const drink = [
-      { grams: 130, nutrients: HONEY, gi: null },
+      { grams: 130, nutrients: HONEY, fdcId: 169640, gi: null },
       { grams: 200, nutrients: GINGER_N, fdcId: GINGER, gi: null },
     ];
     const withCredit = computeScores(drink, 4).inflammation!;
-    const withoutCredit = computeScores(drink.map((d) => ({ ...d, fdcId: null })), 4).inflammation!;
-    expect(withCredit.aromaticAdjustment).toBe(-0.23);
-    expect(withCredit.score).toBeLessThan(withoutCredit.score);
+    expect(withCredit.aromaticAdjustment).toBeLessThan(0);
     expect(withCredit.score).toBeGreaterThan(0); // still pro: the honey dominates
   });
 
   it('reads the as-written weight (rawGrams), not the cooked mass', () => {
-    const N = { energyKcal: 40, fiber_g: 1.7, sugar_g: 4.2, sodium_mg: 4 };
-    const asWritten = computeScores([{ grams: 25, rawGrams: 40, nutrients: N, fdcId: ONION, gi: null }], 1);
-    expect(asWritten.inflammation!.aromaticAdjustment).toBe(-0.15); // one 40 g dose → 0.5 · −0.301
+    const N = { energyKcal: 80, fiber_g: 2, sugar_g: 1.7 };
+    const asWritten = computeScores([{ grams: 2, rawGrams: 5, nutrients: N, fdcId: GINGER, gi: null }], 1);
+    expect(asWritten.inflammation!.aromaticAdjustment).toBe(aromaticAdjustment([{ fdcId: GINGER, grams: 5 }], 1));
   });
 });

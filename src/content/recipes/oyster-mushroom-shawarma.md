@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice, plus the zest of the lemon
@@ -162,7 +162,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g Greek yogurt, for a garlic yogurt sauce
@@ -229,7 +229,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 Roma tomatoes, diced
@@ -281,11 +281,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 700
-    energyKj: 2931
+    energyKcal: 702
+    energyKj: 2935
     protein_g: 23.9
-    fat_g: 35
-    satFat_g: 5.5
+    fat_g: 34.7
+    satFat_g: 5.6
     carbs_g: 83.7
     fiber_g: 13.6
     sugar_g: 24.2
@@ -306,15 +306,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 39
+    nrf: 30
+    nr: 40.6
     lim: 10.6
     penalties:
       satFat: 4
@@ -333,16 +333,16 @@ nutrition:
   micronutrients:
     manganese: 115
     copper: 101
-    vitK: 70
+    vitK: 69
     niacin: 64
     selenium: 63
     riboflavin: 61
     pantothenicAcid: 57
     thiamin: 55
+    vitE: 48
     folate: 41
     phosphorus: 41
-    iron: 37
-    vitE: 36
+    iron: 36
     vitB6: 34
     zinc: 34
     magnesium: 28

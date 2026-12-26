@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 500 ml water
@@ -128,10 +128,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
+    energyKcal: 538
+    energyKj: 2253
     protein_g: 69.9
-    fat_g: 23.2
+    fat_g: 22.9
     satFat_g: 3.7
     carbs_g: 13.3
     fiber_g: 2.1
@@ -153,15 +153,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 56.5
-    nr: 65.3
+    nrf: 58.2
+    nr: 67.1
     lim: 8.9
     penalties:
       satFat: 3.4
@@ -179,14 +179,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 94
-    vitE: 51
+    vitE: 62
     manganese: 48
     potassium: 34
     vitC: 33
     magnesium: 33
-    iron: 29
+    iron: 28
     selenium: 23
-    vitK: 21
+    vitK: 20
     calcium: 17
     copper: 13
     thiamin: 10
@@ -221,6 +221,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

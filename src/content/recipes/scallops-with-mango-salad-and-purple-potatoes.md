@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 360 g small purple potatoes (about 6)
@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 ripe mango
@@ -138,9 +138,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 368
-    energyKj: 1539
+    energyKj: 1542
     protein_g: 18.8
-    fat_g: 22.3
+    fat_g: 22.1
     satFat_g: 3.3
     carbs_g: 26
     fiber_g: 3.6
@@ -162,18 +162,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 50.5
+    nrf: 46.1
+    nr: 52.1
     lim: 6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.1
       sodium: 1.5
     coverage: 1
@@ -188,8 +188,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 40
+    vitE: 40
     copper: 38
-    vitE: 33
     vitB6: 22
     magnesium: 22
     manganese: 22
@@ -231,6 +231,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

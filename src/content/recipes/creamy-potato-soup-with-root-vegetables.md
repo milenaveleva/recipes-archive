@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -92,8 +92,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1047
+    energyKcal: 251
+    energyKj: 1048
     protein_g: 5.9
     fat_g: 5.7
     satFat_g: 0.9
@@ -117,15 +117,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 75.3
-    nr: 79.1
+    nrf: 76.3
+    nr: 80
     lim: 3.7
     penalties:
       satFat: 1.7
@@ -153,9 +152,9 @@ nutrition:
     magnesium: 16
     phosphorus: 16
     thiamin: 15
+    vitE: 14
     iron: 14
     pantothenicAcid: 13
-    vitE: 11
     riboflavin: 10
     folate: 10
   processing:
@@ -196,7 +195,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

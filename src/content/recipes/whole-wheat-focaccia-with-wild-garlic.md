@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 30 g wild garlic
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1323
+    energyKcal: 317
+    energyKj: 1324
     protein_g: 11.2
     fat_g: 7.2
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 52.7
     fiber_g: 8.3
     sugar_g: 3.6
@@ -122,15 +122,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 38.5
+    nrf: 36
+    nr: 39.2
     lim: 3.1
     penalties:
       satFat: 1.7
@@ -156,6 +155,7 @@ nutrition:
     iron: 18
     vitK: 15
     vitB6: 12
+    vitE: 11
     riboflavin: 10
     pantothenicAcid: 10
     folate: 10
@@ -203,7 +203,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

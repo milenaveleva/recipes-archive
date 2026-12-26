@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g Grana Padano, grated
@@ -99,14 +99,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 586
-    energyKj: 2451
+    energyKj: 2453
     protein_g: 8.2
     fat_g: 59.9
     satFat_g: 8.6
     carbs_g: 6
     fiber_g: 2.5
     sugar_g: 0.9
-    sodium_mg: 57
+    sodium_mg: 56
     availableCarb_g: 3.5
   glycemic:
     gi: 32
@@ -123,15 +123,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 17.8
+    nrf: 10.4
+    nr: 18.2
     lim: 7.8
     penalties:
       satFat: 7.4
@@ -151,7 +151,7 @@ nutrition:
     copper: 56
     manganese: 52
     vitK: 47
-    vitE: 38
+    vitE: 41
     vitB6: 13
     magnesium: 12
     calcium: 11
@@ -188,6 +188,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 20 g pea shoots
@@ -104,7 +104,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 185
-    energyKj: 772
+    energyKj: 773
     protein_g: 8.1
     fat_g: 9.3
     satFat_g: 2.5
@@ -128,14 +128,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 38.7
+    nrf: 27.1
+    nr: 39.1
     lim: 12
     penalties:
       satFat: 6.9
@@ -165,7 +165,7 @@ nutrition:
     niacin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 56.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

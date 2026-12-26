@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 50 g rocket
@@ -111,15 +111,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1891
-    energyKj: 7911
+    energyKcal: 1892
+    energyKj: 7915
     protein_g: 86.4
-    fat_g: 83.6
+    fat_g: 83.4
     satFat_g: 40.6
     carbs_g: 203.3
     fiber_g: 33.2
     sugar_g: 13
-    sodium_mg: 1202
+    sodium_mg: 1201
     availableCarb_g: 170.2
   glycemic:
     gi: 64
@@ -136,14 +136,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 40.8
+    nrf: 27.8
+    nr: 41.3
     lim: 13.5
     penalties:
       satFat: 10.7
@@ -169,20 +169,20 @@ nutrition:
     magnesium: 104
     niacin: 101
     riboflavin: 82
-    iron: 81
+    iron: 80
     vitA: 76
     folate: 74
     calcium: 74
     vitB6: 66
+    vitE: 65
     vitK: 63
-    vitE: 54
     vitC: 49
     vitB12: 49
     pantothenicAcid: 47
     potassium: 41
     choline: 19
   processing:
-    minimallyProcessedPct: 60.2
+    minimallyProcessedPct: 60.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

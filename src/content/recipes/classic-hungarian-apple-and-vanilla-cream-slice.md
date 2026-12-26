@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112.5
     milliliters: 121.99109999999999
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -125,7 +125,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cinnamon
@@ -158,10 +158,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2570
+    energyKcal: 615
+    energyKj: 2573
     protein_g: 10.6
-    fat_g: 22.5
+    fat_g: 22.3
     satFat_g: 3.4
     carbs_g: 96.4
     fiber_g: 8.8
@@ -183,14 +183,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 23.4
+    nrf: 11.9
+    nr: 24.9
     lim: 13
     penalties:
       satFat: 2.7
@@ -209,14 +209,14 @@ nutrition:
   micronutrients:
     manganese: 89
     copper: 36
+    vitE: 34
     phosphorus: 31
     selenium: 30
-    vitE: 24
     thiamin: 21
     magnesium: 20
     zinc: 18
     niacin: 17
-    iron: 16
+    iron: 15
     vitK: 13
     riboflavin: 13
     vitB6: 12

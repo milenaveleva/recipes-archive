@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g tomato purée
@@ -112,14 +112,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 399
-    energyKj: 1670
+    energyKj: 1671
     protein_g: 15
-    fat_g: 9.8
+    fat_g: 9.7
     satFat_g: 1.4
     carbs_g: 70.1
     fiber_g: 11
     sugar_g: 7.6
-    sodium_mg: 80
+    sodium_mg: 79
     availableCarb_g: 59.1
   glycemic:
     gi: 46
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.23
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.018
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    nr: 55.8
+    nrf: 53.9
+    nr: 56.6
     lim: 2.7
     penalties:
       satFat: 1.8
@@ -172,10 +172,10 @@ nutrition:
     zinc: 28
     folate: 27
     phosphorus: 26
+    vitE: 24
     pantothenicAcid: 23
     iron: 21
     vitA: 20
-    vitE: 20
     potassium: 20
   processing:
     minimallyProcessedPct: 97
@@ -208,6 +208,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

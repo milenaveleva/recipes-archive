@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 40 g sriracha sauce
@@ -144,10 +144,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1952
+    energyKcal: 467
+    energyKj: 1955
     protein_g: 18.3
-    fat_g: 20.2
+    fat_g: 20
     satFat_g: 3.9
     carbs_g: 57.6
     fiber_g: 10.9
@@ -169,26 +169,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 54.7
-    nr: 65.5
+    nrf: 56.2
+    nr: 67
     lim: 10.8
     penalties:
       satFat: 4.2
       freeSugar: 2.3
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 40
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "Greek yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,17 +201,17 @@ nutrition:
     vitB6: 40
     pantothenicAcid: 36
     selenium: 36
+    vitE: 35
     folate: 33
     riboflavin: 32
     phosphorus: 30
     thiamin: 28
-    vitE: 27
     magnesium: 27
     niacin: 26
     zinc: 25
-    iron: 22
     potassium: 22
     choline: 21
+    iron: 21
     vitB12: 19
     calcium: 11
     vitA: 10
@@ -246,6 +246,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

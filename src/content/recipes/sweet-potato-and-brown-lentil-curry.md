@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -130,10 +130,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 790
-    energyKj: 3306
+    energyKcal: 791
+    energyKj: 3308
     protein_g: 28
-    fat_g: 19.4
+    fat_g: 19.3
     satFat_g: 9.3
     carbs_g: 133.9
     fiber_g: 15.2
@@ -155,15 +155,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.48
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.039
   balance:
     score: 5
     band: moderate
-    nrf: 39
-    nr: 46.3
+    nrf: 39.4
+    nr: 46.7
     lim: 7.3
     penalties:
       satFat: 5.9
@@ -185,7 +185,7 @@ nutrition:
     vitK: 114
     thiamin: 63
     niacin: 56
-    iron: 56
+    iron: 55
     folate: 54
     vitA: 49
     pantothenicAcid: 48
@@ -194,9 +194,9 @@ nutrition:
     phosphorus: 43
     zinc: 40
     vitC: 35
+    vitE: 32
     potassium: 29
     selenium: 29
-    vitE: 28
     riboflavin: 20
     choline: 18
     calcium: 10

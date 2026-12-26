@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice (1 lemon)
@@ -129,10 +129,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1055
-    energyKj: 4414
+    energyKcal: 1056
+    energyKj: 4418
     protein_g: 38.4
-    fat_g: 57.5
+    fat_g: 57.3
     satFat_g: 16.4
     carbs_g: 110.9
     fiber_g: 25
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 42.8
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 43.8
     lim: 10.9
     penalties:
       satFat: 7.8
@@ -179,20 +179,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 234
+    vitK: 233
     copper: 146
     manganese: 136
     folate: 78
     magnesium: 52
     vitA: 50
-    iron: 46
+    vitE: 46
+    iron: 45
     phosphorus: 43
     zinc: 41
     vitC: 40
     potassium: 39
     thiamin: 37
     selenium: 37
-    vitE: 35
     riboflavin: 34
     vitB6: 32
     calcium: 23

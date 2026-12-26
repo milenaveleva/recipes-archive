@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g feta
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -123,15 +123,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2453
+    energyKcal: 587
+    energyKj: 2458
     protein_g: 17.5
-    fat_g: 38.4
-    satFat_g: 11
+    fat_g: 38.1
+    satFat_g: 11.1
     carbs_g: 44.8
     fiber_g: 6.6
     sugar_g: 4.6
-    sodium_mg: 730
+    sodium_mg: 729
     availableCarb_g: 37.2
   glycemic:
     gi: 60
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 54.9
+    nrf: 42.1
+    nr: 56.9
     lim: 14.8
     penalties:
       satFat: 9.4
@@ -167,7 +167,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 38
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 31
       - name: "feta"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,8 +175,8 @@ nutrition:
   micronutrients:
     vitC: 134
     manganese: 85
+    vitE: 52
     riboflavin: 47
-    vitE: 38
     selenium: 38
     vitB6: 33
     copper: 32
@@ -187,14 +187,14 @@ nutrition:
     niacin: 24
     vitB12: 21
     magnesium: 21
-    vitK: 20
+    vitK: 19
     pantothenicAcid: 19
     calcium: 18
-    iron: 16
     folate: 15
+    iron: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,6 +224,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

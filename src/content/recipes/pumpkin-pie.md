@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp ice-cold water
@@ -141,15 +141,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1256
+    energyKcal: 301
+    energyKj: 1257
     protein_g: 4.1
-    fat_g: 14.2
+    fat_g: 14.1
     satFat_g: 2.2
     carbs_g: 41.2
     fiber_g: 1.4
     sugar_g: 25.4
-    sodium_mg: 28
+    sodium_mg: 27
     availableCarb_g: 39.7
   glycemic:
     gi: 63
@@ -166,15 +166,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 29.5
+    nrf: 16.5
+    nr: 30.7
     lim: 14.1
     penalties:
       satFat: 3.6
@@ -193,7 +193,7 @@ nutrition:
   micronutrients:
     manganese: 42
     vitA: 32
-    vitE: 21
+    vitE: 25
     pantothenicAcid: 12
     copper: 12
   processing:

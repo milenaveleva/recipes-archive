@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: zest of 1 lemon
@@ -111,9 +111,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 454
-    energyKj: 1898
+    energyKj: 1901
     protein_g: 12.5
-    fat_g: 17.3
+    fat_g: 17.2
     satFat_g: 3.1
     carbs_g: 65.3
     fiber_g: 5.5
@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 27.8
+    nrf: 20.1
+    nr: 29.1
     lim: 9
     penalties:
       satFat: 3.4
@@ -161,8 +161,8 @@ nutrition:
   micronutrients:
     manganese: 32
     selenium: 27
+    vitE: 25
     copper: 20
-    vitE: 19
     magnesium: 19
     choline: 18
     riboflavin: 17

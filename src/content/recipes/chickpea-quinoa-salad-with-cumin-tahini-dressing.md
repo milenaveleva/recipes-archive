@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -147,7 +147,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 937
-    energyKj: 3919
+    energyKj: 3920
     protein_g: 35.6
     fat_g: 39.1
     satFat_g: 5.4
@@ -171,15 +171,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 44.2
+    nrf: 41.4
+    nr: 44.6
     lim: 3.2
     penalties:
       satFat: 2.9
@@ -207,10 +206,10 @@ nutrition:
     zinc: 55
     vitC: 51
     pantothenicAcid: 48
-    iron: 47
+    iron: 46
     riboflavin: 43
+    vitE: 39
     potassium: 39
-    vitE: 36
     niacin: 30
     choline: 28
     calcium: 16
@@ -260,7 +259,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

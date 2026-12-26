@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 60 g whole-wheat semolina
@@ -116,10 +116,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2286
+    energyKcal: 547
+    energyKj: 2289
     protein_g: 27.7
-    fat_g: 29
+    fat_g: 28.9
     satFat_g: 11.4
     carbs_g: 44.5
     fiber_g: 2.4
@@ -141,14 +141,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.2
-    nr: 26.9
+    nrf: 10.1
+    nr: 27.8
     lim: 17.6
     penalties:
       satFat: 10.5
@@ -167,10 +167,10 @@ nutrition:
   micronutrients:
     selenium: 33
     choline: 22
+    vitE: 21
     riboflavin: 20
     copper: 17
     manganese: 16
-    vitE: 15
     vitB12: 15
     calcium: 15
     pantothenicAcid: 14
@@ -209,6 +209,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

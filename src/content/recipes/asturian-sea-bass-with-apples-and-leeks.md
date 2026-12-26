@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp ground black pepper
@@ -113,10 +113,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 379
-    energyKj: 1584
+    energyKj: 1587
     protein_g: 28.8
-    fat_g: 18.6
-    satFat_g: 2.9
+    fat_g: 18.4
+    satFat_g: 3
     carbs_g: 24.4
     fiber_g: 2.9
     sugar_g: 15.8
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 44.1
+    nrf: 36.2
+    nr: 46
     lim: 9.8
     penalties:
       satFat: 3.9
@@ -156,17 +156,17 @@ nutrition:
       - name: "sea bass fillets"
         pct: 38
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "apples"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 101
-    vitK: 76
+    vitK: 75
     vitB6: 41
     vitD: 38
-    vitE: 26
+    vitE: 34
     phosphorus: 26
     pantothenicAcid: 22
     magnesium: 20
@@ -180,7 +180,6 @@ nutrition:
     potassium: 13
     copper: 13
     vitA: 12
-    iron: 10
   processing:
     minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
@@ -213,6 +212,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

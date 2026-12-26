@@ -50,7 +50,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 4 slices whole-wheat sourdough bread
@@ -94,10 +94,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2223
+    energyKcal: 532
+    energyKj: 2226
     protein_g: 24.3
-    fat_g: 27.9
+    fat_g: 27.7
     satFat_g: 5.5
     carbs_g: 44.7
     fiber_g: 4.9
@@ -119,15 +119,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 35.9
+    nrf: 28
+    nr: 37.2
     lim: 9.2
     penalties:
       satFat: 5.2
@@ -150,15 +150,15 @@ nutrition:
     folate: 43
     copper: 39
     thiamin: 38
+    vitE: 36
     vitB12: 32
     phosphorus: 31
-    vitE: 28
     pantothenicAcid: 27
     zinc: 24
     vitA: 23
     niacin: 21
-    iron: 20
     vitB6: 19
+    iron: 19
     magnesium: 19
     manganese: 19
     vitC: 16
@@ -166,7 +166,7 @@ nutrition:
     vitK: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 53.5
+    minimallyProcessedPct: 53.6
     ultraProcessedPct: 10.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -194,6 +194,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

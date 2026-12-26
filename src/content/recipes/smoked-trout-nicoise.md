@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 ml white wine vinegar
@@ -151,9 +151,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 374
-    energyKj: 1564
+    energyKj: 1567
     protein_g: 15.1
-    fat_g: 22.2
+    fat_g: 22
     satFat_g: 3.6
     carbs_g: 31.1
     fiber_g: 7.5
@@ -175,15 +175,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 66.4
+    nrf: 53.5
+    nr: 68.1
     lim: 14.6
     penalties:
       satFat: 4.8
@@ -204,12 +204,12 @@ nutrition:
     vitC: 64
     vitB12: 46
     vitB6: 43
+    vitE: 34
     manganese: 33
     copper: 29
     pantothenicAcid: 28
     selenium: 28
     vitA: 27
-    vitE: 27
     riboflavin: 27
     folate: 27
     niacin: 26

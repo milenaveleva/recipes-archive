@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -97,9 +97,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 436
-    energyKj: 1822
+    energyKj: 1825
     protein_g: 15.5
-    fat_g: 17.7
+    fat_g: 17.5
     satFat_g: 2.7
     carbs_g: 56.2
     fiber_g: 9.1
@@ -121,37 +121,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 52.6
+    nrf: 37.4
+    nr: 54
     lim: 16.6
     penalties:
       satFat: 3.1
       freeSugar: 1.9
-      sodium: 11.6
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
         pct: 58
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "ripe tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 112
-    vitK: 53
+    vitK: 52
     selenium: 48
     copper: 47
+    vitE: 45
     thiamin: 44
-    vitE: 38
     niacin: 37
     vitC: 33
     vitB6: 28
@@ -160,14 +160,14 @@ nutrition:
     riboflavin: 21
     zinc: 21
     pantothenicAcid: 20
-    iron: 20
+    iron: 19
     folate: 18
     potassium: 18
     calcium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 39.5
-    ultraProcessedPct: 57.9
+    minimallyProcessedPct: 39.6
+    ultraProcessedPct: 57.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -195,6 +195,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

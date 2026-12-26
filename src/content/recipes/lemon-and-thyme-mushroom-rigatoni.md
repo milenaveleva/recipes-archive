@@ -71,7 +71,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -94,10 +94,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2122
+    energyKcal: 508
+    energyKj: 2125
     protein_g: 18.7
-    fat_g: 22.2
+    fat_g: 22
     satFat_g: 4.8
     carbs_g: 64.8
     fiber_g: 8.4
@@ -121,13 +121,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 33.5
+    nrf: 28.6
+    nr: 35
     lim: 6.4
     penalties:
       satFat: 4.7
@@ -136,7 +136,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 28
       - name: "Parmesan"
@@ -152,16 +152,15 @@ nutrition:
     pantothenicAcid: 35
     phosphorus: 35
     zinc: 34
+    vitE: 27
     magnesium: 25
     thiamin: 24
     vitB6: 19
-    vitE: 18
-    iron: 18
     calcium: 17
+    iron: 17
     folate: 14
     vitB12: 11
     potassium: 11
-    vitK: 10
   processing:
     minimallyProcessedPct: 88.4
     ultraProcessedPct: 0

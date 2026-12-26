@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sunflower oil
@@ -95,9 +95,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 256
-    energyKj: 1071
+    energyKj: 1072
     protein_g: 8.4
-    fat_g: 8.6
+    fat_g: 8.5
     satFat_g: 1.4
     carbs_g: 36.8
     fiber_g: 5
@@ -119,14 +119,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 31.1
+    nrf: 26.9
+    nr: 32.1
     lim: 5.2
     penalties:
       satFat: 2.8
@@ -137,7 +137,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 63
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "oat milk"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,10 +151,10 @@ nutrition:
     niacin: 17
     phosphorus: 16
     magnesium: 15
+    vitE: 13
     folate: 12
     pantothenicAcid: 11
     iron: 11
-    vitE: 10
     riboflavin: 10
   processing:
     minimallyProcessedPct: 95

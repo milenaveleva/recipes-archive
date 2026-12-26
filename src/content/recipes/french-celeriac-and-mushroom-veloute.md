@@ -88,7 +88,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 57.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp thyme
@@ -129,10 +129,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
+    energyKcal: 435
+    energyKj: 1820
     protein_g: 12.4
-    fat_g: 21.2
+    fat_g: 21
     satFat_g: 2.8
     carbs_g: 52.7
     fiber_g: 6.2
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
-    nr: 38.5
+    nrf: 27
+    nr: 40.1
     lim: 13.1
     penalties:
       satFat: 3.2
@@ -185,9 +185,9 @@ nutrition:
     riboflavin: 65
     niacin: 48
     thiamin: 45
+    vitE: 39
     pantothenicAcid: 35
     folate: 32
-    vitE: 31
     vitB6: 31
     phosphorus: 31
     zinc: 25
@@ -195,7 +195,7 @@ nutrition:
     manganese: 22
     magnesium: 19
     vitC: 16
-    iron: 15
+    iron: 14
   processing:
     minimallyProcessedPct: 50.1
     ultraProcessedPct: 13.1

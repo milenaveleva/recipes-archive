@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 500 g apples
@@ -117,15 +117,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1133
-    energyKj: 4739
+    energyKcal: 1134
+    energyKj: 4744
     protein_g: 25.5
-    fat_g: 42
+    fat_g: 41.8
     satFat_g: 10.2
     carbs_g: 173.5
     fiber_g: 9.9
     sugar_g: 105.7
-    sodium_mg: 613
+    sodium_mg: 612
     availableCarb_g: 162.6
   glycemic:
     gi: 59
@@ -142,19 +142,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.2
-    nr: 22.7
-    lim: 19.5
+    nrf: 3.6
+    nr: 23.6
+    lim: 20
     penalties:
       satFat: 4.5
-      freeSugar: 12.6
-      sodium: 2.4
+      freeSugar: 13.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
@@ -166,17 +166,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 65
+    vitE: 77
     magnesium: 28
     selenium: 28
     calcium: 24
-    iron: 24
+    iron: 23
     manganese: 23
     riboflavin: 22
     choline: 22
     copper: 20
     potassium: 16
-    vitK: 15
+    vitK: 14
     pantothenicAcid: 14
     vitB12: 12
     phosphorus: 12

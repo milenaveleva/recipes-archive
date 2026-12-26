@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 15 g cocoa powder, unsweetened
@@ -64,9 +64,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 116
-    energyKj: 485
+    energyKj: 486
     protein_g: 2.1
-    fat_g: 10.8
+    fat_g: 10.7
     satFat_g: 1.1
     carbs_g: 4.5
     fiber_g: 1.4
@@ -88,14 +88,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.1
-    nr: 33.3
+    nrf: 26.3
+    nr: 34.6
     lim: 8.2
     penalties:
       satFat: 4.7
@@ -114,7 +114,7 @@ nutrition:
   micronutrients:
     manganese: 35
     copper: 28
-    vitE: 15
+    vitE: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -142,7 +142,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

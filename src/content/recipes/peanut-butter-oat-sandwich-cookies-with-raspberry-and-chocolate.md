@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 210 g peanut butter (190 g for the dough, 20 g for the ganache)
@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 170 g frozen raspberries
@@ -193,14 +193,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 28.2
+    nrf: 11.2
+    nr: 29.1
     lim: 17.9
     penalties:
       satFat: 8.3
@@ -219,10 +219,9 @@ nutrition:
   micronutrients:
     manganese: 25
     copper: 24
-    vitE: 13
+    vitE: 16
     magnesium: 12
     niacin: 10
-    iron: 10
   processing:
     minimallyProcessedPct: 77.4
     ultraProcessedPct: 22.6

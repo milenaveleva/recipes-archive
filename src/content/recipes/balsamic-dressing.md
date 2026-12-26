@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp water
@@ -68,10 +68,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1144
+    energyKcal: 275
+    energyKj: 1149
     protein_g: 0.1
-    fat_g: 23.7
+    fat_g: 23.4
     satFat_g: 3.3
     carbs_g: 16.3
     fiber_g: 0.1
@@ -93,23 +93,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -6.3
-    nr: 9.6
+    nrf: -2
+    nr: 13.8
     lim: 15.8
     penalties:
       satFat: 6
-      freeSugar: 9.6
+      freeSugar: 9.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 76
+        pct: 77
       - name: "honey"
         pct: 18
       - name: "balsamic vinegar"
@@ -117,9 +117,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 23
+    vitE: 35
     vitB6: 16
-    vitK: 12
+    vitK: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -149,6 +149,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

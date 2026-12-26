@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -117,10 +117,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2126
+    energyKcal: 509
+    energyKj: 2130
     protein_g: 53.3
-    fat_g: 22.1
+    fat_g: 21.8
     satFat_g: 3.4
     carbs_g: 25.4
     fiber_g: 6.3
@@ -142,15 +142,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.7
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 9
     band: excellent
-    nrf: 92.2
-    nr: 98
+    nrf: 94
+    nr: 99.7
     lim: 5.7
     penalties:
       satFat: 3.3
@@ -172,9 +172,9 @@ nutrition:
     vitC: 201
     vitB12: 156
     vitB6: 141
-    vitK: 94
+    vitK: 93
+    vitE: 57
     phosphorus: 52
-    vitE: 46
     copper: 46
     riboflavin: 36
     potassium: 35
@@ -220,6 +220,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -32,7 +32,7 @@ ingredients:
     note: 6 tbsp for the pastry, 1 tbsp for the filling
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 117 g honey (55 g for the pastry, 40 g for the filling, 22 g for the jelly)
@@ -185,9 +185,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 259
-    energyKj: 1083
+    energyKj: 1085
     protein_g: 8.4
-    fat_g: 15
+    fat_g: 14.9
     satFat_g: 3.9
     carbs_g: 23.9
     fiber_g: 3.4
@@ -209,14 +209,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 32.4
+    nrf: 19.9
+    nr: 33.6
     lim: 13.8
     penalties:
       satFat: 7.5
@@ -234,7 +234,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    vitE: 19
+    vitE: 22
     copper: 16
     vitK: 11
   processing:

@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp basil, fresh, chopped
@@ -168,15 +168,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2494
+    energyKcal: 597
+    energyKj: 2499
     protein_g: 22.9
-    fat_g: 39
-    satFat_g: 11.1
+    fat_g: 38.7
+    satFat_g: 11.2
     carbs_g: 41.8
     fiber_g: 8.5
     sugar_g: 6.7
-    sodium_mg: 953
+    sodium_mg: 952
     availableCarb_g: 33.2
   glycemic:
     gi: 32
@@ -193,32 +193,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.18
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 37.3
+    nrf: 23.1
+    nr: 39.4
     lim: 16.3
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "green lentils"
-        pct: 30
+        pct: 29
       - name: "feta cheese"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 60
+    vitK: 59
+    vitE: 45
     folate: 45
     manganese: 44
     riboflavin: 43
@@ -226,13 +227,12 @@ nutrition:
     thiamin: 36
     vitB12: 35
     vitB6: 32
-    vitE: 31
     zinc: 29
     pantothenicAcid: 27
     phosphorus: 27
     vitA: 26
-    iron: 23
     vitC: 22
+    iron: 22
     calcium: 20
     selenium: 15
     potassium: 14
@@ -240,7 +240,7 @@ nutrition:
     choline: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

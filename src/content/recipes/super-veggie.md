@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp dark chocolate drops
@@ -120,10 +120,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2368
+    energyKcal: 567
+    energyKj: 2371
     protein_g: 27.6
-    fat_g: 26
+    fat_g: 25.8
     satFat_g: 5.3
     carbs_g: 66.7
     fiber_g: 18.6
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.34
+    method: fii v7
+    aromaticAdjustment: -0.035
   balance:
     score: 9
     band: excellent
-    nrf: 100.8
-    nr: 107.3
+    nrf: 101.8
+    nr: 108.3
     lim: 6.5
     penalties:
       satFat: 4.7
@@ -176,16 +176,16 @@ nutrition:
     copper: 98
     folate: 72
     vitB6: 64
-    iron: 62
+    iron: 61
     pantothenicAcid: 57
     thiamin: 53
     magnesium: 51
     phosphorus: 48
     riboflavin: 47
     zinc: 44
+    vitE: 38
     niacin: 38
     potassium: 38
-    vitE: 31
     choline: 29
     selenium: 19
     calcium: 18
@@ -221,6 +221,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

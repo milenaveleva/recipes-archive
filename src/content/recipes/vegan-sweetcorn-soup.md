@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 20 g coriander, fresh
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 236
-    energyKj: 987
+    energyKj: 990
     protein_g: 5.7
-    fat_g: 12.2
+    fat_g: 12.1
     satFat_g: 1.9
     carbs_g: 31.7
     fiber_g: 4.1
@@ -157,24 +157,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.3
-    nr: 42
+    nrf: 26.4
+    nr: 44.1
     lim: 17.7
     penalties:
       satFat: 4.1
       freeSugar: 0.5
-      sodium: 13.2
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "sweet corn"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 38
       - name: "onion"
@@ -184,12 +184,12 @@ nutrition:
   micronutrients:
     vitK: 35
     thiamin: 21
+    vitE: 19
     pantothenicAcid: 18
     manganese: 17
     vitC: 16
     niacin: 16
     copper: 15
-    vitE: 14
     vitB6: 14
     folate: 13
     magnesium: 13
@@ -227,6 +227,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 72
     milliliters: 78.8580044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 80 ml rice vinegar
@@ -149,14 +149,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 523
-    energyKj: 2187
+    energyKj: 2190
     protein_g: 17
-    fat_g: 30
+    fat_g: 29.8
     satFat_g: 4.4
     carbs_g: 53.1
     fiber_g: 9.8
     sugar_g: 22.9
-    sodium_mg: 60
+    sodium_mg: 59
     availableCarb_g: 42.6
   glycemic:
     gi: 43
@@ -173,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
+    aromaticAdjustment: -0.008
   balance:
     score: 8
     band: high
-    nrf: 74.6
-    nr: 80.4
+    nrf: 75.6
+    nr: 81.4
     lim: 5.8
     penalties:
       satFat: 4.2
@@ -200,13 +200,13 @@ nutrition:
   micronutrients:
     manganese: 151
     vitC: 140
-    vitK: 90
+    vitK: 89
     copper: 76
     vitA: 74
     magnesium: 52
     phosphorus: 42
+    vitE: 41
     folate: 38
-    vitE: 35
     vitB6: 33
     zinc: 33
     thiamin: 30

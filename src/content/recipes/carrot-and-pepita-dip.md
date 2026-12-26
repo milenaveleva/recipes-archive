@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2½ tbsp garlic-infused olive oil
@@ -107,7 +107,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 118
-    energyKj: 495
+    energyKj: 496
     protein_g: 3.3
     fat_g: 9.6
     satFat_g: 2
@@ -131,14 +131,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 63.5
-    nr: 76.5
+    nrf: 64.6
+    nr: 77.6
     lim: 13
     penalties:
       satFat: 8.5
@@ -149,7 +149,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,6 +159,7 @@ nutrition:
     manganese: 18
     copper: 13
     magnesium: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
@@ -188,6 +189,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

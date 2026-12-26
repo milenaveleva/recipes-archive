@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -83,10 +83,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1591
+    energyKcal: 381
+    energyKj: 1594
     protein_g: 24.9
-    fat_g: 27.3
+    fat_g: 27.1
     satFat_g: 3.9
     carbs_g: 16.2
     fiber_g: 3.7
@@ -110,13 +110,13 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 9
     band: excellent
-    nrf: 91.2
-    nr: 96.9
+    nrf: 92.8
+    nr: 98.5
     lim: 5.7
     penalties:
       satFat: 5.1
@@ -125,7 +125,7 @@ nutrition:
     coverage: 0.45
     energySources:
       - name: "medium-firm tofu"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 31
       - name: "cherry tomatoes"
@@ -134,7 +134,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 232
-    iron: 97
+    iron: 96
     manganese: 88
     calcium: 81
     copper: 73
@@ -145,15 +145,15 @@ nutrition:
     phosphorus: 27
     zinc: 26
     folate: 24
+    vitE: 23
     potassium: 18
-    vitE: 16
     riboflavin: 16
     choline: 16
     vitB6: 15
     pantothenicAcid: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 43.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -183,6 +183,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

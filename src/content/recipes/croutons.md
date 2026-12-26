@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
@@ -61,14 +61,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 37.6
+    nrf: 27.5
+    nr: 38.7
     lim: 11.3
     penalties:
       satFat: 2.8
@@ -85,8 +85,8 @@ nutrition:
   micronutrients:
     manganese: 13
   processing:
-    minimallyProcessedPct: 22
-    ultraProcessedPct: 78
+    minimallyProcessedPct: 22.1
+    ultraProcessedPct: 77.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -110,6 +110,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

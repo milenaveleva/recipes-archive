@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 4 eggs
@@ -82,9 +82,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 282
-    energyKj: 1178
+    energyKj: 1181
     protein_g: 9.7
-    fat_g: 18.7
+    fat_g: 18.5
     satFat_g: 3.5
     carbs_g: 19.2
     fiber_g: 2.2
@@ -106,24 +106,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.032
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 28.6
+    score: 3
+    band: low
+    nrf: 21.9
+    nr: 30.9
     lim: 9
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "eggs"
         pct: 25
       - name: "slices whole-wheat baguette"
@@ -132,9 +132,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 48
+    vitE: 25
     riboflavin: 24
     choline: 22
-    vitE: 17
     vitB6: 17
     thiamin: 16
     vitB12: 16
@@ -145,7 +145,7 @@ nutrition:
     phosphorus: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 74.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

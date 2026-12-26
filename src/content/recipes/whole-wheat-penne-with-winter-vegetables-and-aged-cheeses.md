@@ -55,7 +55,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 112
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 200 ml plant-based cooking cream
@@ -137,15 +137,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 727
-    energyKj: 3043
+    energyKcal: 729
+    energyKj: 3049
     protein_g: 20.6
-    fat_g: 41.6
+    fat_g: 41.3
     satFat_g: 7.3
     carbs_g: 75.5
     fiber_g: 10.4
     sugar_g: 7.4
-    sodium_mg: 400
+    sodium_mg: 399
     availableCarb_g: 64.8
   glycemic:
     gi: 51
@@ -162,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 41
+    nrf: 35.4
+    nr: 42.8
     lim: 7.5
     penalties:
       satFat: 5
@@ -190,9 +190,9 @@ nutrition:
     manganese: 129
     selenium: 122
     vitK: 101
+    vitE: 70
     copper: 60
     vitC: 59
-    vitE: 56
     phosphorus: 34
     niacin: 33
     magnesium: 33
@@ -200,7 +200,7 @@ nutrition:
     vitB6: 29
     folate: 28
     thiamin: 27
-    iron: 26
+    iron: 25
     riboflavin: 22
     pantothenicAcid: 22
     calcium: 20
@@ -237,6 +237,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

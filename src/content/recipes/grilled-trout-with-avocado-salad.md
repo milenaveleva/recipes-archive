@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 2 avocados (about 400 g whole, 280 g flesh)
@@ -122,9 +122,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 485
-    energyKj: 2029
+    energyKj: 2030
     protein_g: 36
-    fat_g: 33.7
+    fat_g: 33.6
     satFat_g: 6.3
     carbs_g: 10.7
     fiber_g: 5.7
@@ -148,12 +148,12 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 52.6
+    nrf: 46
+    nr: 53.4
     lim: 7.4
     penalties:
       satFat: 6.5
@@ -177,7 +177,7 @@ nutrition:
     selenium: 72
     niacin: 71
     vitB6: 52
-    vitE: 43
+    vitE: 48
     phosphorus: 37
     copper: 37
     vitC: 36

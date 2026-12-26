@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 21
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp mustard
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 100 g raclette cheese
@@ -141,9 +141,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 474
-    energyKj: 1982
+    energyKj: 1983
     protein_g: 18.2
-    fat_g: 23.4
+    fat_g: 23.3
     satFat_g: 6.7
     carbs_g: 50.1
     fiber_g: 6.9
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 21.5
-    nr: 38.8
+    nrf: 22.2
+    nr: 39.4
     lim: 17.2
     penalties:
       satFat: 7.1
@@ -194,8 +194,8 @@ nutrition:
     copper: 42
     selenium: 41
     calcium: 31
+    vitE: 27
     thiamin: 27
-    vitE: 24
     niacin: 22
     magnesium: 22
     iron: 20
@@ -207,7 +207,7 @@ nutrition:
     pantothenicAcid: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 39.1
+    minimallyProcessedPct: 39.2
     ultraProcessedPct: 39.6
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -239,6 +239,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

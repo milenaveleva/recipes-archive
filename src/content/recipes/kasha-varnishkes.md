@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 54 g leek greens, very finely chopped
@@ -153,7 +153,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 230
-    energyKj: 962
+    energyKj: 963
     protein_g: 6.9
     fat_g: 11.2
     satFat_g: 1.7
@@ -179,13 +179,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 36.2
+    nrf: 30.3
+    nr: 36.5
     lim: 6.2
     penalties:
       satFat: 3.6
@@ -247,6 +247,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 ml plant-based cooking cream
@@ -85,10 +85,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1076
+    energyKcal: 258
+    energyKj: 1078
     protein_g: 11.8
-    fat_g: 19.3
+    fat_g: 19.2
     satFat_g: 2.6
     carbs_g: 9.9
     fiber_g: 2.1
@@ -110,18 +110,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 55.5
+    nrf: 48.6
+    nr: 57.3
     lim: 8.7
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
       sodium: 3.6
     coverage: 1
@@ -129,7 +128,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "plant-based cooking cream"
-        pct: 30
+        pct: 29
       - name: "mussels"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,7 +138,7 @@ nutrition:
     vitK: 140
     manganese: 111
     selenium: 56
-    vitE: 32
+    vitE: 38
     vitC: 22
     iron: 20
     copper: 19
@@ -154,8 +153,8 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 29.6
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 29.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -186,6 +185,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -194,7 +194,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

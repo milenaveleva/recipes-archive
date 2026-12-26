@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -132,10 +132,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 787
-    energyKj: 3291
+    energyKj: 3293
     protein_g: 34.5
-    fat_g: 51.7
-    satFat_g: 13.1
+    fat_g: 51.6
+    satFat_g: 13.2
     carbs_g: 47.4
     fiber_g: 7
     sugar_g: 10.6
@@ -158,13 +158,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 37.5
+    nrf: 26.1
+    nr: 38.1
     lim: 12
     penalties:
       satFat: 8.4
@@ -181,7 +181,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 88
+    vitE: 94
     manganese: 87
     selenium: 81
     riboflavin: 39
@@ -202,8 +202,8 @@ nutrition:
     vitA: 19
     potassium: 14
   processing:
-    minimallyProcessedPct: 71.5
-    ultraProcessedPct: 28.5
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 28.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

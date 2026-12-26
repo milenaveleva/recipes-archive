@@ -91,15 +91,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2437
+    energyKcal: 583
+    energyKj: 2438
     protein_g: 16.1
-    fat_g: 22
+    fat_g: 21.9
     satFat_g: 2.8
     carbs_g: 84.5
     fiber_g: 7.9
@@ -121,15 +121,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 36.9
+    nrf: 33.4
+    nr: 37.5
     lim: 4.1
     penalties:
       satFat: 2.4
@@ -148,7 +147,7 @@ nutrition:
   micronutrients:
     manganese: 109
     copper: 75
-    vitE: 48
+    vitE: 52
     niacin: 45
     magnesium: 35
     thiamin: 34
@@ -193,12 +192,12 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g parmesan cheese
@@ -96,9 +96,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 482
-    energyKj: 2015
+    energyKj: 2017
     protein_g: 19.2
-    fat_g: 16.4
+    fat_g: 16.3
     satFat_g: 4
     carbs_g: 71.9
     fiber_g: 11.1
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 51.5
+    nrf: 44.6
+    nr: 52.5
     lim: 7.9
     penalties:
       satFat: 4.1
@@ -155,9 +155,9 @@ nutrition:
     magnesium: 31
     vitB6: 29
     zinc: 29
+    vitE: 28
     thiamin: 28
     iron: 24
-    vitE: 22
     pantothenicAcid: 22
     riboflavin: 19
     calcium: 18
@@ -196,6 +196,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 160 g cauliflower, diced
@@ -143,7 +143,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp balsamic vinegar
@@ -168,15 +168,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
+    energyKcal: 439
+    energyKj: 1835
     protein_g: 17.7
     fat_g: 16.1
     satFat_g: 4.7
     carbs_g: 65.3
     fiber_g: 16.5
     sugar_g: 13.4
-    sodium_mg: 358
+    sodium_mg: 357
     availableCarb_g: 47.6
   glycemic:
     gi: 39
@@ -195,16 +195,16 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 77.5
-    nr: 86.6
+    nrf: 78.2
+    nr: 87.3
     lim: 9
     penalties:
       satFat: 5.3
-      freeSugar: 0.1
+      freeSugar: 0.2
       sodium: 3.5
     coverage: 1
     energySources:
@@ -233,7 +233,7 @@ nutrition:
     iron: 25
     phosphorus: 25
     zinc: 23
-    vitE: 17
+    vitE: 21
     niacin: 15
     calcium: 14
     choline: 13

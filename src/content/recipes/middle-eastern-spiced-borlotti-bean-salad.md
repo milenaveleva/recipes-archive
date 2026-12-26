@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -132,10 +132,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 753
-    energyKj: 3149
+    energyKcal: 754
+    energyKj: 3153
     protein_g: 34.6
-    fat_g: 38.8
+    fat_g: 38.5
     satFat_g: 14.1
     carbs_g: 71.6
     fiber_g: 26
@@ -159,14 +159,14 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 65.4
-    lim: 18
+    nrf: 48.7
+    nr: 66.7
+    lim: 17.9
     penalties:
       satFat: 9.4
       freeSugar: 0.2
@@ -195,12 +195,12 @@ nutrition:
     zinc: 49
     vitB6: 46
     selenium: 41
+    vitE: 39
     calcium: 37
-    iron: 37
+    iron: 36
     magnesium: 35
     potassium: 34
     pantothenicAcid: 33
-    vitE: 28
     niacin: 19
   processing:
     minimallyProcessedPct: 73.1

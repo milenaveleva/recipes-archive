@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 6 g fresh ginger, finely chopped
@@ -99,10 +99,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1709
+    energyKcal: 410
+    energyKj: 1716
     protein_g: 14.9
-    fat_g: 37
+    fat_g: 36.6
     satFat_g: 5.4
     carbs_g: 5.9
     fiber_g: 0.2
@@ -124,15 +124,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 31.3
+    nrf: 24.9
+    nr: 35.3
     lim: 10.4
     penalties:
       satFat: 6.6
@@ -145,14 +145,14 @@ nutrition:
       - name: "prawns"
         pct: 19
       - name: "red chilli"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 45
+    vitE: 62
     vitK: 18
     vitC: 13
-    iron: 12
+    iron: 11
     magnesium: 11
   processing:
     minimallyProcessedPct: 100
@@ -185,6 +185,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

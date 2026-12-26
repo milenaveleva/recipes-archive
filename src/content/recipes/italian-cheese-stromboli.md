@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 ml lukewarm water
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 690
-    energyKj: 2886
+    energyKj: 2887
     protein_g: 34.3
-    fat_g: 31
+    fat_g: 30.9
     satFat_g: 15.5
     carbs_g: 69
     fiber_g: 10.7
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 39.9
+    nrf: 25
+    nr: 40.4
     lim: 15.5
     penalties:
       satFat: 11.3
@@ -197,8 +197,8 @@ nutrition:
     vitA: 25
     iron: 25
     vitB6: 23
+    vitE: 22
     vitK: 21
-    vitE: 18
     pantothenicAcid: 16
     potassium: 16
   processing:
@@ -233,6 +233,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

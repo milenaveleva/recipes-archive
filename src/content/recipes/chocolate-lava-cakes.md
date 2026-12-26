@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp extra virgin olive oil, for greasing the tins
@@ -38,7 +38,7 @@ ingredients:
     note: for greasing the tins
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -98,9 +98,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 235
-    energyKj: 983
+    energyKj: 985
     protein_g: 5.9
-    fat_g: 10.1
+    fat_g: 10
     satFat_g: 2.7
     carbs_g: 31.7
     fiber_g: 4.4
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 34.1
-    lim: 15.4
+    nrf: 20
+    nr: 35.3
+    lim: 15.3
     penalties:
       satFat: 5.7
       freeSugar: 8.4
@@ -153,6 +153,7 @@ nutrition:
     iron: 13
     selenium: 13
     zinc: 12
+    vitE: 11
     thiamin: 10
   processing:
     minimallyProcessedPct: 81.7
@@ -181,6 +182,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

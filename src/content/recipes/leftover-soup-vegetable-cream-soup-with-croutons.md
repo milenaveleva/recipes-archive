@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 g parsley, fresh
@@ -106,10 +106,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 273
-    energyKj: 1141
+    energyKj: 1142
     protein_g: 7.9
-    fat_g: 12.8
-    satFat_g: 1.7
+    fat_g: 12.7
+    satFat_g: 1.8
     carbs_g: 33.3
     fiber_g: 6.4
     sugar_g: 10.1
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 8
     band: high
-    nrf: 72.6
-    nr: 87.9
+    nrf: 73.5
+    nr: 88.8
     lim: 15.3
     penalties:
       satFat: 3.2
@@ -158,7 +158,7 @@ nutrition:
     vitA: 110
     vitK: 73
     manganese: 49
-    vitE: 31
+    vitE: 34
     copper: 25
     thiamin: 23
     vitB6: 20
@@ -175,7 +175,7 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 41.9
-    ultraProcessedPct: 55.6
+    ultraProcessedPct: 55.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -205,6 +205,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

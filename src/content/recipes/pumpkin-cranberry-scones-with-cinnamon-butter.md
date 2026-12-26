@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp honey
@@ -152,7 +152,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 118 g canned pumpkin purée
@@ -195,10 +195,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1634
+    energyKcal: 392
+    energyKj: 1638
     protein_g: 3.6
-    fat_g: 22.9
+    fat_g: 22.7
     satFat_g: 3.4
     carbs_g: 45.3
     fiber_g: 2.2
@@ -220,18 +220,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 20.5
+    nrf: 12.1
+    nr: 23.2
     lim: 11.1
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 5.1
       sodium: 1.6
     coverage: 1
@@ -246,7 +246,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 72
-    vitE: 24
+    vitE: 36
     phosphorus: 20
     vitB6: 15
     niacin: 13

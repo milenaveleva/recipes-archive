@@ -47,20 +47,20 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 52
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 822
+    energyKcal: 197
+    energyKj: 825
     protein_g: 5.7
-    fat_g: 16.9
+    fat_g: 16.8
     satFat_g: 2.3
     carbs_g: 8.4
     fiber_g: 4.5
     sugar_g: 3.9
-    sodium_mg: 11
+    sodium_mg: 10
     availableCarb_g: 3.8
   glycemic:
     gi: 10
@@ -77,23 +77,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 64.9
+    nrf: 62
+    nr: 68
     lim: 6
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 58
+        pct: 59
       - name: "plant-based cooking cream"
         pct: 19
       - name: "white asparagus"
@@ -102,12 +102,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 73
-    vitE: 34
+    vitE: 40
     copper: 34
     thiamin: 22
     riboflavin: 20
     folate: 20
-    iron: 20
+    iron: 19
     vitC: 18
     manganese: 16
     niacin: 12
@@ -142,6 +142,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice, plus the zest of 1 organic lemon
@@ -133,10 +133,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2713
+    energyKcal: 650
+    energyKj: 2718
     protein_g: 28.4
-    fat_g: 29.2
+    fat_g: 29
     satFat_g: 4.4
     carbs_g: 73.2
     fiber_g: 9.9
@@ -158,15 +158,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 41.8
+    nrf: 34.4
+    nr: 43.2
     lim: 8.9
     penalties:
       satFat: 3.4
@@ -190,10 +190,10 @@ nutrition:
     copper: 56
     vitC: 52
     vitB12: 51
+    vitE: 40
     phosphorus: 36
     iron: 32
     zinc: 31
-    vitE: 29
     magnesium: 29
     folate: 21
     vitD: 19

@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 330 g whole-wheat flour
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 6 egg yolks
@@ -108,15 +108,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1915
-    energyKj: 8011
+    energyKcal: 1918
+    energyKj: 8023
     protein_g: 46.3
-    fat_g: 117.1
-    satFat_g: 19
+    fat_g: 116.4
+    satFat_g: 19.1
     carbs_g: 174.1
     fiber_g: 18.2
     sugar_g: 49.4
-    sodium_mg: 165
+    sodium_mg: 164
     availableCarb_g: 156
   glycemic:
     gi: 65
@@ -133,14 +133,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.1
-    nr: 27.7
+    nrf: 19.6
+    nr: 29.2
     lim: 9.6
     penalties:
       satFat: 5
@@ -158,7 +158,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 284
-    vitE: 165
+    vitE: 195
     selenium: 143
     copper: 126
     choline: 86
@@ -168,19 +168,19 @@ nutrition:
     magnesium: 68
     pantothenicAcid: 63
     niacin: 58
-    iron: 57
+    iron: 55
     folate: 54
     riboflavin: 53
     vitB6: 47
-    vitK: 45
     vitB12: 45
     vitA: 44
+    vitK: 44
     potassium: 24
     vitD: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 21.9
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

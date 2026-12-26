@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 101 g honey
@@ -86,9 +86,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 182
-    energyKj: 760
+    energyKj: 761
     protein_g: 3.5
-    fat_g: 6.9
+    fat_g: 6.8
     satFat_g: 1.2
     carbs_g: 27.3
     fiber_g: 1.1
@@ -110,14 +110,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 23.9
+    nrf: 10.6
+    nr: 25.3
     lim: 14.7
     penalties:
       satFat: 3.2
@@ -136,10 +136,11 @@ nutrition:
   micronutrients:
     manganese: 44
     phosphorus: 18
+    vitE: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 4.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -166,6 +167,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g plant-based sour cream
@@ -145,9 +145,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 703
-    energyKj: 2940
+    energyKj: 2943
     protein_g: 53.5
-    fat_g: 46.8
+    fat_g: 46.6
     satFat_g: 11.3
     carbs_g: 17.3
     fiber_g: 5.3
@@ -169,15 +169,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 50.5
+    nrf: 40.7
+    nr: 51.4
     lim: 10.7
     penalties:
       satFat: 8
@@ -199,9 +199,9 @@ nutrition:
     selenium: 101
     vitD: 90
     vitB6: 84
-    vitK: 83
+    vitK: 82
+    vitE: 64
     pantothenicAcid: 61
-    vitE: 57
     phosphorus: 57
     vitC: 55
     thiamin: 44
@@ -214,8 +214,8 @@ nutrition:
     folate: 26
     calcium: 23
     vitA: 21
-    iron: 18
     zinc: 18
+    iron: 17
   processing:
     minimallyProcessedPct: 88
     ultraProcessedPct: 3.2

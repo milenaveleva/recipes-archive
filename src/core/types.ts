@@ -48,8 +48,9 @@ export interface NutrientVector {
   flavones_mg?: number;
   flavonols_mg?: number;
   tyrosols_mg?: number;
-  /* Medium-chain saturated fatty acids (USDA #607–611), read by the inflammation score's
-   * chain-length-weighted saturated-fat signal (fii.ts). */
+  /** Soy isoflavones (daidzein + genistein + glycitein, aglycone equivalents; Phenol-Explorer). */
+  isoflavones_mg?: number;
+  /* Medium-chain saturated fatty acids (USDA #607–611). */
   fa4_0_g?: number;
   fa6_0_g?: number;
   fa8_0_g?: number;
@@ -59,6 +60,12 @@ export interface NutrientVector {
   betaCryptoxanthin_ug?: number;
   lycopene_ug?: number;
   luteinZeaxanthin_ug?: number;
+  /**
+   * Beta-carotene (µg/100 g; USDA #321 and the other tables' pure β-carotene), merged by fdcId
+   * from src/data/beta-carotene.json — not a food-database column. Read by the inflammation
+   * score's carotenoid parameter (fii.ts).
+   */
+  betaCarotene_ug?: number;
   /** Alpha-linolenic acid (18:3 n-3, USDA #851, else #619), the plant omega-3 the inflammation score credits at low weight. */
   ala_g?: number;
   /* Micronutrients to encourage, read by the NRF9.3 nutrient-balance score

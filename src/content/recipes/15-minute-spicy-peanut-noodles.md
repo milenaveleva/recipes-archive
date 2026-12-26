@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 340 g creamy peanut butter
@@ -125,8 +125,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 755
-    energyKj: 3161
+    energyKcal: 756
+    energyKj: 3162
     protein_g: 22
     fat_g: 39.8
     satFat_g: 7.2
@@ -152,13 +152,13 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.24
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 25.2
+    nrf: 14.3
+    nr: 25.5
     lim: 11.1
     penalties:
       satFat: 4.7
@@ -177,7 +177,7 @@ nutrition:
   micronutrients:
     manganese: 55
     niacin: 49
-    vitE: 45
+    vitE: 47
     magnesium: 45
     copper: 31
     vitB6: 24
@@ -220,6 +220,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

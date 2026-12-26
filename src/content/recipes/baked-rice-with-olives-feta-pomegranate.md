@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 100 g Castelvetrano olives, pitted and coarsely chopped
@@ -137,7 +137,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 304
-    energyKj: 1272
+    energyKj: 1273
     protein_g: 6.9
     fat_g: 19.9
     satFat_g: 4.8
@@ -161,15 +161,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.4
-    nr: 23.1
+    nrf: 8.9
+    nr: 23.6
     lim: 14.7
     penalties:
       satFat: 7.9
@@ -188,10 +188,10 @@ nutrition:
   micronutrients:
     manganese: 29
     copper: 25
+    vitE: 16
     vitK: 16
     niacin: 15
     selenium: 15
-    vitE: 14
     phosphorus: 14
     riboflavin: 13
     thiamin: 12
@@ -230,6 +230,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database

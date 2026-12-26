@@ -31,15 +31,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 133
-    energyKj: 557
+    energyKj: 558
     protein_g: 4.8
-    fat_g: 6.5
+    fat_g: 6.4
     satFat_g: 0.8
     carbs_g: 14.7
     fiber_g: 2.9
@@ -61,14 +61,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.1
-    nr: 28.4
+    nrf: 26.9
+    nr: 30.2
     lim: 3.3
     penalties:
       satFat: 3.2
@@ -112,7 +112,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

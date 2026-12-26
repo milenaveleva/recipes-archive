@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 slices whole-wheat sourdough bread (160 g)
@@ -81,10 +81,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1931
+    energyKcal: 462
+    energyKj: 1934
     protein_g: 18
-    fat_g: 26.3
+    fat_g: 26.1
     satFat_g: 7.2
     carbs_g: 43.4
     fiber_g: 7
@@ -106,15 +106,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66
-    nr: 76.4
+    nrf: 67.3
+    nr: 77.8
     lim: 10.5
     penalties:
       satFat: 7.8
@@ -133,7 +133,7 @@ nutrition:
   micronutrients:
     vitA: 114
     manganese: 75
-    vitE: 41
+    vitE: 48
     copper: 41
     vitC: 40
     magnesium: 39
@@ -148,7 +148,7 @@ nutrition:
     calcium: 18
     folate: 17
     zinc: 16
-    vitK: 15
+    vitK: 14
   processing:
     minimallyProcessedPct: 78.2
     ultraProcessedPct: 21.8
@@ -175,8 +175,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

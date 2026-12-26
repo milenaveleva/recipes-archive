@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2498
+    energyKcal: 598
+    energyKj: 2503
     protein_g: 19.5
-    fat_g: 37.6
+    fat_g: 37.3
     satFat_g: 10
     carbs_g: 47
     fiber_g: 8.4
     sugar_g: 4
-    sodium_mg: 238
+    sodium_mg: 237
     availableCarb_g: 38.5
   glycemic:
     gi: 58
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 32.4
+    nrf: 24.3
+    nr: 34.4
     lim: 10.1
     penalties:
       satFat: 8.4
@@ -165,7 +165,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "whole-wheat flour"
         pct: 31
       - name: "ricotta"
@@ -174,12 +174,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 90
+    vitE: 44
     selenium: 41
     copper: 38
     phosphorus: 33
-    vitE: 30
     riboflavin: 29
-    vitK: 26
+    vitK: 25
     magnesium: 25
     calcium: 24
     zinc: 24
@@ -188,7 +188,7 @@ nutrition:
     vitB12: 19
     pantothenicAcid: 18
     vitB6: 17
-    iron: 16
+    iron: 15
     vitA: 14
     potassium: 13
     folate: 11
@@ -224,6 +224,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

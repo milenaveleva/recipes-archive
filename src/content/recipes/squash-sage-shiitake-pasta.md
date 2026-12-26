@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 onion, peeled
@@ -136,10 +136,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2026
+    energyKcal: 485
+    energyKj: 2028
     protein_g: 16.8
-    fat_g: 13.6
+    fat_g: 13.5
     satFat_g: 2.1
     carbs_g: 83.3
     fiber_g: 13.4
@@ -161,15 +161,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 63.8
+    nrf: 62.2
+    nr: 64.4
     lim: 2.3
     penalties:
       satFat: 2.1
@@ -198,8 +198,8 @@ nutrition:
     zinc: 35
     thiamin: 33
     vitC: 32
+    vitE: 27
     iron: 25
-    vitE: 24
     riboflavin: 24
     folate: 21
     potassium: 19
@@ -234,6 +234,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

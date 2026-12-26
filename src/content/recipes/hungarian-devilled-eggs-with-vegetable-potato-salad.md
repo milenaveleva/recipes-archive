@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 300 g waxy potatoes
@@ -119,14 +119,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 360
-    energyKj: 1506
+    energyKj: 1508
     protein_g: 18.8
-    fat_g: 19.5
+    fat_g: 19.4
     satFat_g: 4.7
     carbs_g: 27.6
     fiber_g: 6.2
     sugar_g: 7.4
-    sodium_mg: 402
+    sodium_mg: 401
     availableCarb_g: 21.5
   glycemic:
     gi: 49
@@ -143,19 +143,19 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 54.1
-    nr: 65.9
+    nrf: 55.3
+    nr: 67.1
     lim: 11.9
     penalties:
       satFat: 7
       freeSugar: 0
-      sodium: 4.9
+      sodium: 4.8
     coverage: 0.93
     energySources:
       - name: "eggs"
@@ -178,11 +178,11 @@ nutrition:
     vitB6: 29
     pantothenicAcid: 28
     phosphorus: 26
+    vitE: 23
     thiamin: 20
     folate: 20
     zinc: 20
     manganese: 20
-    vitE: 18
     iron: 18
     potassium: 17
     magnesium: 15
@@ -219,6 +219,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

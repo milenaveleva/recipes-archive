@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, chopped
@@ -128,14 +128,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 268
-    energyKj: 1120
+    energyKj: 1122
     protein_g: 9.2
-    fat_g: 12.3
+    fat_g: 12.1
     satFat_g: 1.7
     carbs_g: 32.4
     fiber_g: 5.3
     sugar_g: 3.3
-    sodium_mg: 22
+    sodium_mg: 21
     availableCarb_g: 27.1
   glycemic:
     gi: 44
@@ -152,20 +152,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 43.5
+    nrf: 41.6
+    nr: 45.5
     lim: 3.8
     penalties:
       satFat: 3.2
       freeSugar: 0.3
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -179,10 +179,10 @@ nutrition:
   micronutrients:
     copper: 39
     manganese: 31
+    vitE: 21
     vitA: 19
     vitB6: 16
-    iron: 16
-    vitE: 15
+    iron: 15
     thiamin: 12
     vitK: 11
     zinc: 11

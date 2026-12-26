@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp finely grated lemon zest (optional)
@@ -72,14 +72,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 184
-    energyKj: 769
+    energyKj: 771
     protein_g: 2
-    fat_g: 13
+    fat_g: 12.9
     satFat_g: 2.3
     carbs_g: 16.4
     fiber_g: 0.1
     sugar_g: 15.7
-    sodium_mg: 16
+    sodium_mg: 15
     availableCarb_g: 16.3
   glycemic:
     gi: 58
@@ -96,23 +96,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 16.1
+    nrf: -4.5
+    nr: 19
     lim: 23.5
     penalties:
       satFat: 6.2
-      freeSugar: 17
+      freeSugar: 16.9
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "honey"
         pct: 31
       - name: "egg yolks"
@@ -120,7 +120,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 12
+    vitE: 18
     selenium: 11
     choline: 10
   processing:

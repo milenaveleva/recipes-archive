@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic, crushed
@@ -126,15 +126,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3136
+    energyKcal: 751
+    energyKj: 3142
     protein_g: 43.8
-    fat_g: 54
-    satFat_g: 16.4
+    fat_g: 53.6
+    satFat_g: 16.5
     carbs_g: 28.7
     fiber_g: 7.5
     sugar_g: 15.3
-    sodium_mg: 2041
+    sodium_mg: 2040
     availableCarb_g: 21.2
   glycemic:
     gi: 15
@@ -151,15 +151,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.41
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 56.5
+    nrf: 33.7
+    nr: 58.2
     lim: 24.5
     penalties:
       satFat: 11
@@ -176,7 +176,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 70
+    vitE: 84
     vitC: 59
     iron: 56
     riboflavin: 55
@@ -197,7 +197,7 @@ nutrition:
     vitA: 16
     niacin: 10
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 61.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -228,6 +228,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

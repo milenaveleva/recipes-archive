@@ -62,16 +62,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 1389
-    energyKj: 5810
+    energyKj: 5813
     protein_g: 48
-    fat_g: 59.5
-    satFat_g: 3.9
+    fat_g: 59.3
+    satFat_g: 4
     carbs_g: 172.5
     fiber_g: 11.2
     sugar_g: 21.6
@@ -92,14 +92,14 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 27
+    nrf: 22.1
+    nr: 27.5
     lim: 5.4
     penalties:
       satFat: 1.6
@@ -116,12 +116,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 49
+    vitE: 57
     copper: 48
     calcium: 46
     vitK: 42
-    iron: 42
     vitC: 41
+    iron: 41
     potassium: 26
     magnesium: 25
     manganese: 24
@@ -158,6 +158,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

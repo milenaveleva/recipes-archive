@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 80
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 ml white vinegar (10 %)
@@ -71,10 +71,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
+    energyKcal: 288
+    energyKj: 1204
     protein_g: 4
-    fat_g: 13.8
+    fat_g: 13.6
     satFat_g: 1.9
     carbs_g: 41.5
     fiber_g: 5.9
@@ -96,15 +96,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.09
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 69.4
+    nrf: 53
+    nr: 71.6
     lim: 18.6
     penalties:
       satFat: 3.3
@@ -125,8 +124,8 @@ nutrition:
     vitK: 86
     vitB6: 30
     manganese: 27
+    vitE: 22
     vitA: 15
-    vitE: 15
     riboflavin: 14
     potassium: 13
     thiamin: 12
@@ -162,12 +161,12 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

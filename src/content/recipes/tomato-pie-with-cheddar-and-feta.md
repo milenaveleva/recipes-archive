@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -129,7 +129,7 @@ ingredients:
     note: for greasing the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -145,10 +145,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1675
+    energyKcal: 401
+    energyKj: 1677
     protein_g: 15.3
-    fat_g: 25.9
+    fat_g: 25.8
     satFat_g: 8.2
     carbs_g: 27.1
     fiber_g: 4.4
@@ -170,15 +170,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 35.6
-    lim: 15.2
+    nrf: 22.1
+    nr: 37.2
+    lim: 15.1
     penalties:
       satFat: 10.2
       freeSugar: 0
@@ -196,13 +196,13 @@ nutrition:
   micronutrients:
     manganese: 58
     selenium: 37
+    vitE: 26
     riboflavin: 26
     copper: 26
     phosphorus: 24
     zinc: 23
     vitK: 20
     vitB12: 20
-    vitE: 18
     calcium: 17
     thiamin: 16
     magnesium: 15
@@ -211,11 +211,11 @@ nutrition:
     niacin: 13
     vitB6: 13
     pantothenicAcid: 12
-    iron: 12
+    iron: 11
     folate: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 68.4
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 3.5
     band: moderately-processed
     method: NOVA (energy-weighted)

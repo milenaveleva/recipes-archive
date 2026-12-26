@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 50 g Parmesan cheese
@@ -116,10 +116,10 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2073
+    energyKcal: 496
+    energyKj: 2076
     protein_g: 18.1
-    fat_g: 21.5
+    fat_g: 21.3
     satFat_g: 4.7
     carbs_g: 64.3
     fiber_g: 10.6
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 47.6
+    nrf: 42.2
+    nr: 49.1
     lim: 6.9
     penalties:
       satFat: 4.8
@@ -172,18 +172,18 @@ nutrition:
     copper: 46
     vitC: 44
     niacin: 33
+    vitE: 30
     riboflavin: 30
     phosphorus: 29
     zinc: 28
     magnesium: 26
     thiamin: 24
     calcium: 23
-    vitE: 22
     vitA: 21
     vitB6: 19
     pantothenicAcid: 18
     folate: 18
-    iron: 18
+    iron: 17
   processing:
     minimallyProcessedPct: 89.5
     ultraProcessedPct: 0

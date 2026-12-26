@@ -64,7 +64,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: fried
   - raw: 600 ml vegetable broth
@@ -105,9 +105,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 629
-    energyKj: 2631
+    energyKj: 2633
     protein_g: 34.9
-    fat_g: 24.1
+    fat_g: 24
     satFat_g: 10.2
     carbs_g: 75.7
     fiber_g: 12
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    score: -0.1
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26
-    nr: 43.1
+    nrf: 26.6
+    nr: 43.7
     lim: 17.1
     penalties:
       satFat: 8.1
@@ -171,7 +171,7 @@ nutrition:
     vitB12: 16
     potassium: 16
     vitA: 15
-    vitE: 11
+    vitE: 15
   processing:
     minimallyProcessedPct: 65.9
     ultraProcessedPct: 0

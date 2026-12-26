@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp smoked paprika
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2000
+    energyKcal: 479
+    energyKj: 2002
     protein_g: 35.2
-    fat_g: 17.6
+    fat_g: 17.5
     satFat_g: 2.5
     carbs_g: 48.2
     fiber_g: 7
@@ -137,18 +137,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 67.6
-    nr: 74.9
+    nrf: 68.8
+    nr: 76.1
     lim: 7.3
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 4.7
     coverage: 1
@@ -164,9 +164,9 @@ nutrition:
   micronutrients:
     vitC: 129
     vitK: 84
+    vitE: 45
     copper: 43
     thiamin: 40
-    vitE: 39
     selenium: 38
     vitB6: 35
     folate: 32
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 62
+    minimallyProcessedPct: 62.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,6 +211,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

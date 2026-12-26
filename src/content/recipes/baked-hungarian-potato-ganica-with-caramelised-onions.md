@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 80
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -94,10 +94,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
+    energyKcal: 619
+    energyKj: 2591
     protein_g: 16.1
-    fat_g: 23
+    fat_g: 22.7
     satFat_g: 3.2
     carbs_g: 89.5
     fiber_g: 12.8
@@ -121,13 +121,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 40.3
+    nrf: 38.9
+    nr: 41.9
     lim: 2.9
     penalties:
       satFat: 2.6
@@ -148,6 +148,7 @@ nutrition:
     copper: 65
     vitB6: 55
     vitC: 52
+    vitE: 34
     magnesium: 34
     thiamin: 33
     niacin: 32
@@ -155,7 +156,6 @@ nutrition:
     potassium: 29
     iron: 25
     selenium: 25
-    vitE: 24
     zinc: 24
     vitK: 19
     pantothenicAcid: 18
@@ -189,6 +189,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

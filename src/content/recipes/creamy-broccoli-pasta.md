@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.5
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 160 g whole-wheat penne, dry
@@ -121,9 +121,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 660
-    energyKj: 2760
+    energyKj: 2761
     protein_g: 28.8
-    fat_g: 27.1
+    fat_g: 27
     satFat_g: 9.1
     carbs_g: 81.7
     fiber_g: 12.5
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 49
+    nrf: 39.6
+    nr: 49.3
     lim: 9.7
     penalties:
       satFat: 6.9
@@ -184,8 +184,8 @@ nutrition:
     thiamin: 30
     vitB6: 30
     pantothenicAcid: 26
+    vitE: 25
     folate: 24
-    vitE: 22
     iron: 22
     vitB12: 13
     potassium: 12
@@ -221,6 +221,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp honey
@@ -103,8 +103,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2395
+    energyKcal: 573
+    energyKj: 2397
     protein_g: 11.4
     fat_g: 38.3
     satFat_g: 11.2
@@ -130,13 +130,13 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.3
+    method: fii v7
+    aromaticAdjustment: -0.015
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 46.9
+    nrf: 34.8
+    nr: 47.5
     lim: 12.7
     penalties:
       satFat: 9.8
@@ -159,18 +159,18 @@ nutrition:
     thiamin: 30
     riboflavin: 27
     manganese: 27
+    vitE: 25
     niacin: 25
     vitB6: 24
     vitA: 22
-    vitE: 21
     copper: 18
     vitK: 17
     calcium: 15
     iron: 14
     magnesium: 10
   processing:
-    minimallyProcessedPct: 21.9
-    ultraProcessedPct: 66.2
+    minimallyProcessedPct: 22
+    ultraProcessedPct: 66.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

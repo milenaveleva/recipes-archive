@@ -48,7 +48,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 9.1
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 ml plant-based cooking cream
@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 882
-    energyKj: 3690
+    energyKj: 3691
     protein_g: 47.1
     fat_g: 43.3
     satFat_g: 11.1
@@ -121,15 +121,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 42.1
+    nrf: 35.2
+    nr: 42.4
     lim: 7.2
     penalties:
       satFat: 6.3
@@ -152,8 +152,8 @@ nutrition:
     niacin: 108
     copper: 79
     vitB6: 68
-    vitK: 62
-    vitE: 60
+    vitE: 62
+    vitK: 61
     thiamin: 59
     phosphorus: 57
     vitD: 55
@@ -198,6 +198,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

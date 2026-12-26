@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 1/2 tbsp red wine vinegar
@@ -125,14 +125,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 242
-    energyKj: 1013
+    energyKj: 1014
     protein_g: 8
     fat_g: 18.2
     satFat_g: 5.4
     carbs_g: 14.1
     fiber_g: 3.4
     sugar_g: 4.8
-    sodium_mg: 571
+    sodium_mg: 570
     availableCarb_g: 10.7
   glycemic:
     gi: 44
@@ -151,14 +151,14 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 42
-    lim: 22.4
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 43
+    lim: 22.3
     penalties:
       satFat: 11.2
       freeSugar: 0.9
@@ -170,7 +170,7 @@ nutrition:
       - name: "pecan halves"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,16 +183,16 @@ nutrition:
     zinc: 15
     vitB6: 14
     phosphorus: 14
+    vitE: 13
     thiamin: 13
     calcium: 13
     pantothenicAcid: 11
     vitA: 10
-    vitE: 10
     folate: 10
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 68.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

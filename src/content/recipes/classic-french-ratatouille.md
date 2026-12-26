@@ -82,7 +82,7 @@ ingredients:
     note: for the stew
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 8 tbsp extra virgin olive oil, for pan-frying
@@ -92,7 +92,7 @@ ingredients:
     note: for pan-frying
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.6
     cooking: fried
@@ -107,15 +107,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1218
+    energyKcal: 292
+    energyKj: 1222
     protein_g: 3.8
-    fat_g: 23.7
-    satFat_g: 3.3
+    fat_g: 23.4
+    satFat_g: 3.4
     carbs_g: 19.9
     fiber_g: 6.1
     sugar_g: 12
-    sodium_mg: 15
+    sodium_mg: 14
     availableCarb_g: 13.4
   glycemic:
     gi: 17
@@ -132,18 +132,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
-    score: 8
-    band: high
-    nrf: 82.6
-    nr: 88.6
+    score: 9
+    band: excellent
+    nrf: 86.2
+    nr: 92.2
     lim: 6
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -158,7 +158,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 135
-    vitE: 38
+    vitE: 50
     vitB6: 30
     manganese: 26
     vitK: 25

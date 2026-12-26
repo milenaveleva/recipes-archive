@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 125 ml unsweetened almond milk
@@ -103,10 +103,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
+    energyKcal: 408
+    energyKj: 1706
     protein_g: 16.2
-    fat_g: 10
+    fat_g: 9.9
     satFat_g: 1.4
     carbs_g: 71
     fiber_g: 11.7
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.33
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: high
-    nrf: 48.4
-    nr: 50.6
+    nrf: 49.1
+    nr: 51.4
     lim: 2.3
     penalties:
       satFat: 1.7
@@ -168,8 +168,8 @@ nutrition:
     phosphorus: 28
     riboflavin: 20
     iron: 17
+    vitE: 14
     potassium: 13
-    vitE: 11
     choline: 10
   processing:
     minimallyProcessedPct: 98.7
@@ -203,6 +203,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

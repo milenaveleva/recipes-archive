@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 100 g semi-skimmed quark
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 93.8
+    nrf: 83.1
+    nr: 94.4
     lim: 11.4
     penalties:
       satFat: 5.8
@@ -156,11 +156,11 @@ nutrition:
   micronutrients:
     vitA: 56
     manganese: 20
-    vitK: 15
-    vitE: 12
+    vitK: 14
+    vitE: 13
   processing:
-    minimallyProcessedPct: 65.8
-    ultraProcessedPct: 34.2
+    minimallyProcessedPct: 65.9
+    ultraProcessedPct: 34.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -189,6 +189,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

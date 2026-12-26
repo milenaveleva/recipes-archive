@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -150,9 +150,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 610
-    energyKj: 2550
+    energyKj: 2552
     protein_g: 16.6
-    fat_g: 19.9
+    fat_g: 19.8
     satFat_g: 9.3
     carbs_g: 97.7
     fiber_g: 11.3
@@ -174,15 +174,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 38.9
+    nrf: 29.7
+    nr: 39.4
     lim: 9.7
     penalties:
       satFat: 7.6
@@ -203,17 +203,17 @@ nutrition:
     copper: 89
     niacin: 48
     folate: 44
-    iron: 43
     magnesium: 43
+    iron: 42
     thiamin: 38
     phosphorus: 33
     vitB6: 29
     pantothenicAcid: 28
     zinc: 28
     selenium: 28
+    vitE: 25
     potassium: 24
     vitC: 23
-    vitE: 21
     vitK: 20
     riboflavin: 11
   processing:
@@ -248,6 +248,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

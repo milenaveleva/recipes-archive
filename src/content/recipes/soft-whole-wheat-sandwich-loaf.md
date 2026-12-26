@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 38
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 30 g fresh yeast
@@ -68,7 +68,7 @@ nutrition:
     energyKj: 827
     protein_g: 7.2
     fat_g: 3.8
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 33.7
     fiber_g: 5.1
     sugar_g: 0.2
@@ -89,14 +89,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 34.8
+    nrf: 34
+    nr: 35.4
     lim: 1.4
     penalties:
       satFat: 1.4
@@ -146,7 +146,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -54,7 +54,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 15
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 160 g frozen peas
@@ -119,9 +119,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1091
-    energyKj: 4563
+    energyKj: 4565
     protein_g: 59.2
-    fat_g: 59.6
+    fat_g: 59.5
     satFat_g: 10.6
     carbs_g: 77.5
     fiber_g: 8.1
@@ -143,15 +143,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 37.6
+    nrf: 31
+    nr: 37.9
     lim: 6.9
     penalties:
       satFat: 4.9
@@ -174,7 +174,7 @@ nutrition:
     selenium: 124
     vitB6: 108
     vitD: 97
-    vitE: 93
+    vitE: 97
     thiamin: 85
     pantothenicAcid: 73
     phosphorus: 73
@@ -185,8 +185,8 @@ nutrition:
     choline: 39
     zinc: 35
     folate: 30
-    vitK: 29
     potassium: 29
+    vitK: 28
     vitA: 23
     iron: 21
   processing:

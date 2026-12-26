@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g walnuts
@@ -76,7 +76,7 @@ nutrition:
     energyKcal: 162
     energyKj: 677
     protein_g: 3.8
-    fat_g: 8.8
+    fat_g: 8.7
     satFat_g: 1
     carbs_g: 20
     fiber_g: 5.4
@@ -98,16 +98,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 9
     band: excellent
-    nrf: 112.8
-    nr: 116.9
-    lim: 4.1
+    nrf: 113.7
+    nr: 117.9
+    lim: 4.2
     penalties:
       satFat: 3
       freeSugar: 0
@@ -119,12 +119,12 @@ nutrition:
       - name: "red cabbage"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 111
-    vitK: 51
+    vitK: 50
     manganese: 30
     vitB6: 23
     copper: 21
@@ -166,6 +166,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

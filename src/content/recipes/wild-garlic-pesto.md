@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 90
     milliliters: 98.5835956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -70,15 +70,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1435
+    energyKcal: 344
+    energyKj: 1439
     protein_g: 7.2
-    fat_g: 34.6
+    fat_g: 34.3
     satFat_g: 5.9
     carbs_g: 3.4
     fiber_g: 1.2
     sugar_g: 1.1
-    sodium_mg: 214
+    sodium_mg: 213
     availableCarb_g: 2.3
   glycemic:
     gi: 17
@@ -95,14 +95,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.1
-    nr: 30.5
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 33.6
     lim: 11.4
     penalties:
       satFat: 8.6
@@ -113,15 +113,15 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 58
       - name: "pine nuts"
-        pct: 25
+        pct: 24
       - name: "grated Parmesan"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 62
+    vitK: 61
     manganese: 52
-    vitE: 30
+    vitE: 42
     copper: 23
     calcium: 14
     phosphorus: 14
@@ -155,6 +155,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

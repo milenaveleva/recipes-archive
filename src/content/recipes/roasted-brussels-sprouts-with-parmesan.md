@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -81,9 +81,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 208
-    energyKj: 868
+    energyKj: 870
     protein_g: 13.1
-    fat_g: 11.6
+    fat_g: 11.5
     satFat_g: 3.5
     carbs_g: 16.7
     fiber_g: 8.1
@@ -105,15 +105,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 10
     band: excellent
-    nrf: 145.5
-    nr: 158.3
+    nrf: 146.9
+    nr: 159.6
     lim: 12.8
     penalties:
       satFat: 8.4
@@ -135,10 +135,10 @@ nutrition:
     manganese: 26
     vitB6: 22
     folate: 22
+    vitE: 20
     calcium: 19
     phosphorus: 19
     thiamin: 18
-    vitE: 17
     potassium: 17
     riboflavin: 15
     copper: 14
@@ -148,7 +148,7 @@ nutrition:
     magnesium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 68.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

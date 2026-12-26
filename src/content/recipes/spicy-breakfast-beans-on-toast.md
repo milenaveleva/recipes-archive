@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9.8
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 ml passata
@@ -117,9 +117,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 381
-    energyKj: 1595
+    energyKj: 1596
     protein_g: 19.5
-    fat_g: 12.2
+    fat_g: 12.1
     satFat_g: 4.7
     carbs_g: 53
     fiber_g: 10.9
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 59.4
+    nrf: 42.5
+    nr: 59.7
     lim: 17.2
     penalties:
       satFat: 6.2
@@ -172,8 +172,8 @@ nutrition:
     thiamin: 35
     vitB6: 32
     riboflavin: 30
+    vitE: 28
     folate: 28
-    vitE: 27
     magnesium: 27
     zinc: 27
     phosphorus: 26

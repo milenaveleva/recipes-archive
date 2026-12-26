@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -120,9 +120,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 433
-    energyKj: 1810
+    energyKj: 1812
     protein_g: 18.3
-    fat_g: 14.6
+    fat_g: 14.5
     satFat_g: 4.5
     carbs_g: 58.1
     fiber_g: 8.6
@@ -144,15 +144,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    score: -0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 31
-    nr: 37
+    nrf: 31.8
+    nr: 37.7
     lim: 6
     penalties:
       satFat: 5.2
@@ -182,8 +181,8 @@ nutrition:
     riboflavin: 17
     pantothenicAcid: 17
     folate: 17
+    vitE: 16
     potassium: 13
-    vitE: 12
     choline: 12
     vitC: 11
   processing:
@@ -227,7 +226,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

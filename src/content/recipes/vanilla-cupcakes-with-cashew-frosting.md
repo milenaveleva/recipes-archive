@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp ground flaxseed
@@ -143,7 +143,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp raw honey
@@ -200,9 +200,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 474
-    energyKj: 1983
+    energyKj: 1985
     protein_g: 8.4
-    fat_g: 23.3
+    fat_g: 23.2
     satFat_g: 7.1
     carbs_g: 63.2
     fiber_g: 4.8
@@ -224,14 +224,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.2
-    nr: 23
+    nrf: 1
+    nr: 23.8
     lim: 22.8
     penalties:
       satFat: 7.5
@@ -256,7 +256,7 @@ nutrition:
     zinc: 21
     thiamin: 18
     iron: 18
-    vitE: 11
+    vitE: 16
     vitK: 10
     vitB6: 10
   processing:
@@ -286,9 +286,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

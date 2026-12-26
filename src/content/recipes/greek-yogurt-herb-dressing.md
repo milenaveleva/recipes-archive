@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -107,14 +107,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 94
-    energyKj: 392
+    energyKj: 393
     protein_g: 4.8
     fat_g: 6.8
     satFat_g: 1.8
     carbs_g: 3.8
     fiber_g: 0.3
     sugar_g: 2.7
-    sodium_mg: 106
+    sodium_mg: 105
     availableCarb_g: 3.5
   glycemic:
     gi: 17
@@ -133,13 +133,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 20.7
-    nr: 36.2
+    nrf: 22.8
+    nr: 38.3
     lim: 15.5
     penalties:
       satFat: 9.4

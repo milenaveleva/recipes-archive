@@ -78,7 +78,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 36.5
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -121,11 +121,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2323
+    energyKcal: 556
+    energyKj: 2325
     protein_g: 22.1
-    fat_g: 20.7
-    satFat_g: 4
+    fat_g: 20.6
+    satFat_g: 4.1
     carbs_g: 78
     fiber_g: 12.1
     sugar_g: 7.1
@@ -141,20 +141,20 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 46.9
+    nrf: 41.9
+    nr: 47.7
     lim: 5.8
     penalties:
       satFat: 3.6
@@ -184,9 +184,9 @@ nutrition:
     vitB6: 30
     pantothenicAcid: 29
     folate: 27
+    vitE: 25
     riboflavin: 24
-    iron: 22
-    vitE: 20
+    iron: 21
     calcium: 19
     choline: 13
     potassium: 13
@@ -222,6 +222,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

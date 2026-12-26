@@ -53,7 +53,7 @@ ingredients:
     note: divided
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 6 lobster tails (140 g each), thawed if frozen
@@ -137,9 +137,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 732
-    energyKj: 3062
+    energyKj: 3064
     protein_g: 35.3
-    fat_g: 32.7
+    fat_g: 32.6
     satFat_g: 12.1
     carbs_g: 79.2
     fiber_g: 8.1
@@ -163,13 +163,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 31.3
+    nrf: 20.1
+    nr: 32
     lim: 11.8
     penalties:
       satFat: 8.2
@@ -196,15 +196,15 @@ nutrition:
     magnesium: 32
     pantothenicAcid: 28
     vitB12: 28
+    vitE: 26
     thiamin: 25
     riboflavin: 24
-    vitE: 21
     vitB6: 17
     vitA: 15
     iron: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 63.9
+    minimallyProcessedPct: 64
     ultraProcessedPct: 7.4
     band: moderately-processed
     method: NOVA (energy-weighted)

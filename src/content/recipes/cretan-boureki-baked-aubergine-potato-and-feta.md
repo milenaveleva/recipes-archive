@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp sesame seeds
@@ -113,14 +113,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 466
-    energyKj: 1948
+    energyKj: 1951
     protein_g: 16.5
-    fat_g: 28
+    fat_g: 27.8
     satFat_g: 10.1
     carbs_g: 40.3
     fiber_g: 8.7
     sugar_g: 7.7
-    sodium_mg: 945
+    sodium_mg: 944
     availableCarb_g: 31.4
   glycemic:
     gi: 64
@@ -139,14 +139,14 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 42.1
-    lim: 19.7
+    nrf: 23.9
+    nr: 43.5
+    lim: 19.6
     penalties:
       satFat: 10.8
       freeSugar: 0
@@ -170,6 +170,7 @@ nutrition:
     phosphorus: 28
     vitB12: 26
     pantothenicAcid: 25
+    vitE: 24
     zinc: 24
     selenium: 24
     potassium: 23
@@ -177,12 +178,11 @@ nutrition:
     niacin: 21
     calcium: 21
     magnesium: 19
-    vitE: 17
     folate: 17
     vitK: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 71
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,6 +212,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

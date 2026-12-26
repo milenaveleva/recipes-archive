@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
@@ -98,14 +98,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 56.7
+    nrf: 49.9
+    nr: 56.8
     lim: 6.9
     penalties:
       satFat: 3.5

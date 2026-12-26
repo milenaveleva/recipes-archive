@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic powder
@@ -156,10 +156,10 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2907
+    energyKcal: 696
+    energyKj: 2910
     protein_g: 22.4
-    fat_g: 16.3
+    fat_g: 16.2
     satFat_g: 2.5
     carbs_g: 131.7
     fiber_g: 26.5
@@ -181,15 +181,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 9
     band: excellent
-    nrf: 110.4
-    nr: 114.3
+    nrf: 111.3
+    nr: 115.2
     lim: 3.9
     penalties:
       satFat: 1.8
@@ -198,7 +198,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 17
       - name: "head cauliflower"
@@ -208,7 +208,7 @@ nutrition:
   micronutrients:
     vitC: 282
     vitA: 158
-    vitK: 142
+    vitK: 141
     pantothenicAcid: 120
     vitB6: 120
     manganese: 111
@@ -219,10 +219,10 @@ nutrition:
     riboflavin: 60
     choline: 50
     magnesium: 46
+    vitE: 43
     niacin: 43
     phosphorus: 43
-    iron: 42
-    vitE: 36
+    iron: 41
     zinc: 34
     calcium: 25
     selenium: 15

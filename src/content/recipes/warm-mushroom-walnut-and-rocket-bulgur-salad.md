@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp balsamic vinegar
@@ -122,15 +122,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 828
-    energyKj: 3464
+    energyKcal: 829
+    energyKj: 3469
     protein_g: 24.9
-    fat_g: 51.6
-    satFat_g: 8.6
+    fat_g: 51.2
+    satFat_g: 8.7
     carbs_g: 73
     fiber_g: 9.8
     sugar_g: 6.3
-    sodium_mg: 267
+    sodium_mg: 266
     availableCarb_g: 63.3
   glycemic:
     gi: 54
@@ -149,13 +149,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 30.4
+    nrf: 25.4
+    nr: 32
     lim: 6.6
     penalties:
       satFat: 5.2
@@ -175,20 +175,20 @@ nutrition:
     copper: 149
     manganese: 108
     selenium: 77
-    vitK: 62
+    vitK: 61
     riboflavin: 57
     niacin: 57
     zinc: 49
     phosphorus: 48
     pantothenicAcid: 47
+    vitE: 45
     magnesium: 35
-    vitE: 31
     calcium: 30
     vitB6: 29
     thiamin: 28
     folate: 27
     potassium: 25
-    iron: 24
+    iron: 23
     vitB12: 15
     choline: 12
     vitA: 11

@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 29 g sliced almonds
@@ -62,10 +62,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 611
+    energyKcal: 147
+    energyKj: 613
     protein_g: 2.1
-    fat_g: 13.8
+    fat_g: 13.7
     satFat_g: 1.8
     carbs_g: 5.2
     fiber_g: 2.2
@@ -87,15 +87,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 40.8
+    nrf: 38.3
+    nr: 44.4
     lim: 6.2
     penalties:
       satFat: 6.1
@@ -113,7 +113,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 30
-    vitE: 21
+    vitE: 27
     manganese: 11
     copper: 10
   processing:
@@ -142,7 +142,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

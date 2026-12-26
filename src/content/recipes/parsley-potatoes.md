@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp parsley, fresh, finely chopped
@@ -49,9 +49,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 253
-    energyKj: 1057
+    energyKj: 1059
     protein_g: 5.2
-    fat_g: 7
+    fat_g: 6.9
     satFat_g: 1
     carbs_g: 43.8
     fiber_g: 5.3
@@ -75,12 +75,12 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 50.4
+    nrf: 49.4
+    nr: 51.7
     lim: 2.2
     penalties:
       satFat: 2
@@ -107,6 +107,7 @@ nutrition:
     pantothenicAcid: 11
     iron: 11
     phosphorus: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -135,6 +136,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

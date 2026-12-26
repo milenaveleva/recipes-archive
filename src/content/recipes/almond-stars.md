@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 organic orange
@@ -79,9 +79,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 215
-    energyKj: 899
+    energyKj: 901
     protein_g: 4.7
-    fat_g: 11.2
+    fat_g: 11
     satFat_g: 1.6
     carbs_g: 24.9
     fiber_g: 2.9
@@ -103,17 +103,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 26.1
+    nrf: 17.5
+    nr: 28.2
     lim: 10.7
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 6.1
       sodium: 0.8
     coverage: 1
@@ -128,9 +128,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
+    vitE: 18
     copper: 15
     selenium: 14
-    vitE: 13
     phosphorus: 11
   processing:
     minimallyProcessedPct: 100

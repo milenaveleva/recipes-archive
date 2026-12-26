@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 g lentils, dry
@@ -116,15 +116,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 749
-    energyKj: 3133
+    energyKcal: 750
+    energyKj: 3137
     protein_g: 33
-    fat_g: 34
-    satFat_g: 6.1
+    fat_g: 33.8
+    satFat_g: 6.2
     carbs_g: 89.2
     fiber_g: 17.6
     sugar_g: 17
-    sodium_mg: 293
+    sodium_mg: 292
     availableCarb_g: 68.1
   glycemic:
     gi: 43
@@ -141,14 +141,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 51.7
-    nr: 58.1
+    nrf: 53
+    nr: 59.4
     lim: 6.4
     penalties:
       satFat: 4.1
@@ -165,7 +165,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 256
+    vitK: 255
     vitC: 148
     manganese: 107
     copper: 93
@@ -176,17 +176,17 @@ nutrition:
     vitB6: 51
     phosphorus: 45
     riboflavin: 44
-    iron: 38
+    vitE: 40
     zinc: 38
+    iron: 37
     choline: 33
     niacin: 32
     magnesium: 31
     potassium: 30
-    vitE: 29
     vitB12: 23
     calcium: 23
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,6 +217,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 200 g apricot fruit spread, no added sugar, for spreading
@@ -81,8 +81,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 738
+    energyKcal: 177
+    energyKj: 739
     protein_g: 4.6
     fat_g: 4.3
     satFat_g: 0.7
@@ -108,12 +108,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 62.4
+    score: 7
+    band: high
+    nrf: 46.8
+    nr: 62.6
     lim: 15.9
     penalties:
       satFat: 2

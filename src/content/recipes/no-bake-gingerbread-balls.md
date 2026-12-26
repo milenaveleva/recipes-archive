@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 90
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 100 ml almond milk, unsweetened
@@ -91,15 +91,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 646
+    energyKcal: 155
+    energyKj: 647
     protein_g: 2.8
-    fat_g: 8.7
-    satFat_g: 1.4
+    fat_g: 8.6
+    satFat_g: 1.5
     carbs_g: 17.8
     fiber_g: 2.8
     sugar_g: 1.2
-    sodium_mg: 113
+    sodium_mg: 112
     availableCarb_g: 14.9
   glycemic:
     gi: 56
@@ -116,14 +116,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 25
+    nrf: 18.2
+    nr: 27.2
     lim: 9
     penalties:
       satFat: 4.7
@@ -137,6 +137,8 @@ nutrition:
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 12
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0.7
@@ -165,6 +167,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

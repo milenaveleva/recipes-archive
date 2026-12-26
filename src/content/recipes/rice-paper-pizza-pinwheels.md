@@ -60,15 +60,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 167
-    energyKj: 698
+    energyKj: 699
     protein_g: 6.2
-    fat_g: 8.5
+    fat_g: 8.4
     satFat_g: 4.5
     carbs_g: 16.8
     fiber_g: 0.8
@@ -90,15 +90,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 35.3
+    nrf: 15.1
+    nr: 35.9
     lim: 20.9
     penalties:
       satFat: 13.4
@@ -109,7 +109,7 @@ nutrition:
       - name: "mozzarella"
         pct: 46
       - name: "rice paper sheets"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,7 +120,7 @@ nutrition:
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 45.2
+    minimallyProcessedPct: 45.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -148,6 +148,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

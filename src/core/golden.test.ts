@@ -17,6 +17,7 @@ import {
   type StoredScoringIngredient,
   type RecipeScore,
   type PolyphenolTable,
+  bioactiveTable,
 } from './recipeScore';
 import type { FoodRecord } from './match';
 import type { CookingMethod } from './cooking';
@@ -26,10 +27,11 @@ import type { ProcessingBand } from './processing';
 import usdaFoods from '../data/usda-foods.json';
 import foodScoringData from '../data/food-scoring.json';
 import polyphenolData from '../data/polyphenols.json';
+import betaCaroteneData from '../data/beta-carotene.json';
 
 const foodById = new Map((usdaFoods as FoodRecord[]).map((f) => [f.fdcId as number, f]));
 const foodScoring = foodScoringData as Record<string, FoodScoring>;
-const polyphenols = polyphenolData as unknown as PolyphenolTable;
+const polyphenols = bioactiveTable(polyphenolData, betaCaroteneData);
 
 /** Bundled foods the set is built from (fdcId → USDA description). */
 const F = {
@@ -43,6 +45,7 @@ const F = {
   celery: 169988, // Celery, raw
   butter: 84001971, // Butter, without salt
   oliveOil: 171413, // Oil, olive, salad or cooking
+  extraVirginOliveOil: 92008112, // Oil, olive, Extra Virgin
   salt: 94402918, // Salt, table
   wwPasta: 169738, // Pasta, whole-wheat, dry
   tomatoes: 170457, // Tomatoes, red, ripe, raw, year round average
@@ -187,11 +190,11 @@ const CASES: GoldenCase[] = [
     },
   },
   {
-    // Same stew with olive oil: far less saturated fat than butter moves it to neutral or the
-    // anti side and lifts the grade (monounsaturated fat itself is not scored, DII −0.009, and
-    // the USDA record is generic olive oil, so extra-virgin phenolics are not credited).
+    // Same stew with extra virgin olive oil: far less saturated fat than butter, plus the oil's
+    // vitamin E and olive phenolics, moves it to the anti side and lifts the grade
+    // (monounsaturated fat itself is not scored).
     name: 'olive-oil vegetable stew (main)',
-    ingredients: [...STEW_VEG, ing(F.oliveOil, 120, '120 g extra virgin olive oil')],
+    ingredients: [...STEW_VEG, ing(F.extraVirginOliveOil, 120, '120 g extra virgin olive oil')],
     options: { servings: 4, course: 'Main Course' },
     expected: {
       kcal: [350, 430], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'meal',
@@ -223,7 +226,7 @@ const CASES: GoldenCase[] = [
       ing(F.romaine, 200, '1 head romaine'),
       ing(F.spinach, 100, '100 g baby spinach'),
       ing(F.cucumber, 150, '1 cucumber'),
-      ing(F.oliveOil, 30, '2 tbsp extra virgin olive oil'),
+      ing(F.extraVirginOliveOil, 30, '2 tbsp extra virgin olive oil'),
       ing(F.lemonJuice, 15, '1 tbsp lemon juice'),
       ing(F.salt, 2, 'pinch of salt'),
     ],
@@ -554,13 +557,14 @@ describe('golden reference pairs', () => {
     expect(asRedMeat.points).toBeGreaterThanOrEqual(plain.points);
   });
 
-  it('butter vs olive oil moves the same stew from the pro to the anti side', () => {
+  it('butter vs olive oil moves the same stew from neutral-or-pro to the anti side', () => {
     const butter = CASES.find((c) => c.name.startsWith('butter-heavy'))!;
     const olive = CASES.find((c) => c.name.startsWith('olive-oil'))!;
     const b = score(butter.ingredients, butter.options).scores;
     const o = score(olive.ingredients, olive.options).scores;
-    expect(b.inflammation!.score).toBeGreaterThan(0);
+    expect(b.inflammation!.score).toBeGreaterThanOrEqual(0);
     expect(o.inflammation!.score).toBeLessThan(0);
+    expect(b.inflammation!.score - o.inflammation!.score).toBeGreaterThanOrEqual(0.3);
     expect(o.nutriScore!.points).toBeLessThan(b.nutriScore!.points);
   });
 

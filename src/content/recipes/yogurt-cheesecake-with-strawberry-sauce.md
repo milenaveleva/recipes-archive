@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 500 g fat-free Greek yogurt
@@ -124,9 +124,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 272
-    energyKj: 1136
+    energyKj: 1137
     protein_g: 6.6
-    fat_g: 20.5
+    fat_g: 20.4
     satFat_g: 4.4
     carbs_g: 17.7
     fiber_g: 2.6
@@ -148,14 +148,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 43.8
+    nrf: 28.7
+    nr: 44.6
     lim: 15.9
     penalties:
       satFat: 8.1
@@ -172,7 +172,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 41
+    vitE: 44
     copper: 25
     manganese: 21
     magnesium: 16
@@ -209,6 +209,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

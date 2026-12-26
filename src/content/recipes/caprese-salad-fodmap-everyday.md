@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -83,15 +83,15 @@ nutrition:
     version: "2023"
     coverage: 0.35
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 49.2
+    nrf: 24.3
+    nr: 50
     lim: 25.8
     penalties:
       satFat: 20.7
@@ -116,7 +116,7 @@ nutrition:
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 26.8
+    minimallyProcessedPct: 26.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -144,6 +144,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

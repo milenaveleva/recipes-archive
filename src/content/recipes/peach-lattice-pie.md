@@ -32,7 +32,7 @@ ingredients:
     note: chilled
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -129,10 +129,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1949
+    energyKcal: 467
+    energyKj: 1953
     protein_g: 9.3
-    fat_g: 21.3
+    fat_g: 21
     satFat_g: 3.2
     carbs_g: 62.3
     fiber_g: 6.4
@@ -154,14 +154,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 26.2
+    nrf: 16.6
+    nr: 28.1
     lim: 11.6
     penalties:
       satFat: 3.4
@@ -179,15 +179,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 74
+    vitE: 35
     copper: 31
     selenium: 27
-    vitE: 26
     phosphorus: 21
     niacin: 18
     magnesium: 17
     thiamin: 16
     zinc: 16
-    iron: 14
+    iron: 13
     vitK: 12
     riboflavin: 11
     pantothenicAcid: 10

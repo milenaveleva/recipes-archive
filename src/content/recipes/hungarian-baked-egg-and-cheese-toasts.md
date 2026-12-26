@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 spring onions
@@ -109,10 +109,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 680
-    energyKj: 2846
+    energyKcal: 681
+    energyKj: 2848
     protein_g: 36.4
-    fat_g: 41.3
+    fat_g: 41.2
     satFat_g: 16.3
     carbs_g: 41.2
     fiber_g: 7.5
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 51.9
+    nrf: 31.4
+    nr: 52.6
     lim: 21.3
     penalties:
       satFat: 14.1
@@ -166,15 +166,15 @@ nutrition:
     phosphorus: 54
     vitB12: 49
     choline: 48
+    vitE: 45
     calcium: 45
     zinc: 45
     vitK: 41
     pantothenicAcid: 40
-    vitE: 39
     copper: 37
     vitA: 35
     thiamin: 32
-    iron: 30
+    iron: 29
     vitB6: 26
     niacin: 25
     magnesium: 25
@@ -210,6 +210,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

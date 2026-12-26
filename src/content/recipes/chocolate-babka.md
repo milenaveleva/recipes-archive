@@ -79,7 +79,7 @@ ingredients:
     note: soft
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground vanilla
@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 53 g honey
@@ -161,10 +161,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2580
+    energyKcal: 618
+    energyKj: 2585
     protein_g: 13.1
-    fat_g: 32.8
+    fat_g: 32.6
     satFat_g: 8.1
     carbs_g: 69.6
     fiber_g: 9
@@ -186,25 +186,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 26.1
+    nrf: 14.4
+    nr: 27.8
     lim: 13.4
     penalties:
       satFat: 6.6
-      freeSugar: 6.6
+      freeSugar: 6.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 35
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "dark chocolate"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -212,11 +212,11 @@ nutrition:
   micronutrients:
     manganese: 114
     copper: 75
+    vitE: 38
     selenium: 37
     magnesium: 32
     zinc: 29
     iron: 28
-    vitE: 26
     phosphorus: 26
     thiamin: 25
     niacin: 22

@@ -120,7 +120,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g parsley, fresh, chopped
@@ -145,9 +145,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 660
-    energyKj: 2761
+    energyKj: 2762
     protein_g: 35.1
-    fat_g: 16.6
+    fat_g: 16.5
     satFat_g: 2.1
     carbs_g: 95.3
     fiber_g: 19
@@ -169,15 +169,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 9
     band: excellent
-    nrf: 89.2
-    nr: 91.5
+    nrf: 89.6
+    nr: 92
     lim: 2.3
     penalties:
       satFat: 1.6
@@ -210,8 +210,8 @@ nutrition:
     potassium: 50
     zinc: 47
     selenium: 41
+    vitE: 35
     vitA: 32
-    vitE: 31
     calcium: 12
   processing:
     minimallyProcessedPct: 100

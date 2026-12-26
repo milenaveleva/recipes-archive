@@ -56,7 +56,7 @@ ingredients:
     note: 5 tbsp for the dough, 3.3 tbsp for the filling
     grams: 112.5
     milliliters: 122.73044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -128,10 +128,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1885
+    energyKcal: 451
+    energyKj: 1887
     protein_g: 11
-    fat_g: 17.7
+    fat_g: 17.6
     satFat_g: 2.6
     carbs_g: 64.2
     fiber_g: 6.8
@@ -153,18 +153,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 11.4
-    nr: 24.6
+    nrf: 12.6
+    nr: 25.8
     lim: 13.2
     penalties:
       satFat: 2.9
-      freeSugar: 10.1
+      freeSugar: 10
       sodium: 0.3
     coverage: 0.99
     energySources:
@@ -181,12 +181,12 @@ nutrition:
     copper: 39
     selenium: 29
     thiamin: 26
+    vitE: 21
     zinc: 20
     magnesium: 19
     phosphorus: 19
     niacin: 18
     vitB6: 16
-    vitE: 15
     iron: 15
     riboflavin: 12
     pantothenicAcid: 10

@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 75 g whole-wheat flour
@@ -60,9 +60,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 84
-    energyKj: 351
+    energyKj: 352
     protein_g: 1.4
-    fat_g: 5.2
+    fat_g: 5.1
     satFat_g: 0.7
     carbs_g: 8.2
     fiber_g: 1
@@ -84,14 +84,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 21.4
+    nrf: 16
+    nr: 24.2
     lim: 8.2
     penalties:
       satFat: 4.3
@@ -136,6 +136,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

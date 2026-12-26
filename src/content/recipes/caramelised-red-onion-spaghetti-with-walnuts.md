@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1/2 tsp ground black pepper
@@ -112,11 +112,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 612
-    energyKj: 2562
+    energyKcal: 613
+    energyKj: 2565
     protein_g: 19.9
-    fat_g: 29.5
-    satFat_g: 5.3
+    fat_g: 29.4
+    satFat_g: 5.4
     carbs_g: 72.9
     fiber_g: 10.9
     sugar_g: 9.2
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.34
+    method: fii v7
+    aromaticAdjustment: -0.02
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 29.8
+    nrf: 24.9
+    nr: 30.9
     lim: 5.9
     penalties:
       satFat: 4.4
@@ -156,7 +156,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 46
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,11 +170,11 @@ nutrition:
     zinc: 32
     niacin: 31
     magnesium: 31
+    vitE: 24
     thiamin: 24
     pantothenicAcid: 19
     iron: 19
     calcium: 18
-    vitE: 17
     riboflavin: 15
     folate: 15
     potassium: 10

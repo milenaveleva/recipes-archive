@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 g basil, fresh
@@ -102,10 +102,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2535
+    energyKcal: 607
+    energyKj: 2538
     protein_g: 20.5
-    fat_g: 27.3
+    fat_g: 27.2
     satFat_g: 5.6
     carbs_g: 77.3
     fiber_g: 11
@@ -127,16 +127,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 40.4
-    lim: 7.8
+    nrf: 33.6
+    nr: 41.3
+    lim: 7.7
     penalties:
       satFat: 4.6
       freeSugar: 0.2
@@ -160,9 +160,9 @@ nutrition:
     magnesium: 34
     phosphorus: 34
     zinc: 32
+    vitE: 31
     thiamin: 31
     riboflavin: 27
-    vitE: 25
     vitB6: 23
     vitK: 22
     iron: 22
@@ -201,6 +201,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

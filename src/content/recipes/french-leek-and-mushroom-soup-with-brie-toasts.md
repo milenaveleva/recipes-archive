@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable broth
@@ -129,7 +129,7 @@ ingredients:
     note: for the bread
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g brie
@@ -143,10 +143,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2374
+    energyKcal: 568
+    energyKj: 2377
     protein_g: 17.9
-    fat_g: 32.8
+    fat_g: 32.6
     satFat_g: 9.8
     carbs_g: 54.1
     fiber_g: 5.1
@@ -170,13 +170,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 35.9
+    nrf: 19.9
+    nr: 37.2
     lim: 17.3
     penalties:
       satFat: 8.7
@@ -198,23 +198,23 @@ nutrition:
     riboflavin: 69
     vitK: 47
     thiamin: 44
+    vitE: 43
     folate: 42
     niacin: 41
     pantothenicAcid: 37
-    vitE: 35
     manganese: 32
     vitB6: 31
     phosphorus: 28
     zinc: 28
     calcium: 24
     vitA: 20
-    iron: 20
     magnesium: 20
+    iron: 19
     vitB12: 18
     potassium: 18
     vitC: 13
   processing:
-    minimallyProcessedPct: 38
+    minimallyProcessedPct: 38.1
     ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 4 spring onion greens, sliced
@@ -177,15 +177,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1609
+    energyKcal: 385
+    energyKj: 1611
     protein_g: 23.9
-    fat_g: 19.3
-    satFat_g: 2.7
+    fat_g: 19.2
+    satFat_g: 2.8
     carbs_g: 37.4
     fiber_g: 8.6
     sugar_g: 11.1
-    sodium_mg: 724
+    sodium_mg: 723
     availableCarb_g: 28.8
   glycemic:
     gi: 39
@@ -202,16 +202,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 7
     band: high
-    nrf: 62.3
-    nr: 75.8
-    lim: 13.5
+    nrf: 63.6
+    nr: 77
+    lim: 13.4
     penalties:
       satFat: 3.6
       freeSugar: 1.7
@@ -233,9 +233,9 @@ nutrition:
     selenium: 66
     calcium: 54
     thiamin: 47
-    iron: 39
+    iron: 38
+    vitE: 34
     magnesium: 34
-    vitE: 28
     phosphorus: 28
     folate: 27
     zinc: 27
@@ -247,7 +247,7 @@ nutrition:
     potassium: 19
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 54.3
+    minimallyProcessedPct: 54.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -277,6 +277,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

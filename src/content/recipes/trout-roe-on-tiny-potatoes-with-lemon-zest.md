@@ -31,7 +31,7 @@ ingredients:
     note: divided
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp thyme leaves, fresh
@@ -82,14 +82,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 302
-    energyKj: 1263
+    energyKj: 1265
     protein_g: 10.6
-    fat_g: 17.3
+    fat_g: 17.1
     satFat_g: 2.5
     carbs_g: 27.9
     fiber_g: 3.5
     sugar_g: 1.7
-    sodium_mg: 195
+    sodium_mg: 194
     availableCarb_g: 24.4
   glycemic:
     gi: 74
@@ -106,15 +106,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 48.3
+    nrf: 43.4
+    nr: 50.4
     lim: 7
     penalties:
       satFat: 4.1
@@ -132,15 +132,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 35
-    vitE: 26
+    vitE: 33
     vitB6: 26
     copper: 22
     potassium: 16
     vitK: 15
     magnesium: 14
     manganese: 13
-    iron: 11
     niacin: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 95.6
     ultraProcessedPct: 4.4

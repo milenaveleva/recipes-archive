@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ cups gluten-free oat flour
@@ -122,7 +122,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 880 g apples, peeled, cored and sliced
@@ -177,15 +177,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 717
-    energyKj: 3002
+    energyKcal: 718
+    energyKj: 3005
     protein_g: 8.5
-    fat_g: 22.6
+    fat_g: 22.4
     satFat_g: 3.3
     carbs_g: 128.2
     fiber_g: 8.2
     sugar_g: 72.1
-    sodium_mg: 15
+    sodium_mg: 14
     availableCarb_g: 119
   glycemic:
     gi: 58
@@ -202,14 +202,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.1
-    nr: 17.9
+    nrf: 1.2
+    nr: 19.1
     lim: 17.8
     penalties:
       satFat: 2.3
@@ -229,10 +229,10 @@ nutrition:
     manganese: 117
     copper: 38
     selenium: 34
+    vitE: 31
     thiamin: 28
     magnesium: 25
     phosphorus: 23
-    vitE: 22
     zinc: 20
     vitB6: 16
     iron: 15

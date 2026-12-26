@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -123,10 +123,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2591
+    energyKcal: 620
+    energyKj: 2593
     protein_g: 21.2
-    fat_g: 26
+    fat_g: 25.9
     satFat_g: 5.2
     carbs_g: 84.2
     fiber_g: 12.7
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.7
-    nr: 45.8
+    nrf: 39.8
+    nr: 46.8
     lim: 7.1
     penalties:
       satFat: 4.2
@@ -183,10 +183,10 @@ nutrition:
     pantothenicAcid: 34
     zinc: 34
     thiamin: 33
+    vitE: 32
     vitB6: 31
     phosphorus: 31
     folate: 29
-    vitE: 25
     iron: 23
     riboflavin: 22
     calcium: 17
@@ -224,6 +224,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

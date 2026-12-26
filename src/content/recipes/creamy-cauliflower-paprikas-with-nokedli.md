@@ -141,7 +141,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 180 ml water, for the dough
@@ -159,9 +159,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 559
-    energyKj: 2339
+    energyKj: 2341
     protein_g: 23.2
-    fat_g: 18.5
+    fat_g: 18.4
     satFat_g: 2.8
     carbs_g: 80.1
     fiber_g: 16.5
@@ -183,15 +183,15 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -1.4
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 8
     band: high
-    nrf: 67.7
-    nr: 71
+    nrf: 68.2
+    nr: 71.4
     lim: 3.2
     penalties:
       satFat: 2.6
@@ -214,8 +214,8 @@ nutrition:
     copper: 65
     selenium: 53
     vitB6: 45
+    vitE: 42
     magnesium: 40
-    vitE: 39
     thiamin: 39
     pantothenicAcid: 38
     phosphorus: 38
@@ -259,6 +259,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

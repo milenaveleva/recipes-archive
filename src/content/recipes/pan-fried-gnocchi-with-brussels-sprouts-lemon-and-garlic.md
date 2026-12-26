@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -101,15 +101,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 891
-    energyKj: 3727
+    energyKcal: 892
+    energyKj: 3732
     protein_g: 30
-    fat_g: 38.3
+    fat_g: 38
     satFat_g: 9
     carbs_g: 115.6
     fiber_g: 15.5
     sugar_g: 15.6
-    sodium_mg: 1022
+    sodium_mg: 1021
     availableCarb_g: 99.9
   glycemic:
     gi: 54
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 56.8
+    nrf: 48.1
+    nr: 58.2
     lim: 10.1
     penalties:
       satFat: 5
@@ -151,9 +151,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 310
+    vitK: 309
     vitC: 243
-    vitE: 39
+    vitE: 54
     manganese: 37
     vitB6: 30
     calcium: 30
@@ -169,7 +169,7 @@ nutrition:
     pantothenicAcid: 15
     vitB12: 15
     vitA: 14
-    iron: 14
+    iron: 13
   processing:
     minimallyProcessedPct: 39
     ultraProcessedPct: 0

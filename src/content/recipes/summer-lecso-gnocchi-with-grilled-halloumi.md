@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sweet paprika
@@ -108,15 +108,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2277
+    energyKcal: 545
+    energyKj: 2279
     protein_g: 19.7
-    fat_g: 26.6
-    satFat_g: 11.5
+    fat_g: 26.4
+    satFat_g: 11.6
     carbs_g: 60.7
     fiber_g: 6.1
     sugar_g: 11.7
-    sodium_mg: 921
+    sodium_mg: 920
     availableCarb_g: 54.6
   glycemic:
     gi: 51
@@ -133,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 49.2
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 50.1
     lim: 18
     penalties:
       satFat: 10.6
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -154,7 +154,7 @@ nutrition:
       - name: "halloumi"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,9 +164,9 @@ nutrition:
     phosphorus: 30
     vitK: 28
     vitA: 26
+    vitE: 26
     copper: 25
     selenium: 23
-    vitE: 20
     zinc: 19
     riboflavin: 17
     manganese: 17
@@ -206,6 +206,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

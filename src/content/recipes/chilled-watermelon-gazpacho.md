@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -100,10 +100,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 265
-    energyKj: 1108
+    energyKj: 1110
     protein_g: 7
-    fat_g: 16.3
-    satFat_g: 5.1
+    fat_g: 16.2
+    satFat_g: 5.2
     carbs_g: 26.9
     fiber_g: 2.5
     sugar_g: 19.4
@@ -124,20 +124,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 71.1
+    nrf: 55.4
+    nr: 72.8
     lim: 17.5
     penalties:
       satFat: 9.7
       freeSugar: 0.1
-      sodium: 7.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -153,11 +152,11 @@ nutrition:
     riboflavin: 26
     pantothenicAcid: 23
     vitB6: 23
+    vitE: 21
     copper: 20
     vitA: 19
-    vitK: 18
     vitB12: 18
-    vitE: 15
+    vitK: 17
     thiamin: 14
     phosphorus: 12
     potassium: 12
@@ -167,7 +166,7 @@ nutrition:
     calcium: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 74.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,12 +194,12 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

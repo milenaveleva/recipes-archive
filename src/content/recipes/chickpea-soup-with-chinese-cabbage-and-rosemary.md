@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 91
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -130,15 +130,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2249
+    energyKcal: 539
+    energyKj: 2254
     protein_g: 17.7
-    fat_g: 27.8
+    fat_g: 27.5
     satFat_g: 3.7
     carbs_g: 58.6
     fiber_g: 11.8
     sugar_g: 13.8
-    sodium_mg: 887
+    sodium_mg: 886
     availableCarb_g: 46.5
   glycemic:
     gi: 35
@@ -155,15 +155,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 4
     band: low
-    nrf: 29
-    nr: 39.9
+    nrf: 31.1
+    nr: 41.9
     lim: 10.8
     penalties:
       satFat: 3.5
@@ -174,20 +174,20 @@ nutrition:
       - name: "chickpeas"
         pct: 53
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
-    vitK: 56
     folate: 56
+    vitK: 55
     copper: 51
-    vitE: 31
+    vitE: 43
     vitB6: 30
     thiamin: 28
     vitA: 27
     pantothenicAcid: 21
-    iron: 21
+    iron: 20
     zinc: 20
     vitC: 18
     riboflavin: 18
@@ -228,6 +228,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

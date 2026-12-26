@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp nutritional yeast
@@ -74,12 +74,12 @@ nutrition:
     energyKcal: 159
     energyKj: 664
     protein_g: 15.1
-    fat_g: 10.9
-    satFat_g: 1.5
+    fat_g: 10.8
+    satFat_g: 1.6
     carbs_g: 3.7
     fiber_g: 2.3
     sugar_g: 1.4
-    sodium_mg: 14
+    sodium_mg: 13
     availableCarb_g: 1.5
   glycemic:
     gi: 14
@@ -96,14 +96,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 71.8
-    nr: 77.4
+    nrf: 72.8
+    nr: 78.4
     lim: 5.6
     penalties:
       satFat: 4.9
@@ -128,7 +128,7 @@ nutrition:
     zinc: 13
     magnesium: 12
   processing:
-    minimallyProcessedPct: 22.8
+    minimallyProcessedPct: 22.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

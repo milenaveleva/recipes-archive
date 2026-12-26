@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -88,10 +88,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2162
+    energyKcal: 518
+    energyKj: 2166
     protein_g: 15.7
-    fat_g: 25.4
+    fat_g: 25.2
     satFat_g: 4.9
     carbs_g: 62
     fiber_g: 8
@@ -113,15 +113,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 28.9
+    nrf: 24.6
+    nr: 30.8
     lim: 6.2
     penalties:
       satFat: 4.7
@@ -130,7 +130,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 35
       - name: "Parmesan cheese"
@@ -142,15 +142,15 @@ nutrition:
     manganese: 113
     vitK: 71
     copper: 46
+    vitE: 33
     niacin: 29
     phosphorus: 26
     zinc: 26
     magnesium: 23
-    vitE: 22
     thiamin: 20
     vitB6: 19
-    iron: 16
     pantothenicAcid: 15
+    iron: 15
     riboflavin: 14
     folate: 12
     calcium: 12
@@ -186,6 +186,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

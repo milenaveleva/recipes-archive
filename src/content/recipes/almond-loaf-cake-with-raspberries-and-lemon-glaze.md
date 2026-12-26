@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -115,7 +115,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 268
-    energyKj: 1121
+    energyKj: 1122
     protein_g: 6.7
     fat_g: 14.1
     satFat_g: 2.1
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 0.89
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 32.5
+    nrf: 17.2
+    nr: 33.6
     lim: 16.4
     penalties:
       satFat: 3.8
@@ -163,7 +163,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 24
+    vitE: 27
     copper: 14
     riboflavin: 13
     magnesium: 13
@@ -200,6 +200,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

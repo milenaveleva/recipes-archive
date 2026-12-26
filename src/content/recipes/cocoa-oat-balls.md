@@ -25,7 +25,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 6 dates
@@ -56,10 +56,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 587
+    energyKcal: 141
+    energyKj: 588
     protein_g: 2.3
-    fat_g: 8.8
+    fat_g: 8.7
     satFat_g: 1.4
     carbs_g: 14.2
     fiber_g: 2.3
@@ -81,14 +81,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 25.8
+    score: 3
+    band: low
+    nrf: 22.6
+    nr: 28.2
     lim: 5.6
     penalties:
       satFat: 4.9
@@ -107,6 +107,7 @@ nutrition:
   micronutrients:
     manganese: 35
     copper: 16
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -136,6 +137,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

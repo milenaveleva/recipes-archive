@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 324
-    energyKj: 1355
+    energyKj: 1356
     protein_g: 14.4
-    fat_g: 15.1
+    fat_g: 15
     satFat_g: 2.1
     carbs_g: 35.8
     fiber_g: 6.8
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 34
+    nrf: 31.3
+    nr: 35
     lim: 3.7
     penalties:
       satFat: 3.3
@@ -158,7 +158,7 @@ nutrition:
       - name: "tahini"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,6 +169,7 @@ nutrition:
     zinc: 20
     phosphorus: 19
     folate: 15
+    vitE: 12
     vitB6: 10
   processing:
     minimallyProcessedPct: 100
@@ -201,6 +202,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

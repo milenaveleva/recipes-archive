@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 15 g almond butter
@@ -95,10 +95,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2180
+    energyKcal: 522
+    energyKj: 2184
     protein_g: 5.9
-    fat_g: 36.3
+    fat_g: 36.1
     satFat_g: 8.8
     carbs_g: 52.4
     fiber_g: 12.4
@@ -120,14 +120,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25
-    nr: 36.6
+    nrf: 26.9
+    nr: 38.5
     lim: 11.6
     penalties:
       satFat: 8.5
@@ -136,7 +136,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "almond butter"
         pct: 18
       - name: "pear"
@@ -145,12 +145,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 92
-    vitE: 51
+    vitE: 62
     copper: 49
     magnesium: 24
     vitB6: 22
     riboflavin: 20
-    vitK: 18
+    vitK: 17
     vitC: 16
     iron: 16
     potassium: 15
@@ -160,7 +160,7 @@ nutrition:
     folate: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)

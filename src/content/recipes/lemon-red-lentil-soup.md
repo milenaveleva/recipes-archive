@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 360 g carrots, peeled and sliced
@@ -122,9 +122,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 689
-    energyKj: 2881
+    energyKj: 2884
     protein_g: 30.8
-    fat_g: 16.9
+    fat_g: 16.8
     satFat_g: 2.4
     carbs_g: 108.5
     fiber_g: 20.8
@@ -146,19 +146,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 67.2
-    lim: 6.7
+    nrf: 60.4
+    nr: 68.1
+    lim: 7.6
     penalties:
       satFat: 1.8
-      freeSugar: 1.1
+      freeSugar: 2
       sodium: 3.8
     coverage: 1
     energySources:
@@ -174,16 +174,16 @@ nutrition:
     vitA: 153
     copper: 127
     manganese: 114
-    vitK: 57
-    iron: 49
+    vitK: 56
+    iron: 48
     thiamin: 41
     vitB6: 40
     folate: 39
     zinc: 39
     potassium: 33
+    vitE: 32
     phosphorus: 32
     vitC: 29
-    vitE: 25
     magnesium: 25
     riboflavin: 20
     niacin: 20

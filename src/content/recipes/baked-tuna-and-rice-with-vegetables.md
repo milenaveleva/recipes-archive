@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -132,9 +132,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 551
-    energyKj: 2304
+    energyKj: 2306
     protein_g: 25.8
-    fat_g: 13.1
+    fat_g: 13
     satFat_g: 2.7
     carbs_g: 83.4
     fiber_g: 6
@@ -158,18 +158,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 37.2
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 37.8
     lim: 5.3
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -193,10 +193,10 @@ nutrition:
     vitA: 26
     zinc: 25
     pantothenicAcid: 21
+    vitE: 20
     vitK: 18
     riboflavin: 18
-    iron: 18
-    vitE: 17
+    iron: 17
     potassium: 15
     vitC: 13
     folate: 10

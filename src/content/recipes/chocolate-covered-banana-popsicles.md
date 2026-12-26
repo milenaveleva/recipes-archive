@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -81,7 +81,7 @@ nutrition:
     energyKcal: 104
     energyKj: 435
     protein_g: 0.9
-    fat_g: 6.2
+    fat_g: 6.1
     satFat_g: 3.6
     carbs_g: 13.5
     fiber_g: 1
@@ -103,15 +103,15 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: 0.7
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.3
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.6
-    nr: 21.9
-    lim: 25.5
+    nrf: -3
+    nr: 22.4
+    lim: 25.4
     penalties:
       satFat: 17.5
       freeSugar: 7.8
@@ -153,7 +153,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

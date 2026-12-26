@@ -18,7 +18,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 11 chocolate-coated quark bars (Magija, 38 g each)
@@ -51,10 +51,10 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1680
+    energyKcal: 403
+    energyKj: 1685
     protein_g: 11.2
-    fat_g: 32.2
+    fat_g: 31.9
     satFat_g: 9.8
     carbs_g: 16.2
     fiber_g: 0.6
@@ -71,19 +71,19 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 18.7
+    nrf: 3
+    nr: 21.3
     lim: 18.3
     penalties:
       satFat: 12.2
@@ -94,16 +94,16 @@ nutrition:
       - name: "chocolate-coated quark bars"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 21
+    vitE: 32
     vitC: 20
     vitK: 11
   processing:
-    minimallyProcessedPct: 50.4
-    ultraProcessedPct: 49.6
+    minimallyProcessedPct: 50.5
+    ultraProcessedPct: 49.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -127,8 +127,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

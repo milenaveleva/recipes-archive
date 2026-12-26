@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 175 g plant-based sour cream
@@ -120,9 +120,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 516
-    energyKj: 2157
+    energyKj: 2159
     protein_g: 22.8
-    fat_g: 15.1
+    fat_g: 15
     satFat_g: 3.1
     carbs_g: 78.8
     fiber_g: 11.6
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: high
-    nrf: 63.3
-    nr: 67.1
+    nrf: 63.9
+    nr: 67.7
     lim: 3.8
     penalties:
       satFat: 3
@@ -182,10 +182,10 @@ nutrition:
     magnesium: 32
     thiamin: 31
     folate: 29
+    vitE: 27
     iron: 25
-    vitE: 24
     choline: 24
-    vitK: 23
+    vitK: 22
     vitA: 21
     potassium: 17
     vitB12: 16
@@ -221,6 +221,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

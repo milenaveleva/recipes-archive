@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat flour
@@ -85,15 +85,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
+    energyKcal: 290
+    energyKj: 1214
     protein_g: 6.2
-    fat_g: 23
+    fat_g: 22.8
     satFat_g: 3.1
     carbs_g: 17.7
     fiber_g: 4.7
     sugar_g: 4.8
-    sodium_mg: 21
+    sodium_mg: 20
     availableCarb_g: 10.9
   glycemic:
     gi: 44
@@ -110,18 +110,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.09
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 50.6
-    nr: 56.3
+    nrf: 53.3
+    nr: 59
     lim: 5.7
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -136,7 +135,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 67
-    vitE: 31
+    vitE: 40
     vitK: 30
     manganese: 29
     vitB6: 19
@@ -192,7 +191,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

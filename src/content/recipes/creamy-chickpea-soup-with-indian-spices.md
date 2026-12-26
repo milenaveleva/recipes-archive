@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp curry powder
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 11.3
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 600 ml vegetable stock
@@ -123,9 +123,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 300
-    energyKj: 1254
+    energyKj: 1256
     protein_g: 10
-    fat_g: 16.1
+    fat_g: 16
     satFat_g: 2.1
     carbs_g: 30.8
     fiber_g: 5.9
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 34.8
+    nrf: 26
+    nr: 36.3
     lim: 10.3
     penalties:
       satFat: 3.4
@@ -173,15 +173,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 81
+    vitE: 27
     folate: 27
     copper: 27
-    vitE: 22
     thiamin: 14
     vitB6: 14
-    iron: 13
-    vitK: 11
+    iron: 12
     pantothenicAcid: 11
     zinc: 11
+    vitK: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 84.8
@@ -214,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

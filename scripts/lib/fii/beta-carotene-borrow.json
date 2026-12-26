@@ -1,0 +1,12 @@
+{
+  "_doc": "Hand-reviewed same-food borrowing for scripts/build-beta-carotene.mjs: a recipe-used food whose own source records publish no beta-carotene takes the measured value of another record of the same species and form (`from`, an fdcId of src/data/usda-foods.json), moved to the food's dry matter when both waters are known. Only carotenoid-bearing foods are listed; a food with a negligible content (grains, soy, yeast) stays missing (unknown), which the score reads as no credit.",
+  "2258590": { "from": 170108, "note": "red bell pepper (Foundation) → Peppers, sweet, red, raw (SR Legacy): the same pepper" },
+  "2258588": { "from": 170427, "note": "green bell pepper (Foundation) → Peppers, sweet, green, raw (SR Legacy)" },
+  "2747660": { "from": 168578, "note": "banana or Hungarian wax pepper → Peppers, hungarian, raw" },
+  "9000108": { "from": 171329, "note": "smoked paprika → paprika: the same ground Capsicum annuum, smoked" },
+  "9000109": { "from": 170932, "note": "ground chipotle (smoked dried jalapeño) → ground red or cayenne pepper: the same species, dried and ground" },
+  "9000166": { "from": 170932, "note": "Korean chili flakes (gochugaru) → ground red or cayenne pepper: the same species, dried" },
+  "9000119": { "from": 171328, "note": "fresh oregano → dried oregano, on dry matter" },
+  "9000107": { "from": 171328, "note": "Italian seasoning (dried herb blend, mostly oregano) → dried oregano" },
+  "333281": { "from": 170051, "note": "canned diced tomatoes → canned tomatoes packed in tomato juice" }
+}

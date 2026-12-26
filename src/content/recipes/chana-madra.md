@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 g fresh ginger
@@ -106,9 +106,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 502
-    energyKj: 2101
+    energyKj: 2102
     protein_g: 18.8
-    fat_g: 13.7
+    fat_g: 13.6
     satFat_g: 3.2
     carbs_g: 78.4
     fiber_g: 6.2
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.46
+    score: -0.1
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 4
     band: low
-    nrf: 26.8
-    nr: 30.3
+    nrf: 27.3
+    nr: 30.8
     lim: 3.5
     penalties:
       satFat: 3.2
@@ -169,8 +169,8 @@ nutrition:
     folate: 19
     vitB12: 19
     vitK: 15
+    vitE: 14
     vitB6: 13
-    vitE: 11
     potassium: 10
   processing:
     minimallyProcessedPct: 100
@@ -204,6 +204,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -66,7 +66,7 @@ ingredients:
     note: optional
     grams: 1.1
     milliliters: 1.23223
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g red onion, thinly sliced
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 8
     band: high
-    nrf: 75.1
-    nr: 77.6
+    nrf: 75.2
+    nr: 77.7
     lim: 2.4
     penalties:
       satFat: 2.1

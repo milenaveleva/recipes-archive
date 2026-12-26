@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -100,11 +100,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2255
+    energyKcal: 540
+    energyKj: 2258
     protein_g: 20.9
-    fat_g: 20.1
-    satFat_g: 4.5
+    fat_g: 19.9
+    satFat_g: 4.6
     carbs_g: 75.8
     fiber_g: 12.5
     sugar_g: 6
@@ -127,13 +127,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
-    nr: 43.9
+    nrf: 37.9
+    nr: 45.1
     lim: 7.2
     penalties:
       satFat: 4.2
@@ -162,15 +162,15 @@ nutrition:
     zinc: 32
     thiamin: 31
     vitB6: 29
+    vitE: 28
     pantothenicAcid: 21
-    vitE: 20
     calcium: 20
     riboflavin: 19
-    iron: 19
+    iron: 18
     potassium: 10
   processing:
     minimallyProcessedPct: 81.4
-    ultraProcessedPct: 9
+    ultraProcessedPct: 8.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,6 +200,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

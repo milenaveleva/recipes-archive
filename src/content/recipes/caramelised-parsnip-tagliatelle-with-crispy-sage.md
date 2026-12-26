@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 48.0571
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -111,15 +111,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2686
+    energyKcal: 643
+    energyKj: 2690
     protein_g: 19.4
-    fat_g: 30.8
+    fat_g: 30.6
     satFat_g: 5.4
     carbs_g: 79.9
     fiber_g: 13.7
     sugar_g: 9.6
-    sodium_mg: 172
+    sodium_mg: 171
     availableCarb_g: 65.2
   glycemic:
     gi: 50
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 33.1
+    nrf: 29.1
+    nr: 34.4
     lim: 5.4
     penalties:
       satFat: 4.2
@@ -168,15 +168,15 @@ nutrition:
     vitK: 36
     magnesium: 34
     phosphorus: 34
+    vitE: 31
     zinc: 31
     thiamin: 27
     folate: 27
     pantothenicAcid: 23
     vitB6: 23
-    vitE: 22
     riboflavin: 21
     calcium: 18
-    iron: 18
+    iron: 17
     potassium: 17
     vitC: 13
   processing:
@@ -212,6 +212,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

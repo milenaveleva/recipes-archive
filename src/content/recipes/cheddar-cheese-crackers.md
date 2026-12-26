@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -68,10 +68,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 755
+    energyKcal: 181
+    energyKj: 756
     protein_g: 5.2
-    fat_g: 13.9
+    fat_g: 13.8
     satFat_g: 4.7
     carbs_g: 9.2
     fiber_g: 0.5
@@ -88,19 +88,19 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 25.2
+    nrf: 10.8
+    nr: 27
     lim: 16.2
     penalties:
       satFat: 13
@@ -111,13 +111,14 @@ nutrition:
       - name: "sharp cheddar"
         pct: 42
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "brown rice flour"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 19
+    vitE: 12
     calcium: 11
     selenium: 11
     phosphorus: 10

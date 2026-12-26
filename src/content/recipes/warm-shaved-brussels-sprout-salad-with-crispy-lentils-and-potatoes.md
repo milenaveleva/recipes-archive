@@ -85,7 +85,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp red wine vinegar
@@ -187,10 +187,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2326
+    energyKcal: 557
+    energyKj: 2329
     protein_g: 19.9
-    fat_g: 28.5
+    fat_g: 28.3
     satFat_g: 3.6
     carbs_g: 63.9
     fiber_g: 15.6
@@ -212,15 +212,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: high
-    nrf: 64.9
-    nr: 70.3
+    nrf: 66
+    nr: 71.4
     lim: 5.4
     penalties:
       satFat: 3.2
@@ -228,9 +228,9 @@ nutrition:
       sodium: 0.6
     coverage: 1
     energySources:
-      - name: "French lentils"
-        pct: 21
       - name: "extra-virgin olive oil"
+        pct: 22
+      - name: "French lentils"
         pct: 21
       - name: "Yukon Gold potatoes"
         pct: 20
@@ -243,8 +243,8 @@ nutrition:
     manganese: 48
     thiamin: 45
     copper: 42
+    vitE: 37
     potassium: 31
-    vitE: 30
     iron: 27
     magnesium: 26
     folate: 25

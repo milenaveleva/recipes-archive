@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 5 g herbs, fresh, thyme, rosemary, sage
@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 38
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic, crushed
@@ -61,15 +61,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2291
+    energyKcal: 549
+    energyKj: 2296
     protein_g: 31
-    fat_g: 45.9
-    satFat_g: 8.1
+    fat_g: 45.6
+    satFat_g: 8.2
     carbs_g: 1.7
     fiber_g: 0.5
     sugar_g: 0.1
-    sodium_mg: 90
+    sodium_mg: 89
     availableCarb_g: 1.2
   glycemic:
     gi: 46
@@ -88,13 +88,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.026
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 30.5
+    nrf: 24.6
+    nr: 32.8
     lim: 8.2
     penalties:
       satFat: 7.4
@@ -111,10 +111,10 @@ nutrition:
   micronutrients:
     vitB12: 151
     niacin: 82
+    vitE: 67
     vitD: 66
     selenium: 66
     vitB6: 54
-    vitE: 53
     pantothenicAcid: 38
     phosphorus: 30
     thiamin: 23

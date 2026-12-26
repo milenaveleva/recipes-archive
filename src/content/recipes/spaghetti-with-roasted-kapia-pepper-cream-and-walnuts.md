@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch chilli flakes
@@ -103,10 +103,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2510
+    energyKcal: 601
+    energyKj: 2513
     protein_g: 19.3
-    fat_g: 29.3
+    fat_g: 29.1
     satFat_g: 5.1
     carbs_g: 71.8
     fiber_g: 10.3
@@ -130,13 +130,13 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 7
     band: high
-    nrf: 64.1
-    nr: 69.4
+    nrf: 65.1
+    nr: 70.4
     lim: 5.3
     penalties:
       satFat: 4.2
@@ -158,8 +158,8 @@ nutrition:
     selenium: 120
     copper: 76
     vitB6: 43
+    vitE: 40
     niacin: 39
-    vitE: 33
     phosphorus: 33
     magnesium: 32
     zinc: 32
@@ -205,6 +205,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

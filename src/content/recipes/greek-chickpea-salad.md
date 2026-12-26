@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -121,10 +121,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1272
+    energyKcal: 305
+    energyKj: 1274
     protein_g: 11
-    fat_g: 19.3
+    fat_g: 19.2
     satFat_g: 5.5
     carbs_g: 24.2
     fiber_g: 5.3
@@ -146,26 +146,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 41.3
+    nrf: 24.8
+    nr: 42.9
     lim: 18.2
     penalties:
       satFat: 9.1
       freeSugar: 0.1
-      sodium: 9
+      sodium: 8.9
     coverage: 0.96
     energySources:
       - name: "chickpeas"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "feta"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,11 +175,11 @@ nutrition:
     copper: 24
     vitK: 23
     folate: 23
+    vitE: 22
     riboflavin: 22
     vitC: 19
     vitB6: 18
     vitB12: 18
-    vitE: 17
     pantothenicAcid: 15
     phosphorus: 15
     zinc: 15
@@ -217,6 +217,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

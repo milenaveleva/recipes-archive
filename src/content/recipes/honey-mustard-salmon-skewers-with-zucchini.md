@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 1 pinch black pepper
@@ -86,10 +86,10 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2588
+    energyKcal: 619
+    energyKj: 2590
     protein_g: 43.3
-    fat_g: 42.6
+    fat_g: 42.4
     satFat_g: 8.3
     carbs_g: 14.3
     fiber_g: 2
@@ -111,15 +111,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 41.5
+    nrf: 29.7
+    nr: 42.6
     lim: 12.9
     penalties:
       satFat: 6.7
@@ -141,8 +141,8 @@ nutrition:
     selenium: 89
     vitD: 88
     vitB6: 78
+    vitE: 61
     pantothenicAcid: 55
-    vitE: 54
     phosphorus: 43
     vitC: 39
     thiamin: 39
@@ -186,6 +186,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

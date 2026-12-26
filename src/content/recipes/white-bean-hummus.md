@@ -103,7 +103,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: Chili Crisp, to serve
@@ -116,15 +116,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1054
+    energyKcal: 253
+    energyKj: 1056
     protein_g: 7.5
-    fat_g: 17.8
+    fat_g: 17.7
     satFat_g: 2.5
     carbs_g: 19.3
     fiber_g: 5
     sugar_g: 1.4
-    sodium_mg: 85
+    sodium_mg: 84
     availableCarb_g: 14.3
   glycemic:
     gi: 31
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 35.2
+    nrf: 30.3
+    nr: 37.1
     lim: 6.8
     penalties:
       satFat: 4.9
@@ -169,14 +169,14 @@ nutrition:
     copper: 44
     manganese: 27
     thiamin: 21
+    vitE: 16
     folate: 14
     phosphorus: 14
     zinc: 13
-    vitE: 11
-    iron: 11
     magnesium: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

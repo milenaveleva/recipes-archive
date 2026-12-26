@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch paprika
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp brown mustard seeds
@@ -243,9 +243,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 679
-    energyKj: 2841
+    energyKj: 2842
     protein_g: 29.1
-    fat_g: 19.6
+    fat_g: 19.5
     satFat_g: 2.6
     carbs_g: 104.7
     fiber_g: 15.2
@@ -267,15 +267,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 54.5
+    nrf: 51.7
+    nr: 54.9
     lim: 3.2
     penalties:
       satFat: 1.9
@@ -303,8 +303,8 @@ nutrition:
     zinc: 46
     iron: 43
     riboflavin: 34
+    vitE: 31
     potassium: 29
-    vitE: 28
     niacin: 26
     pantothenicAcid: 26
     choline: 21

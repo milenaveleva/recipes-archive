@@ -21,7 +21,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 75 ml red wine vinegar
@@ -51,10 +51,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 770
+    energyKcal: 185
+    energyKj: 774
     protein_g: 0.2
-    fat_g: 20.5
+    fat_g: 20.2
     satFat_g: 2.8
     carbs_g: 0.1
     fiber_g: 0.1
@@ -68,15 +68,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.6
-    nr: 12.3
+    nrf: 9
+    nr: 17.7
     lim: 8.7
     penalties:
       satFat: 7.7
@@ -89,7 +89,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
+    vitE: 30
     vitK: 10
   processing:
     minimallyProcessedPct: 100
@@ -120,6 +120,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)

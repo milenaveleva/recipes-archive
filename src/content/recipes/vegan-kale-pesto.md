@@ -80,15 +80,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 91
-    energyKj: 381
+    energyKj: 383
     protein_g: 1.5
-    fat_g: 9.1
+    fat_g: 9
     satFat_g: 1.1
     carbs_g: 2.1
     fiber_g: 1
@@ -110,14 +110,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.5
-    nr: 43.1
+    nrf: 40
+    nr: 46.7
     lim: 6.6
     penalties:
       satFat: 6.1
@@ -126,7 +126,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 65
+        pct: 66
       - name: "pine nuts"
         pct: 23
       - name: "nutritional yeast"
@@ -137,6 +137,7 @@ nutrition:
     vitK: 59
     thiamin: 20
     manganese: 17
+    vitE: 13
     vitC: 10
   processing:
     minimallyProcessedPct: 100

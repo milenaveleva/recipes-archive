@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 700 ml vegetable broth
@@ -129,15 +129,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 747
-    energyKj: 3125
+    energyKcal: 748
+    energyKj: 3128
     protein_g: 28.1
-    fat_g: 32.8
+    fat_g: 32.6
     satFat_g: 13.3
     carbs_g: 89.8
     fiber_g: 11.8
     sugar_g: 17
-    sodium_mg: 1905
+    sodium_mg: 1904
     availableCarb_g: 77.8
   glycemic:
     gi: 57
@@ -154,16 +154,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 45
-    lim: 20.1
+    nrf: 25.8
+    nr: 45.9
+    lim: 20
     penalties:
       satFat: 8.9
       freeSugar: 0.1
@@ -173,7 +173,7 @@ nutrition:
       - name: "brown arborio rice"
         pct: 39
       - name: "mozzarella cheese"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,13 +182,13 @@ nutrition:
     manganese: 169
     copper: 84
     vitB6: 54
+    vitE: 48
     magnesium: 48
     phosphorus: 46
     niacin: 45
     thiamin: 44
     pantothenicAcid: 43
     zinc: 42
-    vitE: 41
     vitK: 41
     riboflavin: 40
     calcium: 40
@@ -231,6 +231,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

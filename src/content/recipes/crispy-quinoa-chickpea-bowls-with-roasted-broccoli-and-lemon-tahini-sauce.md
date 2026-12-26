@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground black pepper
@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp harissa seasoning
@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 240 g quinoa, dry
@@ -195,15 +195,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1083
-    energyKj: 4529
+    energyKcal: 1084
+    energyKj: 4534
     protein_g: 35.9
-    fat_g: 56.8
+    fat_g: 56.6
     satFat_g: 8.2
     carbs_g: 121.4
     fiber_g: 23.8
     sugar_g: 19.3
-    sodium_mg: 197
+    sodium_mg: 196
     availableCarb_g: 96.8
   glycemic:
     gi: 44
@@ -220,19 +220,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.09
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 54.7
-    lim: 5.8
+    nrf: 49.8
+    nr: 55.7
+    lim: 5.9
     penalties:
       satFat: 3.8
-      freeSugar: 1.2
+      freeSugar: 1.3
       sodium: 0.8
     coverage: 1
     energySources:
@@ -252,13 +252,13 @@ nutrition:
     folate: 108
     thiamin: 89
     phosphorus: 74
+    vitE: 67
     vitB6: 67
     magnesium: 67
     riboflavin: 64
     zinc: 62
     pantothenicAcid: 60
-    vitE: 56
-    iron: 45
+    iron: 44
     niacin: 40
     potassium: 40
     choline: 28

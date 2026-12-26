@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -107,15 +107,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2724
+    energyKcal: 653
+    energyKj: 2734
     protein_g: 28.4
-    fat_g: 56.2
-    satFat_g: 8.4
+    fat_g: 55.7
+    satFat_g: 8.5
     carbs_g: 10.4
     fiber_g: 1.5
     sugar_g: 6.5
-    sodium_mg: 308
+    sodium_mg: 307
     availableCarb_g: 8.9
   glycemic:
     gi: 16
@@ -132,20 +132,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    method: fii v7
+    aromaticAdjustment: -0.033
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 41.7
+    score: 5
+    band: moderate
+    nrf: 34.7
+    nr: 45.1
     lim: 10.4
     penalties:
       satFat: 6.5
       freeSugar: 1.9
-      sodium: 2.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -157,10 +157,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 259
-    vitE: 73
+    vitK: 258
+    vitE: 98
     vitC: 36
-    iron: 30
+    iron: 29
     magnesium: 22
     calcium: 20
     potassium: 16
@@ -198,6 +198,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

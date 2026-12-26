@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -80,15 +80,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2094
+    energyKcal: 501
+    energyKj: 2097
     protein_g: 12.4
-    fat_g: 18.7
-    satFat_g: 2.8
+    fat_g: 18.5
+    satFat_g: 2.9
     carbs_g: 73.4
     fiber_g: 7.5
     sugar_g: 5.1
-    sodium_mg: 276
+    sodium_mg: 275
     availableCarb_g: 65.8
   glycemic:
     gi: 66
@@ -105,18 +105,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
-    score: 4
-    band: low
-    nrf: 30.8
-    nr: 36.1
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 37.6
     lim: 5.3
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
@@ -134,12 +134,12 @@ nutrition:
     vitC: 47
     copper: 44
     manganese: 41
+    vitE: 25
     potassium: 24
     thiamin: 21
     niacin: 19
     phosphorus: 19
     magnesium: 18
-    vitE: 17
     iron: 16
     pantothenicAcid: 15
     vitK: 14
@@ -177,6 +177,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

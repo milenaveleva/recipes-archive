@@ -88,7 +88,7 @@ ingredients:
     note: soft
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 90 g honey
@@ -121,10 +121,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1593
+    energyKcal: 382
+    energyKj: 1596
     protein_g: 5.5
-    fat_g: 28.8
+    fat_g: 28.6
     satFat_g: 7.5
     carbs_g: 27
     fiber_g: 3.4
@@ -146,14 +146,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.1
-    nr: 26.3
+    nrf: 10.2
+    nr: 28.3
     lim: 18.2
     penalties:
       satFat: 10.1
@@ -171,14 +171,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 53
+    vitE: 35
     manganese: 29
-    vitE: 26
     iron: 17
     magnesium: 16
     selenium: 14
-    vitK: 11
     phosphorus: 11
     zinc: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 67.2
     ultraProcessedPct: 32.8
@@ -208,6 +208,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 lemon
@@ -151,7 +151,7 @@ ingredients:
     note: for the bananas
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp honey, for the bananas
@@ -167,15 +167,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1024
-    energyKj: 4286
+    energyKcal: 1026
+    energyKj: 4291
     protein_g: 26.7
-    fat_g: 51.3
+    fat_g: 51
     satFat_g: 14.6
     carbs_g: 118.5
     fiber_g: 13.1
     sugar_g: 41.6
-    sodium_mg: 139
+    sodium_mg: 138
     availableCarb_g: 105.4
   glycemic:
     gi: 61
@@ -192,18 +192,18 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 28.9
+    nrf: 18.5
+    nr: 30.1
     lim: 11.6
     penalties:
       satFat: 7.1
-      freeSugar: 3.9
+      freeSugar: 3.8
       sodium: 0.6
     coverage: 0.98
     energySources:
@@ -219,9 +219,9 @@ nutrition:
     manganese: 162
     copper: 71
     selenium: 67
+    vitE: 63
     thiamin: 59
     riboflavin: 58
-    vitE: 51
     vitB6: 47
     magnesium: 46
     phosphorus: 46
@@ -230,8 +230,8 @@ nutrition:
     pantothenicAcid: 36
     folate: 32
     vitB12: 30
-    iron: 29
     choline: 28
+    iron: 28
     vitA: 23
     potassium: 22
     calcium: 16

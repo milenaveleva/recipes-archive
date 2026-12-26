@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 150 g plant-based sour cream
@@ -122,9 +122,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 378
-    energyKj: 1582
+    energyKj: 1584
     protein_g: 18.1
-    fat_g: 21.9
+    fat_g: 21.7
     satFat_g: 5
     carbs_g: 28.2
     fiber_g: 3
@@ -146,19 +146,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 40
-    lim: 12.7
+    nrf: 27.9
+    nr: 41.2
+    lim: 13.3
     penalties:
       satFat: 6.7
-      freeSugar: 2
+      freeSugar: 2.5
       sodium: 4.1
     coverage: 1
     energySources:
@@ -172,11 +172,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 52
-    vitK: 42
+    vitK: 41
     riboflavin: 35
     vitB12: 35
+    vitE: 34
     choline: 34
-    vitE: 29
     pantothenicAcid: 22
     phosphorus: 18
     vitA: 16
@@ -217,6 +217,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

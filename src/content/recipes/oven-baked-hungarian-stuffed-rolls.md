@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 19
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -95,9 +95,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 647
-    energyKj: 2705
+    energyKj: 2707
     protein_g: 36.5
-    fat_g: 39.7
+    fat_g: 39.6
     satFat_g: 16
     carbs_g: 35.5
     fiber_g: 5.7
@@ -119,20 +119,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 42
+    nrf: 23.5
+    nr: 42.7
     lim: 19.2
     penalties:
       satFat: 12.4
       freeSugar: 0.8
-      sodium: 6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -152,10 +152,10 @@ nutrition:
     vitB12: 47
     calcium: 44
     zinc: 44
-    vitK: 41
+    vitK: 40
+    vitE: 38
     pantothenicAcid: 38
     copper: 38
-    vitE: 33
     vitA: 31
     thiamin: 28
     iron: 27
@@ -195,6 +195,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

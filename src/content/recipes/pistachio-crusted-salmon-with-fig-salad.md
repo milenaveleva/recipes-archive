@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground white pepper
@@ -112,11 +112,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3540
+    energyKcal: 847
+    energyKj: 3544
     protein_g: 48.5
-    fat_g: 63.3
-    satFat_g: 11.8
+    fat_g: 63
+    satFat_g: 11.9
     carbs_g: 21.4
     fiber_g: 4.6
     sugar_g: 10.4
@@ -137,14 +137,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 36.4
+    nrf: 28.8
+    nr: 37.6
     lim: 8.8
     penalties:
       satFat: 7
@@ -166,7 +166,7 @@ nutrition:
     selenium: 96
     vitD: 88
     vitB6: 85
-    vitE: 67
+    vitE: 78
     pantothenicAcid: 56
     phosphorus: 50
     thiamin: 48
@@ -179,7 +179,7 @@ nutrition:
     vitA: 22
     folate: 21
     vitC: 19
-    vitK: 17
+    vitK: 16
     calcium: 15
     zinc: 15
     iron: 14

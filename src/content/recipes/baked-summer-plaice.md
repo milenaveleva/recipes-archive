@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 4 tsp mixed fresh parsley, chives, fennel fronds and thyme, finely chopped
@@ -55,9 +55,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 949
+    energyKj: 951
     protein_g: 27.7
-    fat_g: 13
+    fat_g: 12.9
     satFat_g: 2.1
     carbs_g: 0.1
     fiber_g: 0.1
@@ -71,15 +71,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.7
-    nr: 45.8
+    nrf: 40.8
+    nr: 47.9
     lim: 7
     penalties:
       satFat: 4.6
@@ -90,16 +90,16 @@ nutrition:
       - name: "whole plaice"
         pct: 60
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 102
     selenium: 93
     niacin: 28
+    vitE: 26
     pantothenicAcid: 22
     phosphorus: 22
-    vitE: 21
     thiamin: 20
     vitK: 19
     riboflavin: 18
@@ -134,6 +134,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Nutri-Score 2023

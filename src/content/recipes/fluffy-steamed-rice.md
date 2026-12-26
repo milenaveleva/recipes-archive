@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cups water
@@ -55,9 +55,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 222
-    energyKj: 927
+    energyKj: 928
     protein_g: 3.7
-    fat_g: 6.6
+    fat_g: 6.5
     satFat_g: 1
     carbs_g: 36.9
     fiber_g: 2
@@ -79,15 +79,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 19.1
+    nrf: 18
+    nr: 20.2
     lim: 2.3
     penalties:
       satFat: 2.2
@@ -136,12 +135,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

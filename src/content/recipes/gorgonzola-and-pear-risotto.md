@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -120,10 +120,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 757
-    energyKj: 3167
+    energyKcal: 758
+    energyKj: 3171
     protein_g: 19.7
-    fat_g: 40.7
+    fat_g: 40.4
     satFat_g: 11.5
     carbs_g: 82.1
     fiber_g: 5.7
@@ -145,15 +145,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.06
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 24.8
+    nrf: 11.6
+    nr: 25.9
     lim: 14.3
     penalties:
       satFat: 7.6
@@ -173,14 +172,14 @@ nutrition:
     phosphorus: 39
     magnesium: 37
     copper: 34
+    vitE: 27
     calcium: 24
     manganese: 24
     riboflavin: 19
     vitA: 18
-    vitE: 18
     vitB12: 17
     zinc: 16
-    vitK: 14
+    vitK: 13
     pantothenicAcid: 13
     vitB6: 13
     iron: 13
@@ -220,6 +219,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database
@@ -227,7 +227,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

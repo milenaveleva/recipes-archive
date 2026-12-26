@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat breadcrumbs
@@ -111,15 +111,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1470
+    energyKcal: 352
+    energyKj: 1472
     protein_g: 46.1
-    fat_g: 12
+    fat_g: 11.8
     satFat_g: 1.8
     carbs_g: 15.4
     fiber_g: 2.2
     sugar_g: 2.9
-    sodium_mg: 365
+    sodium_mg: 364
     availableCarb_g: 13.1
   glycemic:
     gi: 46
@@ -138,13 +138,13 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 55.9
-    nr: 63.4
+    nrf: 57.3
+    nr: 64.7
     lim: 7.5
     penalties:
       satFat: 2.6
@@ -155,7 +155,7 @@ nutrition:
       - name: "hake fillets"
         pct: 40
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "peeled prawns"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,10 +164,10 @@ nutrition:
     vitK: 95
     copper: 35
     manganese: 31
-    vitE: 25
+    vitE: 30
     magnesium: 23
     potassium: 22
-    iron: 18
+    iron: 17
     calcium: 14
     vitC: 13
     phosphorus: 13
@@ -204,6 +204,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

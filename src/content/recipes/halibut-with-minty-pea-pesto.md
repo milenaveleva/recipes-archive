@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
@@ -119,7 +119,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.5
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 g frozen peas
@@ -148,7 +148,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.5
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 20 g pea shoots
@@ -172,10 +172,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
+    energyKcal: 440
+    energyKj: 1841
     protein_g: 37.2
-    fat_g: 26.2
+    fat_g: 26
     satFat_g: 5.5
     carbs_g: 13.1
     fiber_g: 4.7
@@ -199,13 +199,13 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 53
+    nrf: 45.7
+    nr: 55.2
     lim: 9.5
     penalties:
       satFat: 6.3
@@ -226,11 +226,11 @@ nutrition:
     niacin: 71
     vitB12: 69
     vitB6: 55
-    vitK: 51
+    vitK: 50
     phosphorus: 43
     vitC: 40
+    vitE: 39
     vitD: 32
-    vitE: 28
     thiamin: 23
     copper: 23
     manganese: 22
@@ -275,6 +275,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

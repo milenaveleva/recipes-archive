@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 15 g honey
@@ -101,9 +101,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 708
-    energyKj: 2961
+    energyKj: 2963
     protein_g: 23
-    fat_g: 24.8
+    fat_g: 24.7
     satFat_g: 10.1
     carbs_g: 104
     fiber_g: 6.3
@@ -125,14 +125,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 8.6
-    nr: 22.9
+    nrf: 9.2
+    nr: 23.4
     lim: 14.3
     penalties:
       satFat: 7.2
@@ -152,9 +152,9 @@ nutrition:
     manganese: 28
     vitB6: 27
     magnesium: 23
+    vitE: 19
     copper: 19
     potassium: 17
-    vitE: 15
     calcium: 13
     vitC: 12
     iron: 12

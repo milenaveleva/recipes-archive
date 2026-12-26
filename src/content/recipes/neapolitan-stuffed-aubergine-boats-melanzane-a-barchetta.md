@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 g basil, fresh
@@ -130,10 +130,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 387
-    energyKj: 1619
+    energyKj: 1621
     protein_g: 16.8
-    fat_g: 24.2
-    satFat_g: 8.8
+    fat_g: 24.1
+    satFat_g: 8.9
     carbs_g: 29.7
     fiber_g: 12.4
     sugar_g: 13.6
@@ -154,16 +154,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.18
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.8
-    nr: 58.2
-    lim: 19.4
+    nrf: 40
+    nr: 59.4
+    lim: 19.3
     penalties:
       satFat: 11.4
       freeSugar: 0.3
@@ -184,11 +184,11 @@ nutrition:
     vitK: 31
     riboflavin: 27
     calcium: 27
+    vitE: 26
     vitC: 25
     phosphorus: 24
     pantothenicAcid: 22
     vitB6: 22
-    vitE: 21
     folate: 21
     zinc: 21
     potassium: 20
@@ -200,7 +200,7 @@ nutrition:
     selenium: 18
     vitA: 17
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 47.4
     ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -231,6 +231,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

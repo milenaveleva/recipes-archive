@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 20 g pecorino, finely grated
@@ -111,9 +111,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 554
-    energyKj: 2316
+    energyKj: 2317
     protein_g: 15.5
-    fat_g: 24.5
+    fat_g: 24.4
     satFat_g: 5.2
     carbs_g: 72.6
     fiber_g: 6.6
@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 34.1
+    nrf: 24.8
+    nr: 34.7
     lim: 9.9
     penalties:
       satFat: 4.7
@@ -164,7 +164,7 @@ nutrition:
     vitC: 34
     magnesium: 29
     copper: 28
-    vitE: 18
+    vitE: 22
     folate: 15
     calcium: 15
     iron: 15
@@ -202,6 +202,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

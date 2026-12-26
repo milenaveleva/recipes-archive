@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 14 g honey
@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 110 g dark chocolate, chopped
@@ -200,7 +200,7 @@ ingredients:
     note: for the filling
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 40 ml brewed espresso
@@ -244,10 +244,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
+    energyKcal: 435
+    energyKj: 1820
     protein_g: 9.3
-    fat_g: 25.2
+    fat_g: 25.1
     satFat_g: 5.6
     carbs_g: 43.6
     fiber_g: 3.6
@@ -269,14 +269,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 11.3
-    nr: 25.3
+    nrf: 12.7
+    nr: 26.7
     lim: 14
     penalties:
       satFat: 6.5
@@ -295,7 +295,7 @@ nutrition:
   micronutrients:
     manganese: 52
     copper: 40
-    vitE: 28
+    vitE: 34
     selenium: 27
     magnesium: 17
     phosphorus: 17

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 400 g fresh strawberries
@@ -114,7 +114,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 404
-    energyKj: 1689
+    energyKj: 1691
     protein_g: 17.8
     fat_g: 24.2
     satFat_g: 9.2
@@ -138,14 +138,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 34.5
+    nrf: 18.9
+    nr: 35.5
     lim: 16.6
     penalties:
       satFat: 11.4
@@ -165,7 +165,7 @@ nutrition:
     manganese: 55
     vitC: 33
     copper: 21
-    vitE: 14
+    vitE: 18
     magnesium: 14
     calcium: 13
     pantothenicAcid: 11
@@ -202,6 +202,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

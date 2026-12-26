@@ -41,7 +41,7 @@ ingredients:
     note: plus extra for the moulds
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 30 g whole-wheat flour
@@ -121,15 +121,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2994
+    energyKcal: 716
+    energyKj: 2997
     protein_g: 10.6
-    fat_g: 43
+    fat_g: 42.8
     satFat_g: 16
     carbs_g: 74.9
     fiber_g: 7.2
     sugar_g: 53.5
-    sodium_mg: 72
+    sodium_mg: 71
     availableCarb_g: 67.7
   glycemic:
     gi: 57
@@ -146,18 +146,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 24.6
-    lim: 25.1
+    nrf: 0.7
+    nr: 25.8
+    lim: 25
     penalties:
       satFat: 11.2
-      freeSugar: 13.5
+      freeSugar: 13.4
       sodium: 0.4
     coverage: 1
     energySources:
@@ -172,11 +172,11 @@ nutrition:
   micronutrients:
     copper: 113
     manganese: 57
-    iron: 42
+    iron: 41
     magnesium: 32
     selenium: 32
+    vitE: 31
     zinc: 23
-    vitE: 22
     phosphorus: 21
     riboflavin: 20
     vitB12: 18
@@ -186,8 +186,8 @@ nutrition:
     potassium: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 41.8
+    minimallyProcessedPct: 58.3
+    ultraProcessedPct: 41.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -214,6 +214,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

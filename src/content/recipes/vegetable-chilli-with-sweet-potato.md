@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 g tomato paste
@@ -150,9 +150,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 225
-    energyKj: 940
+    energyKj: 941
     protein_g: 6.2
-    fat_g: 5.8
+    fat_g: 5.7
     satFat_g: 0.9
     carbs_g: 43.1
     fiber_g: 9
@@ -174,15 +174,15 @@ nutrition:
     version: "2023"
     coverage: 0.82
   inflammation:
-    score: -2
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.34
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 10
     band: excellent
-    nrf: 181.1
-    nr: 189.8
+    nrf: 181.9
+    nr: 190.6
     lim: 8.7
     penalties:
       satFat: 2.1
@@ -200,11 +200,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 218
-    vitK: 74
+    vitK: 73
     copper: 57
     vitB6: 56
     vitA: 48
-    vitE: 41
+    vitE: 43
     manganese: 36
     riboflavin: 28
     niacin: 25

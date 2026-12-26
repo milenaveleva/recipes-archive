@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 877
-    energyKj: 3668
+    energyKcal: 878
+    energyKj: 3672
     protein_g: 42.1
-    fat_g: 62.3
+    fat_g: 62.1
     satFat_g: 25.6
     carbs_g: 40.7
     fiber_g: 15.1
@@ -137,16 +137,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 31.1
-    nr: 52.7
-    lim: 21.7
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 53.8
+    lim: 21.6
     penalties:
       satFat: 14.6
       freeSugar: 0.1
@@ -156,7 +156,7 @@ nutrition:
       - name: "halloumi"
         pct: 44
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "frozen peas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,17 +174,17 @@ nutrition:
     riboflavin: 45
     vitB6: 42
     vitA: 40
+    vitE: 35
     iron: 33
     magnesium: 33
     folate: 32
     niacin: 27
-    vitE: 25
     vitB12: 23
     potassium: 20
     choline: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 56.1
+    minimallyProcessedPct: 56.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

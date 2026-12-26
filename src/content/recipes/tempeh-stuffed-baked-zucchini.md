@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch dried oregano
@@ -173,9 +173,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 508
-    energyKj: 2125
+    energyKj: 2126
     protein_g: 33.9
-    fat_g: 22.6
+    fat_g: 22.5
     satFat_g: 5.4
     carbs_g: 51.8
     fiber_g: 16.6
@@ -197,15 +197,15 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -1.9
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 9
     band: excellent
-    nrf: 88.6
-    nr: 95.8
+    nrf: 89.2
+    nr: 96.4
     lim: 7.2
     penalties:
       satFat: 5.3
@@ -231,10 +231,10 @@ nutrition:
     magnesium: 44
     folate: 42
     potassium: 39
+    vitE: 37
     niacin: 37
     vitK: 36
     zinc: 34
-    vitE: 33
     thiamin: 32
     iron: 32
     pantothenicAcid: 26
@@ -243,7 +243,7 @@ nutrition:
     vitA: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 45.7
+    minimallyProcessedPct: 45.8
     ultraProcessedPct: 1.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -275,6 +275,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

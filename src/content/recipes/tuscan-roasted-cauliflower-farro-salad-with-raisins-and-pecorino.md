@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -104,14 +104,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 601
-    energyKj: 2514
+    energyKj: 2517
     protein_g: 19.6
-    fat_g: 28
+    fat_g: 27.8
     satFat_g: 6.5
     carbs_g: 76.3
     fiber_g: 10.1
     sugar_g: 17.3
-    sodium_mg: 460
+    sodium_mg: 459
     availableCarb_g: 64.1
   glycemic:
     gi: 60
@@ -130,13 +130,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 46.1
+    nrf: 38.4
+    nr: 47.1
     lim: 8.8
     penalties:
       satFat: 5.4
@@ -162,12 +162,12 @@ nutrition:
     niacin: 36
     vitB6: 36
     pantothenicAcid: 33
+    vitE: 32
     phosphorus: 32
     thiamin: 29
     folate: 29
-    vitE: 25
     calcium: 22
-    iron: 22
+    iron: 21
     potassium: 20
     selenium: 19
     riboflavin: 16
@@ -203,6 +203,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

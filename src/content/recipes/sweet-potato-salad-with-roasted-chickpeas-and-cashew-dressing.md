@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 g baby spinach
@@ -154,9 +154,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 379
-    energyKj: 1584
+    energyKj: 1586
     protein_g: 11.5
-    fat_g: 20
+    fat_g: 19.9
     satFat_g: 3.1
     carbs_g: 43.2
     fiber_g: 6.8
@@ -178,15 +178,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 7
     band: high
-    nrf: 52.1
-    nr: 58.2
+    nrf: 52.9
+    nr: 59
     lim: 6.1
     penalties:
       satFat: 4.1
@@ -195,7 +195,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 37
+        pct: 36
       - name: "sweet potato"
         pct: 23
       - name: "chickpeas"
@@ -214,9 +214,9 @@ nutrition:
     vitC: 26
     pantothenicAcid: 25
     zinc: 23
+    vitE: 22
     iron: 22
     phosphorus: 22
-    vitE: 18
     potassium: 16
     riboflavin: 14
     selenium: 11

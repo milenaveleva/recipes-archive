@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -103,9 +103,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1091
+    energyKj: 1093
     protein_g: 4.6
-    fat_g: 10.7
+    fat_g: 10.6
     satFat_g: 1.6
     carbs_g: 38.2
     fiber_g: 4.4
@@ -127,14 +127,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 24.9
+    nrf: 18.9
+    nr: 26.7
     lim: 7.8
     penalties:
       satFat: 3
@@ -152,10 +152,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
+    vitE: 16
     copper: 16
     selenium: 14
     phosphorus: 13
-    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -186,6 +186,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

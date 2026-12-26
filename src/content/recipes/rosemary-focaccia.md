@@ -30,7 +30,7 @@ ingredients:
     note: for the dough
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4.5 tbsp extra virgin olive oil, for brushing and the tins
@@ -40,7 +40,7 @@ ingredients:
     note: for brushing and the tins
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.85
     cooking: baked
@@ -74,9 +74,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 229
-    energyKj: 959
+    energyKj: 960
     protein_g: 6.4
-    fat_g: 9.4
+    fat_g: 9.3
     satFat_g: 1.3
     carbs_g: 30
     fiber_g: 4.6
@@ -98,14 +98,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 29.4
+    nrf: 28.2
+    nr: 31.2
     lim: 2.9
     penalties:
       satFat: 2.9
@@ -124,12 +124,11 @@ nutrition:
     copper: 21
     selenium: 18
     thiamin: 17
+    vitE: 14
     niacin: 14
     magnesium: 14
     zinc: 14
     phosphorus: 12
-    vitE: 10
-    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

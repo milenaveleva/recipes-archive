@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for the mustard and thyme
@@ -39,7 +39,7 @@ ingredients:
     note: for the mustard and thyme
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp Dijon mustard
@@ -121,7 +121,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 221
-    energyKj: 924
+    energyKj: 925
     protein_g: 6.4
     fat_g: 8.4
     satFat_g: 1.3
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.22
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 40.9
+    nrf: 18.2
+    nr: 42.3
     lim: 24.2
     penalties:
       satFat: 3
@@ -175,8 +175,8 @@ nutrition:
     thiamin: 20
     selenium: 18
     copper: 18
+    vitE: 17
     vitB6: 14
-    vitE: 13
     niacin: 12
     riboflavin: 11
     iron: 11
@@ -211,6 +211,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

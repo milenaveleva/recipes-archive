@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 42 g honey
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 154
-    energyKj: 643
+    energyKj: 644
     protein_g: 2
-    fat_g: 9.1
+    fat_g: 9
     satFat_g: 3
     carbs_g: 17.7
     fiber_g: 1.8
@@ -137,14 +137,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.5
-    nr: 22.8
+    nrf: 2.1
+    nr: 24.4
     lim: 22.3
     penalties:
       satFat: 9.7
@@ -153,7 +153,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "honey"
         pct: 19
       - name: "desiccated coconut"
@@ -162,7 +162,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
-    vitE: 12
+    vitE: 15
     copper: 10
   processing:
     minimallyProcessedPct: 100
@@ -191,6 +191,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

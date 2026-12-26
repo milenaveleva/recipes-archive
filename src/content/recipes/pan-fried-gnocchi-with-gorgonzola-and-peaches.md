@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g flaked almonds
@@ -92,9 +92,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 950
-    energyKj: 3973
+    energyKj: 3975
     protein_g: 31.7
-    fat_g: 42.9
+    fat_g: 42.8
     satFat_g: 15.2
     carbs_g: 115.8
     fiber_g: 8.5
@@ -116,15 +116,15 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 28.9
+    nrf: 14.9
+    nr: 29.4
     lim: 14.5
     penalties:
       satFat: 8
@@ -141,8 +141,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 43
-    vitK: 34
+    vitE: 49
+    vitK: 33
     riboflavin: 32
     copper: 32
     vitA: 31
@@ -157,9 +157,9 @@ nutrition:
     vitC: 17
     folate: 15
     vitB12: 13
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 28.5
+    minimallyProcessedPct: 28.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,6 +188,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

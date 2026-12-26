@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried oregano
@@ -120,7 +120,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 358
-    energyKj: 1496
+    energyKj: 1498
     protein_g: 19.2
     fat_g: 17.8
     satFat_g: 8
@@ -144,20 +144,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 9
     band: excellent
-    nrf: 98
-    nr: 115.3
+    nrf: 98.8
+    nr: 116.1
     lim: 17.3
     penalties:
       satFat: 11.1
       freeSugar: 0
-      sodium: 6.2
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
@@ -172,7 +172,7 @@ nutrition:
     vitC: 223
     vitB6: 45
     copper: 43
-    vitE: 36
+    vitE: 39
     manganese: 35
     riboflavin: 33
     folate: 26
@@ -221,6 +221,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 8 green asparagus spears
@@ -68,15 +68,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3052
+    energyKcal: 730
+    energyKj: 3054
     protein_g: 35.1
-    fat_g: 43.5
+    fat_g: 43.4
     satFat_g: 8.7
     carbs_g: 50.5
     fiber_g: 3.6
     sugar_g: 6.4
-    sodium_mg: 590
+    sodium_mg: 589
     availableCarb_g: 46.9
   glycemic:
     gi: 50
@@ -93,15 +93,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 32.4
-    lim: 9.5
+    nrf: 23.6
+    nr: 33
+    lim: 9.4
     penalties:
       satFat: 5.9
       freeSugar: 0
@@ -111,14 +111,14 @@ nutrition:
       - name: "potato gnocchi"
         pct: 30
       - name: "salmon fillet"
-        pct: 29
+        pct: 28
       - name: "plant-based cooking cream"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 118
-    vitE: 68
+    vitE: 73
     niacin: 57
     selenium: 51
     vitD: 44
@@ -135,8 +135,8 @@ nutrition:
     calcium: 15
     potassium: 15
     folate: 14
-    iron: 12
     zinc: 12
+    iron: 11
     manganese: 11
   processing:
     minimallyProcessedPct: 41.9
@@ -167,6 +167,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

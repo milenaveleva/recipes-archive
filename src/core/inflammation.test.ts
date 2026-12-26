@@ -55,21 +55,18 @@ describe('computeInflammation (pooled dish composition)', () => {
   });
 });
 
-describe('dietary-AGE and ultra-processing adjustments', () => {
-  const SALMON = { energyKcal: 120, satFat_g: 1, sodium_mg: 60, vitE_mg: 0.2, magnesium_mg: 25, fiber_g: 0, vitC_mg: 0 };
-  it('penalises dry-heat cooking of fish more than boiling, within its cap', async () => {
-    const { ageAdjustment, PARAMS: P } = await import('./fii');
-    const salmon = 175167; // Atlantic salmon, farmed, raw (fish takes the meat class)
-    const boiled = ageAdjustment([{ grams: 200, nutrients: SALMON, fdcId: salmon, cooking: 'boiled' }]);
-    const fried = ageAdjustment([{ grams: 200, nutrients: SALMON, fdcId: salmon, cooking: 'fried' }]);
-    expect(fried).toBeGreaterThan(boiled);
-    expect(fried).toBeLessThanOrEqual(P.ageAdjustment.max);
+describe('what the score leaves out', () => {
+  it('reads the same dish alike however it is cooked or processed (no AGE or ultra-processing term)', async () => {
+    const { scoreComposition } = await import('./fii');
+    const fried = scoreComposition([{ ...VEG, cooking: 'fried', nova: 4 } as FiiItem])!;
+    expect(fried.composition).toBe(scoreComposition([VEG])!.composition);
+    expect(PARAMS.parameters.map((p) => p.key)).not.toContain('sodium');
+    expect(Object.keys(PARAMS)).not.toContain('ageAdjustment');
+    expect(Object.keys(PARAMS)).not.toContain('upfAdjustment');
   });
 
-  it('rises with the ultra-processed energy share, and is zero below its floor', async () => {
-    const { upfAdjustment, PARAMS: P } = await import('./fii');
-    const N = { energyKcal: 200 };
-    expect(upfAdjustment([{ grams: 100, nutrients: N, nova: 1 }])).toBe(0);
-    expect(upfAdjustment([{ grams: 100, nutrients: N, nova: 4 }])).toBe(P.upfAdjustment.max);
+  it('does not read sodium: a salty and an unsalted dish of the same composition score alike', () => {
+    const salted: FiiItem = { ...VEG, nutrients: { ...VEG.nutrients!, sodium_mg: 2000 } };
+    expect(computeInflammation([salted])).toEqual(computeInflammation([VEG]));
   });
 });

@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1000 g pineapple
@@ -100,10 +100,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1733
+    energyKcal: 415
+    energyKj: 1736
     protein_g: 7.2
-    fat_g: 17.2
+    fat_g: 17
     satFat_g: 2.4
     carbs_g: 61
     fiber_g: 6.9
@@ -125,14 +125,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 39.3
+    nrf: 30.9
+    nr: 41.1
     lim: 10.2
     penalties:
       satFat: 2.9
@@ -152,7 +152,7 @@ nutrition:
     manganese: 104
     vitC: 63
     copper: 35
-    vitE: 20
+    vitE: 29
     vitK: 20
     thiamin: 19
     selenium: 18
@@ -161,7 +161,7 @@ nutrition:
     zinc: 14
     phosphorus: 13
     vitB6: 12
-    iron: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -189,6 +189,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

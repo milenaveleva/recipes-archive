@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: black pepper, to taste
@@ -63,9 +63,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 220
-    energyKj: 921
+    energyKj: 922
     protein_g: 26.6
-    fat_g: 9.2
+    fat_g: 9.1
     satFat_g: 1.6
     carbs_g: 5.8
     fiber_g: 0.2
@@ -87,18 +87,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 52.6
-    nr: 57.7
+    nrf: 54.1
+    nr: 59.1
     lim: 5.1
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -116,9 +116,9 @@ nutrition:
     riboflavin: 43
     phosphorus: 30
     vitK: 29
+    vitE: 24
     zinc: 24
     niacin: 22
-    vitE: 21
     choline: 20
     vitC: 15
     pantothenicAcid: 14
@@ -153,6 +153,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

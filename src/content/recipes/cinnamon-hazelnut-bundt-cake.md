@@ -91,7 +91,7 @@ ingredients:
     note: for the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp whole-wheat flour, for the tin
@@ -143,14 +143,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 34.4
+    nrf: 22.4
+    nr: 34.5
     lim: 12.1
     penalties:
       satFat: 4.2
@@ -167,7 +167,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 48
+    vitE: 49
     manganese: 28
     phosphorus: 13
     selenium: 12

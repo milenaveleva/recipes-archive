@@ -79,7 +79,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp chilli flakes
@@ -102,15 +102,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3142
+    energyKcal: 752
+    energyKj: 3145
     protein_g: 28.5
-    fat_g: 39.8
+    fat_g: 39.6
     satFat_g: 11.4
     carbs_g: 79
     fiber_g: 10.4
     sugar_g: 9.6
-    sodium_mg: 426
+    sodium_mg: 425
     availableCarb_g: 67.1
   glycemic:
     gi: 43
@@ -127,15 +127,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 56.9
-    nr: 67
+    nrf: 57.8
+    nr: 67.8
     lim: 10
     penalties:
       satFat: 7.6
@@ -158,11 +158,11 @@ nutrition:
     copper: 79
     vitK: 58
     riboflavin: 52
+    vitE: 50
     phosphorus: 50
     vitB6: 47
     vitA: 44
     zinc: 44
-    vitE: 43
     niacin: 43
     magnesium: 42
     vitB12: 38
@@ -204,6 +204,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

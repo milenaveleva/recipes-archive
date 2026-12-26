@@ -209,19 +209,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 8
     band: high
-    nrf: 69.7
+    nrf: 69.3
     nr: 81.4
-    lim: 11.7
+    lim: 12.1
     penalties:
       satFat: 6
-      freeSugar: 3.7
+      freeSugar: 4.1
       sodium: 2
     coverage: 1
     energySources:

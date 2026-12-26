@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: freshly ground black pepper, to taste
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: pinch of ground black pepper
@@ -140,7 +140,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 garlic clove, thinly sliced
@@ -154,10 +154,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1563
+    energyKcal: 375
+    energyKj: 1567
     protein_g: 7.1
-    fat_g: 26.4
+    fat_g: 26.2
     satFat_g: 3.7
     carbs_g: 32.4
     fiber_g: 6.8
@@ -179,18 +179,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.018
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 49.2
+    nrf: 45.9
+    nr: 51.5
     lim: 5.6
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
@@ -206,10 +206,10 @@ nutrition:
   micronutrients:
     copper: 54
     vitA: 46
-    vitK: 46
+    vitK: 45
+    vitE: 37
     manganese: 36
     vitC: 27
-    vitE: 27
     thiamin: 26
     pantothenicAcid: 20
     vitB6: 20
@@ -218,7 +218,7 @@ nutrition:
     folate: 15
     zinc: 15
     niacin: 13
-    iron: 13
+    iron: 12
     magnesium: 12
     potassium: 12
   processing:

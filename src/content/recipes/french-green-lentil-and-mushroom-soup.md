@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -130,10 +130,10 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2017
+    energyKcal: 483
+    energyKj: 2019
     protein_g: 21.6
-    fat_g: 12.3
+    fat_g: 12.2
     satFat_g: 1.7
     carbs_g: 75.3
     fiber_g: 10.2
@@ -155,24 +155,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.23
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.018
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 43.2
+    nrf: 33.7
+    nr: 44.3
     lim: 10.6
     penalties:
       satFat: 1.7
       freeSugar: 0.2
-      sodium: 8.7
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 37
+        pct: 36
       - name: "whole-wheat baguette"
         pct: 31
       - name: "extra virgin olive oil"
@@ -195,8 +195,8 @@ nutrition:
     phosphorus: 30
     iron: 24
     potassium: 21
+    vitE: 20
     magnesium: 17
-    vitE: 15
     choline: 15
     vitC: 13
   processing:

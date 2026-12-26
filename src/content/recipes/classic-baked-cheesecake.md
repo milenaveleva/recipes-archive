@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp extra virgin olive oil, for the tin
@@ -42,7 +42,7 @@ ingredients:
     note: for the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -83,9 +83,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 383
-    energyKj: 1601
+    energyKj: 1602
     protein_g: 9.4
-    fat_g: 29
+    fat_g: 28.9
     satFat_g: 14.7
     carbs_g: 22.3
     fiber_g: 1.4
@@ -107,14 +107,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.3
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -6.8
-    nr: 20.6
+    nrf: -6.3
+    nr: 21.1
     lim: 27.4
     penalties:
       satFat: 19.2
@@ -123,7 +123,7 @@ nutrition:
     coverage: 0.89
     energySources:
       - name: "plain cream cheese"
-        pct: 61
+        pct: 60
       - name: "sugar-free wholemeal biscuits"
         pct: 13
       - name: "extra virgin olive oil"
@@ -134,8 +134,8 @@ nutrition:
     vitA: 26
     selenium: 23
     riboflavin: 19
+    vitE: 13
     choline: 13
-    vitE: 11
     pantothenicAcid: 11
     vitB12: 10
   processing:

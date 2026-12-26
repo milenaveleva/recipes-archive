@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil, to finish
@@ -73,7 +73,7 @@ ingredients:
     note: to finish
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 600 ml plant-based cooking cream
@@ -104,10 +104,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1502
+    energyKcal: 360
+    energyKj: 1504
     protein_g: 6.5
-    fat_g: 32.4
+    fat_g: 32.3
     satFat_g: 4
     carbs_g: 11.9
     fiber_g: 1.3
@@ -129,15 +129,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 38.4
+    nrf: 28.5
+    nr: 39.7
     lim: 11.2
     penalties:
       satFat: 5.5
@@ -146,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 64
+        pct: 63
       - name: "extra virgin olive oil"
         pct: 25
       - name: "potatoes"
@@ -154,7 +153,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 63
+    vitE: 69
     vitK: 38
     copper: 27
     manganese: 17
@@ -165,8 +164,8 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 34.5
-    ultraProcessedPct: 63.5
+    minimallyProcessedPct: 34.6
+    ultraProcessedPct: 63.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -205,7 +204,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

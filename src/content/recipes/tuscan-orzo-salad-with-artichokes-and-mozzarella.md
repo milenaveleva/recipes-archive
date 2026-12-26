@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 40 ml lemon juice (1 organic lemon)
@@ -142,15 +142,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 637
-    energyKj: 2666
+    energyKcal: 638
+    energyKj: 2669
     protein_g: 24.5
-    fat_g: 33.2
+    fat_g: 33
     satFat_g: 9.6
     carbs_g: 67.5
     fiber_g: 10.4
     sugar_g: 5.2
-    sodium_mg: 541
+    sodium_mg: 540
     availableCarb_g: 57.1
   glycemic:
     gi: 47
@@ -167,15 +167,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 39.7
+    nrf: 29.4
+    nr: 40.7
     lim: 11.3
     penalties:
       satFat: 7.5
@@ -197,15 +197,15 @@ nutrition:
     copper: 66
     zinc: 41
     phosphorus: 38
+    vitE: 34
     vitK: 34
     niacin: 33
     magnesium: 33
     vitB12: 32
     riboflavin: 28
     vitC: 27
-    vitE: 27
     calcium: 26
-    iron: 26
+    iron: 25
     thiamin: 24
     folate: 24
     pantothenicAcid: 20
@@ -242,6 +242,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

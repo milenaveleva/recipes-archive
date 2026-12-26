@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -104,14 +104,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 526
-    energyKj: 2200
+    energyKj: 2202
     protein_g: 18.9
-    fat_g: 24.9
+    fat_g: 24.7
     satFat_g: 4.8
     carbs_g: 63.8
     fiber_g: 9.2
     sugar_g: 3
-    sodium_mg: 265
+    sodium_mg: 264
     availableCarb_g: 54.6
   glycemic:
     gi: 49
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 46.7
+    nrf: 41.1
+    nr: 47.9
     lim: 6.8
     penalties:
       satFat: 4.6
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 54
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 23
       - name: "pine nuts"
@@ -158,12 +158,12 @@ nutrition:
     selenium: 121
     copper: 62
     magnesium: 39
+    vitE: 36
     folate: 36
     vitA: 33
     niacin: 33
     zinc: 33
     phosphorus: 32
-    vitE: 29
     thiamin: 25
     iron: 25
     riboflavin: 24
@@ -204,6 +204,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

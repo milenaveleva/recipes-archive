@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable broth
@@ -125,9 +125,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 237
-    energyKj: 991
+    energyKj: 993
     protein_g: 5.8
-    fat_g: 18.2
+    fat_g: 18.1
     satFat_g: 2.4
     carbs_g: 15.6
     fiber_g: 1.6
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 38.1
+    nrf: 24
+    nr: 40.5
     lim: 16.5
     penalties:
       satFat: 5.1
@@ -178,8 +178,8 @@ nutrition:
     selenium: 60
     riboflavin: 49
     pantothenicAcid: 39
+    vitE: 33
     niacin: 29
-    vitE: 26
     vitK: 20
     manganese: 20
     thiamin: 16
@@ -189,8 +189,8 @@ nutrition:
     vitB6: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 62.4
-    ultraProcessedPct: 33.7
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 33.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

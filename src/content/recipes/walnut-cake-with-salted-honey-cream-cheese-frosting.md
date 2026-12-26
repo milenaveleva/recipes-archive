@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 50 g oat biscuits
@@ -155,21 +155,21 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2235
+    energyKcal: 535
+    energyKj: 2238
     protein_g: 7.2
-    fat_g: 44.7
+    fat_g: 44.6
     satFat_g: 10.8
     carbs_g: 28.3
     fiber_g: 2.2
     sugar_g: 17
-    sodium_mg: 223
+    sodium_mg: 222
     availableCarb_g: 26
   glycemic:
     gi: 60
@@ -186,15 +186,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 22.4
-    lim: 17.3
+    nrf: 6.3
+    nr: 23.6
+    lim: 17.2
     penalties:
       satFat: 10.1
       freeSugar: 5.3
@@ -202,7 +202,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 24
+        pct: 23
       - name: "plain cream cheese"
         pct: 22
       - name: "extra virgin olive oil"
@@ -210,7 +210,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 58
+    vitE: 65
     manganese: 24
     selenium: 14
     vitA: 12

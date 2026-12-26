@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground vanilla
@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
+    energyKcal: 178
+    energyKj: 743
     protein_g: 5.8
     fat_g: 4.2
     satFat_g: 0.8
@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 30.8
+    nrf: 24.3
+    nr: 31.4
     lim: 7.1
     penalties:
       satFat: 2.3

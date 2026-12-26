@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 50 ml sunflower or grapeseed oil
@@ -116,10 +116,10 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2407
+    energyKcal: 576
+    energyKj: 2409
     protein_g: 12.3
-    fat_g: 51
+    fat_g: 50.9
     satFat_g: 10.5
     carbs_g: 21
     fiber_g: 4.7
@@ -141,14 +141,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 28.9
+    nrf: 16.5
+    nr: 29.9
     lim: 13.4
     penalties:
       satFat: 9.1
@@ -165,8 +165,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 56
     copper: 55
-    vitE: 50
     manganese: 43
     phosphorus: 18
     riboflavin: 17

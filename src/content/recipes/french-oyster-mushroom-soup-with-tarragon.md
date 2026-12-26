@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable stock
@@ -136,14 +136,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 263
-    energyKj: 1099
+    energyKj: 1102
     protein_g: 6.8
-    fat_g: 21.6
+    fat_g: 21.4
     satFat_g: 2.8
     carbs_g: 14.2
     fiber_g: 3.5
     sugar_g: 4.8
-    sodium_mg: 660
+    sodium_mg: 659
     availableCarb_g: 10.2
   glycemic:
     gi: 28
@@ -160,15 +160,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.6
-    nr: 41.4
+    nrf: 27.1
+    nr: 43.8
     lim: 16.8
     penalties:
       satFat: 5.4
@@ -177,7 +177,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "plant-based cooking cream"
         pct: 29
       - name: "oyster mushrooms"
@@ -186,10 +186,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 44
+    vitE: 38
     niacin: 37
     riboflavin: 36
     pantothenicAcid: 34
-    vitE: 31
     thiamin: 17
     phosphorus: 16
     vitB6: 15
@@ -231,6 +231,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 11
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 10 g parmesan
@@ -137,10 +137,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 222
-    energyKj: 927
+    energyKj: 928
     protein_g: 6.8
-    fat_g: 10.1
-    satFat_g: 2
+    fat_g: 10
+    satFat_g: 2.1
     carbs_g: 28.6
     fiber_g: 5.2
     sugar_g: 5.1
@@ -161,15 +161,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.7
-    nr: 72.1
+    nrf: 67.3
+    nr: 73.7
     lim: 6.4
     penalties:
       satFat: 4.6
@@ -190,11 +190,11 @@ nutrition:
     vitB6: 32
     copper: 21
     manganese: 21
-    vitK: 20
+    vitK: 19
     pantothenicAcid: 18
+    vitE: 16
     folate: 16
     potassium: 16
-    vitE: 12
     thiamin: 12
     phosphorus: 12
     niacin: 11
@@ -204,7 +204,7 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 80.9
-    ultraProcessedPct: 10.3
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

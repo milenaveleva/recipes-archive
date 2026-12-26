@@ -57,7 +57,7 @@ ingredients:
     note: for the octopus and the pea oil
     grams: 120
     milliliters: 133.0812
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 medium cauliflower (about 600 g)
@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground nutmeg
@@ -139,15 +139,15 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2326
+    energyKcal: 558
+    energyKj: 2335
     protein_g: 26.8
-    fat_g: 45.1
-    satFat_g: 6.4
+    fat_g: 44.7
+    satFat_g: 6.5
     carbs_g: 15.6
     fiber_g: 5.6
     sugar_g: 7.4
-    sodium_mg: 498
+    sodium_mg: 497
     availableCarb_g: 7.8
   glycemic:
     gi: 14
@@ -164,14 +164,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 50.1
-    nr: 59.9
+    nrf: 53.5
+    nr: 63.2
     lim: 9.7
     penalties:
       satFat: 5.8
@@ -189,14 +189,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 119
-    vitE: 61
-    vitK: 55
+    vitE: 82
+    vitK: 54
     vitB6: 24
     magnesium: 24
     folate: 21
-    iron: 20
     potassium: 20
     manganese: 20
+    iron: 19
     copper: 19
     pantothenicAcid: 17
     thiamin: 14
@@ -233,6 +233,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

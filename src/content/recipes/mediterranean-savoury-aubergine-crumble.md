@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried oregano
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 50 g Parmesan, finely grated
@@ -108,15 +108,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2008
+    energyKcal: 481
+    energyKj: 2013
     protein_g: 12.1
-    fat_g: 34
+    fat_g: 33.7
     satFat_g: 5.8
     carbs_g: 35.2
     fiber_g: 9.6
     sugar_g: 9.3
-    sodium_mg: 157
+    sodium_mg: 156
     availableCarb_g: 25.4
   glycemic:
     gi: 53
@@ -133,15 +133,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 39.2
+    score: 5
+    band: moderate
+    nrf: 34.2
+    nr: 41.7
     lim: 7.5
     penalties:
       satFat: 6.1
@@ -153,17 +153,17 @@ nutrition:
         pct: 46
       - name: "whole-wheat flour"
         pct: 19
-      - name: "pine nuts"
-        pct: 11
+      - name: "Parmesan"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 93
+    vitE: 47
     copper: 45
-    vitE: 34
-    vitK: 23
     phosphorus: 23
     vitC: 22
+    vitK: 22
     magnesium: 22
     zinc: 19
     thiamin: 18
@@ -173,7 +173,7 @@ nutrition:
     potassium: 16
     pantothenicAcid: 15
     calcium: 15
-    iron: 15
+    iron: 14
     riboflavin: 12
     folate: 12
   processing:
@@ -208,6 +208,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

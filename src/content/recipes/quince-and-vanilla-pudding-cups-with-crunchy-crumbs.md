@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 quince, diced
@@ -113,14 +113,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 24
+    nrf: 15.2
+    nr: 24.7
     lim: 9.5
     penalties:
       satFat: 3.5
@@ -129,7 +129,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat biscuits"
-        pct: 28
+        pct: 27
       - name: "oat milk"
         pct: 25
       - name: "packet (40 g) vanilla pudding powder"
@@ -138,8 +138,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 13
+    vitE: 12
     copper: 12
-    vitE: 10
   processing:
     minimallyProcessedPct: 47.5
     ultraProcessedPct: 25

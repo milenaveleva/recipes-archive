@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -119,11 +119,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2111
+    energyKcal: 505
+    energyKj: 2113
     protein_g: 22.1
-    fat_g: 27.6
-    satFat_g: 10.7
+    fat_g: 27.5
+    satFat_g: 10.8
     carbs_g: 44.7
     fiber_g: 5.8
     sugar_g: 7.4
@@ -146,13 +146,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 49.3
+    nrf: 33.5
+    nr: 50.2
     lim: 16.6
     penalties:
       satFat: 10.7
@@ -165,7 +165,7 @@ nutrition:
       - name: "trappista cheese"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,11 +178,11 @@ nutrition:
     pantothenicAcid: 33
     calcium: 27
     zinc: 27
+    vitE: 24
     vitB6: 24
     niacin: 23
     vitB12: 22
     vitC: 21
-    vitE: 19
     vitK: 19
     potassium: 19
     thiamin: 18
@@ -221,6 +221,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

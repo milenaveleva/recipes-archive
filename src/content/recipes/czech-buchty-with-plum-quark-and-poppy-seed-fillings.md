@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 38
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 95 g honey
@@ -79,7 +79,7 @@ ingredients:
     note: for the tin and brushing
     grams: 200
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil, for brushing after baking
@@ -90,7 +90,7 @@ ingredients:
     note: for brushing after baking
     grams: 23
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 250 g ground poppy seeds
@@ -129,7 +129,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 250 g quark (túró)
@@ -181,15 +181,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 687
-    energyKj: 2874
+    energyKcal: 688
+    energyKj: 2879
     protein_g: 14.9
-    fat_g: 39.6
-    satFat_g: 6.6
+    fat_g: 39.3
+    satFat_g: 6.7
     carbs_g: 72.3
     fiber_g: 8.7
     sugar_g: 33.2
-    sodium_mg: 51
+    sodium_mg: 50
     availableCarb_g: 63.6
   glycemic:
     gi: 65
@@ -206,14 +206,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 40
+    nrf: 28.2
+    nr: 41.8
     lim: 13.6
     penalties:
       satFat: 4.8
@@ -233,16 +233,16 @@ nutrition:
     manganese: 130
     vitC: 88
     copper: 63
+    vitE: 45
     thiamin: 34
     magnesium: 32
-    vitE: 31
     zinc: 31
     selenium: 31
     phosphorus: 30
     calcium: 27
     iron: 23
     niacin: 16
-    vitK: 14
+    vitK: 13
     riboflavin: 12
     folate: 12
     pantothenicAcid: 11

@@ -68,7 +68,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 10 g fresh basil
@@ -93,15 +93,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2691
+    energyKcal: 644
+    energyKj: 2694
     protein_g: 26
-    fat_g: 24.7
+    fat_g: 24.6
     satFat_g: 7.1
     carbs_g: 84.9
     fiber_g: 16.8
     sugar_g: 12.3
-    sodium_mg: 563
+    sodium_mg: 562
     availableCarb_g: 68.1
   glycemic:
     gi: 48
@@ -118,15 +118,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 45.8
+    nrf: 37.5
+    nr: 46.8
     lim: 9.3
     penalties:
       satFat: 5.5
@@ -155,10 +155,10 @@ nutrition:
     phosphorus: 32
     vitB6: 31
     folate: 29
-    iron: 27
+    iron: 26
+    vitE: 25
     riboflavin: 25
     calcium: 24
-    vitE: 18
     pantothenicAcid: 16
     potassium: 12
     vitA: 10
@@ -193,6 +193,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

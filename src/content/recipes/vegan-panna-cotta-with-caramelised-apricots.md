@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: fresh lemon balm, to decorate
@@ -113,9 +113,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 351
-    energyKj: 1469
+    energyKj: 1470
     protein_g: 2.6
-    fat_g: 16.3
+    fat_g: 16.2
     satFat_g: 10.3
     carbs_g: 55.5
     fiber_g: 2.2
@@ -137,14 +137,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -18.3
-    nr: 21.8
+    nrf: -17.6
+    nr: 22.5
     lim: 40.1
     penalties:
       satFat: 14.7
@@ -163,11 +163,11 @@ nutrition:
   micronutrients:
     copper: 23
     manganese: 23
+    vitE: 15
     iron: 14
-    vitE: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 71.5
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,9 +193,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

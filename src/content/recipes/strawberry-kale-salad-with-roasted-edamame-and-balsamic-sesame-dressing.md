@@ -132,7 +132,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sesame seeds
@@ -186,15 +186,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1528
+    energyKcal: 366
+    energyKj: 1529
     protein_g: 10.6
-    fat_g: 25.1
+    fat_g: 25
     satFat_g: 2.9
     carbs_g: 29.2
     fiber_g: 8.5
     sugar_g: 15
-    sodium_mg: 205
+    sodium_mg: 204
     availableCarb_g: 20.7
   glycemic:
     gi: 48
@@ -213,13 +213,13 @@ nutrition:
   inflammation:
     score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 71
+    nrf: 62.7
+    nr: 72
     lim: 9.3
     penalties:
       satFat: 4
@@ -243,8 +243,8 @@ nutrition:
     folate: 40
     vitB6: 31
     riboflavin: 26
+    vitE: 23
     magnesium: 22
-    vitE: 18
     thiamin: 18
     phosphorus: 17
     vitA: 16

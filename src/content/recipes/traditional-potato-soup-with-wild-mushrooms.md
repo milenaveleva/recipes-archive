@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat flour
@@ -129,15 +129,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1553
+    energyKcal: 372
+    energyKj: 1557
     protein_g: 6.6
-    fat_g: 19.7
+    fat_g: 19.4
     satFat_g: 2.8
     carbs_g: 45.5
     fiber_g: 7.2
     sugar_g: 6.4
-    sodium_mg: 57
+    sodium_mg: 56
     availableCarb_g: 37.1
   glycemic:
     gi: 63
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 48.5
+    nrf: 46.5
+    nr: 50.9
     lim: 4.4
     penalties:
       satFat: 3.7
@@ -183,18 +183,18 @@ nutrition:
     copper: 66
     vitC: 38
     manganese: 34
+    vitE: 33
     vitB6: 33
     pantothenicAcid: 32
     vitA: 23
-    vitE: 23
     potassium: 20
     niacin: 19
     magnesium: 17
     thiamin: 15
     riboflavin: 14
-    iron: 14
     phosphorus: 14
     zinc: 14
+    iron: 13
     selenium: 12
     folate: 11
   processing:

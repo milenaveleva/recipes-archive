@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp white wine vinegar
@@ -145,10 +145,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1540
+    energyKcal: 369
+    energyKj: 1542
     protein_g: 19.2
-    fat_g: 19.1
+    fat_g: 19
     satFat_g: 3.7
     carbs_g: 31.9
     fiber_g: 6.8
@@ -170,14 +170,14 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 49.5
-    nr: 63
+    nrf: 50.8
+    nr: 64.3
     lim: 13.5
     penalties:
       satFat: 5
@@ -202,15 +202,15 @@ nutrition:
     vitB6: 40
     copper: 34
     riboflavin: 33
-    iron: 32
+    iron: 31
     choline: 30
     pantothenicAcid: 26
+    vitE: 25
     folate: 23
     phosphorus: 23
     potassium: 22
     manganese: 22
     vitA: 20
-    vitE: 20
     magnesium: 19
     thiamin: 18
     zinc: 17
@@ -246,6 +246,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1.2 l fish stock
@@ -95,14 +95,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 422
-    energyKj: 1765
+    energyKj: 1768
     protein_g: 24.4
-    fat_g: 26
-    satFat_g: 4.5
+    fat_g: 25.9
+    satFat_g: 4.6
     carbs_g: 22.6
     fiber_g: 3.4
     sugar_g: 5.6
-    sodium_mg: 685
+    sodium_mg: 684
     availableCarb_g: 19.1
   glycemic:
     gi: 46
@@ -119,19 +119,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 56.3
+    nrf: 45
+    nr: 57.4
     lim: 12.4
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 7.1
+      sodium: 7
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -146,8 +146,8 @@ nutrition:
     vitB12: 98
     niacin: 67
     vitA: 54
+    vitE: 45
     vitB6: 44
-    vitE: 40
     copper: 39
     selenium: 35
     vitK: 33
@@ -161,7 +161,7 @@ nutrition:
     thiamin: 18
     folate: 18
     choline: 18
-    iron: 16
+    iron: 15
     magnesium: 14
     calcium: 12
   processing:
@@ -195,6 +195,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

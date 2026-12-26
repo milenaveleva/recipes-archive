@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -102,15 +102,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2110
+    energyKcal: 505
+    energyKj: 2113
     protein_g: 16.8
-    fat_g: 20.6
+    fat_g: 20.4
     satFat_g: 4.1
     carbs_g: 69.7
     fiber_g: 10.8
     sugar_g: 6.9
-    sodium_mg: 304
+    sodium_mg: 303
     availableCarb_g: 58.9
   glycemic:
     gi: 47
@@ -129,13 +129,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
-    score: 4
-    band: low
-    nrf: 31.2
-    nr: 38.6
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 39.9
     lim: 7.4
     penalties:
       satFat: 4
@@ -154,16 +154,16 @@ nutrition:
   micronutrients:
     selenium: 120
     manganese: 116
-    vitK: 74
+    vitK: 73
     copper: 57
     niacin: 34
     phosphorus: 30
+    vitE: 29
     zinc: 27
     magnesium: 26
-    vitE: 22
-    iron: 22
     vitC: 21
     thiamin: 21
+    iron: 21
     pantothenicAcid: 20
     vitB6: 17
     folate: 17
@@ -203,6 +203,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

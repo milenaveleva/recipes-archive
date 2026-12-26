@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1.5 tbsp sweet paprika
@@ -154,9 +154,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1050
-    energyKj: 4392
+    energyKj: 4395
     protein_g: 47.2
-    fat_g: 51.7
+    fat_g: 51.5
     satFat_g: 22.4
     carbs_g: 101.4
     fiber_g: 16.4
@@ -180,13 +180,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 36.4
+    nrf: 20.9
+    nr: 36.9
     lim: 16
     penalties:
       satFat: 10.7
@@ -213,7 +212,7 @@ nutrition:
     magnesium: 51
     niacin: 50
     calcium: 48
-    vitE: 41
+    vitE: 47
     vitB6: 38
     iron: 38
     vitB12: 33
@@ -264,7 +263,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

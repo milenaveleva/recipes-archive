@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 10 g baking powder
@@ -126,10 +126,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1679
+    energyKcal: 402
+    energyKj: 1681
     protein_g: 11.7
-    fat_g: 16.9
+    fat_g: 16.8
     satFat_g: 2.6
     carbs_g: 52.6
     fiber_g: 4.7
@@ -151,14 +151,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 33.3
+    nrf: 22.1
+    nr: 34.5
     lim: 12.4
     penalties:
       satFat: 3.2
@@ -176,9 +176,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 36
+    vitE: 30
     phosphorus: 26
     copper: 26
-    vitE: 25
     selenium: 22
     magnesium: 20
     riboflavin: 15
@@ -218,6 +218,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

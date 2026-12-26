@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -73,15 +73,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2324
+    energyKcal: 556
+    energyKj: 2327
     protein_g: 23.4
-    fat_g: 26.5
+    fat_g: 26.3
     satFat_g: 9.1
     carbs_g: 58.6
     fiber_g: 5.6
     sugar_g: 27.1
-    sodium_mg: 404
+    sodium_mg: 403
     availableCarb_g: 53
   glycemic:
     gi: 62
@@ -98,16 +98,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 11.7
-    nr: 30.3
-    lim: 18.7
+    nrf: 12.8
+    nr: 31.5
+    lim: 18.6
     penalties:
       satFat: 8.2
       freeSugar: 7.3
@@ -119,14 +119,14 @@ nutrition:
       - name: "quark"
         pct: 27
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 80
     selenium: 38
+    vitE: 37
     vitK: 30
-    vitE: 29
     thiamin: 27
     copper: 26
     niacin: 24
@@ -141,8 +141,8 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 36.3
+    minimallyProcessedPct: 36.4
+    ultraProcessedPct: 36.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,6 +171,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

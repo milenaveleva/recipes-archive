@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 21
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, separated
@@ -80,15 +80,15 @@ ingredients:
     note: for greasing
     grams: 2
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
+    energyKcal: 519
+    energyKj: 2171
     protein_g: 11
-    fat_g: 34.6
+    fat_g: 34.5
     satFat_g: 13.6
     carbs_g: 41.2
     fiber_g: 5.6
@@ -110,14 +110,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 4.4
-    nr: 27.9
+    nrf: 5.5
+    nr: 28.9
     lim: 23.4
     penalties:
       satFat: 13.1
@@ -137,15 +137,15 @@ nutrition:
     copper: 93
     manganese: 51
     selenium: 37
-    iron: 36
+    iron: 35
     magnesium: 28
+    vitE: 22
     choline: 22
     zinc: 22
     riboflavin: 21
     phosphorus: 21
     vitB12: 20
     pantothenicAcid: 17
-    vitE: 16
   processing:
     minimallyProcessedPct: 51
     ultraProcessedPct: 49
@@ -174,6 +174,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 60 g dried cranberries, unsweetened
@@ -98,7 +98,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1201
+    energyKj: 1202
     protein_g: 4.4
     fat_g: 9.9
     satFat_g: 1
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.33
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 43.9
+    nrf: 34.3
+    nr: 44.1
     lim: 9.8
     penalties:
       satFat: 1.7
@@ -192,6 +192,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

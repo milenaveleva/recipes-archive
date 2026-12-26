@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, thinly sliced
@@ -78,7 +78,7 @@ nutrition:
     energyKcal: 262
     energyKj: 1095
     protein_g: 10.2
-    fat_g: 4.5
+    fat_g: 4.4
     satFat_g: 0.6
     carbs_g: 45.7
     fiber_g: 6.8
@@ -100,15 +100,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 48.5
-    nr: 50
+    nrf: 48.9
+    nr: 50.4
     lim: 1.6
     penalties:
       satFat: 1.1
@@ -167,6 +167,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

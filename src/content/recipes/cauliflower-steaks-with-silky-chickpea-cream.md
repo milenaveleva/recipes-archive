@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g chickpeas, dry
@@ -145,10 +145,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1261
+    energyKcal: 302
+    energyKj: 1263
     protein_g: 13.7
-    fat_g: 14.8
+    fat_g: 14.7
     satFat_g: 2
     carbs_g: 34.9
     fiber_g: 10.2
@@ -170,15 +170,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 81.9
-    nr: 89.5
+    nrf: 82.9
+    nr: 90.5
     lim: 7.5
     penalties:
       satFat: 3.3
@@ -203,17 +203,17 @@ nutrition:
     vitB6: 40
     pantothenicAcid: 36
     thiamin: 28
+    vitE: 25
     choline: 24
-    vitE: 22
     potassium: 22
     riboflavin: 21
     phosphorus: 21
     magnesium: 18
     zinc: 18
-    iron: 16
     niacin: 15
+    iron: 15
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -244,6 +244,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -91,7 +91,7 @@ ingredients:
     note: for the batter
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil (for the tin)
@@ -102,7 +102,7 @@ ingredients:
     note: for the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -180,7 +180,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 20 g honey
@@ -213,10 +213,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2037
+    energyKcal: 488
+    energyKj: 2040
     protein_g: 9.4
-    fat_g: 28
+    fat_g: 27.8
     satFat_g: 6.2
     carbs_g: 54.4
     fiber_g: 5.2
@@ -238,14 +238,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.6
-    nr: 28.7
+    nrf: 11.1
+    nr: 30.2
     lim: 19.1
     penalties:
       satFat: 6.3
@@ -264,12 +264,12 @@ nutrition:
   micronutrients:
     copper: 57
     manganese: 48
-    vitE: 23
+    vitE: 30
     magnesium: 22
     phosphorus: 19
     selenium: 19
     vitA: 18
-    iron: 18
+    iron: 17
     riboflavin: 15
     zinc: 15
     vitK: 11

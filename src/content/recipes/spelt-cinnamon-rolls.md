@@ -41,7 +41,7 @@ ingredients:
     note: dough and filling
     grams: 90
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing
@@ -51,7 +51,7 @@ ingredients:
     note: for greasing
     grams: 7.5
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -90,9 +90,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 370
-    energyKj: 1546
+    energyKj: 1549
     protein_g: 8.6
-    fat_g: 15.1
+    fat_g: 14.9
     satFat_g: 2.3
     carbs_g: 53.8
     fiber_g: 6.2
@@ -114,18 +114,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.2
-    nr: 26.2
+    nrf: 18.8
+    nr: 27.8
     lim: 9
     penalties:
       satFat: 3.1
-      freeSugar: 5.6
+      freeSugar: 5.5
       sodium: 0.3
     coverage: 1
     energySources:
@@ -138,8 +138,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 22
     manganese: 17
-    vitE: 16
     magnesium: 15
     iron: 14
   processing:

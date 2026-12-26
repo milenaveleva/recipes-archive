@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -133,15 +133,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2492
+    energyKcal: 597
+    energyKj: 2497
     protein_g: 13.8
-    fat_g: 29.5
+    fat_g: 29.1
     satFat_g: 4.2
     carbs_g: 80.7
     fiber_g: 19
     sugar_g: 26.1
-    sodium_mg: 168
+    sodium_mg: 167
     availableCarb_g: 57.4
   glycemic:
     gi: 36
@@ -160,13 +160,13 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 90
-    nr: 94.9
+    nrf: 92.1
+    nr: 96.9
     lim: 4.8
     penalties:
       satFat: 3.5
@@ -191,9 +191,9 @@ nutrition:
     pantothenicAcid: 64
     copper: 64
     folate: 57
+    vitE: 55
     potassium: 45
-    vitE: 41
-    iron: 38
+    iron: 37
     thiamin: 35
     riboflavin: 35
     choline: 34

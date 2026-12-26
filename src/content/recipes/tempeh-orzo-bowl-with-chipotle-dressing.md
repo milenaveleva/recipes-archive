@@ -57,7 +57,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp paprika
@@ -188,7 +188,7 @@ nutrition:
     energyKcal: 634
     energyKj: 2654
     protein_g: 31.7
-    fat_g: 17.8
+    fat_g: 17.7
     satFat_g: 2.3
     carbs_g: 98.9
     fiber_g: 19
@@ -210,15 +210,15 @@ nutrition:
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 49.3
+    nrf: 44.6
+    nr: 49.5
     lim: 4.8
     penalties:
       satFat: 2.1
@@ -252,8 +252,8 @@ nutrition:
     iron: 32
     potassium: 24
     calcium: 17
+    vitE: 16
     vitA: 15
-    vitE: 14
   processing:
     minimallyProcessedPct: 85.7
     ultraProcessedPct: 0

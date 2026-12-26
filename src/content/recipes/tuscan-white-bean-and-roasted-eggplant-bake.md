@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -102,11 +102,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1671
+    energyKcal: 400
+    energyKj: 1673
     protein_g: 21.1
-    fat_g: 20.8
-    satFat_g: 8
+    fat_g: 20.7
+    satFat_g: 8.1
     carbs_g: 38.1
     fiber_g: 11.9
     sugar_g: 10.9
@@ -127,15 +127,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 56.8
+    nrf: 42.3
+    nr: 58
     lim: 15.8
     penalties:
       satFat: 10.1
@@ -146,7 +146,7 @@ nutrition:
       - name: "white beans"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "mozzarella"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,6 +154,7 @@ nutrition:
   micronutrients:
     copper: 60
     manganese: 55
+    vitE: 28
     calcium: 28
     folate: 27
     phosphorus: 27
@@ -161,7 +162,6 @@ nutrition:
     riboflavin: 24
     vitB6: 23
     magnesium: 23
-    vitE: 22
     potassium: 22
     thiamin: 20
     pantothenicAcid: 19

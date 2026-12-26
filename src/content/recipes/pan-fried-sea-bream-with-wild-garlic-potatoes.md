@@ -38,7 +38,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 wild garlic bunch
@@ -104,11 +104,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2445
+    energyKcal: 585
+    energyKj: 2449
     protein_g: 36.8
-    fat_g: 26.9
-    satFat_g: 5.3
+    fat_g: 26.6
+    satFat_g: 5.4
     carbs_g: 52
     fiber_g: 7
     sugar_g: 2.8
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 48.3
+    nrf: 43.5
+    nr: 49.8
     lim: 6.3
     penalties:
       satFat: 4.6
@@ -155,7 +155,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 137
-    vitK: 104
+    vitK: 103
     vitB6: 96
     vitB12: 94
     vitC: 57
@@ -163,9 +163,9 @@ nutrition:
     niacin: 49
     copper: 41
     manganese: 41
+    vitE: 38
     potassium: 36
     thiamin: 34
-    vitE: 28
     magnesium: 28
     riboflavin: 25
     pantothenicAcid: 24

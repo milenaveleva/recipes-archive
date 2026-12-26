@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 170 g honey
@@ -161,15 +161,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1394
+    energyKcal: 334
+    energyKj: 1395
     protein_g: 5.8
-    fat_g: 17.8
+    fat_g: 17.7
     satFat_g: 3.7
     carbs_g: 42.4
     fiber_g: 2.6
     sugar_g: 20.8
-    sodium_mg: 69
+    sodium_mg: 68
     availableCarb_g: 39.8
   glycemic:
     gi: 60
@@ -186,14 +186,14 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 19.7
+    nrf: 1.6
+    nr: 20.9
     lim: 19.3
     penalties:
       satFat: 5.5
@@ -201,17 +201,17 @@ nutrition:
       sodium: 0.9
     coverage: 0.9
     energySources:
+      - name: "extra virgin olive oil"
+        pct: 21
       - name: "honey"
         pct: 21
       - name: "smooth peanut butter"
         pct: 21
-      - name: "extra virgin olive oil"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 23
-    vitE: 16
+    vitE: 20
     niacin: 13
     magnesium: 13
   processing:

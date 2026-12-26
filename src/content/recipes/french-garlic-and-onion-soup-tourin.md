@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 g whole-wheat flour
@@ -129,10 +129,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1302
+    energyKcal: 312
+    energyKj: 1305
     protein_g: 10.5
-    fat_g: 16.5
+    fat_g: 16.4
     satFat_g: 2.9
     carbs_g: 31.1
     fiber_g: 4.5
@@ -154,20 +154,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 2
     band: poor
-    nrf: 17
-    nr: 35.7
+    nrf: 18.9
+    nr: 37.6
     lim: 18.7
     penalties:
       satFat: 4.7
       freeSugar: 1.3
-      sodium: 12.8
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -181,9 +181,9 @@ nutrition:
   micronutrients:
     manganese: 57
     selenium: 37
+    vitE: 28
     copper: 23
     thiamin: 22
-    vitE: 21
     riboflavin: 20
     vitB6: 19
     pantothenicAcid: 17
@@ -191,12 +191,12 @@ nutrition:
     phosphorus: 15
     choline: 14
     zinc: 13
-    iron: 12
     magnesium: 12
     vitK: 11
+    iron: 11
   processing:
     minimallyProcessedPct: 63.9
-    ultraProcessedPct: 32.4
+    ultraProcessedPct: 32.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -225,6 +225,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

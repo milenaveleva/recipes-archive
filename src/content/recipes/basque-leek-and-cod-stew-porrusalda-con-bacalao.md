@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -101,10 +101,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1556
+    energyKcal: 373
+    energyKj: 1559
     protein_g: 27
-    fat_g: 13.1
+    fat_g: 13
     satFat_g: 1.9
     carbs_g: 39.1
     fiber_g: 5.2
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 55.8
-    nr: 66.4
+    nrf: 57.2
+    nr: 67.9
     lim: 10.7
     penalties:
       satFat: 2.6
@@ -145,7 +145,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "cod fillet"
-        pct: 26
+        pct: 25
       - name: "potatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,10 +156,10 @@ nutrition:
     vitB6: 37
     vitC: 35
     manganese: 32
+    vitE: 31
     copper: 31
-    vitE: 25
     potassium: 23
-    iron: 22
+    iron: 21
     magnesium: 21
     folate: 18
     thiamin: 15
@@ -197,6 +197,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

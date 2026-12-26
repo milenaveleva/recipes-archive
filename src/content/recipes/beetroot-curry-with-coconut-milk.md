@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cardamom
@@ -153,10 +153,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1494
+    energyKcal: 358
+    energyKj: 1496
     protein_g: 4.3
-    fat_g: 29.8
+    fat_g: 29.6
     satFat_g: 8.5
     carbs_g: 22.4
     fiber_g: 6.9
@@ -178,15 +178,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.015
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 41.3
+    nrf: 29.1
+    nr: 42.7
     lim: 13.6
     penalties:
       satFat: 11.9
@@ -204,11 +204,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 58
-    vitE: 48
+    vitE: 54
     folate: 36
     copper: 28
     vitK: 18
-    iron: 17
+    iron: 16
     magnesium: 15
     potassium: 15
     vitC: 12

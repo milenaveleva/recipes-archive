@@ -99,15 +99,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1019
-    energyKj: 4265
+    energyKcal: 1020
+    energyKj: 4269
     protein_g: 27
-    fat_g: 36.9
+    fat_g: 36.6
     satFat_g: 9.5
     carbs_g: 156.5
     fiber_g: 9.7
@@ -129,14 +129,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 1.9
-    nr: 21.3
+    nrf: 3
+    nr: 22.3
     lim: 19.3
     penalties:
       satFat: 4.6
@@ -156,25 +156,25 @@ nutrition:
     selenium: 101
     manganese: 91
     copper: 50
+    vitE: 46
     thiamin: 36
-    vitE: 34
     pantothenicAcid: 32
     riboflavin: 30
     choline: 27
-    iron: 27
     phosphorus: 27
+    iron: 26
     vitB6: 25
     magnesium: 22
     zinc: 22
     niacin: 19
-    vitK: 16
     calcium: 16
+    vitK: 15
     vitB12: 15
     potassium: 14
     folate: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 59
     ultraProcessedPct: 8.4
     band: moderately-processed
     method: NOVA (energy-weighted)

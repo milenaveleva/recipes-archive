@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g sweet potato
@@ -83,10 +83,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1297
+    energyKcal: 311
+    energyKj: 1300
     protein_g: 6.9
-    fat_g: 16.7
+    fat_g: 16.5
     satFat_g: 2.4
     carbs_g: 34
     fiber_g: 4.8
@@ -108,15 +108,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25
-    nr: 29.2
-    lim: 4.2
+    nrf: 27.3
+    nr: 31.6
+    lim: 4.3
     penalties:
       satFat: 3.9
       freeSugar: 0.2
@@ -133,10 +133,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 65
+    vitE: 25
     copper: 24
     thiamin: 19
     selenium: 19
-    vitE: 17
     niacin: 15
     zinc: 15
     magnesium: 14

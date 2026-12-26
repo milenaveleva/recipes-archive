@@ -35,7 +35,7 @@ ingredients:
     note: divided
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -91,7 +91,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -135,7 +135,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 116
-    energyKj: 486
+    energyKj: 487
     protein_g: 3.4
     fat_g: 8.3
     satFat_g: 2.4
@@ -159,15 +159,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 46.7
+    nrf: 34.6
+    nr: 48.5
     lim: 13.9
     penalties:
       satFat: 10.2
@@ -188,7 +188,7 @@ nutrition:
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 76.2
+    minimallyProcessedPct: 76.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,6 +218,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

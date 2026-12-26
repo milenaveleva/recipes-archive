@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g gluten-free wholegrain breadcrumbs
@@ -89,9 +89,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 429
-    energyKj: 1794
+    energyKj: 1796
     protein_g: 18
-    fat_g: 20.3
+    fat_g: 20.2
     satFat_g: 8.1
     carbs_g: 45.8
     fiber_g: 4
@@ -113,14 +113,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.1
-    nr: 24.4
+    nrf: 13
+    nr: 25.2
     lim: 12.3
     penalties:
       satFat: 9.5
@@ -138,6 +138,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     magnesium: 15
+    vitE: 13
     copper: 13
     manganese: 13
     selenium: 12
@@ -171,6 +172,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

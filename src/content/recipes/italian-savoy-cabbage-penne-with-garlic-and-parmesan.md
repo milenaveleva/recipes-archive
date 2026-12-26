@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 4 cloves garlic
@@ -101,15 +101,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2170
+    energyKcal: 520
+    energyKj: 2174
     protein_g: 19.6
-    fat_g: 21.9
+    fat_g: 21.7
     satFat_g: 5.1
     carbs_g: 68.3
     fiber_g: 11.6
     sugar_g: 5.3
-    sodium_mg: 293
+    sodium_mg: 292
     availableCarb_g: 56.5
   glycemic:
     gi: 48
@@ -126,20 +126,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 43.7
+    nrf: 37.7
+    nr: 45.1
     lim: 7.4
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -153,7 +153,7 @@ nutrition:
   micronutrients:
     selenium: 122
     manganese: 119
-    vitK: 82
+    vitK: 81
     copper: 51
     vitC: 38
     phosphorus: 32
@@ -161,13 +161,13 @@ nutrition:
     folate: 31
     magnesium: 31
     zinc: 29
+    vitE: 28
     vitB6: 28
     thiamin: 25
-    vitE: 20
     calcium: 20
     pantothenicAcid: 19
     riboflavin: 18
-    iron: 17
+    iron: 16
     vitA: 11
   processing:
     minimallyProcessedPct: 88
@@ -201,6 +201,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

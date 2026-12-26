@@ -25,7 +25,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp oat milk, unsweetened
@@ -74,11 +74,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1978
+    energyKcal: 474
+    energyKj: 1981
     protein_g: 30.2
-    fat_g: 26.7
-    satFat_g: 4.2
+    fat_g: 26.5
+    satFat_g: 4.3
     carbs_g: 33.7
     fiber_g: 7.2
     sugar_g: 4.9
@@ -99,15 +99,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.032
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 50.8
+    nrf: 43.8
+    nr: 52.2
     lim: 8.4
     penalties:
       satFat: 4.5
@@ -133,9 +133,9 @@ nutrition:
     iron: 35
     phosphorus: 34
     zinc: 34
+    vitE: 32
     magnesium: 31
     niacin: 27
-    vitE: 25
     riboflavin: 20
     vitB6: 20
     folate: 20
@@ -143,7 +143,7 @@ nutrition:
     choline: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 29.4
+    minimallyProcessedPct: 29.5
     ultraProcessedPct: 35.5
     band: highly-processed
     method: NOVA (energy-weighted)

@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g fat-free Greek yogurt
@@ -127,7 +127,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 170
-    energyKj: 712
+    energyKj: 713
     protein_g: 2.7
     fat_g: 9.7
     satFat_g: 2.7
@@ -151,20 +151,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 58.8
-    nr: 88.7
+    nrf: 60.6
+    nr: 90.5
     lim: 29.9
     penalties:
       satFat: 8
       freeSugar: 5.8
-      sodium: 16.2
+      sodium: 16.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -178,8 +177,8 @@ nutrition:
   micronutrients:
     vitA: 89
     vitK: 17
+    vitE: 15
     vitC: 11
-    vitE: 11
     vitB6: 11
   processing:
     minimallyProcessedPct: 93.5
@@ -222,7 +221,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp dried oregano
@@ -121,10 +121,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 847
-    energyKj: 3544
+    energyKcal: 848
+    energyKj: 3547
     protein_g: 33
-    fat_g: 30.1
+    fat_g: 30
     satFat_g: 9.8
     carbs_g: 113.1
     fiber_g: 18.5
@@ -146,16 +146,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 40.2
-    lim: 12
+    nrf: 29
+    nr: 41
+    lim: 11.9
     penalties:
       satFat: 5.8
       freeSugar: 0.5
@@ -179,11 +179,11 @@ nutrition:
     magnesium: 55
     phosphorus: 44
     zinc: 44
-    iron: 42
+    iron: 41
+    vitE: 40
     calcium: 39
     vitB6: 35
     folate: 34
-    vitE: 33
     riboflavin: 24
     pantothenicAcid: 23
     vitK: 22
@@ -219,6 +219,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil (for the dishes)
@@ -79,7 +79,7 @@ ingredients:
     note: for the dishes
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -94,15 +94,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2013
+    energyKcal: 482
+    energyKj: 2016
     protein_g: 8.4
-    fat_g: 25.2
+    fat_g: 25
     satFat_g: 3
     carbs_g: 60.4
     fiber_g: 6.4
     sugar_g: 29.6
-    sodium_mg: 5
+    sodium_mg: 4
     availableCarb_g: 53.6
   glycemic:
     gi: 55
@@ -119,17 +119,17 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 35
-    lim: 11.2
+    nrf: 25.4
+    nr: 36.5
+    lim: 11.1
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 8
       sodium: 0
     coverage: 0.93
@@ -143,12 +143,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 41
+    vitE: 49
     vitC: 37
     manganese: 24
     magnesium: 23
     copper: 22
-    iron: 14
+    iron: 13
     riboflavin: 11
     vitK: 10
   processing:
@@ -178,10 +178,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

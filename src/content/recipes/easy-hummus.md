@@ -71,7 +71,7 @@ ingredients:
     note: to serve
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: pinch of sumac, to serve
@@ -85,10 +85,10 @@ ingredients:
     excludeFromNutrition: true
 nutrition:
   perServing:
-    energyKcal: 167
+    energyKcal: 168
     energyKj: 701
     protein_g: 6.9
-    fat_g: 8
+    fat_g: 7.9
     satFat_g: 1.1
     carbs_g: 18.8
     fiber_g: 4
@@ -110,15 +110,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 32.6
+    nrf: 29.4
+    nr: 33.1
     lim: 3.6
     penalties:
       satFat: 3.1
@@ -172,6 +172,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

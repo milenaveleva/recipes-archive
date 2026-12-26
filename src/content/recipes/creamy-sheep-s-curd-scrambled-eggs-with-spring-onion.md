@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -111,9 +111,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 750
-    energyKj: 3137
+    energyKj: 3140
     protein_g: 43
-    fat_g: 45.7
+    fat_g: 45.6
     satFat_g: 17.8
     carbs_g: 41.3
     fiber_g: 7
@@ -135,16 +135,16 @@ nutrition:
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 51
-    lim: 26.3
+    nrf: 25.5
+    nr: 51.7
+    lim: 26.2
     penalties:
       satFat: 14
       freeSugar: 0.8
@@ -168,22 +168,22 @@ nutrition:
     choline: 74
     pantothenicAcid: 59
     phosphorus: 59
-    vitK: 53
+    vitK: 52
     zinc: 52
+    vitE: 45
     vitA: 41
     vitB6: 41
     calcium: 41
-    vitE: 39
     thiamin: 39
     copper: 39
-    iron: 33
+    iron: 32
     folate: 30
     niacin: 29
     magnesium: 24
     vitD: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 45.2
+    minimallyProcessedPct: 45.3
     ultraProcessedPct: 27.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,6 +211,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil, for frying
@@ -90,7 +90,7 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan, grated
@@ -130,9 +130,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 584
-    energyKj: 2441
+    energyKj: 2444
     protein_g: 17.5
-    fat_g: 24.3
+    fat_g: 24.2
     satFat_g: 7.8
     carbs_g: 75.7
     fiber_g: 4.8
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 62.5
+    nrf: 50
+    nr: 63.4
     lim: 13.4
     penalties:
       satFat: 6.7
@@ -184,10 +184,10 @@ nutrition:
     vitB6: 50
     copper: 48
     magnesium: 38
+    vitE: 37
     thiamin: 34
     vitA: 33
     phosphorus: 33
-    vitE: 31
     niacin: 31
     pantothenicAcid: 31
     zinc: 30
@@ -231,6 +231,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

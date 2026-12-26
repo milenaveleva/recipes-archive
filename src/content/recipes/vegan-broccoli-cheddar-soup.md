@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 small sweet onion, chopped
@@ -117,14 +117,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 286
-    energyKj: 1195
+    energyKj: 1196
     protein_g: 7.4
-    fat_g: 18
+    fat_g: 17.9
     satFat_g: 8.2
     carbs_g: 27.3
     fiber_g: 5.5
     sugar_g: 4.1
-    sodium_mg: 317
+    sodium_mg: 316
     availableCarb_g: 21.6
   glycemic:
     gi: 43
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 63.2
+    nrf: 44.7
+    nr: 63.9
     lim: 19.2
     penalties:
       satFat: 14.4
@@ -177,11 +177,11 @@ nutrition:
     magnesium: 16
     phosphorus: 16
     pantothenicAcid: 15
+    vitE: 14
     riboflavin: 14
     zinc: 14
     niacin: 13
     potassium: 13
-    vitE: 12
     iron: 11
   processing:
     minimallyProcessedPct: 65.4
@@ -214,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

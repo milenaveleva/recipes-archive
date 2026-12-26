@@ -117,7 +117,7 @@ ingredients:
     note: for the soup and the sandwich
     grams: 31.5
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -146,9 +146,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 529
-    energyKj: 2213
+    energyKj: 2215
     protein_g: 18.8
-    fat_g: 27.1
+    fat_g: 27
     satFat_g: 6.4
     carbs_g: 56.9
     fiber_g: 10.8
@@ -170,15 +170,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.33
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    nr: 70.3
+    nrf: 53.8
+    nr: 71
     lim: 17.2
     penalties:
       satFat: 6
@@ -196,7 +196,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 79
-    vitE: 74
+    vitE: 78
     manganese: 66
     vitA: 58
     potassium: 51
@@ -214,9 +214,9 @@ nutrition:
     iron: 24
     pantothenicAcid: 23
     calcium: 23
-    choline: 14
+    choline: 13
   processing:
-    minimallyProcessedPct: 37.8
+    minimallyProcessedPct: 37.9
     ultraProcessedPct: 23.9
     band: moderately-processed
     method: NOVA (energy-weighted)

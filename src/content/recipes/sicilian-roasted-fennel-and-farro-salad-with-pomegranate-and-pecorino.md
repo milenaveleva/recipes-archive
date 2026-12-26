@@ -77,7 +77,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 45.6
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 organic lemon (juice and zest)
@@ -101,10 +101,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2373
+    energyKcal: 568
+    energyKj: 2376
     protein_g: 19
-    fat_g: 25.6
+    fat_g: 25.5
     satFat_g: 5.7
     carbs_g: 73
     fiber_g: 11.5
@@ -126,23 +126,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 43.4
+    nrf: 36.3
+    nr: 44.4
     lim: 8.1
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 18
       - name: "shelled plain pistachios"
@@ -157,10 +157,10 @@ nutrition:
     magnesium: 36
     zinc: 36
     phosphorus: 33
+    vitE: 32
     thiamin: 32
     vitB6: 31
     folate: 29
-    vitE: 26
     vitC: 25
     potassium: 23
     pantothenicAcid: 22

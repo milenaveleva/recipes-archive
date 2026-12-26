@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 clove garlic, minced
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 35 g Parmesan, grated
@@ -182,15 +182,15 @@ ingredients:
     note: to drizzle
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1509
-    energyKj: 6312
+    energyKcal: 1510
+    energyKj: 6317
     protein_g: 72
-    fat_g: 92.4
+    fat_g: 92.1
     satFat_g: 18.9
     carbs_g: 107
     fiber_g: 16.8
@@ -212,15 +212,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 40.2
+    nrf: 27.9
+    nr: 41
     lim: 13.1
     penalties:
       satFat: 6.3
@@ -243,9 +243,9 @@ nutrition:
     vitK: 180
     copper: 131
     vitB6: 128
+    vitE: 127
     selenium: 121
     pantothenicAcid: 114
-    vitE: 113
     vitD: 99
     phosphorus: 99
     thiamin: 94
@@ -254,7 +254,7 @@ nutrition:
     magnesium: 73
     potassium: 54
     zinc: 54
-    iron: 52
+    iron: 51
     vitC: 50
     choline: 46
     vitA: 34

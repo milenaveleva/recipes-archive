@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 red onions
@@ -155,7 +155,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -171,9 +171,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 554
-    energyKj: 2317
+    energyKj: 2319
     protein_g: 21.2
-    fat_g: 23
+    fat_g: 22.9
     satFat_g: 2.9
     carbs_g: 69.8
     fiber_g: 11.3
@@ -195,19 +195,18 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 49.3
-    lim: 14.6
+    nrf: 35
+    nr: 50.2
+    lim: 15.2
     penalties:
-      satFat: 2.6
-      freeSugar: 3.9
+      satFat: 2.7
+      freeSugar: 4.5
       sodium: 8.1
     coverage: 0.96
     energySources:
@@ -221,11 +220,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 66
+    vitE: 54
     manganese: 52
-    vitE: 48
     magnesium: 38
-    iron: 29
     vitC: 28
+    iron: 28
     potassium: 24
     phosphorus: 21
     folate: 19
@@ -266,13 +265,13 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

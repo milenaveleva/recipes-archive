@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -88,9 +88,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 259
-    energyKj: 1082
+    energyKj: 1084
     protein_g: 7.8
-    fat_g: 15.5
+    fat_g: 15.3
     satFat_g: 2.1
     carbs_g: 24.7
     fiber_g: 6.1
@@ -112,15 +112,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.11
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 35.8
+    nrf: 31
+    nr: 37.7
     lim: 6.7
     penalties:
       satFat: 4
@@ -133,17 +133,17 @@ nutrition:
       - name: "chickpeas"
         pct: 33
       - name: "tahini"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 66
     folate: 33
     copper: 32
+    vitE: 17
     thiamin: 15
     phosphorus: 12
     zinc: 12
-    vitE: 11
     iron: 11
     magnesium: 11
     vitB6: 10

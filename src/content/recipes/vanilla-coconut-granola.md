@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp alcohol-free vanilla extract
@@ -79,11 +79,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1092
+    energyKcal: 262
+    energyKj: 1094
     protein_g: 3.8
-    fat_g: 14.1
-    satFat_g: 3.5
+    fat_g: 14
+    satFat_g: 3.6
     carbs_g: 31.9
     fiber_g: 3.9
     sugar_g: 16.1
@@ -104,14 +104,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 2.1
-    nr: 20.8
+    nrf: 3.8
+    nr: 22.5
     lim: 18.7
     penalties:
       satFat: 6.8
@@ -120,7 +120,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "gluten-free rolled oats"
         pct: 29
       - name: "raw honey"
@@ -131,8 +131,8 @@ nutrition:
     manganese: 39
     selenium: 22
     copper: 20
+    vitE: 14
     magnesium: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -160,6 +160,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

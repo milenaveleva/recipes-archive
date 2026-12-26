@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -57,10 +57,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1533
+    energyKcal: 367
+    energyKj: 1535
     protein_g: 11.5
-    fat_g: 21.4
+    fat_g: 21.3
     satFat_g: 10.5
     carbs_g: 33.6
     fiber_g: 3.8
@@ -82,19 +82,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: 8.4
-    nr: 31.1
-    lim: 22.8
+    nrf: 8.2
+    nr: 32
+    lim: 23.8
     penalties:
       satFat: 14.4
-      freeSugar: 1.1
+      freeSugar: 2.2
       sodium: 7.3
     coverage: 1
     energySources:
@@ -110,18 +110,18 @@ nutrition:
     vitB12: 27
     riboflavin: 23
     calcium: 23
+    vitE: 18
     pantothenicAcid: 17
     vitB6: 16
     phosphorus: 16
     zinc: 16
     copper: 16
     vitA: 15
-    vitE: 14
     vitK: 13
     manganese: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 47.4
+    minimallyProcessedPct: 47.5
     ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -147,7 +147,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

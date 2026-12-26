@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 10 fresh sage leaves
@@ -72,7 +72,7 @@ nutrition:
     energyKcal: 419
     energyKj: 1754
     protein_g: 14.7
-    fat_g: 9.2
+    fat_g: 9.1
     satFat_g: 2
     carbs_g: 74.1
     fiber_g: 9.8
@@ -94,14 +94,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 55.1
+    nrf: 52.2
+    nr: 55.5
     lim: 3.3
     penalties:
       satFat: 2.4
@@ -121,7 +121,7 @@ nutrition:
     vitA: 53
     magnesium: 31
     iron: 23
-    vitE: 18
+    vitE: 20
     vitC: 17
     potassium: 15
     pantothenicAcid: 10
@@ -156,6 +156,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

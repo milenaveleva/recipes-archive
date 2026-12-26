@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp whole-wheat breadcrumbs
@@ -133,14 +133,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.8
-    nr: 18.8
+    nrf: 9.2
+    nr: 20.2
     lim: 11.1
     penalties:
       satFat: 2.8

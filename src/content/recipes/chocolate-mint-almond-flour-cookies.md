@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 ml almond milk, unsweetened
@@ -114,7 +114,7 @@ nutrition:
     energyKcal: 134
     energyKj: 559
     protein_g: 2.8
-    fat_g: 10.2
+    fat_g: 10.1
     satFat_g: 2.5
     carbs_g: 10
     fiber_g: 2.3
@@ -136,18 +136,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 40.5
+    nrf: 24.2
+    nr: 41.9
     lim: 17.7
     penalties:
       satFat: 9.4
-      freeSugar: 8
+      freeSugar: 7.9
       sodium: 0.4
     coverage: 1
     energySources:
@@ -161,7 +161,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 27
-    vitE: 15
+    vitE: 17
     manganese: 14
     magnesium: 12
   processing:
@@ -191,10 +191,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

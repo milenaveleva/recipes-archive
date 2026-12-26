@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp Dijon mustard
@@ -152,9 +152,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 192
-    energyKj: 803
+    energyKj: 804
     protein_g: 7.3
-    fat_g: 9.4
+    fat_g: 9.3
     satFat_g: 1.8
     carbs_g: 21
     fiber_g: 3.5
@@ -178,13 +178,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 7
     band: high
-    nrf: 56.1
-    nr: 63.1
+    nrf: 57.4
+    nr: 64.4
     lim: 7
     penalties:
       satFat: 4.7
@@ -212,11 +212,11 @@ nutrition:
     vitB6: 17
     choline: 15
     pantothenicAcid: 14
+    vitE: 13
     phosphorus: 13
     magnesium: 12
     iron: 11
     potassium: 11
-    vitE: 10
     thiamin: 10
   processing:
     minimallyProcessedPct: 100

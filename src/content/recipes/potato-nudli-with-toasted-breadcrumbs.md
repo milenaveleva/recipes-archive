@@ -65,16 +65,16 @@ ingredients:
     note: for frying and coating
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 468
-    energyKj: 1956
+    energyKj: 1958
     protein_g: 16.6
-    fat_g: 11
-    satFat_g: 1.9
+    fat_g: 10.9
+    satFat_g: 2
     carbs_g: 76.6
     fiber_g: 10.2
     sugar_g: 3.3
@@ -95,14 +95,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 42.1
+    nrf: 38.1
+    nr: 42.8
     lim: 4.6
     penalties:
       satFat: 2.1
@@ -131,9 +131,9 @@ nutrition:
     zinc: 25
     iron: 23
     pantothenicAcid: 21
+    vitE: 20
     potassium: 19
     riboflavin: 18
-    vitE: 17
     choline: 15
     folate: 14
   processing:

@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -107,15 +107,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2547
+    energyKcal: 610
+    energyKj: 2551
     protein_g: 47.3
-    fat_g: 34.8
+    fat_g: 34.6
     satFat_g: 5.6
     carbs_g: 33.5
     fiber_g: 7.7
     sugar_g: 18.3
-    sodium_mg: 494
+    sodium_mg: 493
     availableCarb_g: 25.1
   glycemic:
     gi: 12
@@ -132,15 +132,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.47
+    method: fii v7
+    aromaticAdjustment: -0.033
   balance:
     score: 8
     band: high
-    nrf: 68.3
-    nr: 76.6
+    nrf: 69.8
+    nr: 78.2
     lim: 8.3
     penalties:
       satFat: 4.6
@@ -149,11 +149,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "canned chopped tomatoes"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,17 +161,17 @@ nutrition:
     vitC: 153
     niacin: 116
     vitB6: 93
-    vitE: 56
+    vitE: 67
     copper: 56
     phosphorus: 52
     potassium: 46
     manganese: 43
-    vitK: 35
     thiamin: 35
     riboflavin: 35
+    vitK: 34
     magnesium: 34
     pantothenicAcid: 31
-    iron: 29
+    iron: 28
     vitD: 25
     folate: 23
     zinc: 19
@@ -208,6 +208,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

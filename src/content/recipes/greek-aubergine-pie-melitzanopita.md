@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -120,15 +120,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2402
+    energyKcal: 575
+    energyKj: 2405
     protein_g: 20.9
-    fat_g: 33
+    fat_g: 32.8
     satFat_g: 10.8
     carbs_g: 52.3
     fiber_g: 8.6
     sugar_g: 9.3
-    sodium_mg: 1330
+    sodium_mg: 1329
     availableCarb_g: 43.4
   glycemic:
     gi: 47
@@ -147,13 +147,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 2
     band: poor
-    nrf: 12.9
-    nr: 32.5
+    nrf: 14.2
+    nr: 33.7
     lim: 19.6
     penalties:
       satFat: 9.4
@@ -164,7 +164,7 @@ nutrition:
       - name: "filo pastry"
         pct: 33
       - name: "feta cheese"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,21 +175,21 @@ nutrition:
     riboflavin: 49
     copper: 40
     selenium: 38
+    vitE: 30
     phosphorus: 29
     vitB6: 27
     vitB12: 27
     pantothenicAcid: 25
     zinc: 24
-    vitE: 22
     thiamin: 22
     calcium: 20
     folate: 18
     niacin: 16
     magnesium: 16
     choline: 15
-    iron: 15
     potassium: 15
     vitA: 14
+    iron: 14
     vitC: 12
   processing:
     minimallyProcessedPct: 76.5
@@ -223,6 +223,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp extra virgin olive oil, for greasing the dish
@@ -60,7 +60,7 @@ ingredients:
     note: for greasing the dish
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -136,9 +136,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 516
-    energyKj: 2157
+    energyKj: 2159
     protein_g: 22.4
-    fat_g: 23.8
+    fat_g: 23.7
     satFat_g: 8.4
     carbs_g: 54.4
     fiber_g: 7.2
@@ -160,15 +160,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.28
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 39.8
+    nrf: 22.8
+    nr: 40.6
     lim: 17.8
     penalties:
       satFat: 8.1
@@ -191,9 +191,9 @@ nutrition:
     calcium: 37
     phosphorus: 35
     copper: 33
+    vitE: 29
     zinc: 28
     riboflavin: 26
-    vitE: 25
     vitB6: 25
     niacin: 24
     pantothenicAcid: 22
@@ -208,7 +208,7 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 31.4
-    ultraProcessedPct: 43.3
+    ultraProcessedPct: 43.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

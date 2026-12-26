@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp nutritional yeast
@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 541
+    energyKcal: 130
+    energyKj: 542
     protein_g: 10.4
     fat_g: 9.5
     satFat_g: 1.4
@@ -116,13 +116,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 66.9
+    nrf: 62.6
+    nr: 68.5
     lim: 5.8
     penalties:
       satFat: 5.2
@@ -144,7 +144,7 @@ nutrition:
     selenium: 18
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 36.9
+    minimallyProcessedPct: 37
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -172,6 +172,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

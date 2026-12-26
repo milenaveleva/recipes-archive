@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 25 g tahini
@@ -56,7 +56,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 148
-    energyKj: 617
+    energyKj: 618
     protein_g: 4.8
     fat_g: 11.1
     satFat_g: 1.6
@@ -80,20 +80,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 67.8
+    nrf: 62.9
+    nr: 69.2
     lim: 6.3
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini"
@@ -148,6 +148,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

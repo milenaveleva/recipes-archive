@@ -90,7 +90,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -104,10 +104,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1144
-    energyKj: 4786
+    energyKcal: 1145
+    energyKj: 4791
     protein_g: 41.7
-    fat_g: 55.8
+    fat_g: 55.4
     satFat_g: 11.3
     carbs_g: 134.6
     fiber_g: 21.9
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 43.2
+    nrf: 36.5
+    nr: 44.3
     lim: 7.9
     penalties:
       satFat: 4.9
@@ -156,17 +156,17 @@ nutrition:
   micronutrients:
     manganese: 320
     copper: 182
-    vitK: 91
+    vitK: 90
     magnesium: 74
     folate: 72
     niacin: 67
     thiamin: 65
     zinc: 65
     iron: 62
+    vitE: 61
     potassium: 58
     phosphorus: 57
     pantothenicAcid: 52
-    vitE: 47
     vitC: 42
     vitB6: 40
     riboflavin: 39
@@ -205,6 +205,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

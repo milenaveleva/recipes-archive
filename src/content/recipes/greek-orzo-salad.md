@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -132,14 +132,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 720
-    energyKj: 3011
+    energyKj: 3014
     protein_g: 25.7
-    fat_g: 25.8
+    fat_g: 25.7
     satFat_g: 6.4
     carbs_g: 104.7
     fiber_g: 14.5
     sugar_g: 19.8
-    sodium_mg: 482
+    sodium_mg: 481
     availableCarb_g: 90.2
   glycemic:
     gi: 45
@@ -158,13 +158,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 33.5
+    nrf: 24.6
+    nr: 34.5
     lim: 9.9
     penalties:
       satFat: 4.4
@@ -177,7 +177,7 @@ nutrition:
       - name: "chickpeas"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,9 +194,9 @@ nutrition:
     magnesium: 33
     pantothenicAcid: 32
     iron: 29
+    vitE: 28
     vitK: 22
     vitC: 20
-    vitE: 20
     vitB12: 18
     calcium: 15
     potassium: 13
@@ -233,6 +233,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

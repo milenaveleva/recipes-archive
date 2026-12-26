@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g parmesan, grated
@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -122,15 +122,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 908
-    energyKj: 3797
+    energyKcal: 910
+    energyKj: 3808
     protein_g: 19
-    fat_g: 60.4
+    fat_g: 59.8
     satFat_g: 12
     carbs_g: 76.9
     fiber_g: 4.4
     sugar_g: 5.9
-    sodium_mg: 2068
+    sodium_mg: 2067
     availableCarb_g: 72.6
   glycemic:
     gi: 64
@@ -149,13 +149,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 32.3
+    nrf: 18.2
+    nr: 35
     lim: 16.8
     penalties:
       satFat: 6.6
@@ -172,17 +172,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 281
-    vitE: 58
+    vitK: 280
+    vitE: 84
     vitA: 45
     magnesium: 44
     phosphorus: 39
     calcium: 32
     manganese: 31
     riboflavin: 25
-    iron: 24
     vitC: 22
     folate: 22
+    iron: 22
     copper: 20
     vitB6: 19
     potassium: 16
@@ -192,7 +192,7 @@ nutrition:
     selenium: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

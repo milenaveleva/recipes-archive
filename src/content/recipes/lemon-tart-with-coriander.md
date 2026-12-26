@@ -30,7 +30,7 @@ ingredients:
     note: for the pastry
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 11 tbsp extra virgin olive oil, for the filling
@@ -40,7 +40,7 @@ ingredients:
     note: for the filling
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 g honey
@@ -95,10 +95,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1483
+    energyKcal: 355
+    energyKj: 1487
     protein_g: 5.4
-    fat_g: 23.4
+    fat_g: 23.1
     satFat_g: 3.6
     carbs_g: 33.2
     fiber_g: 2
@@ -120,14 +120,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.7
-    nr: 20
+    nrf: 6.6
+    nr: 22.9
     lim: 16.4
     penalties:
       satFat: 5.1
@@ -144,8 +144,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 34
     manganese: 29
-    vitE: 23
     selenium: 19
     vitK: 13
     copper: 12
@@ -179,6 +179,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

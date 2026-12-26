@@ -118,7 +118,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 250 g mozzarella
@@ -159,8 +159,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 834
-    energyKj: 3490
+    energyKcal: 835
+    energyKj: 3492
     protein_g: 29.1
     fat_g: 46.1
     satFat_g: 20.4
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 32.3
+    nrf: 15
+    nr: 32.7
     lim: 17.7
     penalties:
       satFat: 12.2
@@ -213,11 +213,11 @@ nutrition:
     riboflavin: 37
     vitK: 36
     magnesium: 33
+    vitE: 29
     vitB12: 27
-    vitE: 25
     calcium: 25
-    iron: 25
     zinc: 25
+    iron: 24
     phosphorus: 21
     folate: 17
     selenium: 16
@@ -259,6 +259,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

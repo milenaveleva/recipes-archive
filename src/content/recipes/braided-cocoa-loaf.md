@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -102,7 +102,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 208
-    energyKj: 869
+    energyKj: 870
     protein_g: 5.6
     fat_g: 7.1
     satFat_g: 1.4
@@ -126,14 +126,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 30.5
+    nrf: 22.9
+    nr: 31.6
     lim: 8.7
     penalties:
       satFat: 3.3

@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -74,7 +74,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp organic lemon juice
@@ -97,10 +97,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2348
+    energyKcal: 562
+    energyKj: 2350
     protein_g: 24.3
-    fat_g: 19.2
+    fat_g: 19
     satFat_g: 4.8
     carbs_g: 80.7
     fiber_g: 12.9
@@ -124,16 +124,16 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 36.4
+    nrf: 31.2
+    nr: 37.4
     lim: 6.3
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0
       sodium: 2
     coverage: 1
@@ -141,7 +141,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "white beans"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,12 +156,12 @@ nutrition:
     niacin: 29
     thiamin: 27
     folate: 25
-    iron: 24
+    iron: 23
+    vitE: 22
     calcium: 21
     pantothenicAcid: 18
     vitB6: 18
     riboflavin: 17
-    vitE: 15
     potassium: 11
     vitK: 10
   processing:

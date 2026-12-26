@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp garlic, finely minced
@@ -109,9 +109,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 411
-    energyKj: 1719
+    energyKj: 1721
     protein_g: 7.7
-    fat_g: 9.9
+    fat_g: 9.8
     satFat_g: 1.4
     carbs_g: 77.7
     fiber_g: 11.9
@@ -133,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.23
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 8
     band: high
-    nrf: 80.7
-    nr: 83.7
+    nrf: 81.7
+    nr: 84.7
     lim: 3
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -170,10 +170,10 @@ nutrition:
     niacin: 26
     folate: 22
     magnesium: 21
+    vitE: 20
     phosphorus: 19
     riboflavin: 18
-    vitE: 16
-    iron: 15
+    iron: 14
     zinc: 13
   processing:
     minimallyProcessedPct: 100

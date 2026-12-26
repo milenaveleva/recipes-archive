@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 19
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 20 ml balsamic vinegar
@@ -122,9 +122,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 620
-    energyKj: 2592
+    energyKj: 2595
     protein_g: 16.8
-    fat_g: 30.2
+    fat_g: 30
     satFat_g: 5.5
     carbs_g: 75.1
     fiber_g: 8.9
@@ -146,15 +146,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 31.8
+    nrf: 24.4
+    nr: 33
     lim: 8.6
     penalties:
       satFat: 4.5
@@ -165,7 +165,7 @@ nutrition:
       - name: "pearl barley"
         pct: 43
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,10 +177,10 @@ nutrition:
     niacin: 37
     selenium: 33
     vitB6: 32
+    vitE: 30
     magnesium: 27
     phosphorus: 26
-    iron: 24
-    vitE: 22
+    iron: 23
     calcium: 20
     thiamin: 19
     zinc: 19

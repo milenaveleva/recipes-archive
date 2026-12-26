@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -123,14 +123,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 840
+    energyKj: 842
     protein_g: 6.2
-    fat_g: 15
+    fat_g: 14.9
     satFat_g: 2
     carbs_g: 14.1
     fiber_g: 3.4
     sugar_g: 6.2
-    sodium_mg: 576
+    sodium_mg: 575
     availableCarb_g: 9.3
   glycemic:
     gi: 29
@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 49.5
-    nr: 67.4
+    nrf: 51.6
+    nr: 69.4
     lim: 17.8
     penalties:
       satFat: 5
       freeSugar: 0.4
-      sodium: 12.5
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -177,8 +177,8 @@ nutrition:
     selenium: 37
     riboflavin: 35
     pantothenicAcid: 34
+    vitE: 28
     vitK: 24
-    vitE: 23
     manganese: 22
     niacin: 21
     vitB6: 20
@@ -190,7 +190,7 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 67
-    ultraProcessedPct: 28.4
+    ultraProcessedPct: 28.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -219,6 +219,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

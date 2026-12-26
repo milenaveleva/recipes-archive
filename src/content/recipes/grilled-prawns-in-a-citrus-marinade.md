@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 6 g finely chopped ginger
@@ -91,15 +91,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
+    energyKcal: 404
+    energyKj: 1692
     protein_g: 22
-    fat_g: 34.4
+    fat_g: 34
     satFat_g: 4.8
     carbs_g: 3.3
     fiber_g: 0.3
     sugar_g: 1.3
-    sodium_mg: 130
+    sodium_mg: 129
     availableCarb_g: 3
   glycemic:
     gi: 28
@@ -116,18 +116,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.6
-    nr: 31.5
+    nrf: 27.6
+    nr: 35.5
     lim: 7.9
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0.6
       sodium: 1.4
     coverage: 1
@@ -139,9 +139,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 58
     copper: 49
-    vitE: 40
-    vitK: 20
+    vitK: 19
     phosphorus: 19
     vitC: 14
     zinc: 14
@@ -177,6 +177,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

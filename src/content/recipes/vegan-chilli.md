@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 sweet potatoes, peeled and cut into chunks
@@ -157,9 +157,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 554
-    energyKj: 2316
+    energyKj: 2318
     protein_g: 21.9
-    fat_g: 13.1
+    fat_g: 13
     satFat_g: 1.9
     carbs_g: 95.7
     fiber_g: 21
@@ -181,15 +181,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.3
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 9
     band: excellent
-    nrf: 88.4
-    nr: 94.2
+    nrf: 89.2
+    nr: 95
     lim: 5.8
     penalties:
       satFat: 1.7
@@ -211,14 +211,14 @@ nutrition:
     vitA: 92
     manganese: 78
     vitB6: 62
-    iron: 61
+    iron: 60
+    vitE: 55
     thiamin: 52
-    vitE: 50
     folate: 47
     potassium: 45
     pantothenicAcid: 42
     magnesium: 40
-    vitK: 37
+    vitK: 36
     niacin: 35
     riboflavin: 34
     phosphorus: 34
@@ -227,7 +227,7 @@ nutrition:
     choline: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -87,7 +87,7 @@ ingredients:
     note: for frying
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -154,15 +154,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1348
+    energyKcal: 323
+    energyKj: 1350
     protein_g: 17.3
-    fat_g: 21.4
+    fat_g: 21.3
     satFat_g: 8.6
     carbs_g: 17.3
     fiber_g: 3.3
@@ -184,16 +184,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 52.2
-    lim: 31.3
+    nrf: 22.1
+    nr: 53.4
+    lim: 31.2
     penalties:
       satFat: 13.4
       freeSugar: 0.1
@@ -221,13 +221,13 @@ nutrition:
     zinc: 23
     calcium: 22
     copper: 22
+    vitE: 16
     folate: 16
     thiamin: 15
     magnesium: 15
     potassium: 15
-    iron: 14
     vitA: 13
-    vitE: 12
+    iron: 13
     choline: 12
     niacin: 11
   processing:
@@ -261,6 +261,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

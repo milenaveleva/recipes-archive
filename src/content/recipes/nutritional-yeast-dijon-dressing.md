@@ -71,15 +71,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 529
+    energyKcal: 127
+    energyKj: 531
     protein_g: 1.9
-    fat_g: 11.7
+    fat_g: 11.6
     satFat_g: 1.6
     carbs_g: 3.9
     fiber_g: 0.9
@@ -101,19 +101,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 20.4
-    lim: 17.2
+    nrf: 7.7
+    nr: 24.8
+    lim: 17.1
     penalties:
       satFat: 6.4
-      freeSugar: 3.1
+      freeSugar: 3
       sodium: 7.7
     coverage: 1
     energySources:
@@ -127,7 +127,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 33
-    vitE: 11
+    vitE: 17
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 0
@@ -158,6 +158,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

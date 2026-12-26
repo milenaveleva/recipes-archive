@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 g honey
@@ -93,9 +93,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 374
-    energyKj: 1564
+    energyKj: 1565
     protein_g: 11.1
-    fat_g: 25.7
+    fat_g: 25.6
     satFat_g: 7.9
     carbs_g: 29
     fiber_g: 8.5
@@ -119,18 +119,18 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 2
     band: poor
-    nrf: 19.3
-    nr: 35.2
+    nrf: 20.1
+    nr: 36.1
     lim: 16
     penalties:
       satFat: 10.6
       freeSugar: 2.2
-      sodium: 3.2
+      sodium: 3.1
     coverage: 0.87
     energySources:
       - name: "gorgonzola or other blue cheese"
@@ -146,6 +146,7 @@ nutrition:
     manganese: 40
     riboflavin: 18
     phosphorus: 16
+    vitE: 15
     niacin: 15
     pantothenicAcid: 15
     vitB6: 15
@@ -154,7 +155,6 @@ nutrition:
     zinc: 14
     vitA: 13
     magnesium: 13
-    vitE: 12
     vitK: 12
     potassium: 12
     thiamin: 10

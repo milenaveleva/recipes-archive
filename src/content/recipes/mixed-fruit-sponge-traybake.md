@@ -31,7 +31,7 @@ ingredients:
     note: for the tin
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 50 g walnuts (or sunflower seeds)
@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 10 g whole-wheat flour, for the tin
@@ -124,9 +124,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 206
-    energyKj: 861
+    energyKj: 863
     protein_g: 4.3
-    fat_g: 15.3
+    fat_g: 15.1
     satFat_g: 2.3
     carbs_g: 13.8
     fiber_g: 1.4
@@ -148,23 +148,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.9
-    nr: 21.7
+    nrf: 12.4
+    nr: 24.2
     lim: 11.8
     penalties:
-      satFat: 5.5
+      satFat: 5.6
       freeSugar: 5.3
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "whole-wheat flour"
         pct: 18
       - name: "walnuts"
@@ -173,9 +173,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 22
+    vitE: 18
     selenium: 14
     copper: 14
-    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

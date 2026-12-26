@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp white wine vinegar
@@ -72,10 +72,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1614
+    energyKcal: 387
+    energyKj: 1619
     protein_g: 10.1
-    fat_g: 27.8
+    fat_g: 27.5
     satFat_g: 4.4
     carbs_g: 26.1
     fiber_g: 5.3
@@ -97,15 +97,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
-    nr: 47.4
+    nrf: 41.4
+    nr: 50.3
     lim: 8.9
     penalties:
       satFat: 5.7
@@ -122,11 +122,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 53
     manganese: 48
-    vitE: 40
     vitC: 38
     selenium: 32
-    vitK: 31
+    vitK: 30
     copper: 28
     thiamin: 21
     niacin: 20
@@ -136,14 +136,14 @@ nutrition:
     pantothenicAcid: 16
     folate: 16
     choline: 16
-    potassium: 16
     phosphorus: 15
+    potassium: 15
     magnesium: 14
     zinc: 13
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 24.5
+    minimallyProcessedPct: 75.6
+    ultraProcessedPct: 24.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -172,6 +172,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

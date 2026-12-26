@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 21
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 12 tsp grated Parmesan
@@ -143,9 +143,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 948
+    energyKj: 949
     protein_g: 5.1
-    fat_g: 13
+    fat_g: 12.9
     satFat_g: 6.6
     carbs_g: 24.8
     fiber_g: 3
@@ -167,16 +167,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.02
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 48.2
-    lim: 27.7
+    nrf: 21.8
+    nr: 49.4
+    lim: 27.6
     penalties:
       satFat: 14.6
       freeSugar: 0.4
@@ -184,9 +184,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "potatoes"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,8 +198,8 @@ nutrition:
     vitB6: 23
     vitC: 19
     iron: 17
+    vitE: 14
     magnesium: 12
-    vitE: 11
     thiamin: 11
     folate: 11
     vitA: 10
@@ -237,6 +237,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

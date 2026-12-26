@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -75,9 +75,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 223
-    energyKj: 934
+    energyKj: 935
     protein_g: 5
-    fat_g: 9.3
+    fat_g: 9.2
     satFat_g: 1.6
     carbs_g: 31.9
     fiber_g: 3.2
@@ -99,18 +99,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 23.7
+    nrf: 15.7
+    nr: 24.5
     lim: 8.7
     penalties:
       satFat: 3.5
-      freeSugar: 5.2
+      freeSugar: 5.1
       sodium: 0
     coverage: 1
     energySources:
@@ -125,8 +125,8 @@ nutrition:
   micronutrients:
     manganese: 74
     copper: 25
+    vitE: 12
     magnesium: 11
-    vitE: 10
     pantothenicAcid: 10
     selenium: 10
   processing:
@@ -160,6 +160,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

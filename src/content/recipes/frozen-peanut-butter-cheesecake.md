@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 908 g cream cheese, at room temperature
@@ -148,7 +148,7 @@ nutrition:
     energyKcal: 392
     energyKj: 1640
     protein_g: 9.2
-    fat_g: 30
+    fat_g: 29.9
     satFat_g: 11.4
     carbs_g: 25.6
     fiber_g: 1.8
@@ -172,12 +172,12 @@ nutrition:
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.7
-    nr: 22
+    nrf: -0.5
+    nr: 22.2
     lim: 22.7
     penalties:
       satFat: 14.6
@@ -194,7 +194,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
+    vitE: 21
     niacin: 17
     manganese: 17
     copper: 15

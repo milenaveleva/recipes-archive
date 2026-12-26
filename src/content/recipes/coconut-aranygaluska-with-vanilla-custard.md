@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 egg yolks
@@ -133,7 +133,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ vanilla pod, scraped
@@ -183,16 +183,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1132
-    energyKj: 4738
+    energyKcal: 1134
+    energyKj: 4744
     protein_g: 24.4
-    fat_g: 49
-    satFat_g: 13.6
+    fat_g: 48.6
+    satFat_g: 13.7
     carbs_g: 153.7
     fiber_g: 16
     sugar_g: 42.8
@@ -213,14 +213,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 23.8
+    nrf: 12.4
+    nr: 25.2
     lim: 12.8
     penalties:
       satFat: 6
@@ -242,18 +242,18 @@ nutrition:
     selenium: 72
     thiamin: 67
     phosphorus: 62
+    vitE: 60
     niacin: 46
     magnesium: 46
     zinc: 46
-    vitE: 44
-    iron: 35
+    iron: 34
     pantothenicAcid: 27
     vitB6: 26
     riboflavin: 25
     folate: 24
     choline: 23
-    vitK: 19
-    calcium: 18
+    vitK: 18
+    calcium: 17
     potassium: 14
   processing:
     minimallyProcessedPct: 91.2

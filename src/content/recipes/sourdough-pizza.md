@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 500 g whole-wheat bread flour
@@ -76,7 +76,7 @@ ingredients:
     note: for brushing
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 720 g canned whole peeled tomatoes in juice
@@ -131,7 +131,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 344
-    energyKj: 1439
+    energyKj: 1440
     protein_g: 17.3
     fat_g: 14.8
     satFat_g: 6.1
@@ -155,14 +155,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 38.7
+    nrf: 25
+    nr: 39.3
     lim: 14.3
     penalties:
       satFat: 8.9
@@ -184,9 +184,9 @@ nutrition:
     phosphorus: 23
     vitB12: 18
     zinc: 18
+    vitE: 15
     vitA: 14
     riboflavin: 14
-    vitE: 13
     magnesium: 11
     manganese: 11
     iron: 10
@@ -219,6 +219,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

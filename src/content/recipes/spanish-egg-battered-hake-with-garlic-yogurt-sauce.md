@@ -51,7 +51,7 @@ ingredients:
     note: for frying
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
@@ -105,9 +105,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1201
+    energyKj: 1203
     protein_g: 33.3
-    fat_g: 11.8
+    fat_g: 11.7
     satFat_g: 2.8
     carbs_g: 11.7
     fiber_g: 1.6
@@ -129,20 +129,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 52.1
+    nrf: 45.7
+    nr: 53.2
     lim: 7.5
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "hake fillets"
@@ -154,20 +154,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 39
+    vitK: 38
     selenium: 26
     manganese: 24
     vitB12: 20
     riboflavin: 18
+    vitE: 16
     magnesium: 15
     potassium: 15
-    vitE: 13
     choline: 13
     phosphorus: 12
-    iron: 11
     copper: 11
     pantothenicAcid: 10
     calcium: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -199,6 +199,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

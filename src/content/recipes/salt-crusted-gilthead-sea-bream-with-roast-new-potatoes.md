@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 500 g new potatoes
@@ -98,10 +98,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2372
+    energyKcal: 568
+    energyKj: 2375
     protein_g: 46.6
-    fat_g: 27.1
+    fat_g: 27
     satFat_g: 4.4
     carbs_g: 35.8
     fiber_g: 2.8
@@ -125,12 +125,12 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
-    nr: 45.7
+    nrf: 42
+    nr: 46.9
     lim: 4.9
     penalties:
       satFat: 3.9
@@ -153,10 +153,10 @@ nutrition:
     phosphorus: 51
     potassium: 48
     vitC: 40
+    vitE: 31
     thiamin: 28
     magnesium: 28
     vitD: 25
-    vitE: 24
     folate: 17
     riboflavin: 16
     zinc: 15
@@ -192,6 +192,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

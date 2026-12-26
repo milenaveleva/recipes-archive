@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 ml vegetable broth
@@ -88,10 +88,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2107
+    energyKcal: 504
+    energyKj: 2109
     protein_g: 18.7
-    fat_g: 20.9
+    fat_g: 20.8
     satFat_g: 7.2
     carbs_g: 65.9
     fiber_g: 9.6
@@ -113,14 +113,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 40.2
+    nrf: 27.3
+    nr: 41.2
     lim: 13.9
     penalties:
       satFat: 7.2
@@ -149,15 +149,15 @@ nutrition:
     magnesium: 26
     pantothenicAcid: 23
     vitB6: 22
+    vitE: 20
     vitK: 20
-    iron: 19
     folate: 18
+    iron: 18
     vitB12: 15
     calcium: 15
-    vitE: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 79.6
+    minimallyProcessedPct: 79.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,6 +187,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

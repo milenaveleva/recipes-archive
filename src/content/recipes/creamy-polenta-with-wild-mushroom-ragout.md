@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp chopped fresh rosemary
@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chopped fresh parsley
@@ -129,11 +129,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1828
+    energyKcal: 438
+    energyKj: 1832
     protein_g: 7.6
-    fat_g: 22.4
-    satFat_g: 3.2
+    fat_g: 22.2
+    satFat_g: 3.3
     carbs_g: 55.2
     fiber_g: 5.1
     sugar_g: 9.3
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.09
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 24
+    score: 3
+    band: low
+    nrf: 21.7
+    nr: 26.1
     lim: 4.4
     penalties:
       satFat: 3.7
@@ -181,22 +181,22 @@ nutrition:
   micronutrients:
     copper: 53
     selenium: 44
+    vitE: 33
     riboflavin: 31
     manganese: 27
     niacin: 25
-    vitK: 24
     thiamin: 24
-    vitE: 23
+    vitK: 23
     pantothenicAcid: 23
     phosphorus: 20
     vitB6: 17
     magnesium: 17
     zinc: 17
-    iron: 13
+    iron: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 83.6
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 16.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

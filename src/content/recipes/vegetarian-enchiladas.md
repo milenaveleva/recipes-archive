@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp chili powder
@@ -103,7 +103,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 620
-    energyKj: 2594
+    energyKj: 2595
     protein_g: 26.9
     fat_g: 18.2
     satFat_g: 7.8
@@ -127,15 +127,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 52.2
-    nr: 67.6
+    nrf: 52.5
+    nr: 67.9
     lim: 15.4
     penalties:
       satFat: 6.3
@@ -144,7 +143,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 38
+        pct: 37
       - name: "red kidney beans"
         pct: 24
       - name: "canned chopped tomatoes"
@@ -166,8 +165,8 @@ nutrition:
     magnesium: 42
     calcium: 37
     zinc: 37
+    vitE: 36
     potassium: 36
-    vitE: 34
     vitC: 30
     vitK: 25
     pantothenicAcid: 24
@@ -199,8 +198,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -209,7 +210,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

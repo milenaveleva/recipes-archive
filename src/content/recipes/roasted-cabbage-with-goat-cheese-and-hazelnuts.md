@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp sunflower oil, for frying the sage
@@ -106,15 +106,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2337
+    energyKcal: 559
+    energyKj: 2340
     protein_g: 20.9
-    fat_g: 41.5
+    fat_g: 41.3
     satFat_g: 15
     carbs_g: 31.6
     fiber_g: 8
     sugar_g: 22.8
-    sodium_mg: 258
+    sodium_mg: 257
     availableCarb_g: 23.6
   glycemic:
     gi: 36
@@ -131,17 +131,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 53.7
+    nrf: 34.7
+    nr: 54.8
     lim: 20.1
     penalties:
-      satFat: 13.5
+      satFat: 13.4
       freeSugar: 4.7
       sodium: 2
     coverage: 1
@@ -161,8 +161,8 @@ nutrition:
     manganese: 66
     riboflavin: 55
     calcium: 44
+    vitE: 42
     phosphorus: 37
-    vitE: 34
     vitA: 29
     vitB6: 25
     folate: 25
@@ -174,7 +174,7 @@ nutrition:
     niacin: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 59.5
+    minimallyProcessedPct: 59.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,6 +203,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

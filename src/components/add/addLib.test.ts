@@ -241,7 +241,7 @@ describe('buildDraft → markdown', () => {
     expect(draft.nutrition?.nutriScore?.grade).toMatch(/^[A-E]$/);
     expect(typeof draft.nutrition?.nutriScore?.points).toBe('number');
     expect(draft.nutrition?.inflammation?.band).toContain('anti'); // fibre-rich lentils + spinach
-    expect(draft.nutrition?.inflammation?.method).toBe('fii v6');
+    expect(draft.nutrition?.inflammation?.method).toBe('fii v7');
     expect(draft.nutrition?.dataSources).toContain('Nutri-Score 2023');
 
     // The score block round-trips into the serialized markdown.
@@ -690,7 +690,7 @@ describe('normalizeRows (house-rule auto-fixes on /add import, paste and manual 
       '320 g whole-wheat penne, dry',
       '82 g chickpeas, dry',
     ]);
-    expect(fixed.rows[0].selectedFdcId).toBe(171413);
+    expect(fixed.rows[0].selectedFdcId).toBe(92008112); // the extra virgin olive oil record
     expect(fixed.rows[0].grams).toBe(27);
     expect(fixed.rows[1].selectedFdcId).toBe(9000103); // the unfortified house oat milk
     expect(fixed.rows[6]).toMatchObject({ selectedFdcId: 173756, grams: 82, cooking: 'boiled' });

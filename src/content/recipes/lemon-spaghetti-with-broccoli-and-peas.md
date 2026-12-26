@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 200 g broccoli florets
@@ -92,9 +92,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 469
-    energyKj: 1963
+    energyKj: 1964
     protein_g: 22.2
-    fat_g: 15.6
+    fat_g: 15.5
     satFat_g: 5.1
     carbs_g: 65.5
     fiber_g: 9.4
@@ -116,14 +116,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
-    nr: 47.7
+    nrf: 39.9
+    nr: 48.3
     lim: 8.4
     penalties:
       satFat: 5.4
@@ -155,9 +155,9 @@ nutrition:
     pantothenicAcid: 19
     vitB6: 18
     folate: 18
+    vitE: 16
     iron: 16
     vitB12: 13
-    vitE: 12
   processing:
     minimallyProcessedPct: 79.1
     ultraProcessedPct: 0
@@ -188,6 +188,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

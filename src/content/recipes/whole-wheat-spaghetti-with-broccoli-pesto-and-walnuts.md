@@ -66,7 +66,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 45.6
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g fresh baby spinach
@@ -104,9 +104,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 505
-    energyKj: 2112
+    energyKj: 2114
     protein_g: 18.8
-    fat_g: 21.1
+    fat_g: 21
     satFat_g: 3.8
     carbs_g: 66.9
     fiber_g: 10.4
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 48.5
+    nrf: 44.2
+    nr: 49.4
     lim: 5.1
     penalties:
       satFat: 3.8
@@ -165,10 +165,10 @@ nutrition:
     thiamin: 26
     folate: 25
     vitB6: 24
+    vitE: 22
     riboflavin: 22
     pantothenicAcid: 22
     iron: 19
-    vitE: 17
     calcium: 15
   processing:
     minimallyProcessedPct: 92.2
@@ -203,6 +203,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

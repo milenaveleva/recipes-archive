@@ -109,7 +109,7 @@ ingredients:
     note: for frying
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey, to drizzle
@@ -150,17 +150,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 36.2
+    nrf: 18
+    nr: 36.5
     lim: 18.5
     penalties:
-      satFat: 7
+      satFat: 7.1
       freeSugar: 7.9
       sodium: 3.6
     coverage: 1
@@ -190,6 +190,7 @@ nutrition:
     iron: 15
     niacin: 14
     vitB6: 13
+    vitE: 11
   processing:
     minimallyProcessedPct: 72.9
     ultraProcessedPct: 4.2

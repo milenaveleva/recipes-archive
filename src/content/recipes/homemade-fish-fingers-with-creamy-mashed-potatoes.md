@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 7.5
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 400 ml sunflower oil, for frying
@@ -104,7 +104,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 774
-    energyKj: 3237
+    energyKj: 3238
     protein_g: 40.5
     fat_g: 29.9
     satFat_g: 4.1
@@ -128,14 +128,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 46.3
+    nrf: 41.7
+    nr: 46.5
     lim: 4.9
     penalties:
       satFat: 2.7
@@ -153,7 +153,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 95
-    vitE: 75
+    vitE: 77
     vitB6: 58
     copper: 58
     vitC: 45
@@ -169,8 +169,8 @@ nutrition:
     riboflavin: 23
     choline: 21
     folate: 16
-    vitK: 11
     calcium: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 84
     ultraProcessedPct: 16

@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 19
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 150 g cheddar cheese
@@ -114,9 +114,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 306
-    energyKj: 1280
+    energyKj: 1281
     protein_g: 12.5
-    fat_g: 19.3
+    fat_g: 19.2
     satFat_g: 6.2
     carbs_g: 23
     fiber_g: 3.7
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 70.6
+    nrf: 51.8
+    nr: 71.1
     lim: 19.3
     penalties:
       satFat: 10.1
@@ -166,7 +166,7 @@ nutrition:
     vitK: 136
     vitC: 70
     manganese: 37
-    vitE: 28
+    vitE: 30
     vitA: 25
     copper: 23
     riboflavin: 21
@@ -182,7 +182,7 @@ nutrition:
     potassium: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 31.8
+    minimallyProcessedPct: 31.9
     ultraProcessedPct: 33.1
     band: highly-processed
     method: NOVA (energy-weighted)

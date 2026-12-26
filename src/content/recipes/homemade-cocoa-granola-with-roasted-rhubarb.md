@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp Dutch-process cocoa powder
@@ -123,9 +123,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 564
-    energyKj: 2358
+    energyKj: 2360
     protein_g: 15
-    fat_g: 27.5
+    fat_g: 27.3
     satFat_g: 8
     carbs_g: 70.5
     fiber_g: 8.7
@@ -147,14 +147,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 28.6
+    nrf: 11.6
+    nr: 29.6
     lim: 18
     penalties:
       satFat: 7.1
@@ -173,9 +173,9 @@ nutrition:
   micronutrients:
     manganese: 39
     copper: 36
+    vitE: 29
     magnesium: 25
-    vitE: 23
-    iron: 19
+    iron: 18
     vitK: 16
     vitC: 13
     potassium: 11
@@ -210,6 +210,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

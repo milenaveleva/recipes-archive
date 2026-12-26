@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 50 g canned sweetcorn, drained
@@ -114,7 +114,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 672
-    energyKj: 2810
+    energyKj: 2811
     protein_g: 31.9
     fat_g: 24.1
     satFat_g: 12
@@ -140,13 +140,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 36.4
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 36.7
     lim: 16.2
     penalties:
       satFat: 9
@@ -182,7 +182,7 @@ nutrition:
     iron: 20
     vitA: 18
     potassium: 18
-    vitE: 11
+    vitE: 14
   processing:
     minimallyProcessedPct: 62.9
     ultraProcessedPct: 0
@@ -215,6 +215,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

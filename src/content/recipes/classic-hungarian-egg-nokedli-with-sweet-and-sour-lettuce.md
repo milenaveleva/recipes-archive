@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 180 ml cold water (for the dough)
@@ -111,9 +111,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 523
-    energyKj: 2186
+    energyKj: 2188
     protein_g: 24.9
-    fat_g: 21.1
+    fat_g: 21
     satFat_g: 4.8
     carbs_g: 58.3
     fiber_g: 8.7
@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 41.3
+    nrf: 35.4
+    nr: 42.1
     lim: 6.8
     penalties:
       satFat: 4.6
@@ -170,13 +170,13 @@ nutrition:
     zinc: 35
     vitB12: 32
     thiamin: 31
-    iron: 31
     vitA: 30
+    iron: 30
     magnesium: 29
     folate: 27
+    vitE: 25
     niacin: 25
     vitB6: 24
-    vitE: 20
     potassium: 12
   processing:
     minimallyProcessedPct: 100

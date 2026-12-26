@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -80,7 +80,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -106,14 +106,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 622
-    energyKj: 2601
+    energyKj: 2604
     protein_g: 22
-    fat_g: 29.2
+    fat_g: 29
     satFat_g: 6.1
     carbs_g: 73.6
     fiber_g: 9.9
     sugar_g: 8.6
-    sodium_mg: 261
+    sodium_mg: 260
     availableCarb_g: 63.8
   glycemic:
     gi: 44
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 35.5
+    nrf: 29.7
+    nr: 36.5
     lim: 6.8
     penalties:
       satFat: 4.9
@@ -159,14 +159,14 @@ nutrition:
     manganese: 121
     vitK: 63
     copper: 56
-    vitE: 37
+    vitE: 44
     phosphorus: 36
     zinc: 31
     niacin: 30
     magnesium: 29
     thiamin: 25
     vitB6: 24
-    calcium: 24
+    calcium: 23
     pantothenicAcid: 20
     riboflavin: 19
     folate: 18
@@ -206,6 +206,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

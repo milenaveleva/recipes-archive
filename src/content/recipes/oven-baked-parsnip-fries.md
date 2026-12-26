@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -42,10 +42,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 537
+    energyKcal: 129
+    energyKj: 539
     protein_g: 1.8
-    fat_g: 7.2
+    fat_g: 7.1
     satFat_g: 0.9
     carbs_g: 16.3
     fiber_g: 4.7
@@ -67,15 +67,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 47.2
+    nrf: 45.3
+    nr: 49.6
     lim: 4.3
     penalties:
       satFat: 3.6
@@ -86,12 +86,13 @@ nutrition:
       - name: "parsnips"
         pct: 53
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 25
     folate: 15
+    vitE: 11
     potassium: 11
     niacin: 10
     copper: 10
@@ -125,6 +126,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

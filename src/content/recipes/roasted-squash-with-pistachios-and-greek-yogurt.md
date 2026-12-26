@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 10 g whole-wheat flour
@@ -124,10 +124,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2237
+    energyKcal: 536
+    energyKj: 2241
     protein_g: 13.2
-    fat_g: 35.8
+    fat_g: 35.6
     satFat_g: 5.4
     carbs_g: 47.2
     fiber_g: 8.3
@@ -151,13 +151,12 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 69.6
-    nr: 76.7
+    nrf: 71.1
+    nr: 78.1
     lim: 7.1
     penalties:
       satFat: 5.1
@@ -176,15 +175,15 @@ nutrition:
   micronutrients:
     vitA: 142
     vitC: 68
+    vitE: 62
     copper: 62
-    vitE: 53
     vitB6: 51
     manganese: 42
     thiamin: 38
     magnesium: 31
     potassium: 28
     pantothenicAcid: 26
-    vitK: 24
+    vitK: 23
     niacin: 22
     phosphorus: 22
     folate: 20
@@ -221,6 +220,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -232,7 +232,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

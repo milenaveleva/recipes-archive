@@ -171,7 +171,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sunflower seeds
@@ -207,9 +207,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 319
-    energyKj: 1333
+    energyKj: 1336
     protein_g: 11.1
-    fat_g: 20.6
+    fat_g: 20.4
     satFat_g: 2.8
     carbs_g: 27.7
     fiber_g: 9.7
@@ -231,15 +231,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    method: fii v7
+    aromaticAdjustment: -0.009
   balance:
-    score: 8
-    band: high
-    nrf: 84.8
-    nr: 91.4
+    score: 9
+    band: excellent
+    nrf: 86.7
+    nr: 93.3
     lim: 6.6
     penalties:
       satFat: 4.3
@@ -248,9 +248,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "chickpeas"
-        pct: 26
+        pct: 25
       - name: "kale"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -259,11 +259,11 @@ nutrition:
     vitK: 380
     manganese: 104
     vitC: 100
+    vitE: 36
     folate: 36
     riboflavin: 35
     copper: 34
     vitA: 32
-    vitE: 29
     thiamin: 23
     magnesium: 21
     calcium: 20

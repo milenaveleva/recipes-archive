@@ -98,7 +98,7 @@ ingredients:
     note: for the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 41.7
+    nrf: 22.8
+    nr: 42
     lim: 19.2
     penalties:
       satFat: 11.3
@@ -175,7 +175,7 @@ nutrition:
     vitB12: 28
     choline: 26
     pantothenicAcid: 25
-    vitE: 23
+    vitE: 24
     vitK: 22
     niacin: 22
     iron: 20
@@ -184,7 +184,7 @@ nutrition:
     vitB6: 18
     folate: 17
   processing:
-    minimallyProcessedPct: 21.2
+    minimallyProcessedPct: 21.3
     ultraProcessedPct: 47.9
     band: highly-processed
     method: NOVA (energy-weighted)

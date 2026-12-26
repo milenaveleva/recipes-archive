@@ -323,12 +323,14 @@
  },
  "169094": {
   "flavones_mg": 2.8,
-  "source": "USDA Flavonoid R3.3 NDB 09193 (Olives, ripe, canned (small-extra large))"
+  "source": "USDA Flavonoid R3.3 NDB 09193 (Olives, ripe, canned (small-extra large)); olive-phenolics.json: ripe black olives, canned (California style) (Johnson 2018)",
+  "tyrosols_mg": 2
  },
  "169096": {
   "flavan3ols_mg": 0,
   "flavones_mg": 0.56,
-  "source": "USDA Flavonoid R3.3 NDB 09195 (Olives, pickled, canned or bottled, green)"
+  "source": "USDA Flavonoid R3.3 NDB 09195 (Olives, pickled, canned or bottled, green); olive-phenolics.json: green olives, pickled (Spanish style) (Johnson 2018)",
+  "tyrosols_mg": 13.4
  },
  "169097": {
   "flavan3ols_mg": 0,
@@ -913,6 +915,11 @@
   "flavonols_mg": 0.8,
   "source": "USDA Flavonoid R3.3 NDB 11529 (Tomatoes, red, ripe, raw, year round average)"
  },
+ "170459": {
+  "flavonols_mg": 9.2,
+  "source": "USDA Flavonoid R3.3 NDB 11547 (Tomato products, canned, puree, without salt added); borrowed: tomato paste → tomato purée, canned: the same concentrated tomato, on dry matter",
+  "borrowed": true
+ },
  "170474": {
   "flavones_mg": 62.2,
   "source": "USDA Flavonoid R3.3 NDB 11587 (Vinespinach, (basella), raw)"
@@ -921,6 +928,13 @@
   "flavones_mg": 5.27,
   "flavonols_mg": 15.9,
   "source": "USDA Flavonoid R3.3 NDB 11670 (Peppers, hot chili, green, raw)"
+ },
+ "170499": {
+  "flavan3ols_mg": 0,
+  "flavones_mg": 0.06,
+  "flavonols_mg": 48.16,
+  "source": "USDA Flavonoid R3.3 NDB 11282 (Onions, raw); borrowed: shallots → onions, raw: the same species (Allium cepa, Aggregatum group); R3.3 measures no shallot, so the onion's flavonols per gram of dry matter",
+  "borrowed": true
  },
  "170501": {
   "flavones_mg": 0.03,
@@ -998,6 +1012,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "170851": {
@@ -1007,6 +1022,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "170858": {
@@ -1016,6 +1032,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "170859": {
@@ -1025,6 +1042,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "170886": {
@@ -1034,6 +1052,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "170894": {
@@ -1043,6 +1062,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "170920": {
@@ -1075,6 +1095,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "171257": {
@@ -1084,6 +1105,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "171287": {
@@ -1093,6 +1115,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "171304": {
@@ -1102,11 +1125,13 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "171413": {
   "flavones_mg": 0.21,
-  "source": "USDA Flavonoid R3.3 NDB 04053 (Oil, olive, salad or cooking)"
+  "source": "USDA Flavonoid R3.3 NDB 04053 (Oil, olive, salad or cooking); olive-phenolics.json: Oil, olive, salad or cooking: refined oil blended with virgin oil (Gallardo-Fernández 2022; Lucci 2020)",
+  "tyrosols_mg": 2.5
  },
  "171686": {
   "anthocyanidins_mg": 22.55,
@@ -1222,6 +1247,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "172184": {
@@ -1231,6 +1257,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "172202": {
@@ -1240,6 +1267,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "172232": {
@@ -1262,15 +1290,37 @@
   "flavan3ols_mg": 0.49,
   "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw)"
  },
+ "172430": {
+  "isoflavones_mg": 0.51,
+  "source": "Phenol-Explorer isoflavones as aglycones (Peanut)"
+ },
+ "172442": {
+  "isoflavones_mg": 45.97,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy paste, miso)"
+ },
  "172448": {
   "flavones_mg": 0,
   "flavonols_mg": 1.19,
-  "source": "USDA Flavonoid R3.3 NDB 16126 (Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari))"
+  "source": "USDA Flavonoid R3.3 NDB 16126 (Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)); Phenol-Explorer isoflavones as aglycones (Soy, tofu)",
+  "isoflavones_mg": 23.71
+ },
+ "172449": {
+  "isoflavones_mg": 23.71,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
+ },
+ "172473": {
+  "isoflavones_mg": 1.14,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy sauce)"
  },
  "172475": {
   "flavones_mg": 0,
   "flavonols_mg": 1.19,
-  "source": "USDA Flavonoid R3.3 NDB 16126 (Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari); reviewed: firm tofu (calcium sulfate) → firm tofu (calcium sulfate and nigari))"
+  "source": "USDA Flavonoid R3.3 NDB 16126 (Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari); reviewed: firm tofu (calcium sulfate) → firm tofu (calcium sulfate and nigari)); Phenol-Explorer isoflavones as aglycones (Soy, tofu)",
+  "isoflavones_mg": 23.71
+ },
+ "172476": {
+  "isoflavones_mg": 23.71,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
  },
  "172688": {
   "flavan3ols_mg": 0,
@@ -1315,6 +1365,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "173417": {
@@ -1324,6 +1375,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "173418": {
@@ -1333,6 +1385,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "173431": {
@@ -1342,6 +1395,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "173470": {
@@ -1369,6 +1423,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "173709": {
@@ -1378,6 +1433,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "173734": {
@@ -1390,7 +1446,8 @@
  },
  "173744": {
   "anthocyanidins_mg": 6.68,
-  "source": "USDA Flavonoid R3.3 NDB 16032 (Beans, kidney, red, mature seeds, raw)"
+  "source": "USDA Flavonoid R3.3 NDB 16032 (Beans, kidney, red, mature seeds, raw); Phenol-Explorer isoflavones as aglycones (Common bean [Others], whole, raw)",
+  "isoflavones_mg": 0.2
  },
  "173754": {
   "flavan3ols_mg": 0,
@@ -1431,6 +1488,11 @@
   "flavonols_mg": 4.52,
   "source": "USDA Flavonoid R3.3 NDB 09042 (Blackberries, raw)"
  },
+ "173949": {
+  "anthocyanidins_mg": 150.26,
+  "source": "USDA Flavonoid R3.3 NDB 97085 (Blueberries, wild (lowbush), raw); borrowed: wild blueberries, frozen → wild (lowbush) blueberries, raw: the same variety; freezing keeps the anthocyanins",
+  "borrowed": true
+ },
  "173950": {
   "anthocyanidins_mg": 94.25,
   "flavones_mg": 1.81,
@@ -1458,6 +1520,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: mineral — no plant matter, so no polyphenols"
  },
  "174182": {
@@ -1467,6 +1530,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "174216": {
@@ -1476,6 +1540,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "174261": {
@@ -1486,9 +1551,20 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 16089 (Peanuts, all types, oil-roasted, with salt)"
  },
+ "174263": {
+  "isoflavones_mg": 0.51,
+  "source": "Phenol-Explorer isoflavones as aglycones (Peanut)"
+ },
  "174284": {
   "flavan3ols_mg": 0.49,
   "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw; reviewed: red lentils, raw → lentils, raw)"
+ },
+ "174290": {
+  "flavones_mg": 0,
+  "flavonols_mg": 1.23,
+  "source": "USDA Flavonoid R3.3 NDB 16126 (Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)); borrowed: extra-firm tofu (nigari) → firm tofu (calcium sulfate and nigari), on dry matter; Phenol-Explorer isoflavones as aglycones (Soy, tofu)",
+  "borrowed": true,
+  "isoflavones_mg": 23.71
  },
  "174673": {
   "anthocyanidins_mg": 0,
@@ -1513,6 +1589,14 @@
  "174681": {
   "flavanones_mg": 31.18,
   "source": "USDA Flavonoid R3.3 NDB 09126 (Juice, grapefruit concentrate, white, frozen, unsweetened, diluted with 3 volume water)"
+ },
+ "174683": {
+  "anthocyanidins_mg": 24.02,
+  "flavan3ols_mg": 3.87,
+  "flavones_mg": 0.65,
+  "flavonols_mg": 1.23,
+  "source": "USDA Flavonoid R3.3 NDB 97074 (Grapes, red, raw) + 99047 (Grapes, white or green, raw); borrowed: grapes, red or green → equal shares of red grapes and white or green grapes, raw",
+  "borrowed": true
  },
  "174833": {
   "anthocyanidins_mg": 35.59,
@@ -1540,7 +1624,7 @@
   "flavanones_mg": 0.78,
   "flavones_mg": 0,
   "flavonols_mg": 0.06,
-  "source": "USDA Flavonoid R3.3 NDB 14106 (Alcoholic beverage, wine, table, white); Phenol-Explorer tyrosols (Wine [White])",
+  "source": "USDA Flavonoid R3.3 NDB 14106 (Alcoholic beverage, wine, table, white); Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Wine [White])",
   "tyrosols_mg": 0.42
  },
  "175103": {
@@ -1550,6 +1634,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: mineral — no plant matter, so no polyphenols"
  },
  "175142": {
@@ -1559,6 +1644,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "175154": {
@@ -1568,6 +1654,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "175165": {
@@ -1577,6 +1664,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "175167": {
@@ -1586,6 +1674,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "175179": {
@@ -1595,11 +1684,16 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "175186": {
   "anthocyanidins_mg": 44.52,
   "source": "USDA Flavonoid R3.3 NDB 16014 (Beans, black, mature seeds, raw; reviewed: black turtle beans, mature seeds, raw → black beans, mature seeds, raw)"
+ },
+ "175189": {
+  "isoflavones_mg": 0.2,
+  "source": "Phenol-Explorer isoflavones as aglycones (Common bean [Others], whole, raw)"
  },
  "175193": {
   "anthocyanidins_mg": 6.68,
@@ -1613,7 +1707,8 @@
  "175202": {
   "flavan3ols_mg": 0.1,
   "flavonols_mg": 3.4,
-  "source": "USDA Flavonoid R3.3 NDB 16049 (Beans, white, mature seeds, raw)"
+  "source": "USDA Flavonoid R3.3 NDB 16049 (Beans, white, mature seeds, raw); Phenol-Explorer isoflavones as aglycones (Common bean [White], whole, raw)",
+  "isoflavones_mg": 0.5
  },
  "321360": {
   "flavanones_mg": 3.19,
@@ -1624,7 +1719,8 @@
  "332791": {
   "flavan3ols_mg": 0,
   "flavones_mg": 0.56,
-  "source": "USDA Flavonoid R3.3 NDB 09195 (Olives, pickled, canned or bottled, green; reviewed: green olives, stuffed → green olives, pickled)"
+  "source": "USDA Flavonoid R3.3 NDB 09195 (Olives, pickled, canned or bottled, green; reviewed: green olives, stuffed → green olives, pickled); olive-phenolics.json: green Manzanilla olives, stuffed (Spanish style) (Johnson 2018)",
+  "tyrosols_mg": 13.4
  },
  "333476": {
   "anthocyanidins_mg": 0,
@@ -1633,6 +1729,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "748236": {
@@ -1642,6 +1739,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "748967": {
@@ -1651,6 +1749,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "1104962": {
@@ -1715,6 +1814,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "2346394": {
@@ -1757,17 +1857,57 @@
   "flavonols_mg": 0.54,
   "source": "USDA Flavonoid R3.3 NDB 11531 (Tomatoes, red, ripe, canned, packed in tomato juice; reviewed: whole canned tomatoes → canned tomatoes packed in tomato juice)"
  },
+ "9000102": {
+  "isoflavones_mg": 10.83,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, milk)"
+ },
  "9000119": {
   "flavanones_mg": 0,
   "flavones_mg": 3.57,
   "flavonols_mg": 9.4,
   "source": "USDA Flavonoid R3.3 NDB 99115 (identical description)"
  },
+ "9000167": {
+  "anthocyanidins_mg": 63.32,
+  "flavones_mg": 0.46,
+  "flavonols_mg": 3.77,
+  "flavan3ols_mg": 11.71,
+  "flavanones_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 99327 (Raspberries, red, frozen) + 09318 (Strawberries, frozen, unsweetened) + 09054 (Blueberries, frozen, unsweetened) + 09042 (Blackberries, raw); borrowed: frozen mixed berries (strawberries, blueberries, blackberries, raspberries on the median labels) → equal shares of frozen strawberries, frozen blueberries, raw blackberries (no frozen record) and frozen red raspberries",
+  "borrowed": true
+ },
+ "81004063": {
+  "isoflavones_mg": 100.78,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tempe)"
+ },
+ "81006017": {
+  "flavones_mg": 0,
+  "flavonols_mg": 1.12,
+  "source": "USDA Flavonoid R3.3 NDB 11450 (Soybeans, green, raw); borrowed: edamame, frozen → soybeans, green, raw: the same immature soybean; freezing keeps the flavonoids; Phenol-Explorer isoflavones as aglycones (Soybean, edamame)",
+  "borrowed": true,
+  "isoflavones_mg": 25.21
+ },
  "81006249": {
   "anthocyanidins_mg": 0,
   "flavones_mg": 1.02,
   "flavonols_mg": 1.27,
   "source": "USDA Flavonoid R3.3 NDB 11951 (Peppers, sweet, yellow, raw)"
+ },
+ "81006263": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 1.03,
+  "flavonols_mg": 14.39,
+  "source": "USDA Flavonoid R3.3 NDB 11090 (Broccoli, raw); borrowed: broccoli florets, raw → broccoli, raw",
+  "borrowed": true
+ },
+ "81006308": {
+  "flavan3ols_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 1.61,
+  "source": "USDA Flavonoid R3.3 NDB 11246 (Leeks, (bulb and lower leaf-portion), raw); borrowed: leek, bulb and leaves, raw → leeks (bulb and lower leaf portion), raw",
+  "borrowed": true
  },
  "81007015": {
   "anthocyanidins_mg": 0.51,
@@ -1776,6 +1916,14 @@
   "flavones_mg": 0,
   "flavonols_mg": 5.47,
   "source": "USDA Flavonoid R3.3 NDB 09089 (Figs, raw)"
+ },
+ "81007037": {
+  "tyrosols_mg": 13.4,
+  "source": "olive-phenolics.json: green olives pickled in brine (Johnson 2018)"
+ },
+ "81007038": {
+  "tyrosols_mg": 2,
+  "source": "olive-phenolics.json: ripe black olives pickled in brine (Johnson 2018)"
  },
  "81007131": {
   "flavan3ols_mg": 1.42,
@@ -1804,6 +1952,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "81013054": {
@@ -1813,7 +1962,16 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "81017044": {
+  "isoflavones_mg": 45.97,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy paste, miso)"
+ },
+ "81017045": {
+  "isoflavones_mg": 45.97,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy paste, miso)"
  },
  "82011069": {
   "flavanones_mg": 0,
@@ -1826,9 +1984,33 @@
   "flavan3ols_mg": 2.2,
   "source": "USDA Flavonoid R3.3 NDB 99109 (Vinegar, wine, red; reviewed: red wine vinegar)"
  },
+ "82013032": {
+  "tyrosols_mg": 2,
+  "source": "olive-phenolics.json: black olives in brine (oxidised style) (Johnson 2018)"
+ },
+ "82013033": {
+  "tyrosols_mg": 13.4,
+  "source": "olive-phenolics.json: green olives in brine (Johnson 2018)"
+ },
+ "82013131": {
+  "tyrosols_mg": 13.4,
+  "source": "olive-phenolics.json: black Greek olives in oil (natural fermentation, kalamata) (Johnson 2018)"
+ },
+ "82019693": {
+  "isoflavones_mg": 50.95,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt)"
+ },
  "82020170": {
   "flavonols_mg": 4.2,
   "source": "USDA Flavonoid R3.3 NDB 11547 (Tomato products, canned, puree, without salt added)"
+ },
+ "82020906": {
+  "isoflavones_mg": 23.71,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
+ },
+ "82030181": {
+  "isoflavones_mg": 48.23,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, meat)"
  },
  "83120354": {
   "anthocyanidins_mg": 0,
@@ -1837,6 +2019,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "83130332": {
@@ -1858,6 +2041,17 @@
   "flavan3ols_mg": 3.52,
   "flavonols_mg": 1.26,
   "source": "USDA Flavonoid R3.3 NDB 09146 (Jujube, raw)"
+ },
+ "83140130": {
+  "flavanones_mg": 15.97,
+  "flavones_mg": 0.61,
+  "flavonols_mg": 0.54,
+  "source": "USDA Flavonoid R3.3 NDB 09150 (Lemons, raw, without peel); borrowed: lemon flesh weighed with peel and pips → lemons, raw, without peel, scaled by the record's energy against the flesh's (the share of flesh in the weighed mass; its water includes the peel's)",
+  "borrowed": true
+ },
+ "83140340": {
+  "tyrosols_mg": 13.4,
+  "source": "olive-phenolics.json: green olives in brine, drained (Johnson 2018)"
  },
  "84000091": {
   "anthocyanidins_mg": 0.81,
@@ -1902,6 +2096,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "84002408": {
@@ -1911,6 +2106,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "84002448": {
@@ -1920,6 +2116,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "84006099": {
@@ -1932,7 +2129,7 @@
  },
  "84006159": {
   "tyrosols_mg": 0,
-  "source": "Phenol-Explorer tyrosols (Rape seed, oil)"
+  "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Rape seed, oil)"
  },
  "84006328": {
   "flavones_mg": 0,
@@ -1944,6 +2141,17 @@
   "flavonols_mg": 10.7,
   "source": "USDA Flavonoid R3.3 NDB 11457 (Spinach, raw; reviewed: baby spinach → spinach, raw)"
  },
+ "84009176": {
+  "isoflavones_mg": 23.71,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
+ },
+ "84009190": {
+  "flavanones_mg": 3.19,
+  "flavones_mg": 0,
+  "flavonols_mg": 2.86,
+  "source": "USDA Flavonoid R3.3 NDB 99011 (Tomatoes, cherry, raw); borrowed: cherry tomatoes, raw → tomatoes, cherry, raw",
+  "borrowed": true
+ },
  "84009571": {
   "anthocyanidins_mg": 19.27,
   "flavan3ols_mg": 11.08,
@@ -1951,6 +2159,17 @@
   "flavones_mg": 0.17,
   "flavonols_mg": 1.57,
   "source": "USDA Flavonoid R3.3 NDB 14096 (Alcoholic beverage, wine, table, red)"
+ },
+ "85014119": {
+  "isoflavones_mg": 19.19,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu, fermented)"
+ },
+ "86000021": {
+  "flavanones_mg": 53.34,
+  "flavones_mg": 2.03,
+  "flavonols_mg": 1.79,
+  "source": "USDA Flavonoid R3.3 NDB 09150 (Lemons, raw, without peel); borrowed: lemons, raw → lemons, raw, without peel",
+  "borrowed": true
  },
  "86000040": {
   "anthocyanidins_mg": 75.02,
@@ -1962,6 +2181,14 @@
  "86000067": {
   "flavonols_mg": 15.38,
   "source": "USDA Flavonoid R3.3 NDB 20008 (Buckwheat)"
+ },
+ "86000251": {
+  "tyrosols_mg": 2,
+  "source": "olive-phenolics.json: black olives in brine (oxidised style) (Johnson 2018)"
+ },
+ "86000371": {
+  "tyrosols_mg": 13.4,
+  "source": "olive-phenolics.json: green olives, marinated (Johnson 2018)"
  },
  "86000880": {
   "anthocyanidins_mg": 0.05,
@@ -1988,6 +2215,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "87000098": {
@@ -1997,6 +2225,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "87000108": {
@@ -2006,6 +2235,7 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "87000109": {
@@ -2015,7 +2245,12 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "87006987": {
+  "isoflavones_mg": 50.95,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt)"
  },
  "88589646": {
   "flavones_mg": 0.36,
@@ -2037,6 +2272,25 @@
   "flavonols_mg": 47.19,
   "source": "USDA Flavonoid R3.3 NDB 99055 (identical description)"
  },
+ "91000344": {
+  "flavan3ols_mg": 0,
+  "flavones_mg": 0.03,
+  "flavonols_mg": 25.99,
+  "source": "USDA Flavonoid R3.3 NDB 11282 (Onions, raw); borrowed: yellow onion → onions, raw (the USDA onion is the yellow storage onion)",
+  "borrowed": true
+ },
+ "91004659": {
+  "tyrosols_mg": 27.5,
+  "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Olive, oil, extra virgin)"
+ },
+ "92006866": {
+  "isoflavones_mg": 23.71,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
+ },
+ "92008112": {
+  "tyrosols_mg": 27.5,
+  "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Olive, oil, extra virgin)"
+ },
  "94402918": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -2044,12 +2298,17 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
+  "isoflavones_mg": 0,
   "source": "Rule: mineral — no plant matter, so no polyphenols"
+ },
+ "95139627": {
+  "isoflavones_mg": 50.95,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt)"
  },
  "95295322": {
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 99395 (identical description)"
  },
- "_doc": "GENERATED by scripts/build-polyphenols.mjs — do not hand-edit. Polyphenol subclass contents (mg aglycone per 100 g) per USDA fdcId, merged into the nutrient vector and read by the inflammation score (src/core/fii.ts): anthocyanidins, flavan-3-ols, flavanones, flavones and flavonols from the USDA Flavonoid Database R3.3, tyrosols (olive phenolics) from Phenol-Explorer, and rule-based zeros for foods with no plant matter."
+ "_doc": "GENERATED by scripts/build-polyphenols.mjs — do not hand-edit. Polyphenol subclass contents (mg aglycone per 100 g) per USDA fdcId, merged into the nutrient vector and read by the inflammation score (src/core/fii.ts): anthocyanidins, flavan-3-ols, flavanones, flavones and flavonols from the USDA Flavonoid Database R3.3, tyrosols (olive phenolics) and isoflavones (soy foods, as aglycone equivalents) from Phenol-Explorer, and rule-based zeros for foods with no plant matter. An entry marked `borrowed` carries the R3.3 values of the same species in another form or state (src/data/flavonoid-borrow.json); every other entry is measured for the food itself."
 }

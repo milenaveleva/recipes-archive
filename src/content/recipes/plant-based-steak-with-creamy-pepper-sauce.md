@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 250 ml plant-based cooking cream
@@ -126,15 +126,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 853
-    energyKj: 3567
+    energyKcal: 854
+    energyKj: 3575
     protein_g: 19.6
-    fat_g: 75.5
+    fat_g: 75.1
     satFat_g: 9.4
     carbs_g: 28.9
     fiber_g: 8.4
     sugar_g: 10.7
-    sodium_mg: 996
+    sodium_mg: 995
     availableCarb_g: 20.5
   glycemic:
     gi: 18
@@ -151,15 +151,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.47
+    method: fii v7
+    aromaticAdjustment: -0.033
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.5
-    nr: 36.2
+    nrf: 27.6
+    nr: 38.3
     lim: 10.7
     penalties:
       satFat: 5.5
@@ -176,13 +176,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 131
+    vitE: 151
     copper: 82
     manganese: 79
     vitK: 38
     magnesium: 28
     phosphorus: 26
-    iron: 24
+    iron: 23
     potassium: 23
     vitB6: 20
     zinc: 20

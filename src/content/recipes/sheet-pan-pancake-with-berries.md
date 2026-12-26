@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g fresh strawberries, sliced
@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 383
-    energyKj: 1601
+    energyKj: 1602
     protein_g: 11.5
     fat_g: 13.8
     satFat_g: 3
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 37.2
+    nrf: 28.3
+    nr: 38.1
     lim: 9.8
     penalties:
       satFat: 3.9
@@ -156,12 +156,12 @@ nutrition:
   micronutrients:
     phosphorus: 25
     manganese: 22
+    vitE: 19
     calcium: 19
     magnesium: 17
     vitC: 16
     iron: 16
     selenium: 16
-    vitE: 15
     riboflavin: 14
     vitB12: 13
     choline: 12

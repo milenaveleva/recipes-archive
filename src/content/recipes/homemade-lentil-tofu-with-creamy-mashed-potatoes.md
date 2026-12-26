@@ -120,7 +120,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 250 ml oat milk, unsweetened
@@ -155,10 +155,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 566
-    energyKj: 2369
+    energyKj: 2370
     protein_g: 21.9
     fat_g: 16.4
-    satFat_g: 2.5
+    satFat_g: 2.6
     carbs_g: 85
     fiber_g: 11.9
     sugar_g: 7.7
@@ -179,15 +179,14 @@ nutrition:
     version: "2023"
     coverage: 0.91
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 43.2
+    nrf: 37.9
+    nr: 43.7
     lim: 5.8
     penalties:
       satFat: 2.5
@@ -216,8 +215,8 @@ nutrition:
     magnesium: 24
     zinc: 24
     folate: 22
+    vitE: 21
     niacin: 21
-    vitE: 18
     riboflavin: 18
     pantothenicAcid: 17
     vitB12: 12
@@ -262,7 +261,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

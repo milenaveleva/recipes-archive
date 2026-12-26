@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 6 g baking powder
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
+    energyKcal: 433
+    energyKj: 1811
     protein_g: 18.2
-    fat_g: 23.4
+    fat_g: 23.2
     satFat_g: 8
     carbs_g: 37.8
     fiber_g: 5.4
@@ -137,16 +137,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.04
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 36.9
-    lim: 18.1
+    nrf: 20
+    nr: 38.1
+    lim: 18
     penalties:
       satFat: 9.2
       freeSugar: 0
@@ -154,7 +154,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 38
       - name: "sheep's curd cheese"
         pct: 23
       - name: "extra virgin olive oil"
@@ -170,14 +170,14 @@ nutrition:
     zinc: 28
     calcium: 24
     vitB12: 22
+    vitE: 21
     vitK: 21
     thiamin: 21
     magnesium: 19
-    iron: 18
     niacin: 17
     pantothenicAcid: 17
     vitB6: 17
-    vitE: 16
+    iron: 17
     choline: 14
     vitA: 12
     folate: 12

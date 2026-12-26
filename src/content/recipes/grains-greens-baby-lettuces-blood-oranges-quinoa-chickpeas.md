@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp sherry vinegar
@@ -80,10 +80,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
+    energyKcal: 151
+    energyKj: 631
     protein_g: 3.2
-    fat_g: 9.4
+    fat_g: 9.3
     satFat_g: 1.3
     carbs_g: 14.5
     fiber_g: 2.1
@@ -105,14 +105,14 @@ nutrition:
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 41.9
+    nrf: 38.3
+    nr: 44.5
     lim: 6.1
     penalties:
       satFat: 5.6
@@ -132,7 +132,7 @@ nutrition:
     manganese: 23
     vitK: 19
     vitC: 16
-    vitE: 11
+    vitE: 15
     copper: 11
   processing:
     minimallyProcessedPct: 100

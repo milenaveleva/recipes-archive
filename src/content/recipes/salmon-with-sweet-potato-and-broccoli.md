@@ -46,7 +46,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 15
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground chilli
@@ -99,7 +99,7 @@ nutrition:
     energyKcal: 429
     energyKj: 1795
     protein_g: 25.7
-    fat_g: 25.8
+    fat_g: 25.7
     satFat_g: 8.6
     carbs_g: 24.6
     fiber_g: 3.6
@@ -123,12 +123,12 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 51
-    nr: 63.2
+    nrf: 51.4
+    nr: 63.6
     lim: 12.2
     penalties:
       satFat: 10.1
@@ -154,7 +154,7 @@ nutrition:
     vitA: 51
     pantothenicAcid: 47
     vitD: 44
-    vitE: 31
+    vitE: 33
     phosphorus: 28
     riboflavin: 27
     thiamin: 26

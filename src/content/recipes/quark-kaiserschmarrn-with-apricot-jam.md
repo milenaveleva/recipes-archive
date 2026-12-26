@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 23 g honey
@@ -109,10 +109,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2600
+    energyKcal: 622
+    energyKj: 2602
     protein_g: 27.2
-    fat_g: 28.1
+    fat_g: 28
     satFat_g: 11.3
     carbs_g: 67.5
     fiber_g: 2.9
@@ -134,14 +134,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.7
-    nr: 23.4
+    nrf: 4.5
+    nr: 24.2
     lim: 19.8
     penalties:
       satFat: 9.1
@@ -161,16 +161,16 @@ nutrition:
     selenium: 35
     choline: 23
     manganese: 21
+    vitE: 19
     riboflavin: 19
     magnesium: 17
     vitB12: 16
     copper: 15
-    vitE: 14
     pantothenicAcid: 14
     calcium: 14
-    iron: 12
     phosphorus: 12
     vitA: 11
+    iron: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 85.4
@@ -202,6 +202,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

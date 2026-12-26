@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
 nutrition:
@@ -54,7 +54,7 @@ nutrition:
     energyKcal: 87
     energyKj: 364
     protein_g: 0.8
-    fat_g: 2.5
+    fat_g: 2.4
     satFat_g: 0.3
     carbs_g: 16.7
     fiber_g: 1.6
@@ -76,14 +76,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 1.3
-    nr: 26.8
+    nrf: 2.5
+    nr: 28
     lim: 25.5
     penalties:
       satFat: 1.9
@@ -128,6 +128,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 300 g cherry tomatoes, halved
@@ -79,10 +79,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
+    energyKcal: 379
+    energyKj: 1587
     protein_g: 4.7
-    fat_g: 29.6
+    fat_g: 29.3
     satFat_g: 4
     carbs_g: 27.2
     fiber_g: 7
@@ -104,16 +104,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 31.5
-    lim: 17.4
+    nrf: 16.7
+    nr: 34
+    lim: 17.3
     penalties:
       satFat: 5.3
       freeSugar: 0
@@ -129,14 +129,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 26
+    vitE: 37
     vitC: 22
     vitK: 17
     copper: 13
-    iron: 11
     magnesium: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 53
+    minimallyProcessedPct: 53.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -166,6 +166,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

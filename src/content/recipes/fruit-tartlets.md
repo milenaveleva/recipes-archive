@@ -42,7 +42,7 @@ ingredients:
     note: chilled
     grams: 128
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp oat milk, unsweetened
@@ -150,15 +150,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
+    energyKcal: 287
+    energyKj: 1199
     protein_g: 4
-    fat_g: 15.3
+    fat_g: 15.2
     satFat_g: 2.1
     carbs_g: 34.5
     fiber_g: 3.6
     sugar_g: 13.5
-    sodium_mg: 14
+    sodium_mg: 13
     availableCarb_g: 30.8
   glycemic:
     gi: 64
@@ -175,18 +175,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 25.6
+    nrf: 18.7
+    nr: 28
     lim: 9.3
     penalties:
       satFat: 3.7
-      freeSugar: 5.4
+      freeSugar: 5.3
       sodium: 0.2
     coverage: 1
     energySources:
@@ -200,7 +200,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
-    vitE: 18
+    vitE: 25
     copper: 17
     vitC: 13
     vitK: 12

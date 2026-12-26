@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ⅔ cup gluten-free oat flour
@@ -114,7 +114,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ¼ cup raw honey
@@ -130,7 +130,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 243
-    energyKj: 1017
+    energyKj: 1018
     protein_g: 2.7
     fat_g: 8.6
     satFat_g: 1.2
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 15.7
-    lim: 25
+    nrf: -7.8
+    nr: 17.1
+    lim: 24.9
     penalties:
       satFat: 2.5
       freeSugar: 21.4
@@ -179,6 +179,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 38
+    vitE: 12
     phosphorus: 11
     copper: 11
     selenium: 10
@@ -209,6 +210,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

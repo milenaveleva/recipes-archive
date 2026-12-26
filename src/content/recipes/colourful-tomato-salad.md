@@ -63,15 +63,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1066
+    energyKcal: 256
+    energyKj: 1070
     protein_g: 1.8
-    fat_g: 18.6
+    fat_g: 18.4
     satFat_g: 2.6
     carbs_g: 22.1
     fiber_g: 2.1
@@ -93,24 +93,23 @@ nutrition:
     version: "2023"
     coverage: 0.19
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -13.7
-    nr: 37.4
-    lim: 51
+    nrf: -10
+    nr: 40.9
+    lim: 50.9
     penalties:
-      satFat: 5
-      freeSugar: 42.4
-      sodium: 3.6
+      satFat: 5.1
+      freeSugar: 42.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 65
       - name: "mixed tomatoes"
         pct: 18
       - name: "honey"
@@ -119,7 +118,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 43
-    vitE: 31
+    vitE: 41
     vitC: 13
     potassium: 12
     vitA: 10
@@ -152,12 +151,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

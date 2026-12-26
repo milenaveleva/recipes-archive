@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 g unsalted pistachios
@@ -69,14 +69,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 173
-    energyKj: 722
+    energyKj: 723
     protein_g: 2.3
-    fat_g: 14.3
+    fat_g: 14.2
     satFat_g: 4.4
     carbs_g: 9.2
     fiber_g: 1.8
     sugar_g: 5
-    sodium_mg: 7
+    sodium_mg: 6
     availableCarb_g: 7.5
   glycemic:
     gi: 47
@@ -93,14 +93,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 28.9
+    nrf: 12.2
+    nr: 30.2
     lim: 17.9
     penalties:
       satFat: 12.7
@@ -118,13 +118,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 28
+    vitE: 13
     manganese: 13
-    vitE: 11
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 39.9
-    ultraProcessedPct: 60.1
+    minimallyProcessedPct: 40
+    ultraProcessedPct: 60
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -151,6 +151,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

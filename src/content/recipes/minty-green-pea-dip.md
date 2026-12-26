@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: chilli flakes, to taste
@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 120
-    energyKj: 501
+    energyKj: 502
     protein_g: 6.5
     fat_g: 3.5
     satFat_g: 1
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.09
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 9
     band: excellent
-    nrf: 94.9
-    nr: 100.1
+    nrf: 95.6
+    nr: 100.8
     lim: 5.2
     penalties:
       satFat: 4.2

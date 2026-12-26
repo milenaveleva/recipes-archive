@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -120,9 +120,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 488
-    energyKj: 2041
+    energyKj: 2044
     protein_g: 17.5
-    fat_g: 17.8
+    fat_g: 17.7
     satFat_g: 4
     carbs_g: 71.2
     fiber_g: 9.7
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 8
     band: high
-    nrf: 72.7
-    nr: 80.8
+    nrf: 73.7
+    nr: 81.8
     lim: 8.1
     penalties:
       satFat: 4.1
@@ -173,16 +173,16 @@ nutrition:
     selenium: 119
     manganese: 117
     copper: 58
+    vitE: 37
     niacin: 37
     vitB6: 37
-    vitE: 32
     phosphorus: 29
     riboflavin: 28
     zinc: 28
     magnesium: 27
-    vitK: 25
     thiamin: 25
-    iron: 24
+    vitK: 24
+    iron: 23
     pantothenicAcid: 21
     folate: 20
     vitA: 16
@@ -219,6 +219,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

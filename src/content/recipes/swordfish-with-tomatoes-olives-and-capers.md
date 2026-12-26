@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -121,10 +121,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3014
+    energyKcal: 721
+    energyKj: 3017
     protein_g: 50.5
-    fat_g: 24.4
+    fat_g: 24.2
     satFat_g: 4
     carbs_g: 82.1
     fiber_g: 10.1
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 48.9
+    nrf: 41.8
+    nr: 49.8
     lim: 8
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "couscous"
@@ -174,8 +174,8 @@ nutrition:
     vitK: 156
     copper: 73
     manganese: 49
+    vitE: 48
     iron: 44
-    vitE: 41
     vitC: 38
     magnesium: 38
     potassium: 36
@@ -190,7 +190,7 @@ nutrition:
     calcium: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 86
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,6 +220,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

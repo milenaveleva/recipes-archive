@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 170 g honey
@@ -92,10 +92,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 917
+    energyKcal: 220
+    energyKj: 918
     protein_g: 4.5
-    fat_g: 16.2
+    fat_g: 16.1
     satFat_g: 4.2
     carbs_g: 17
     fiber_g: 3
@@ -117,14 +117,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 30.7
+    nrf: 14
+    nr: 32.1
     lim: 18.1
     penalties:
       satFat: 9.5
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "honey"
         pct: 16
       - name: "rolled oats"
@@ -142,8 +142,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 24
+    vitE: 22
     manganese: 21
-    vitE: 19
     magnesium: 17
   processing:
     minimallyProcessedPct: 100
@@ -172,6 +172,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

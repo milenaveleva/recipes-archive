@@ -101,7 +101,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 sprig rosemary, fresh
@@ -139,9 +139,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 618
-    energyKj: 2585
+    energyKj: 2587
     protein_g: 26.5
-    fat_g: 20.4
+    fat_g: 20.3
     satFat_g: 8.7
     carbs_g: 88.4
     fiber_g: 11.8
@@ -163,15 +163,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 43
+    nrf: 33.6
+    nr: 43.5
     lim: 9.9
     penalties:
       satFat: 7
@@ -204,9 +204,9 @@ nutrition:
     vitC: 26
     pantothenicAcid: 24
     iron: 21
+    vitE: 18
     folate: 18
     potassium: 18
-    vitE: 14
     vitK: 13
   processing:
     minimallyProcessedPct: 74.7
@@ -240,6 +240,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

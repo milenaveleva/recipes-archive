@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 150 g red kápia pepper
@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp sweet paprika
@@ -67,10 +67,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1286
+    energyKcal: 308
+    energyKj: 1290
     protein_g: 8.6
-    fat_g: 28.4
+    fat_g: 28.1
     satFat_g: 7.2
     carbs_g: 6.1
     fiber_g: 1
@@ -92,15 +92,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 44.1
+    nrf: 35.4
+    nr: 47.5
     lim: 12.1
     penalties:
       satFat: 11.7
@@ -116,7 +115,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 60
-    vitE: 27
+    vitE: 39
     vitK: 13
     vitA: 10
   processing:
@@ -145,12 +144,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

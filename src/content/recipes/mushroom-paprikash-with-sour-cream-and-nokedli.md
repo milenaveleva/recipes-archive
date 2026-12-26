@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 170 ml cold water, for the nokedli
@@ -148,10 +148,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 598
-    energyKj: 2502
+    energyKj: 2503
     protein_g: 23.8
-    fat_g: 21.9
-    satFat_g: 3.1
+    fat_g: 21.8
+    satFat_g: 3.2
     carbs_g: 80.9
     fiber_g: 13.5
     sugar_g: 7.8
@@ -172,15 +172,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 52
+    nrf: 49.3
+    nr: 52.4
     lim: 3.2
     penalties:
       satFat: 2.6
@@ -204,7 +204,7 @@ nutrition:
     niacin: 65
     vitK: 64
     pantothenicAcid: 52
-    vitE: 49
+    vitE: 51
     zinc: 48
     phosphorus: 47
     thiamin: 46
@@ -248,6 +248,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

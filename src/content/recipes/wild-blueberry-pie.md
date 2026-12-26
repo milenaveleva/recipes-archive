@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 156 g oat flour
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 840 g frozen wild blueberries
@@ -160,10 +160,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 691
-    energyKj: 2891
+    energyKcal: 692
+    energyKj: 2894
     protein_g: 6.8
-    fat_g: 21.8
+    fat_g: 21.6
     satFat_g: 3.1
     carbs_g: 123.2
     fiber_g: 10.3
@@ -185,17 +185,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.7
-    nr: 18.3
+    nrf: 0.5
+    nr: 19.5
     lim: 19
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 16.6
       sodium: 0.1
     coverage: 0.99
@@ -210,14 +210,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 267
+    vitE: 31
     selenium: 29
     copper: 29
     thiamin: 24
     zinc: 24
-    vitE: 22
     magnesium: 21
     phosphorus: 19
-    iron: 17
+    iron: 16
     niacin: 15
     vitB6: 12
   processing:
@@ -247,9 +247,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

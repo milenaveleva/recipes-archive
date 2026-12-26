@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ garlic clove, sliced
@@ -102,7 +102,7 @@ ingredients:
     note: for the dressing
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp apple cider vinegar
@@ -125,10 +125,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 704
+    energyKcal: 169
+    energyKj: 706
     protein_g: 7.3
-    fat_g: 13.4
+    fat_g: 13.3
     satFat_g: 3.9
     carbs_g: 5.7
     fiber_g: 1.9
@@ -150,16 +150,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 61.5
-    lim: 19.7
+    nrf: 44.3
+    nr: 64
+    lim: 19.6
     penalties:
       satFat: 11.7
       freeSugar: 0
@@ -178,11 +178,11 @@ nutrition:
     vitK: 36
     vitC: 27
     calcium: 17
+    vitE: 15
     vitA: 12
     phosphorus: 12
-    vitE: 10
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 61.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -210,6 +210,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

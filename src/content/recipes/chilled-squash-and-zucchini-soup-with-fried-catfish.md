@@ -116,7 +116,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 91.3
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: vegetable oil, for deep frying
@@ -135,15 +135,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2652
+    energyKcal: 635
+    energyKj: 2657
     protein_g: 23.3
-    fat_g: 41.3
+    fat_g: 41
     satFat_g: 6.9
     carbs_g: 45.5
     fiber_g: 5.3
     sugar_g: 10.3
-    sodium_mg: 1162
+    sodium_mg: 1161
     availableCarb_g: 40.2
   glycemic:
     gi: 45
@@ -162,13 +162,13 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
-    nr: 47.6
+    nrf: 35.7
+    nr: 49.3
     lim: 13.7
     penalties:
       satFat: 5.5
@@ -187,10 +187,10 @@ nutrition:
   micronutrients:
     vitB12: 98
     vitA: 73
+    vitE: 57
     vitC: 47
-    vitE: 45
-    vitK: 37
     vitB6: 37
+    vitK: 36
     riboflavin: 29
     niacin: 29
     pantothenicAcid: 29
@@ -204,7 +204,7 @@ nutrition:
     folate: 16
     choline: 16
     zinc: 14
-    iron: 13
+    iron: 12
     calcium: 10
   processing:
     minimallyProcessedPct: 97.2

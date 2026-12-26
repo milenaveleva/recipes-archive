@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 10 g dill, fresh
@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp smoked paprika
@@ -105,11 +105,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
+    energyKcal: 440
+    energyKj: 1840
     protein_g: 22
-    fat_g: 36.4
-    satFat_g: 8.5
+    fat_g: 36.1
+    satFat_g: 8.6
     carbs_g: 5.9
     fiber_g: 0.4
     sugar_g: 4.7
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.015
   balance:
     score: 3
     band: low
-    nrf: 20.7
-    nr: 32.2
+    nrf: 23.1
+    nr: 34.6
     lim: 11.5
     penalties:
       satFat: 9.7
@@ -159,17 +159,17 @@ nutrition:
     vitB12: 63
     riboflavin: 57
     choline: 46
+    vitE: 41
     pantothenicAcid: 32
-    vitE: 30
     phosphorus: 27
     vitA: 22
     zinc: 17
     vitB6: 16
     calcium: 13
-    iron: 13
-    vitK: 12
     folate: 12
+    iron: 12
     copper: 12
+    vitK: 11
     vitD: 10
   processing:
     minimallyProcessedPct: 100
@@ -202,6 +202,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

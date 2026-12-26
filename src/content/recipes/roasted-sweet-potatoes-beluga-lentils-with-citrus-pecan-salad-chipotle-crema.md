@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil
@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 oranges, peeled and roughly chopped
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3024
+    energyKcal: 724
+    energyKj: 3028
     protein_g: 21.4
-    fat_g: 38.7
+    fat_g: 38.5
     satFat_g: 6.7
     carbs_g: 83.8
     fiber_g: 19.8
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 51.1
-    nr: 56.7
+    nrf: 52.2
+    nr: 57.8
     lim: 5.6
     penalties:
       satFat: 4.6
@@ -169,11 +169,11 @@ nutrition:
     selenium: 59
     riboflavin: 56
     thiamin: 44
+    vitE: 41
     pantothenicAcid: 41
     vitK: 38
     vitB6: 37
     zinc: 33
-    vitE: 32
     magnesium: 30
     phosphorus: 27
     folate: 26

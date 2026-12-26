@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for the dish
@@ -97,7 +97,7 @@ ingredients:
     note: for the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 443
-    energyKj: 1853
+    energyKj: 1854
     protein_g: 19.7
-    fat_g: 24.3
+    fat_g: 24.2
     satFat_g: 10.5
     carbs_g: 36.8
     fiber_g: 4
@@ -159,13 +159,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 44.3
+    nrf: 28.7
+    nr: 44.9
     lim: 16.2
     penalties:
       satFat: 11.9
@@ -198,7 +198,7 @@ nutrition:
     thiamin: 19
     niacin: 19
     magnesium: 19
-    vitE: 15
+    vitE: 18
     vitC: 14
     iron: 14
     folate: 13
@@ -232,6 +232,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

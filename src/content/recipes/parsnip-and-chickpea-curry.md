@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -153,9 +153,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 633
-    energyKj: 2647
+    energyKj: 2648
     protein_g: 18.8
-    fat_g: 17.7
+    fat_g: 17.6
     satFat_g: 6.5
     carbs_g: 106.6
     fiber_g: 13.3
@@ -177,15 +177,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 39.4
+    nrf: 33.3
+    nr: 39.9
     lim: 6.7
     penalties:
       satFat: 5.1
@@ -196,7 +196,7 @@ nutrition:
       - name: "brown basmati rice"
         pct: 45
       - name: "chickpeas"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -215,13 +215,13 @@ nutrition:
     vitB6: 31
     zinc: 29
     selenium: 27
+    vitE: 26
     potassium: 25
     vitC: 24
-    vitE: 22
     riboflavin: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -252,6 +252,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

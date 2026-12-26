@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 80 g whole-wheat breadcrumbs
@@ -112,9 +112,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 514
-    energyKj: 2149
+    energyKj: 2151
     protein_g: 28.9
-    fat_g: 27.9
+    fat_g: 27.7
     satFat_g: 10.9
     carbs_g: 37.3
     fiber_g: 5.4
@@ -136,14 +136,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 36.1
+    nrf: 24
+    nr: 37.1
     lim: 13.1
     penalties:
       satFat: 10.6
@@ -156,15 +156,15 @@ nutrition:
       - name: "whole-wheat semolina"
         pct: 18
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 77
     selenium: 40
     copper: 29
+    vitE: 26
     vitK: 23
-    vitE: 21
     magnesium: 21
     thiamin: 20
     phosphorus: 19
@@ -210,6 +210,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

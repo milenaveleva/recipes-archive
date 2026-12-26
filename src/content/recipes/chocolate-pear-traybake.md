@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 180 ml oat milk, unsweetened
@@ -119,10 +119,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1562
+    energyKcal: 374
+    energyKj: 1565
     protein_g: 8.5
-    fat_g: 14.9
+    fat_g: 14.8
     satFat_g: 2.9
     carbs_g: 54.4
     fiber_g: 7.1
@@ -144,14 +144,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 30.3
+    nrf: 17.8
+    nr: 31.7
     lim: 13.9
     penalties:
       satFat: 3.8
@@ -172,9 +172,9 @@ nutrition:
     copper: 44
     phosphorus: 28
     selenium: 25
+    vitE: 20
     magnesium: 18
     zinc: 15
-    vitE: 14
     iron: 14
     thiamin: 13
     riboflavin: 12

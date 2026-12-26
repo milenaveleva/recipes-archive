@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 73 g brown rice flour
@@ -81,14 +81,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 667
-    energyKj: 2790
+    energyKj: 2793
     protein_g: 21.4
-    fat_g: 31
+    fat_g: 30.8
     satFat_g: 9.6
     carbs_g: 78.2
     fiber_g: 5.3
     sugar_g: 5.1
-    sodium_mg: 290
+    sodium_mg: 289
     availableCarb_g: 72.9
   glycemic:
     gi: 52
@@ -105,14 +105,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 24.8
+    nrf: 16.7
+    nr: 25.8
     lim: 9.1
     penalties:
       satFat: 7.2
@@ -129,8 +129,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 33
     manganese: 29
-    vitE: 25
     calcium: 22
     magnesium: 22
     selenium: 21

@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice (from ½ lemon)
@@ -87,7 +87,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 254
-    energyKj: 1063
+    energyKj: 1064
     protein_g: 10.5
     fat_g: 15.1
     satFat_g: 7.9
@@ -111,20 +111,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 63.9
+    nrf: 32.9
+    nr: 64.5
     lim: 31.6
     penalties:
-      satFat: 15.5
+      satFat: 15.4
       freeSugar: 0.1
-      sodium: 16.1
+      sodium: 16
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -179,6 +179,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

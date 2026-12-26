@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 376
-    energyKj: 1575
+    energyKcal: 377
+    energyKj: 1579
     protein_g: 36.9
-    fat_g: 24.3
+    fat_g: 24
     satFat_g: 3.8
     carbs_g: 1.1
     fiber_g: 0.1
     sugar_g: 0.4
-    sodium_mg: 709
+    sodium_mg: 708
     availableCarb_g: 1
   glycemic:
     gi: 10
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 41.7
+    nrf: 30.9
+    nr: 44.3
     lim: 13.5
     penalties:
       satFat: 5.1
@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole sea bass (about 400 g each)"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 48
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,7 +148,7 @@ nutrition:
     selenium: 133
     vitD: 50
     vitB6: 43
-    vitE: 31
+    vitE: 41
     phosphorus: 31
     pantothenicAcid: 24
     vitB12: 23
@@ -185,8 +185,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

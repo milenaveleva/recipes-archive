@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 250 g potatoes
@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice (1 lemon)
@@ -96,9 +96,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 514
-    energyKj: 2149
+    energyKj: 2150
     protein_g: 35.3
-    fat_g: 28.4
+    fat_g: 28.3
     satFat_g: 5.7
     carbs_g: 29.8
     fiber_g: 5.4
@@ -120,14 +120,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 48.8
-    nr: 55.7
+    nrf: 49.5
+    nr: 56.4
     lim: 6.9
     penalties:
       satFat: 5.6
@@ -152,7 +152,7 @@ nutrition:
     vitD: 66
     vitC: 58
     pantothenicAcid: 46
-    vitE: 40
+    vitE: 44
     phosphorus: 38
     thiamin: 34
     copper: 33
@@ -196,6 +196,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 250 g mozzarella
@@ -135,7 +135,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 919
-    energyKj: 3846
+    energyKj: 3847
     protein_g: 37.6
     fat_g: 42.4
     satFat_g: 16.1
@@ -159,15 +159,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.09
+    method: fii v7
+    aromaticAdjustment: -0.009
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 37.8
+    nrf: 26.2
+    nr: 38.1
     lim: 12
     penalties:
       satFat: 8.7
@@ -188,9 +188,9 @@ nutrition:
     copper: 71
     selenium: 65
     thiamin: 60
+    vitE: 56
     zinc: 56
     phosphorus: 55
-    vitE: 52
     magnesium: 49
     niacin: 47
     riboflavin: 46
@@ -202,7 +202,7 @@ nutrition:
     pantothenicAcid: 24
     folate: 23
     potassium: 20
-    vitK: 12
+    vitK: 11
   processing:
     minimallyProcessedPct: 69.1
     ultraProcessedPct: 0
@@ -233,6 +233,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

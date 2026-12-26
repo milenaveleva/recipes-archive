@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 40 ml orange juice
@@ -109,14 +109,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 29.3
+    nrf: 8.1
+    nr: 30.1
     lim: 22
     penalties:
       satFat: 11.9
@@ -136,8 +136,8 @@ nutrition:
     copper: 19
     manganese: 15
   processing:
-    minimallyProcessedPct: 50.7
-    ultraProcessedPct: 49.3
+    minimallyProcessedPct: 50.8
+    ultraProcessedPct: 49.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -165,6 +165,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

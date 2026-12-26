@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium red onion, chopped
@@ -162,15 +162,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 680
-    energyKj: 2845
+    energyKcal: 681
+    energyKj: 2850
     protein_g: 24.4
-    fat_g: 28.2
+    fat_g: 27.9
     satFat_g: 4.7
     carbs_g: 90
     fiber_g: 23.1
     sugar_g: 17.3
-    sodium_mg: 543
+    sodium_mg: 542
     availableCarb_g: 66.7
   glycemic:
     gi: 47
@@ -187,15 +187,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 57.5
+    nrf: 52.3
+    nr: 59.2
     lim: 6.9
     penalties:
       satFat: 3.4
@@ -215,12 +215,12 @@ nutrition:
     manganese: 105
     copper: 102
     vitK: 101
+    vitE: 57
     vitB6: 54
     folate: 53
     vitC: 50
-    vitE: 44
     thiamin: 44
-    iron: 40
+    iron: 39
     magnesium: 39
     potassium: 38
     niacin: 37

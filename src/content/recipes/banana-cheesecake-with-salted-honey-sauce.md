@@ -32,7 +32,7 @@ ingredients:
     note: 4 tbsp for the base, 2½ tbsp for the sauce
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 750 g quark (túró)
@@ -141,14 +141,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 544
-    energyKj: 2274
+    energyKj: 2276
     protein_g: 15.3
-    fat_g: 27.2
+    fat_g: 27.1
     satFat_g: 8.3
     carbs_g: 64.6
     fiber_g: 3.8
     sugar_g: 47.4
-    sodium_mg: 71
+    sodium_mg: 70
     availableCarb_g: 60.9
   glycemic:
     gi: 57
@@ -165,14 +165,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -1.7
-    nr: 20.3
+    nrf: -0.9
+    nr: 21.1
     lim: 22
     penalties:
       satFat: 7.6
@@ -189,10 +189,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 19
     manganese: 17
     vitB6: 16
     copper: 16
-    vitE: 15
     magnesium: 14
     selenium: 11
     riboflavin: 10

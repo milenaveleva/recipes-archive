@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 125 g mozzarella
@@ -148,9 +148,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1115
-    energyKj: 4664
+    energyKj: 4665
     protein_g: 79.7
-    fat_g: 62.1
+    fat_g: 62
     satFat_g: 34
     carbs_g: 70.4
     fiber_g: 18.4
@@ -172,15 +172,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.45
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
     score: 8
     band: high
-    nrf: 71.4
-    nr: 96.7
+    nrf: 71.6
+    nr: 96.9
     lim: 25.3
     penalties:
       satFat: 15.2
@@ -216,7 +216,7 @@ nutrition:
     thiamin: 65
     choline: 65
     iron: 59
-    vitE: 55
+    vitE: 58
     niacin: 51
     vitD: 11
   processing:
@@ -251,6 +251,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

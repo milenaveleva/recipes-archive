@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 115 g cheddar cheese, thinly sliced
@@ -105,9 +105,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 572
-    energyKj: 2393
+    energyKj: 2395
     protein_g: 21.1
-    fat_g: 34
+    fat_g: 33.9
     satFat_g: 10.5
     carbs_g: 48.6
     fiber_g: 8.4
@@ -129,20 +129,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 57.8
+    nrf: 38
+    nr: 58.4
     lim: 20.4
     penalties:
       satFat: 9.2
       freeSugar: 6
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "cheddar cheese"
@@ -154,8 +154,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 70
     copper: 69
-    vitE: 67
     selenium: 58
     manganese: 58
     vitA: 38
@@ -174,7 +174,7 @@ nutrition:
     pantothenicAcid: 16
     vitB12: 14
   processing:
-    minimallyProcessedPct: 28.6
+    minimallyProcessedPct: 28.7
     ultraProcessedPct: 6.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -204,6 +204,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

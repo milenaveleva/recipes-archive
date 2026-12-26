@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1000 g kabocha squash, cut into large pieces
@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cumin
@@ -183,15 +183,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2439
+    energyKcal: 584
+    energyKj: 2443
     protein_g: 19.1
-    fat_g: 27.7
+    fat_g: 27.5
     satFat_g: 9
     carbs_g: 76.5
     fiber_g: 12.4
     sugar_g: 22.5
-    sodium_mg: 429
+    sodium_mg: 428
     availableCarb_g: 64.1
   glycemic:
     gi: 51
@@ -210,13 +210,13 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 8
     band: high
-    nrf: 67.9
-    nr: 79
+    nrf: 69.2
+    nr: 80.3
     lim: 11.1
     penalties:
       satFat: 7.7
@@ -234,7 +234,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 118
-    vitE: 85
+    vitE: 93
     vitA: 70
     vitK: 46
     manganese: 31
@@ -243,7 +243,7 @@ nutrition:
     magnesium: 27
     copper: 27
     phosphorus: 24
-    iron: 20
+    iron: 19
     folate: 18
     zinc: 18
     selenium: 18

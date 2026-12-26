@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -102,15 +102,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2014
+    energyKcal: 482
+    energyKj: 2017
     protein_g: 19.5
-    fat_g: 18.7
+    fat_g: 18.5
     satFat_g: 4.3
     carbs_g: 65.7
     fiber_g: 10.2
     sugar_g: 4.9
-    sodium_mg: 182
+    sodium_mg: 181
     availableCarb_g: 55.4
   glycemic:
     gi: 48
@@ -127,15 +127,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 41.7
+    nrf: 36.7
+    nr: 43
     lim: 6.3
     penalties:
       satFat: 4.5
@@ -159,11 +159,11 @@ nutrition:
     niacin: 36
     phosphorus: 33
     zinc: 32
+    vitE: 31
     thiamin: 31
     iron: 28
     riboflavin: 27
     magnesium: 27
-    vitE: 24
     folate: 22
     pantothenicAcid: 21
     vitB6: 20
@@ -200,6 +200,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

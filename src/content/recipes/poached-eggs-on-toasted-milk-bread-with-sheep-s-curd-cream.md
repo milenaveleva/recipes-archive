@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -106,9 +106,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 663
-    energyKj: 2773
+    energyKj: 2776
     protein_g: 37
-    fat_g: 40.2
+    fat_g: 40.1
     satFat_g: 16.2
     carbs_g: 38.1
     fiber_g: 5.9
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 2
     band: poor
-    nrf: 14.7
-    nr: 40.3
+    nrf: 15.5
+    nr: 41
     lim: 25.6
     penalties:
       satFat: 12.2
@@ -163,12 +163,12 @@ nutrition:
     pantothenicAcid: 51
     choline: 49
     zinc: 46
+    vitE: 41
     vitK: 40
     vitB6: 40
     thiamin: 39
     calcium: 39
     copper: 37
-    vitE: 35
     vitA: 32
     niacin: 29
     folate: 28
@@ -177,7 +177,7 @@ nutrition:
     vitD: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.3
+    minimallyProcessedPct: 36.4
     ultraProcessedPct: 33.1
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -205,6 +205,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

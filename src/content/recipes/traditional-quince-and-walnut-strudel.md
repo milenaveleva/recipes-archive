@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 75 g honey
@@ -110,10 +110,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2344
+    energyKcal: 561
+    energyKj: 2347
     protein_g: 9.9
-    fat_g: 31.4
+    fat_g: 31.3
     satFat_g: 3.6
     carbs_g: 66.9
     fiber_g: 10.8
@@ -135,19 +135,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 26.2
+    nrf: 17
+    nr: 27.3
     lim: 10.2
     penalties:
       satFat: 3.2
       freeSugar: 4.7
-      sodium: 2.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -161,7 +161,7 @@ nutrition:
   micronutrients:
     copper: 74
     manganese: 74
-    vitE: 26
+    vitE: 32
     vitC: 22
     zinc: 17
     thiamin: 16

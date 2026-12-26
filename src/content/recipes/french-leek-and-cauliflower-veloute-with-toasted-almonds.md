@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 800 ml vegetable stock
@@ -103,10 +103,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1293
+    energyKcal: 310
+    energyKj: 1295
     protein_g: 8.1
-    fat_g: 21.4
+    fat_g: 21.3
     satFat_g: 2.6
     carbs_g: 25.9
     fiber_g: 6
@@ -128,16 +128,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.18
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 7
     band: high
-    nrf: 60.4
-    nr: 73.1
-    lim: 12.8
+    nrf: 61.9
+    nr: 74.7
+    lim: 12.7
     penalties:
       satFat: 4.2
       freeSugar: 0.3
@@ -155,15 +155,15 @@ nutrition:
   micronutrients:
     vitC: 66
     vitK: 62
-    vitE: 47
+    vitE: 52
     manganese: 42
     copper: 38
     vitB6: 29
     folate: 26
     riboflavin: 19
-    iron: 19
     magnesium: 19
     pantothenicAcid: 18
+    iron: 18
     thiamin: 14
     potassium: 14
     vitA: 13
@@ -172,7 +172,7 @@ nutrition:
     niacin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.6
     ultraProcessedPct: 18.4
     band: minimally-processed
     method: NOVA (energy-weighted)

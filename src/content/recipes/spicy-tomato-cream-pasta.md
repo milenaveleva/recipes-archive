@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 30 g parmesan, grated
@@ -116,7 +116,7 @@ nutrition:
     energyKcal: 585
     energyKj: 2449
     protein_g: 20.1
-    fat_g: 28.9
+    fat_g: 28.8
     satFat_g: 5.9
     carbs_g: 68.4
     fiber_g: 9.4
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 38.9
+    nrf: 30.9
+    nr: 39.1
     lim: 8.2
     penalties:
       satFat: 5.1
@@ -166,7 +166,7 @@ nutrition:
     selenium: 123
     manganese: 116
     copper: 63
-    vitE: 45
+    vitE: 46
     vitK: 41
     niacin: 36
     phosphorus: 33
@@ -211,6 +211,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp potato starch
@@ -58,10 +58,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1160
+    energyKcal: 278
+    energyKj: 1162
     protein_g: 7
-    fat_g: 9.3
+    fat_g: 9.2
     satFat_g: 1.5
     carbs_g: 42.5
     fiber_g: 5.3
@@ -83,14 +83,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.2
-    nr: 41.2
+    nrf: 39.5
+    nr: 42.5
     lim: 3
     penalties:
       satFat: 2.6
@@ -115,6 +115,7 @@ nutrition:
     potassium: 15
     thiamin: 14
     magnesium: 14
+    vitE: 13
     phosphorus: 13
     selenium: 13
     iron: 12

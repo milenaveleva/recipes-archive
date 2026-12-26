@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp extra virgin olive oil
@@ -125,7 +125,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 3.8
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 ml water, for the pickling liquid
@@ -228,10 +228,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1178
+    energyKcal: 282
+    energyKj: 1179
     protein_g: 10
-    fat_g: 13.9
+    fat_g: 13.8
     satFat_g: 2
     carbs_g: 32.1
     fiber_g: 6.9
@@ -253,20 +253,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 69.3
-    nr: 88.3
+    nrf: 70.5
+    nr: 89.5
     lim: 19
     penalties:
       satFat: 3.6
       freeSugar: 1.5
-      sodium: 13.9
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -281,7 +281,7 @@ nutrition:
     vitC: 108
     copper: 42
     manganese: 36
-    vitE: 26
+    vitE: 30
     vitK: 24
     vitB6: 24
     potassium: 22

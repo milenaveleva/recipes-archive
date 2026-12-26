@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -140,9 +140,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 659
-    energyKj: 2757
+    energyKj: 2759
     protein_g: 24.8
-    fat_g: 24.5
+    fat_g: 24.4
     satFat_g: 4.5
     carbs_g: 94.9
     fiber_g: 14.7
@@ -164,20 +164,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 47.1
+    nrf: 40.9
+    nr: 48.1
     lim: 7.2
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -192,7 +192,7 @@ nutrition:
     manganese: 129
     copper: 104
     niacin: 47
-    vitK: 46
+    vitK: 45
     magnesium: 45
     zinc: 43
     phosphorus: 42
@@ -201,9 +201,9 @@ nutrition:
     potassium: 37
     thiamin: 34
     folate: 28
+    vitE: 27
     pantothenicAcid: 25
     calcium: 22
-    vitE: 20
     riboflavin: 20
     selenium: 20
     vitB6: 15

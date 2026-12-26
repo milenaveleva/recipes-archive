@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp rapeseed oil, for the pan
@@ -84,7 +84,7 @@ nutrition:
     energyKcal: 367
     energyKj: 1534
     protein_g: 14.7
-    fat_g: 10.2
+    fat_g: 10.1
     satFat_g: 2.5
     carbs_g: 54
     fiber_g: 6.6
@@ -108,12 +108,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 36.3
+    nrf: 30.8
+    nr: 36.6
     lim: 5.8
     penalties:
       satFat: 3.4
@@ -144,8 +144,8 @@ nutrition:
     pantothenicAcid: 15
     calcium: 15
     vitB12: 13
+    vitE: 12
     vitB6: 12
-    vitE: 11
   processing:
     minimallyProcessedPct: 89.1
     ultraProcessedPct: 10.9

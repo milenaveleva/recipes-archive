@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp mustard
@@ -95,10 +95,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 321
-    energyKj: 1342
+    energyKj: 1344
     protein_g: 6.5
-    fat_g: 31.4
-    satFat_g: 5
+    fat_g: 31.2
+    satFat_g: 5.1
     carbs_g: 5.8
     fiber_g: 1.6
     sugar_g: 2.4
@@ -119,15 +119,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 40.6
+    nrf: 30.8
+    nr: 42.6
     lim: 11.8
     penalties:
       satFat: 7.9
@@ -145,14 +145,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
+    vitE: 50
     vitK: 49
-    vitE: 43
     copper: 29
     vitC: 24
     magnesium: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 61.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,6 +180,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

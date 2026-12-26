@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -70,7 +70,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 100
-    energyKj: 417
+    energyKj: 418
     protein_g: 4.3
     fat_g: 7.4
     satFat_g: 3.2
@@ -96,22 +96,22 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 59.6
+    nrf: 41.5
+    nr: 61.2
     lim: 19.8
     penalties:
       satFat: 16.1
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "bocconcini"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 30
       - name: "cherry tomatoes"
@@ -122,7 +122,7 @@ nutrition:
     vitC: 18
     vitB12: 14
   processing:
-    minimallyProcessedPct: 48.4
+    minimallyProcessedPct: 48.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -151,6 +151,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

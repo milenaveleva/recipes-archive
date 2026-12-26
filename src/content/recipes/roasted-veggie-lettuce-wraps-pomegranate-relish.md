@@ -154,15 +154,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 797
-    energyKj: 3334
+    energyKcal: 798
+    energyKj: 3337
     protein_g: 27.6
-    fat_g: 32.2
+    fat_g: 32
     satFat_g: 5.1
     carbs_g: 120.9
     fiber_g: 30.2
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.44
+    method: fii v7
+    aromaticAdjustment: -0.03
   balance:
     score: 9
     band: excellent
-    nrf: 95.2
-    nr: 99.7
+    nrf: 96
+    nr: 100.5
     lim: 4.5
     penalties:
       satFat: 3.2
@@ -209,7 +209,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 321
+    vitK: 320
     vitC: 255
     manganese: 193
     copper: 146
@@ -218,10 +218,10 @@ nutrition:
     pantothenicAcid: 83
     potassium: 80
     vitB6: 77
-    iron: 73
+    iron: 72
     phosphorus: 68
+    vitE: 56
     vitA: 54
-    vitE: 49
     zinc: 49
     riboflavin: 45
     niacin: 41
@@ -262,6 +262,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

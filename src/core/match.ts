@@ -58,7 +58,7 @@ const STOP = new Set([
   'fresh', 'frozen', 'dried', 'raw', 'cooked', 'boiled', 'roasted', 'ground',
   'large', 'medium', 'small', 'chopped', 'minced', 'sliced', 'diced',
   'grated', 'crushed', 'peeled', 'rinsed', 'drained', 'finely', 'roughly',
-  'ripe', 'organic', 'extra', 'virgin', 'for', 'into', 'cut', 'pieces',
+  'ripe', 'organic', 'extra', 'for', 'into', 'cut', 'pieces',
   'shelled', 'thawed', 'shredded', 'skinless', 'boneless', 'pitted', 'seeded',
   'halved', 'quartered', 'softened', 'melted', 'beaten', 'packed', 'freshly',
   'trimmed', 'cubed', 'crumbled', 'blanched', 'steamed', 'cooled', 'divided',
@@ -70,8 +70,9 @@ const STOP = new Set([
 // still resolves to the base food ("Onions, raw") at full confidence instead of dropping
 // to the relaxed pass. searchFoods retries requiring only the non-optional tokens.
 // "unsweetened" and "plain" are the same kind of descriptor: most plain foods (gelatin, nuts,
-// chestnut purée) never say it.
-const OPTIONAL = new Set(['whole', 'unsweetened', 'plain']);
+// chestnut purée) never say it. "virgin" is identity for olive oil (an extra virgin oil keeps
+// the olive phenolics that refining strips), yet most virgin oils are named without it.
+const OPTIONAL = new Set(['whole', 'unsweetened', 'plain', 'virgin']);
 // NB: words that distinguish one food from another (e.g. "smoked", "toasted",
 // colours, "sweet") are NOT stopwords — they are identity, and under the
 // all-tokens-required rule they correctly steer "smoked salmon" to the smoked

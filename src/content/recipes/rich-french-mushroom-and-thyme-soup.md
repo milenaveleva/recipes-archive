@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 4 sprigs thyme, fresh
@@ -149,10 +149,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1370
+    energyKcal: 328
+    energyKj: 1372
     protein_g: 10.1
-    fat_g: 13.4
+    fat_g: 13.3
     satFat_g: 1.8
     carbs_g: 44.6
     fiber_g: 4.8
@@ -174,16 +174,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.018
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 37.7
-    lim: 15.8
+    nrf: 23.7
+    nr: 39.5
+    lim: 15.7
     penalties:
       satFat: 2.8
       freeSugar: 0.4
@@ -193,7 +193,7 @@ nutrition:
       - name: "whole-wheat baguette"
         pct: 46
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "cremini mushrooms"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,16 +208,16 @@ nutrition:
     pantothenicAcid: 39
     folate: 30
     phosphorus: 23
+    vitE: 22
     vitB6: 22
     zinc: 22
     potassium: 19
-    vitE: 16
     manganese: 15
     magnesium: 14
     vitC: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 48.9
+    minimallyProcessedPct: 49
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

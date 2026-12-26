@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: grilled
   - raw: 150 g ricotta
@@ -78,10 +78,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
+    energyKcal: 408
+    energyKj: 1706
     protein_g: 11.2
-    fat_g: 19.4
+    fat_g: 19.3
     satFat_g: 6.5
     carbs_g: 49.3
     fiber_g: 4
@@ -103,18 +103,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 40.2
-    lim: 20.7
+    nrf: 20
+    nr: 41.4
+    lim: 21.4
     penalties:
       satFat: 8
-      freeSugar: 9.8
+      freeSugar: 10.6
       sodium: 2.8
     coverage: 1
     energySources:
@@ -131,8 +131,8 @@ nutrition:
     vitC: 49
     selenium: 28
     vitB12: 27
+    vitE: 24
     riboflavin: 24
-    vitE: 19
     calcium: 18
     phosphorus: 18
     copper: 17
@@ -174,6 +174,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

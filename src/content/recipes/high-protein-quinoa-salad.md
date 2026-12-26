@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -124,15 +124,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2907
+    energyKcal: 696
+    energyKj: 2910
     protein_g: 19.3
-    fat_g: 43.6
+    fat_g: 43.4
     satFat_g: 4.7
     carbs_g: 65.5
     fiber_g: 12
     sugar_g: 7.9
-    sodium_mg: 504
+    sodium_mg: 503
     availableCarb_g: 53.4
   glycemic:
     gi: 48
@@ -151,18 +151,18 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 39.8
+    nrf: 34.1
+    nr: 40.8
     lim: 6.6
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -181,9 +181,9 @@ nutrition:
     thiamin: 45
     phosphorus: 42
     zinc: 42
+    vitE: 39
     vitC: 36
     vitB6: 33
-    vitE: 32
     iron: 32
     riboflavin: 31
     pantothenicAcid: 23

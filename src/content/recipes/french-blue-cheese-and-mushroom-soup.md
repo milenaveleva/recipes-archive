@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 sprigs thyme, fresh
@@ -131,9 +131,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 464
-    energyKj: 1941
+    energyKj: 1943
     protein_g: 16.1
-    fat_g: 26.6
+    fat_g: 26.5
     satFat_g: 6.2
     carbs_g: 43.3
     fiber_g: 4.7
@@ -155,15 +155,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.18
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 32
+    nrf: 15.8
+    nr: 32.8
     lim: 17.1
     penalties:
       satFat: 6.7
@@ -175,7 +175,7 @@ nutrition:
         pct: 32
       - name: "blue cheese"
         pct: 15
-      - name: "walnuts"
+      - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -190,7 +190,7 @@ nutrition:
     phosphorus: 31
     zinc: 30
     manganese: 30
-    vitE: 24
+    vitE: 28
     vitB6: 24
     potassium: 19
     magnesium: 18
@@ -199,7 +199,7 @@ nutrition:
     vitA: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 38.6
+    minimallyProcessedPct: 38.7
     ultraProcessedPct: 12.3
     band: moderately-processed
     method: NOVA (energy-weighted)

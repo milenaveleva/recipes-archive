@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 ml honey
@@ -116,14 +116,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 692
-    energyKj: 2894
+    energyKj: 2897
     protein_g: 19.9
-    fat_g: 49.6
+    fat_g: 49.4
     satFat_g: 11
     carbs_g: 51.4
     fiber_g: 12.9
     sugar_g: 18.8
-    sodium_mg: 7
+    sodium_mg: 6
     availableCarb_g: 38.5
   glycemic:
     gi: 52
@@ -142,12 +142,12 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 41.7
+    nrf: 29.9
+    nr: 42.5
     lim: 12.5
     penalties:
       satFat: 8
@@ -158,7 +158,7 @@ nutrition:
       - name: "raw almonds"
         pct: 29
       - name: "pumpkin seeds"
-        pct: 18
+        pct: 17
       - name: "rolled oats"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
   micronutrients:
     manganese: 145
     copper: 107
-    vitE: 75
+    vitE: 81
     magnesium: 69
     phosphorus: 41
     zinc: 38
@@ -206,6 +206,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

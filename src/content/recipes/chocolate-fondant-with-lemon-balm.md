@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the moulds
@@ -41,7 +41,7 @@ ingredients:
     note: for greasing the moulds
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -81,15 +81,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1896
+    energyKcal: 454
+    energyKj: 1899
     protein_g: 8.7
-    fat_g: 28.9
+    fat_g: 28.7
     satFat_g: 9.3
     carbs_g: 41.5
     fiber_g: 4.3
     sugar_g: 26.7
-    sodium_mg: 61
+    sodium_mg: 60
     availableCarb_g: 37.2
   glycemic:
     gi: 58
@@ -106,14 +106,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 2.4
-    nr: 25
+    nrf: 4
+    nr: 26.5
     lim: 22.6
     penalties:
       satFat: 10.3
@@ -133,9 +133,9 @@ nutrition:
     copper: 60
     manganese: 43
     selenium: 30
-    iron: 26
+    vitE: 25
+    iron: 25
     magnesium: 19
-    vitE: 18
     choline: 17
     riboflavin: 16
     phosphorus: 16
@@ -143,8 +143,8 @@ nutrition:
     vitB12: 14
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 67
-    ultraProcessedPct: 33
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 32.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,6 +171,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

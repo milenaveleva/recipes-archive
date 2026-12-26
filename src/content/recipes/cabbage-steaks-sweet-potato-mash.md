@@ -128,20 +128,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 523
-    energyKj: 2187
+    energyKj: 2190
     protein_g: 10.9
-    fat_g: 31.1
+    fat_g: 31
     satFat_g: 3.9
     carbs_g: 58.9
     fiber_g: 13.5
     sugar_g: 22.9
-    sodium_mg: 170
+    sodium_mg: 169
     availableCarb_g: 45.4
   glycemic:
     gi: 44
@@ -158,15 +158,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 75.3
-    nr: 80.9
+    nrf: 76.5
+    nr: 82
     lim: 5.5
     penalties:
       satFat: 3.7
@@ -189,10 +188,10 @@ nutrition:
     vitA: 81
     copper: 72
     vitB6: 53
+    vitE: 31
     magnesium: 31
     iron: 26
     potassium: 26
-    vitE: 24
     riboflavin: 23
     pantothenicAcid: 23
     zinc: 23
@@ -244,7 +243,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 ml balsamic vinegar
@@ -102,10 +102,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2804
+    energyKcal: 671
+    energyKj: 2807
     protein_g: 18.6
-    fat_g: 31.9
+    fat_g: 31.8
     satFat_g: 8.8
     carbs_g: 83.2
     fiber_g: 10.5
@@ -127,19 +127,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.2
-    nr: 28
+    nrf: 19
+    nr: 28.7
     lim: 9.7
     penalties:
       satFat: 6.6
       freeSugar: 1.3
-      sodium: 1.9
+      sodium: 1.8
     coverage: 0.91
     energySources:
       - name: "pearl barley"
@@ -155,11 +155,11 @@ nutrition:
     copper: 93
     manganese: 67
     niacin: 43
+    vitE: 28
     vitB6: 28
     phosphorus: 27
     selenium: 27
     zinc: 25
-    vitE: 23
     magnesium: 23
     thiamin: 17
     riboflavin: 16
@@ -203,6 +203,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

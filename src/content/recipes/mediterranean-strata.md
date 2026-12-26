@@ -119,7 +119,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp dried oregano
@@ -143,9 +143,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 427
-    energyKj: 1785
+    energyKj: 1786
     protein_g: 21.9
-    fat_g: 25.2
+    fat_g: 25.1
     satFat_g: 10.1
     carbs_g: 28.7
     fiber_g: 5
@@ -167,15 +167,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.2
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 43.7
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 44.2
     lim: 23.7
     penalties:
       satFat: 11.9
@@ -205,15 +205,14 @@ nutrition:
     vitB6: 23
     iron: 23
     copper: 23
+    vitE: 21
     vitA: 20
-    vitE: 18
     niacin: 16
     vitC: 15
     folate: 15
     magnesium: 15
-    vitK: 10
   processing:
-    minimallyProcessedPct: 31.2
+    minimallyProcessedPct: 31.3
     ultraProcessedPct: 30.9
     band: highly-processed
     method: NOVA (energy-weighted)

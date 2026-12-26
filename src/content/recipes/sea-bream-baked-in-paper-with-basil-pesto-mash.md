@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 500 g floury potatoes
@@ -101,16 +101,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3238
+    energyKcal: 775
+    energyKj: 3243
     protein_g: 41.1
-    fat_g: 46.9
-    satFat_g: 9.3
+    fat_g: 46.6
+    satFat_g: 9.4
     carbs_g: 49.8
     fiber_g: 6.7
     sugar_g: 4.1
@@ -131,14 +131,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 43.1
+    nrf: 37.6
+    nr: 44.8
     lim: 7.2
     penalties:
       satFat: 6
@@ -156,9 +156,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 143
+    vitE: 77
     niacin: 77
     vitB6: 76
-    vitE: 63
     copper: 55
     vitK: 52
     vitC: 43
@@ -168,7 +168,7 @@ nutrition:
     thiamin: 34
     manganese: 32
     calcium: 22
-    iron: 20
+    iron: 19
     pantothenicAcid: 18
     zinc: 17
     vitD: 16

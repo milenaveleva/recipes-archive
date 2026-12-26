@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -69,10 +69,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1186
+    energyKcal: 284
+    energyKj: 1190
     protein_g: 4.3
-    fat_g: 29.1
+    fat_g: 28.9
     satFat_g: 4.8
     carbs_g: 2.4
     fiber_g: 0.9
@@ -94,15 +94,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
-    score: 2
-    band: poor
-    nrf: 17.1
-    nr: 27.7
+    score: 3
+    band: low
+    nrf: 20.9
+    nr: 31.4
     lim: 10.6
     penalties:
       satFat: 8.5
@@ -111,7 +111,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 68
+        pct: 69
       - name: "shelled walnuts"
         pct: 19
       - name: "Parmesan cheese"
@@ -120,12 +120,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 148
-    vitE: 22
+    vitE: 34
     vitC: 17
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -157,6 +157,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 121.5
     milliliters: 133.0812
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp peppermint extract, divided
@@ -90,9 +90,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 250
-    energyKj: 1045
+    energyKj: 1046
     protein_g: 2.8
-    fat_g: 14.5
+    fat_g: 14.4
     satFat_g: 5.9
     carbs_g: 28.9
     fiber_g: 2.8
@@ -114,14 +114,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.7
-    nr: 22.1
+    nrf: -2.5
+    nr: 23.3
     lim: 25.8
     penalties:
       satFat: 11.8
@@ -141,10 +141,11 @@ nutrition:
     manganese: 23
     copper: 17
     magnesium: 14
+    vitE: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 51.7
-    ultraProcessedPct: 48.3
+    minimallyProcessedPct: 51.8
+    ultraProcessedPct: 48.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,6 +172,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -73,7 +73,7 @@ ingredients:
     note: 3¾ tbsp for the dough, 4½ tbsp for the filling
     grams: 112
     milliliters: 121.99109999999999
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp ground cinnamon
@@ -105,9 +105,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 242
-    energyKj: 1010
+    energyKj: 1012
     protein_g: 5.8
-    fat_g: 10.4
+    fat_g: 10.3
     satFat_g: 1.5
     carbs_g: 33.2
     fiber_g: 3.7
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.9
-    nr: 25.3
-    lim: 9.4
+    nrf: 17.4
+    nr: 26.8
+    lim: 9.3
     penalties:
       satFat: 3.2
       freeSugar: 5.9
@@ -154,7 +154,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 24
-    vitE: 10
+    vitE: 14
     magnesium: 10
     copper: 10
   processing:

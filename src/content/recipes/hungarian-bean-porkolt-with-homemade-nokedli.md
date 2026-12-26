@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sweet paprika
@@ -140,14 +140,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 601
-    energyKj: 2515
+    energyKj: 2516
     protein_g: 28.4
-    fat_g: 12.6
+    fat_g: 12.5
     satFat_g: 2.3
     carbs_g: 96.6
     fiber_g: 24.5
     sugar_g: 7.6
-    sodium_mg: 49
+    sodium_mg: 48
     availableCarb_g: 72.1
   glycemic:
     gi: 56
@@ -164,20 +164,20 @@ nutrition:
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 56.4
-    nr: 58.9
+    nrf: 57
+    nr: 59.4
     lim: 2.5
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.3
     coverage: 0.92
     energySources:
       - name: "whole-wheat flour"
@@ -202,9 +202,9 @@ nutrition:
     vitB6: 32
     niacin: 31
     riboflavin: 27
+    vitE: 25
     potassium: 25
     pantothenicAcid: 23
-    vitE: 21
     vitA: 16
     choline: 16
     vitK: 12

@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -122,10 +122,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1253
+    energyKcal: 300
+    energyKj: 1255
     protein_g: 26
-    fat_g: 11.1
+    fat_g: 11
     satFat_g: 1.6
     carbs_g: 25.1
     fiber_g: 3.2
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 47.2
+    nrf: 38.6
+    nr: 48.8
     lim: 10.2
     penalties:
       satFat: 2.7
@@ -173,13 +173,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 75
+    vitE: 21
     potassium: 17
-    vitE: 15
     vitC: 13
     magnesium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,6 +210,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

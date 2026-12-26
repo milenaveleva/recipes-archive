@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sherry vinegar
@@ -76,15 +76,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1961
+    energyKcal: 470
+    energyKj: 1966
     protein_g: 7.9
-    fat_g: 42.6
-    satFat_g: 6.5
+    fat_g: 42.3
+    satFat_g: 6.6
     carbs_g: 19.1
     fiber_g: 2.3
     sugar_g: 5.8
-    sodium_mg: 11
+    sodium_mg: 10
     availableCarb_g: 16.7
   glycemic:
     gi: 20
@@ -101,15 +101,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 27.1
+    score: 3
+    band: low
+    nrf: 22.8
+    nr: 29.9
     lim: 7.1
     penalties:
       satFat: 7
@@ -128,14 +128,14 @@ nutrition:
   micronutrients:
     copper: 97
     vitK: 54
+    vitE: 43
     manganese: 34
     magnesium: 32
-    vitE: 28
     zinc: 23
     phosphorus: 21
     thiamin: 18
     pantothenicAcid: 18
-    iron: 18
+    iron: 17
     vitB6: 15
     selenium: 14
     potassium: 12
@@ -170,6 +170,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

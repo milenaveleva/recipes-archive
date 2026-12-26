@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -132,7 +132,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 470
-    energyKj: 1964
+    energyKj: 1965
     protein_g: 19.7
     fat_g: 8.1
     satFat_g: 1.2
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.33
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    nr: 55
+    nrf: 52.2
+    nr: 55.3
     lim: 3.1
     penalties:
       satFat: 1.3
@@ -174,9 +174,9 @@ nutrition:
     energySources:
       - name: "whole-wheat pasta"
         pct: 60
-      - name: "silken tofu"
-        pct: 11
       - name: "sweet potato"
+        pct: 10
+      - name: "silken tofu"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -198,7 +198,7 @@ nutrition:
     potassium: 20
     riboflavin: 18
     vitK: 16
-    vitE: 11
+    vitE: 12
   processing:
     minimallyProcessedPct: 86.5
     ultraProcessedPct: 0

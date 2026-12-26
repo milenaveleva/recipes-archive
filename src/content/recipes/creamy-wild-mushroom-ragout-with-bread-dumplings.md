@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 300 ml plant-based cooking cream
@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 whole-wheat bread rolls
@@ -196,15 +196,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2081
+    energyKcal: 498
+    energyKj: 2085
     protein_g: 12.5
-    fat_g: 37.7
+    fat_g: 37.5
     satFat_g: 5.3
     carbs_g: 30.8
     fiber_g: 4.2
     sugar_g: 7.9
-    sodium_mg: 206
+    sodium_mg: 205
     availableCarb_g: 26.6
   glycemic:
     gi: 45
@@ -223,22 +223,22 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 36.2
-    lim: 7.6
+    nrf: 30.1
+    nr: 38.1
+    lim: 8
     penalties:
       satFat: 5.3
-      freeSugar: 0.5
+      freeSugar: 0.8
       sodium: 1.8
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "plant-based cooking cream"
         pct: 29
       - name: "whole-wheat bread rolls"
@@ -247,11 +247,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 78
-    vitE: 64
+    vitE: 74
     selenium: 59
     riboflavin: 47
     pantothenicAcid: 44
-    vitK: 29
+    vitK: 28
     niacin: 27
     phosphorus: 21
     manganese: 21
@@ -266,8 +266,8 @@ nutrition:
     vitA: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 28.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

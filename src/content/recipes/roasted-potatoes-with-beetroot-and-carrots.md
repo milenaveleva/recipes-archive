@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 sprigs rosemary, fresh
@@ -100,10 +100,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1444
+    energyKcal: 346
+    energyKj: 1446
     protein_g: 8.7
-    fat_g: 11.6
+    fat_g: 11.5
     satFat_g: 1.6
     carbs_g: 54.2
     fiber_g: 9.7
@@ -125,15 +125,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.6
-    nr: 70.6
+    nrf: 68
+    nr: 72
     lim: 4
     penalties:
       satFat: 2.4
@@ -158,13 +158,13 @@ nutrition:
     potassium: 31
     folate: 29
     magnesium: 20
-    vitK: 18
+    vitE: 19
     thiamin: 18
     niacin: 18
     pantothenicAcid: 18
-    iron: 17
+    vitK: 17
     phosphorus: 17
-    vitE: 14
+    iron: 16
     zinc: 12
     riboflavin: 10
   processing:

@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g Parmesan
@@ -111,10 +111,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2766
+    energyKcal: 662
+    energyKj: 2768
     protein_g: 19.4
-    fat_g: 35.8
+    fat_g: 35.6
     satFat_g: 16.5
     carbs_g: 71.2
     fiber_g: 10.3
@@ -131,20 +131,20 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.28
+    score: -0.1
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 35.7
+    nrf: 23.2
+    nr: 36.6
     lim: 13.4
     penalties:
       satFat: 12.5
@@ -170,15 +170,15 @@ nutrition:
     zinc: 30
     magnesium: 29
     vitA: 26
+    vitE: 26
     thiamin: 26
     pantothenicAcid: 22
     riboflavin: 21
-    vitE: 20
     vitB6: 20
     calcium: 18
     iron: 18
-    vitK: 17
     folate: 17
+    vitK: 16
     potassium: 12
     vitB12: 11
   processing:
@@ -213,6 +213,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

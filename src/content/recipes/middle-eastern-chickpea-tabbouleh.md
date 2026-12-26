@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -119,11 +119,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2449
+    energyKcal: 586
+    energyKj: 2453
     protein_g: 20.1
-    fat_g: 25.9
-    satFat_g: 3.4
+    fat_g: 25.7
+    satFat_g: 3.5
     carbs_g: 75.2
     fiber_g: 16.6
     sugar_g: 23.6
@@ -146,13 +146,13 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 60.4
-    nr: 63.9
+    nrf: 62
+    nr: 65.5
     lim: 3.5
     penalties:
       satFat: 2.9
@@ -161,7 +161,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 31
       - name: "pomegranate seeds"
@@ -174,12 +174,12 @@ nutrition:
     vitC: 108
     folate: 76
     copper: 69
-    iron: 45
+    iron: 44
+    vitE: 40
     thiamin: 34
     pantothenicAcid: 34
     vitB6: 30
     potassium: 30
-    vitE: 29
     magnesium: 28
     zinc: 27
     phosphorus: 24
@@ -220,6 +220,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

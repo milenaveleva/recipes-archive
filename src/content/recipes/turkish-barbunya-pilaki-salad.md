@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g tomato paste
@@ -119,10 +119,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1456
+    energyKcal: 349
+    energyKj: 1460
     protein_g: 13.1
-    fat_g: 16.1
+    fat_g: 15.9
     satFat_g: 2.3
     carbs_g: 40.9
     fiber_g: 14.8
@@ -144,40 +144,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 56.1
-    nr: 60.6
+    nrf: 58.1
+    nr: 62.7
     lim: 4.5
     penalties:
       satFat: 3.3
       freeSugar: 0.7
-      sodium: 0.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "borlotti beans"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 39
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 116
+    vitK: 115
     folate: 40
     copper: 38
     vitA: 33
     manganese: 31
+    vitE: 27
     thiamin: 23
     vitC: 21
-    vitE: 19
     magnesium: 18
-    iron: 17
     zinc: 17
+    iron: 16
     phosphorus: 16
     potassium: 16
     vitB6: 14

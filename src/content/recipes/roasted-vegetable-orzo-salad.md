@@ -85,7 +85,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 4 tsp red wine vinegar
@@ -176,10 +176,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 816
-    energyKj: 3415
+    energyKcal: 817
+    energyKj: 3418
     protein_g: 24
-    fat_g: 34.2
+    fat_g: 34.1
     satFat_g: 4.1
     carbs_g: 113.2
     fiber_g: 18.5
@@ -203,13 +203,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 48.5
+    nrf: 45.5
+    nr: 49.2
     lim: 3.8
     penalties:
       satFat: 2.5
@@ -218,7 +218,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 35
+        pct: 34
       - name: "walnuts"
         pct: 17
       - name: "extra-virgin olive oil"
@@ -237,11 +237,11 @@ nutrition:
     magnesium: 40
     pantothenicAcid: 39
     zinc: 39
+    vitE: 38
     niacin: 38
     phosphorus: 37
     vitA: 31
-    vitE: 31
-    iron: 29
+    iron: 28
     riboflavin: 25
     potassium: 22
     choline: 11

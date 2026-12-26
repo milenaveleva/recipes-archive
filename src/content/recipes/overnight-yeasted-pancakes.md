@@ -73,7 +73,7 @@ ingredients:
     note: plus a little for frying
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground mace
@@ -123,7 +123,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 499
-    energyKj: 2086
+    energyKj: 2087
     protein_g: 18.4
     fat_g: 10.2
     satFat_g: 3
@@ -147,14 +147,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
-    nr: 29.7
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 30
     lim: 9.4
     penalties:
       satFat: 3
@@ -184,7 +184,7 @@ nutrition:
     pantothenicAcid: 14
     vitB6: 14
     folate: 13
-    vitE: 10
+    vitE: 12
     choline: 10
   processing:
     minimallyProcessedPct: 75.2

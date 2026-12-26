@@ -59,7 +59,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp chili flakes
@@ -119,10 +119,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2578
+    energyKcal: 617
+    energyKj: 2582
     protein_g: 20.8
-    fat_g: 26.3
+    fat_g: 26
     satFat_g: 5.5
     carbs_g: 81.1
     fiber_g: 11.3
@@ -146,13 +146,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 37.5
+    nrf: 31.2
+    nr: 39
     lim: 7.8
     penalties:
       satFat: 4.4
@@ -175,14 +175,14 @@ nutrition:
     copper: 58
     niacin: 40
     phosphorus: 40
+    vitE: 39
     magnesium: 33
     zinc: 33
     thiamin: 31
-    vitE: 29
     vitB6: 28
     pantothenicAcid: 25
-    iron: 24
     vitC: 23
+    iron: 23
     riboflavin: 22
     calcium: 21
     folate: 17
@@ -219,6 +219,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

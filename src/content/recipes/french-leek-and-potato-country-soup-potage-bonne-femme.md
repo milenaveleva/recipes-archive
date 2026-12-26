@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 bay leaves
@@ -114,7 +114,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 270
-    energyKj: 1128
+    energyKj: 1130
     protein_g: 5.5
     fat_g: 11.1
     satFat_g: 1.5
@@ -138,14 +138,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 61.6
-    nr: 77
+    nrf: 62.7
+    nr: 78.1
     lim: 15.4
     penalties:
       satFat: 2.8
@@ -168,9 +168,9 @@ nutrition:
     vitB6: 36
     copper: 33
     manganese: 31
-    vitE: 24
-    iron: 20
+    vitE: 28
     folate: 19
+    iron: 19
     thiamin: 17
     potassium: 17
     magnesium: 15
@@ -209,6 +209,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

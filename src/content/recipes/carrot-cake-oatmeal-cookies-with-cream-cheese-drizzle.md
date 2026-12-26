@@ -43,7 +43,7 @@ ingredients:
     note: melted and cooled
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -208,14 +208,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 2
-    nr: 22.6
+    nrf: 3
+    nr: 23.5
     lim: 20.5
     penalties:
       satFat: 7.9
@@ -234,7 +234,7 @@ nutrition:
   micronutrients:
     manganese: 16
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)

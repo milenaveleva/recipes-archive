@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat flour
@@ -93,9 +93,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 274
-    energyKj: 1146
+    energyKj: 1148
     protein_g: 6.7
-    fat_g: 19.2
+    fat_g: 19.1
     satFat_g: 2.5
     carbs_g: 21
     fiber_g: 4.2
@@ -117,16 +117,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 60.3
-    lim: 16.6
+    nrf: 45.7
+    nr: 62.2
+    lim: 16.5
     penalties:
       satFat: 4.6
       freeSugar: 0.4
@@ -138,13 +138,13 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 28
       - name: "peeled kohlrabi"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 63
+    vitE: 36
     copper: 33
-    vitE: 30
     manganese: 29
     vitK: 27
     vitB6: 17
@@ -153,7 +153,7 @@ nutrition:
     magnesium: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 68
+    minimallyProcessedPct: 68.1
     ultraProcessedPct: 27.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -183,6 +183,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

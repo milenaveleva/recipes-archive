@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -97,15 +97,15 @@ ingredients:
     note: for the croutons
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 267
+    energyKj: 1116
     protein_g: 14.2
-    fat_g: 15.5
+    fat_g: 15.4
     satFat_g: 3.9
     carbs_g: 18.4
     fiber_g: 3.7
@@ -127,20 +127,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 1
     band: poor
-    nrf: -1.2
-    nr: 41.1
+    nrf: 0.4
+    nr: 42.6
     lim: 42.3
     penalties:
       satFat: 7.3
       freeSugar: 0.6
-      sodium: 34.5
+      sodium: 34.4
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -158,12 +158,11 @@ nutrition:
     selenium: 29
     manganese: 29
     riboflavin: 27
+    vitE: 18
     phosphorus: 18
-    vitE: 14
     pantothenicAcid: 12
     vitC: 11
     calcium: 11
-    iron: 10
     magnesium: 10
     zinc: 10
   processing:
@@ -197,6 +196,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

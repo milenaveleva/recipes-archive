@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for greasing the dish
@@ -70,7 +70,7 @@ ingredients:
     note: for greasing the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -115,10 +115,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2290
+    energyKcal: 548
+    energyKj: 2292
     protein_g: 23.5
-    fat_g: 28.3
+    fat_g: 28.2
     satFat_g: 11.3
     carbs_g: 50.7
     fiber_g: 6.4
@@ -142,12 +142,12 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 31.2
-    nr: 45.2
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 46
     lim: 14
     penalties:
       satFat: 10.3
@@ -178,13 +178,13 @@ nutrition:
     calcium: 28
     pantothenicAcid: 27
     potassium: 24
-    iron: 22
+    vitE: 21
+    iron: 21
     magnesium: 21
     thiamin: 19
     niacin: 19
     folate: 18
     vitA: 17
-    vitE: 16
   processing:
     minimallyProcessedPct: 63.7
     ultraProcessedPct: 9.4
@@ -216,6 +216,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

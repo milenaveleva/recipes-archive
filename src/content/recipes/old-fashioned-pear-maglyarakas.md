@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for the pears
@@ -113,7 +113,7 @@ ingredients:
     note: for the pears
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2½ tsp vanilla extract
@@ -139,9 +139,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 567
-    energyKj: 2372
+    energyKj: 2373
     protein_g: 13.6
-    fat_g: 22.8
+    fat_g: 22.7
     satFat_g: 3.3
     carbs_g: 81.2
     fiber_g: 8.3
@@ -163,14 +163,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 25.6
+    nrf: 11
+    nr: 26.1
     lim: 15.1
     penalties:
       satFat: 2.9
@@ -190,9 +190,9 @@ nutrition:
     manganese: 80
     copper: 61
     selenium: 43
+    vitE: 23
     thiamin: 23
     riboflavin: 23
-    vitE: 20
     phosphorus: 20
     pantothenicAcid: 19
     choline: 19
@@ -206,7 +206,7 @@ nutrition:
     vitB12: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 62.7
     ultraProcessedPct: 26.7
     band: moderately-processed
     method: NOVA (energy-weighted)

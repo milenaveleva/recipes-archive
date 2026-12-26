@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 40 g tahini
@@ -139,15 +139,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3012
+    energyKcal: 721
+    energyKj: 3016
     protein_g: 25.2
-    fat_g: 56.7
+    fat_g: 56.5
     satFat_g: 16
     carbs_g: 35.2
     fiber_g: 10.5
     sugar_g: 15.3
-    sodium_mg: 1422
+    sodium_mg: 1421
     availableCarb_g: 24.7
   glycemic:
     gi: 29
@@ -164,16 +164,16 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 47.2
-    lim: 19.9
+    nrf: 28.7
+    nr: 48.6
+    lim: 19.8
     penalties:
       satFat: 11.1
       freeSugar: 0.2
@@ -192,8 +192,8 @@ nutrition:
     vitK: 191
     copper: 85
     riboflavin: 82
+    vitE: 64
     manganese: 54
-    vitE: 53
     vitB12: 53
     vitC: 52
     thiamin: 51
@@ -241,6 +241,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

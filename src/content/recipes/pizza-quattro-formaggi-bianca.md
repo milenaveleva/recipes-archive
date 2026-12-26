@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella
@@ -122,10 +122,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1162
-    energyKj: 4861
+    energyKcal: 1163
+    energyKj: 4864
     protein_g: 56.2
-    fat_g: 54.6
+    fat_g: 54.4
     satFat_g: 26
     carbs_g: 112.6
     fiber_g: 16.8
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.22
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 3
     band: low
-    nrf: 21.7
-    nr: 35.7
+    nrf: 22.3
+    nr: 36.3
     lim: 14
     penalties:
       satFat: 11.2
@@ -188,12 +188,12 @@ nutrition:
     iron: 34
     folate: 33
     pantothenicAcid: 32
-    vitE: 23
+    vitE: 30
     potassium: 17
     vitK: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 59.1
+    minimallyProcessedPct: 59.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

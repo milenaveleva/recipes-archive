@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 85 g almond flour
@@ -68,7 +68,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 118
-    energyKj: 494
+    energyKj: 495
     protein_g: 2.7
     fat_g: 8.7
     satFat_g: 1
@@ -92,15 +92,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 31.8
-    lim: 14.2
+    nrf: 19.5
+    nr: 33.7
+    lim: 14.1
     penalties:
       satFat: 4.1
       freeSugar: 9.6
@@ -116,7 +116,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 18
+    vitE: 20
     copper: 10
   processing:
     minimallyProcessedPct: 100

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g unhulled tahini
@@ -93,8 +93,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1039
+    energyKcal: 249
+    energyKj: 1040
     protein_g: 4
     fat_g: 15.5
     satFat_g: 4.6
@@ -118,14 +118,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.2
-    nr: 22.3
+    nrf: 0.8
+    nr: 23.2
     lim: 22.4
     penalties:
       satFat: 9.3
@@ -149,8 +149,8 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 72.8
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 27.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -180,6 +180,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

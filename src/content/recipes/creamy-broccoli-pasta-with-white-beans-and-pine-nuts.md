@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g nutritional yeast flakes
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 659
-    energyKj: 2755
+    energyKj: 2758
     protein_g: 26
-    fat_g: 27.3
+    fat_g: 27.1
     satFat_g: 3.2
     carbs_g: 89.5
     fiber_g: 17.1
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 51.2
+    nrf: 48.4
+    nr: 52.1
     lim: 3.8
     penalties:
       satFat: 2.4
@@ -193,11 +193,11 @@ nutrition:
     zinc: 50
     phosphorus: 47
     magnesium: 46
+    vitE: 38
     pantothenicAcid: 37
     riboflavin: 34
     vitB6: 33
-    vitE: 30
-    iron: 30
+    iron: 29
     potassium: 21
     calcium: 10
   processing:

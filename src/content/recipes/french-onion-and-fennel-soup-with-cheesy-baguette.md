@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 64
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -132,10 +132,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2273
+    energyKcal: 544
+    energyKj: 2276
     protein_g: 20.2
-    fat_g: 28.4
+    fat_g: 28.2
     satFat_g: 9.4
     carbs_g: 55.2
     fiber_g: 8.4
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 39.6
+    nrf: 22.4
+    nr: 41.1
     lim: 18.6
     penalties:
       satFat: 8.7
@@ -175,9 +175,9 @@ nutrition:
     energySources:
       - name: "whole-wheat baguette"
         pct: 27
-      - name: "Emmental"
-        pct: 27
       - name: "extra virgin olive oil"
+        pct: 26
+      - name: "Emmental"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -188,12 +188,12 @@ nutrition:
     thiamin: 38
     copper: 34
     folate: 32
+    vitE: 30
     manganese: 24
     vitC: 23
     riboflavin: 23
     niacin: 23
     vitB6: 23
-    vitE: 22
     magnesium: 19
     phosphorus: 18
     potassium: 18
@@ -201,7 +201,7 @@ nutrition:
     pantothenicAcid: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 43.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -231,6 +231,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

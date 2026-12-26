@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -124,10 +124,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3012
+    energyKcal: 721
+    energyKj: 3015
     protein_g: 27.6
-    fat_g: 55.7
+    fat_g: 55.5
     satFat_g: 19.4
     carbs_g: 32.3
     fiber_g: 5.2
@@ -151,13 +151,13 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 7
     band: high
-    nrf: 57
-    nr: 84.1
+    nrf: 57.8
+    nr: 85
     lim: 27.1
     penalties:
       satFat: 13.4
@@ -166,7 +166,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 38
+        pct: 37
       - name: "walnuts"
         pct: 24
       - name: "extra virgin olive oil"
@@ -182,8 +182,8 @@ nutrition:
     vitA: 59
     manganese: 57
     vitB12: 51
+    vitE: 50
     phosphorus: 44
-    vitE: 42
     zinc: 42
     folate: 39
     calcium: 39
@@ -227,6 +227,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

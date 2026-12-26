@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -112,9 +112,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 203
-    energyKj: 848
+    energyKj: 849
     protein_g: 3.4
-    fat_g: 15.1
+    fat_g: 15
     satFat_g: 5.6
     carbs_g: 14
     fiber_g: 1.4
@@ -138,12 +138,12 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5
-    nr: 22.8
+    nrf: 6.6
+    nr: 24.4
     lim: 17.8
     penalties:
       satFat: 13.7
@@ -154,16 +154,16 @@ nutrition:
       - name: "mascarpone"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "whole-wheat flour"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 20
-    vitE: 13
+    vitE: 16
   processing:
-    minimallyProcessedPct: 59.6
+    minimallyProcessedPct: 59.7
     ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)

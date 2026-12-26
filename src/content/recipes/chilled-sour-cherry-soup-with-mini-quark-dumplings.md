@@ -144,7 +144,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 g mint, fresh, to garnish
@@ -160,7 +160,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 448
-    energyKj: 1873
+    energyKj: 1874
     protein_g: 16.1
     fat_g: 18.1
     satFat_g: 5.9
@@ -184,18 +184,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 31.2
+    nrf: 10.6
+    nr: 31.7
     lim: 21.1
     penalties:
       satFat: 6.6
-      freeSugar: 13.4
+      freeSugar: 13.3
       sodium: 1.2
     coverage: 1
     energySources:
@@ -210,8 +210,8 @@ nutrition:
   micronutrients:
     manganese: 41
     copper: 30
+    vitE: 21
     vitC: 19
-    vitE: 18
     selenium: 17
     magnesium: 13
     vitA: 11

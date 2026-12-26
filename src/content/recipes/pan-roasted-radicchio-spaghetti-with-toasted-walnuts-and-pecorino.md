@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp balsamic vinegar
@@ -85,10 +85,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2528
+    energyKcal: 605
+    energyKj: 2530
     protein_g: 18.3
-    fat_g: 32.6
+    fat_g: 32.4
     satFat_g: 6.1
     carbs_g: 65.1
     fiber_g: 9.3
@@ -112,13 +112,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 28
+    nrf: 21.5
+    nr: 29
     lim: 7.5
     penalties:
       satFat: 5
@@ -137,22 +137,22 @@ nutrition:
   micronutrients:
     manganese: 138
     selenium: 116
-    vitK: 114
+    vitK: 113
     copper: 95
     magnesium: 31
     niacin: 30
     zinc: 30
+    vitE: 29
     phosphorus: 25
     thiamin: 24
     vitB6: 24
-    vitE: 23
     folate: 20
     pantothenicAcid: 18
     iron: 17
     calcium: 15
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,6 +184,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

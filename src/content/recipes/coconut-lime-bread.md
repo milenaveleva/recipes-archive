@@ -63,7 +63,7 @@ ingredients:
     note: melted and cooled
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -159,15 +159,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1060
+    energyKcal: 254
+    energyKj: 1062
     protein_g: 2.8
-    fat_g: 14.7
+    fat_g: 14.6
     satFat_g: 5.5
     carbs_g: 30.1
     fiber_g: 1.7
     sugar_g: 15.7
-    sodium_mg: 47
+    sodium_mg: 46
     availableCarb_g: 28.4
   glycemic:
     gi: 62
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 17.7
-    lim: 23.5
+    nrf: -4
+    nr: 19.4
+    lim: 23.4
     penalties:
       satFat: 10.9
       freeSugar: 11.8
@@ -200,7 +200,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "brown rice flour"
         pct: 23
       - name: "honey"
@@ -209,8 +209,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
+    vitE: 16
     copper: 12
-    vitE: 11
     phosphorus: 10
   processing:
     minimallyProcessedPct: 95.3

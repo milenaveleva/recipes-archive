@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp ground flaxseeds
@@ -131,7 +131,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: ⅓ cup raw honey
@@ -157,9 +157,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 377
-    energyKj: 1578
+    energyKj: 1579
     protein_g: 5.1
-    fat_g: 10.8
+    fat_g: 10.7
     satFat_g: 2.2
     carbs_g: 69.2
     fiber_g: 3.1
@@ -181,18 +181,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.3
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -6.8
-    nr: 17.6
+    nrf: -5.9
+    nr: 18.5
     lim: 24.4
     penalties:
-      satFat: 2.9
-      freeSugar: 20.8
+      satFat: 3
+      freeSugar: 20.7
       sodium: 0.7
     coverage: 1
     energySources:
@@ -211,6 +211,7 @@ nutrition:
     selenium: 19
     thiamin: 17
     magnesium: 14
+    vitE: 13
     zinc: 12
     iron: 10
   processing:
@@ -240,6 +241,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

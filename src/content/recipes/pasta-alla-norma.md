@@ -71,7 +71,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp fine salt
@@ -103,10 +103,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2364
+    energyKcal: 566
+    energyKj: 2367
     protein_g: 19
-    fat_g: 20.7
+    fat_g: 20.6
     satFat_g: 4.8
     carbs_g: 85.7
     fiber_g: 15.9
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 47.6
+    nrf: 36.8
+    nr: 48.8
     lim: 11.9
     penalties:
       satFat: 4.2
@@ -147,7 +147,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "canned chopped tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,16 +157,16 @@ nutrition:
     selenium: 121
     copper: 96
     niacin: 50
+    vitE: 43
     vitB6: 39
     magnesium: 38
-    vitE: 36
     thiamin: 36
     pantothenicAcid: 35
     phosphorus: 32
     riboflavin: 31
     zinc: 31
     vitK: 30
-    iron: 30
+    iron: 29
     vitC: 24
     potassium: 24
     folate: 23
@@ -203,6 +203,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

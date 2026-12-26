@@ -29,7 +29,7 @@ ingredients:
     note: in total
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp smoked paprika
@@ -111,7 +111,7 @@ ingredients:
     note: for the confit
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.05
     cooking: baked
@@ -212,10 +212,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1068
-    energyKj: 4467
+    energyKcal: 1069
+    energyKj: 4471
     protein_g: 51.2
-    fat_g: 52
+    fat_g: 51.7
     satFat_g: 18.3
     carbs_g: 103.8
     fiber_g: 15.7
@@ -237,19 +237,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.24
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 37
-    lim: 12.9
+    nrf: 25
+    nr: 38
+    lim: 13
     penalties:
       satFat: 8.6
-      freeSugar: 1.7
+      freeSugar: 1.8
       sodium: 2.6
     coverage: 1
     energySources:
@@ -273,15 +273,15 @@ nutrition:
     calcium: 53
     thiamin: 52
     magnesium: 50
-    iron: 48
+    iron: 47
     vitB12: 46
+    vitE: 45
     choline: 42
     vitB6: 39
-    vitE: 34
     potassium: 30
     folate: 25
     vitA: 20
-    vitK: 20
+    vitK: 19
     vitD: 11
   processing:
     minimallyProcessedPct: 88.4

@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp paprika
@@ -122,9 +122,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 607
-    energyKj: 2538
+    energyKj: 2541
     protein_g: 27.9
-    fat_g: 22.2
+    fat_g: 22.1
     satFat_g: 3
     carbs_g: 84.5
     fiber_g: 21.1
@@ -146,15 +146,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 9
     band: excellent
-    nrf: 88.7
-    nr: 92.1
+    nrf: 89.7
+    nr: 93.1
     lim: 3.4
     penalties:
       satFat: 2.5
@@ -176,12 +176,12 @@ nutrition:
     folate: 93
     copper: 74
     vitB6: 71
-    vitK: 59
+    vitK: 58
     pantothenicAcid: 58
-    iron: 50
-    vitE: 41
-    choline: 41
+    iron: 49
+    vitE: 48
     thiamin: 40
+    choline: 40
     potassium: 39
     riboflavin: 37
     magnesium: 32
@@ -222,6 +222,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

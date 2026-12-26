@@ -53,21 +53,41 @@ export function isMeasuredGi(scoring: FoodScoring | undefined): boolean {
   return scoring?.giConfidence === 'high' || scoring?.giConfidence === 'medium';
 }
 
-/** One food's polyphenol subclass contents (src/data/polyphenols.json). */
-export type PolyphenolEntry = Partial<Record<(typeof POLYPHENOL_FIELDS)[number], number>> & { source?: string };
+/** One food's polyphenol subclass contents (src/data/polyphenols.json) and β-carotene (src/data/beta-carotene.json). */
+export type PolyphenolEntry = Partial<Record<(typeof BIOACTIVE_FIELDS)[number], number>> & { source?: string };
 /** The polyphenol subclass fields merged into a food's nutrient vector. */
 export const POLYPHENOL_FIELDS = [
-  'anthocyanidins_mg', 'flavan3ols_mg', 'flavanones_mg', 'flavones_mg', 'flavonols_mg', 'tyrosols_mg',
+  'anthocyanidins_mg', 'flavan3ols_mg', 'flavanones_mg', 'flavones_mg', 'flavonols_mg', 'tyrosols_mg', 'isoflavones_mg',
 ] as const;
+/** Every side-table field merged into a food's nutrient vector: the polyphenol subclasses and β-carotene. */
+export const BIOACTIVE_FIELDS = [...POLYPHENOL_FIELDS, 'betaCarotene_ug'] as const;
+/** Per-fdcId side-table values (bioactiveTable of polyphenols.json and beta-carotene.json). */
 export type PolyphenolTable = Record<string, PolyphenolEntry | string>;
 
-/** Per-100g nutrients for a matched food, with its polyphenol subclasses merged in (inflammation input). */
+/**
+ * One side table from polyphenols.json and beta-carotene.json, the shape nutrientsFor reads:
+ * per fdcId the polyphenol subclasses plus `betaCarotene_ug` where the food has a value.
+ */
+export function bioactiveTable(polyphenols: unknown, betaCarotene: unknown): PolyphenolTable {
+  const out: PolyphenolTable = {};
+  for (const [k, v] of Object.entries(polyphenols as Record<string, unknown>)) if (!k.startsWith('_') && v && typeof v === 'object') out[k] = { ...(v as PolyphenolEntry) };
+  for (const [k, v] of Object.entries(betaCarotene as Record<string, unknown>)) {
+    if (k.startsWith('_') || !v || typeof v !== 'object') continue;
+    const bc = (v as { betaCarotene_ug?: number }).betaCarotene_ug;
+    if (!Number.isFinite(bc)) continue;
+    const prev = out[k];
+    out[k] = { ...(prev && typeof prev === 'object' ? prev : {}), betaCarotene_ug: bc };
+  }
+  return out;
+}
+
+/** Per-100g nutrients for a matched food, with its side-table bioactives merged in (inflammation input). */
 export function nutrientsFor(food: FoodRecord | undefined, polyphenols: PolyphenolTable): NutrientVector | null {
   if (!food?.n) return null;
   const poly = food.fdcId != null ? polyphenols[String(food.fdcId)] : undefined;
   if (!poly || typeof poly !== 'object') return food.n;
   const extra: Partial<NutrientVector> = {};
-  for (const f of POLYPHENOL_FIELDS) if (Number.isFinite(poly[f])) extra[f] = poly[f];
+  for (const f of BIOACTIVE_FIELDS) if (Number.isFinite(poly[f])) extra[f] = poly[f];
   return { ...food.n, ...extra };
 }
 

@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g pickled red onions
@@ -141,9 +141,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 365
-    energyKj: 1528
+    energyKj: 1529
     protein_g: 19.9
-    fat_g: 7.7
+    fat_g: 7.6
     satFat_g: 0.8
     carbs_g: 60.9
     fiber_g: 13.7
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.008
   balance:
     score: 7
     band: high
-    nrf: 61.8
-    nr: 65.9
+    nrf: 62.4
+    nr: 66.5
     lim: 4.1
     penalties:
       satFat: 1.1
@@ -205,10 +205,10 @@ nutrition:
     pantothenicAcid: 16
     vitB6: 16
     niacin: 15
+    vitE: 13
     zinc: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 61.7
+    minimallyProcessedPct: 61.8
     ultraProcessedPct: 37.2
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -239,6 +239,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

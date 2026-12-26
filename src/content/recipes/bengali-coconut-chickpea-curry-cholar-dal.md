@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2½ tsp ground cumin
@@ -143,15 +143,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2759
+    energyKcal: 660
+    energyKj: 2760
     protein_g: 19.7
-    fat_g: 23.8
+    fat_g: 23.7
     satFat_g: 9.5
     carbs_g: 97.1
     fiber_g: 11.5
     sugar_g: 7.3
-    sodium_mg: 23
+    sodium_mg: 22
     availableCarb_g: 85.5
   glycemic:
     gi: 60
@@ -168,15 +168,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.1
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 31.5
+    nrf: 24.6
+    nr: 31.9
     lim: 7.4
     penalties:
       satFat: 7.2
@@ -197,7 +197,7 @@ nutrition:
     copper: 97
     magnesium: 42
     niacin: 40
-    iron: 40
+    iron: 39
     thiamin: 36
     folate: 34
     phosphorus: 33
@@ -206,8 +206,8 @@ nutrition:
     pantothenicAcid: 26
     vitB6: 21
     vitK: 20
+    vitE: 16
     potassium: 14
-    vitE: 13
     vitC: 12
   processing:
     minimallyProcessedPct: 100
@@ -241,6 +241,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

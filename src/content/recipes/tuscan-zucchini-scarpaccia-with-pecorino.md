@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp fine salt
@@ -94,10 +94,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1657
+    energyKcal: 397
+    energyKj: 1659
     protein_g: 13
-    fat_g: 23.2
+    fat_g: 23
     satFat_g: 6.9
     carbs_g: 35.3
     fiber_g: 5.8
@@ -121,18 +121,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 39.6
+    nrf: 20.1
+    nr: 41.2
     lim: 21.2
     penalties:
       satFat: 8.8
       freeSugar: 0
-      sodium: 12.5
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -147,11 +147,11 @@ nutrition:
     manganese: 61
     copper: 26
     vitC: 24
+    vitE: 23
     calcium: 21
     magnesium: 21
     vitB6: 19
     thiamin: 18
-    vitE: 16
     selenium: 16
     niacin: 15
     phosphorus: 15

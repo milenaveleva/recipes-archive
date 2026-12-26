@@ -122,7 +122,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp Dijon mustard
@@ -166,9 +166,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 487
-    energyKj: 2036
+    energyKj: 2037
     protein_g: 16
-    fat_g: 16.1
+    fat_g: 16
     satFat_g: 2.1
     carbs_g: 77.1
     fiber_g: 12.5
@@ -190,15 +190,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 38.4
-    nr: 46.9
+    nrf: 39.1
+    nr: 47.6
     lim: 8.5
     penalties:
       satFat: 2.2
@@ -226,15 +226,15 @@ nutrition:
     zinc: 29
     thiamin: 27
     phosphorus: 25
-    iron: 23
+    vitE: 22
     vitB6: 22
+    iron: 22
     pantothenicAcid: 20
     riboflavin: 19
-    vitE: 18
     vitA: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -264,6 +264,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

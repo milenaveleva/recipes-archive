@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ¾ cup raw honey
@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp alcohol-free vanilla extract
@@ -169,15 +169,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1198
+    energyKcal: 287
+    energyKj: 1199
     protein_g: 4.1
     fat_g: 7.7
     satFat_g: 1.2
     carbs_g: 52.6
     fiber_g: 2.6
     sugar_g: 22.7
-    sodium_mg: 71
+    sodium_mg: 70
     availableCarb_g: 50
   glycemic:
     gi: 62
@@ -194,14 +194,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.5
-    nr: 26.9
+    nrf: 9.5
+    nr: 27.9
     lim: 18.4
     penalties:
       satFat: 2.1
@@ -223,10 +223,10 @@ nutrition:
     phosphorus: 18
     copper: 17
     thiamin: 14
+    vitE: 13
     magnesium: 13
     vitB6: 12
     niacin: 11
-    vitE: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 97.3
@@ -255,7 +255,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

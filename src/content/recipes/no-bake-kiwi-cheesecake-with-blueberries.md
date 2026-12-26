@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 500 g quark (túró)
@@ -146,9 +146,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 417
-    energyKj: 1743
+    energyKj: 1744
     protein_g: 11.1
-    fat_g: 27.9
+    fat_g: 27.8
     satFat_g: 9.5
     carbs_g: 33.1
     fiber_g: 3.7
@@ -172,12 +172,12 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 33.8
+    nrf: 14.4
+    nr: 34.4
     lim: 20
     penalties:
       satFat: 11.4
@@ -195,7 +195,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 38
-    vitE: 23
+    vitE: 25
     vitK: 19
     magnesium: 13
     copper: 12
@@ -231,6 +231,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

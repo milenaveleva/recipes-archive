@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 25 g whole-wheat flour
@@ -149,9 +149,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 284
-    energyKj: 1189
+    energyKj: 1190
     protein_g: 7.6
-    fat_g: 9.2
+    fat_g: 9.1
     satFat_g: 1.2
     carbs_g: 45.4
     fiber_g: 6.2
@@ -173,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.32
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 55.2
-    nr: 64.7
+    nrf: 56
+    nr: 65.5
     lim: 9.5
     penalties:
       satFat: 2.1
@@ -204,8 +204,8 @@ nutrition:
     vitC: 39
     vitB6: 37
     iron: 26
+    vitE: 24
     folate: 24
-    vitE: 22
     magnesium: 19
     vitA: 16
     thiamin: 16
@@ -245,6 +245,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

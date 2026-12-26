@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 250 g potato gnocchi
@@ -105,15 +105,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2514
+    energyKcal: 602
+    energyKj: 2517
     protein_g: 23.3
-    fat_g: 33
+    fat_g: 32.8
     satFat_g: 4.8
     carbs_g: 60
     fiber_g: 6.5
     sugar_g: 8.8
-    sodium_mg: 323
+    sodium_mg: 322
     availableCarb_g: 53.5
   glycemic:
     gi: 57
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 46.7
+    nrf: 41.7
+    nr: 48
     lim: 6.4
     penalties:
       satFat: 4
@@ -160,22 +160,22 @@ nutrition:
     vitA: 56
     manganese: 54
     calcium: 44
-    vitE: 32
+    vitE: 41
     selenium: 26
     riboflavin: 22
-    iron: 22
     magnesium: 22
     phosphorus: 22
     folate: 21
+    iron: 21
     potassium: 19
     zinc: 19
     vitC: 16
-    vitK: 16
+    vitK: 15
     pantothenicAcid: 15
     niacin: 13
     vitB6: 12
   processing:
-    minimallyProcessedPct: 43.4
+    minimallyProcessedPct: 43.5
     ultraProcessedPct: 2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,6 +203,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp dried dill
@@ -114,10 +114,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2328
+    energyKcal: 557
+    energyKj: 2330
     protein_g: 35.1
-    fat_g: 33
+    fat_g: 32.9
     satFat_g: 6.4
     carbs_g: 30.5
     fiber_g: 5.1
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 48.7
+    nrf: 43
+    nr: 49.7
     lim: 6.7
     penalties:
       satFat: 5.7
@@ -171,8 +171,8 @@ nutrition:
     selenium: 68
     vitD: 66
     vitC: 51
+    vitE: 49
     pantothenicAcid: 48
-    vitE: 43
     thiamin: 38
     phosphorus: 38
     copper: 32
@@ -182,7 +182,7 @@ nutrition:
     magnesium: 23
     folate: 20
     manganese: 20
-    iron: 18
+    iron: 17
     vitA: 13
     zinc: 11
   processing:
@@ -217,6 +217,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

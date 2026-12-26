@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp canola oil
@@ -63,9 +63,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 305
-    energyKj: 1275
+    energyKj: 1276
     protein_g: 3.7
-    fat_g: 19.1
+    fat_g: 19
     satFat_g: 2
     carbs_g: 31
     fiber_g: 2.3
@@ -87,15 +87,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 26.5
+    nrf: 24.5
+    nr: 27.9
     lim: 3.4
     penalties:
       satFat: 3.3
@@ -113,7 +113,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB6: 33
-    vitE: 21
+    vitE: 25
     copper: 19
     vitK: 17
     potassium: 15
@@ -148,6 +148,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -68,9 +68,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 725
-    energyKj: 3032
+    energyKj: 3034
     protein_g: 19.8
-    fat_g: 40.2
+    fat_g: 40.1
     satFat_g: 5.1
     carbs_g: 78.1
     fiber_g: 16
@@ -94,13 +94,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 49.9
-    nr: 57.5
+    nrf: 50.6
+    nr: 58.1
     lim: 7.5
     penalties:
       satFat: 3.5
@@ -111,7 +111,7 @@ nutrition:
       - name: "chickpeas"
         pct: 37
       - name: "basil pesto"
-        pct: 34
+        pct: 33
       - name: "spaghetti squash"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -119,9 +119,9 @@ nutrition:
   micronutrients:
     manganese: 168
     vitC: 121
-    vitE: 91
+    vitE: 97
     copper: 78
-    vitK: 72
+    vitK: 71
     folate: 65
     vitB6: 46
     pantothenicAcid: 40
@@ -166,6 +166,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

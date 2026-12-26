@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -96,15 +96,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1089
+    energyKcal: 261
+    energyKj: 1090
     protein_g: 7.6
-    fat_g: 16
+    fat_g: 15.9
     satFat_g: 1.6
     carbs_g: 23.5
     fiber_g: 4.5
     sugar_g: 3.9
-    sodium_mg: 327
+    sodium_mg: 326
     availableCarb_g: 19
   glycemic:
     gi: 54
@@ -121,20 +121,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 53.2
+    nrf: 45.9
+    nr: 54.5
     lim: 8.6
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
@@ -147,7 +147,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 44
-    vitE: 38
+    vitE: 42
     copper: 29
     manganese: 22
     riboflavin: 21
@@ -161,7 +161,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 57.1
+    minimallyProcessedPct: 57.2
     ultraProcessedPct: 15.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,6 +190,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

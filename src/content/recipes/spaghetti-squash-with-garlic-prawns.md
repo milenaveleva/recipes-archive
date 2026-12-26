@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g prawns, peeled and deveined
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp black pepper
@@ -133,9 +133,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 229
-    energyKj: 957
+    energyKj: 959
     protein_g: 13.6
-    fat_g: 8
+    fat_g: 7.9
     satFat_g: 1.4
     carbs_g: 30.1
     fiber_g: 6.8
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    method: fii v7
+    aromaticAdjustment: -0.032
   balance:
     score: 8
     band: high
-    nrf: 69.5
-    nr: 77.7
+    nrf: 70.7
+    nr: 78.8
     lim: 8.2
     penalties:
       satFat: 3.1
@@ -187,10 +187,10 @@ nutrition:
     vitB6: 25
     pantothenicAcid: 24
     copper: 23
+    vitE: 20
     niacin: 20
     iron: 20
     magnesium: 20
-    vitE: 17
     potassium: 17
     thiamin: 14
     calcium: 14

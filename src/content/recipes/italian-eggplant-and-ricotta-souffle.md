@@ -86,7 +86,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -95,7 +95,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 15
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 30 g whole-wheat breadcrumbs
@@ -130,9 +130,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 432
-    energyKj: 1807
+    energyKj: 1809
     protein_g: 21
-    fat_g: 30.4
+    fat_g: 30.3
     satFat_g: 10.7
     carbs_g: 20.3
     fiber_g: 5.4
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 44
+    nrf: 27.3
+    nr: 45.2
     lim: 17.8
     penalties:
       satFat: 12.4
@@ -182,11 +182,11 @@ nutrition:
     selenium: 43
     riboflavin: 39
     calcium: 34
+    vitE: 33
     phosphorus: 32
     manganese: 32
     vitK: 30
     vitB12: 30
-    vitE: 27
     copper: 27
     pantothenicAcid: 25
     vitA: 23
@@ -197,8 +197,8 @@ nutrition:
     folate: 14
     potassium: 14
     thiamin: 11
-    iron: 11
     niacin: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 43.6
     ultraProcessedPct: 15.5
@@ -230,6 +230,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

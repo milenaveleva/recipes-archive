@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -123,9 +123,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 515
-    energyKj: 2155
+    energyKj: 2157
     protein_g: 17.3
-    fat_g: 25.4
+    fat_g: 25.3
     satFat_g: 3.2
     carbs_g: 61.1
     fiber_g: 10
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 38.3
+    nrf: 33.2
+    nr: 39.3
     lim: 6.1
     penalties:
       satFat: 3.1
@@ -173,7 +173,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 140
-    vitK: 114
+    vitK: 113
     copper: 76
     selenium: 52
     thiamin: 45
@@ -182,10 +182,10 @@ nutrition:
     iron: 27
     phosphorus: 27
     zinc: 27
+    vitE: 25
     magnesium: 24
     niacin: 22
     vitB6: 21
-    vitE: 20
     pantothenicAcid: 20
     riboflavin: 16
     calcium: 12
@@ -222,6 +222,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

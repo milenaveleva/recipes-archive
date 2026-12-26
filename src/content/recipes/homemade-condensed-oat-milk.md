@@ -40,20 +40,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1053
-    energyKj: 4407
+    energyKcal: 1055
+    energyKj: 4415
     protein_g: 2.7
-    fat_g: 40.3
+    fat_g: 39.8
     satFat_g: 5.6
     carbs_g: 184.9
     fiber_g: 0.4
     sugar_g: 173.5
-    sodium_mg: 98
+    sodium_mg: 97
     availableCarb_g: 184.5
   glycemic:
     gi: 62
@@ -70,33 +70,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -28
-    nr: 6.2
+    nrf: -26.2
+    nr: 8
     lim: 34.2
     penalties:
       satFat: 2.7
-      freeSugar: 31.2
+      freeSugar: 31.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
         pct: 58
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "oat milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 42
+    vitE: 62
     manganese: 22
-    vitK: 20
+    vitK: 19
     copper: 17
   processing:
     minimallyProcessedPct: 89.2

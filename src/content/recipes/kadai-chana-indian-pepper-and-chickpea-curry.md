@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -148,11 +148,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2454
+    energyKcal: 587
+    energyKj: 2455
     protein_g: 19.5
-    fat_g: 11.5
-    satFat_g: 1.6
+    fat_g: 11.4
+    satFat_g: 1.7
     carbs_g: 107.1
     fiber_g: 12.5
     sugar_g: 15.5
@@ -173,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 59.5
+    nrf: 57.1
+    nr: 60
     lim: 2.9
     penalties:
       satFat: 1.4
@@ -194,7 +194,7 @@ nutrition:
       - name: "chickpeas"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,8 +208,8 @@ nutrition:
     magnesium: 39
     iron: 37
     phosphorus: 33
+    vitE: 32
     pantothenicAcid: 32
-    vitE: 29
     zinc: 29
     selenium: 28
     potassium: 22

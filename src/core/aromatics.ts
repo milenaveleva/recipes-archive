@@ -1,24 +1,26 @@
 /**
- * Aromatic bioactive adjustment to a recipe's inflammatory-potential score.
+ * Aromatic bioactive term of a recipe's inflammatory-potential score.
  *
- * The score (fii.ts) reads the dish's pooled composition per 100 kcal — so ginger, turmeric, garlic, onion,
- * saffron, black pepper, thyme/oregano and rosemary, whose anti-inflammatory bioactives
- * are not composition columns and whose culinary amounts carry almost no energy, are
- * barely seen. This module adds a bounded, recipe-level credit for them
- * (src/data/fii-aromatics.json):
+ * The score (fii.ts) reads the dish's pooled composition per 100 kcal — so turmeric, ginger,
+ * garlic, saffron, black pepper, thyme/oregano and rosemary, whose characteristic bioactives
+ * (curcumin, gingerols, organosulfur compounds, crocin, piperine, thymol/carvacrol, carnosic
+ * and rosmarinic acids) are not composition columns and whose culinary amounts carry almost
+ * no energy, are barely seen. This module adds them as one more one-sided term of the same
+ * weighted sum (src/data/fii-aromatics.json):
  *
- *   Δ = k · Σ_aromatic effect · min(1, grams per serving / doseG),   Δ ≥ −maxTotal
+ *   z = min(cap, Σ_aromatic (effect ÷ strongest effect) · min(1, grams per serving / doseG))
+ *   Δ = −weight · z ÷ (total weight of the parameter table × rawScale)
  *
- * `effect` is the aromatic's overall inflammatory effect score from Shivappa 2014, used
- * only for direction and relative size; `doseG` is a typical culinary amount per serving
- * of the matched form, so the credit grows with the amount used and saturates at one
- * typical dose. Several forms of one aromatic (fresh + ground ginger) add their dose
- * fractions before saturating. Δ is never positive, and the cap keeps it under one band
- * width, so it can tip a borderline dish but cannot erase a large free-sugar load. It is
- * an extrapolation of diet-level evidence to the recipe level — an estimate, not a
- * validated per-food effect.
+ * `effect` is the aromatic's overall inflammatory effect score from Shivappa 2014, used only
+ * for direction and relative size; `doseG` is a typical culinary amount per serving of the
+ * matched form, so the term grows with the amount used and saturates at one typical dose.
+ * Several forms of one aromatic (fresh + ground ginger) add their dose fractions before
+ * saturating. `weight` is the evidence grade of the culinary-dose evidence, so Δ is never
+ * positive and stays small. An aromatic food's flavonoid subclasses are left out of the
+ * polyphenol term (fii-food-classes.json `aromatic`), so no food is credited twice.
  */
 import { round } from './num';
+import { PARAMS, totalWeight } from './fii';
 import aromaticsData from '../data/fii-aromatics.json';
 
 interface AromaticFood {
@@ -29,12 +31,16 @@ interface Aromatic {
   effect: number;
   foods: Record<string, AromaticFood>;
 }
-const DATA = aromaticsData as { k: number; maxTotal: number; aromatics: Record<string, Aromatic> };
+const DATA = aromaticsData as { weight: number; cap: number; aromatics: Record<string, Aromatic> };
 
-/** Scale from Shivappa 2014 effect-score units onto the −2…+2 score axis. */
-export const AROMATIC_K: number = DATA.k;
-/** Largest total credit (score units) the aromatic term may apply to one recipe. */
-export const AROMATIC_MAX_TOTAL: number = DATA.maxTotal;
+/** Evidence weight of the aromatic term in the weighted sum (fii-parameters.json weights). */
+export const AROMATIC_WEIGHT: number = DATA.weight;
+/** Cap on the aromatic term's standardised value (one typical dose of the strongest aromatic = 1). */
+export const AROMATIC_CAP: number = DATA.cap;
+/** Score units per unit of the aromatic term: weight ÷ (total parameter weight × rawScale). */
+const SCORE_PER_UNIT = DATA.weight / (totalWeight(PARAMS) * PARAMS.rawScale);
+/** Largest credit (score units) the aromatic term may apply to one recipe. */
+export const AROMATIC_MAX_TOTAL: number = DATA.cap * SCORE_PER_UNIT;
 
 interface AromaticMatch {
   key: string;
@@ -42,6 +48,7 @@ interface AromaticMatch {
   doseG: number;
 }
 const BY_FDC = new Map<number, AromaticMatch>();
+const STRONGEST = Math.max(...Object.values(DATA.aromatics).map((a) => Math.abs(a.effect)));
 for (const [key, a] of Object.entries(DATA.aromatics)) {
   // Every listed aromatic is anti-inflammatory in the source; a non-negative effect or a
   // non-positive dose would turn the bounded credit into a penalty or a division by zero.
@@ -66,7 +73,7 @@ export interface AromaticItem {
 
 /**
  * The recipe's aromatic adjustment in score units: ≤ 0, ≥ −AROMATIC_MAX_TOTAL, rounded to
- * 0.01; 0 when the recipe uses none of the listed aromatics.
+ * 0.001; 0 when the recipe uses none of the listed aromatics.
  */
 export function aromaticAdjustment(items: AromaticItem[], servings: number): number {
   if (!(servings > 0)) return 0;
@@ -78,7 +85,7 @@ export function aromaticAdjustment(items: AromaticItem[], servings: number): num
     prev.f += it.grams / servings / a.doseG;
     fraction.set(a.key, prev);
   }
-  let delta = 0;
-  for (const { effect, f } of fraction.values()) delta += effect * Math.min(1, f);
-  return round(Math.max(AROMATIC_K * delta, -AROMATIC_MAX_TOTAL), 2) || 0;
+  let z = 0;
+  for (const { effect, f } of fraction.values()) z += (Math.abs(effect) / STRONGEST) * Math.min(1, f);
+  return round(-SCORE_PER_UNIT * Math.min(AROMATIC_CAP, z), 3) || 0;
 }

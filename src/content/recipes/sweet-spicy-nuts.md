@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 265 g mixed nuts
@@ -107,9 +107,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 172
-    energyKj: 719
+    energyKj: 720
     protein_g: 4.4
-    fat_g: 15.3
+    fat_g: 15.2
     satFat_g: 2.3
     carbs_g: 6.9
     fiber_g: 1.7
@@ -131,15 +131,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 30.8
+    nrf: 23.2
+    nr: 31.7
     lim: 8.5
     penalties:
       satFat: 6.6
@@ -156,7 +156,7 @@ nutrition:
   micronutrients:
     copper: 38
     manganese: 26
-    vitE: 13
+    vitE: 15
     magnesium: 12
   processing:
     minimallyProcessedPct: 99.6

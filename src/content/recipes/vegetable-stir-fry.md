@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp hemp seeds
@@ -159,10 +159,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1918
+    energyKcal: 459
+    energyKj: 1919
     protein_g: 23.5
-    fat_g: 14
+    fat_g: 13.9
     satFat_g: 2.2
     carbs_g: 75.7
     fiber_g: 22.5
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 139.2
-    nr: 149.8
+    nrf: 139.8
+    nr: 150.4
     lim: 10.6
     penalties:
       satFat: 2.4
@@ -226,8 +226,8 @@ nutrition:
     zinc: 41
     choline: 36
     selenium: 31
+    vitE: 23
     calcium: 20
-    vitE: 19
     vitA: 12
   processing:
     minimallyProcessedPct: 83.4
@@ -261,6 +261,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

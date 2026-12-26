@@ -31,7 +31,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 80 ml rice vinegar
@@ -83,9 +83,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 210
-    energyKj: 877
+    energyKj: 880
     protein_g: 0.4
-    fat_g: 19.3
+    fat_g: 19.1
     satFat_g: 2.7
     carbs_g: 9.5
     fiber_g: 0.9
@@ -107,15 +107,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.11
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
-    score: 2
-    band: poor
-    nrf: 16.7
-    nr: 27.8
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 31.7
     lim: 11.2
     penalties:
       satFat: 6.4
@@ -132,9 +132,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 27
     vitA: 26
-    vitE: 18
-    vitK: 12
+    vitK: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -162,8 +162,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

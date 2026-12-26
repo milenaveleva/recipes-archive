@@ -117,7 +117,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 320 g brown basmati rice, dry
@@ -151,9 +151,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 639
-    energyKj: 2672
+    energyKj: 2674
     protein_g: 20.2
-    fat_g: 17.7
+    fat_g: 17.6
     satFat_g: 6.5
     carbs_g: 105.8
     fiber_g: 15
@@ -175,15 +175,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 50.9
-    nr: 57.5
+    nrf: 51.4
+    nr: 58
     lim: 6.6
     penalties:
       satFat: 5.1
@@ -212,9 +212,9 @@ nutrition:
     phosphorus: 36
     iron: 35
     zinc: 32
+    vitE: 31
     pantothenicAcid: 31
     selenium: 30
-    vitE: 28
     potassium: 27
     riboflavin: 22
     choline: 16

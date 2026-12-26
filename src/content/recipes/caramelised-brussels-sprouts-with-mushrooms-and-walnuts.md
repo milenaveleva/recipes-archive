@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried thyme
@@ -101,15 +101,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2585
+    energyKcal: 619
+    energyKj: 2588
     protein_g: 19
-    fat_g: 46.7
+    fat_g: 46.5
     satFat_g: 5.2
     carbs_g: 41.4
     fiber_g: 16.2
     sugar_g: 14.8
-    sodium_mg: 28
+    sodium_mg: 27
     availableCarb_g: 25
   glycemic:
     gi: 19
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.47
+    method: fii v7
+    aromaticAdjustment: -0.033
   balance:
     score: 9
     band: excellent
-    nrf: 87.8
-    nr: 92.2
+    nrf: 88.9
+    nr: 93.3
     lim: 4.4
     penalties:
       satFat: 4.2
@@ -145,19 +145,19 @@ nutrition:
       - name: "walnuts"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "Brussels sprouts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 386
+    vitK: 385
     vitC: 289
     copper: 153
     manganese: 95
     selenium: 82
+    vitE: 77
     riboflavin: 75
-    vitE: 69
     pantothenicAcid: 60
     vitB6: 54
     thiamin: 45
@@ -167,7 +167,7 @@ nutrition:
     phosphorus: 36
     zinc: 34
     magnesium: 28
-    iron: 23
+    iron: 22
     choline: 16
     calcium: 12
   processing:

@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g onion
@@ -117,20 +117,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 38
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1161
-    energyKj: 4858
+    energyKcal: 1164
+    energyKj: 4868
     protein_g: 34.7
-    fat_g: 81.1
-    satFat_g: 24.5
+    fat_g: 80.4
+    satFat_g: 24.6
     carbs_g: 82.7
     fiber_g: 12.7
     sugar_g: 12.6
-    sodium_mg: 569
+    sodium_mg: 568
     availableCarb_g: 70
   glycemic:
     gi: 42
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 33.8
+    nrf: 23.2
+    nr: 35.9
     lim: 12.7
     penalties:
       satFat: 10.6
@@ -174,25 +174,25 @@ nutrition:
   micronutrients:
     manganese: 137
     selenium: 121
-    vitK: 110
+    vitK: 109
+    vitE: 92
     copper: 80
-    vitE: 64
     vitC: 49
     niacin: 40
     magnesium: 38
     vitA: 37
     calcium: 37
     vitB6: 34
-    iron: 34
     phosphorus: 33
     thiamin: 32
+    iron: 32
     zinc: 32
     pantothenicAcid: 25
     folate: 25
     riboflavin: 22
     potassium: 19
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 68.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

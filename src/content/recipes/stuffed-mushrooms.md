@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 40 g grated cheese
@@ -121,14 +121,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 112
-    energyKj: 467
+    energyKj: 468
     protein_g: 6.9
     fat_g: 7
     satFat_g: 2.1
     carbs_g: 5.9
     fiber_g: 1.5
     sugar_g: 1.6
-    sodium_mg: 163
+    sodium_mg: 162
     availableCarb_g: 4.3
   glycemic:
     gi: 22
@@ -147,13 +147,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 61.4
+    nrf: 46.1
+    nr: 61.7
     lim: 15.6
     penalties:
       satFat: 9.3
@@ -210,6 +210,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

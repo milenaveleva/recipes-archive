@@ -175,7 +175,7 @@ export function retentionFor(group: CookingGroup, method: CookingMethod): Partia
 }
 
 /** The polyphenol subclass fields that take a cooking retention factor. */
-export const POLYPHENOL_FIELDS = ['anthocyanidins_mg', 'flavan3ols_mg', 'flavanones_mg', 'flavones_mg', 'flavonols_mg', 'tyrosols_mg'] as const;
+export const POLYPHENOL_FIELDS = ['anthocyanidins_mg', 'flavan3ols_mg', 'flavanones_mg', 'flavones_mg', 'flavonols_mg', 'tyrosols_mg', 'isoflavones_mg'] as const;
 type PolyRetention = {
   fallback: number;
   classMethod: Record<string, Record<string, { rf: number; foods: number }>>;

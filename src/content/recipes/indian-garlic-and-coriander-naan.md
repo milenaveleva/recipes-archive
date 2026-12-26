@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 10 g coriander, fresh
@@ -153,18 +153,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.008
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 36.1
+    nrf: 33.7
+    nr: 36.5
     lim: 2.8
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.4
       sodium: 0.3
     coverage: 1
@@ -190,6 +190,7 @@ nutrition:
     vitB6: 13
     folate: 12
     riboflavin: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 96.6
     ultraProcessedPct: 3.4

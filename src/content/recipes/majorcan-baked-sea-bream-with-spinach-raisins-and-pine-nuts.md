@@ -113,7 +113,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 ml vegetable broth
@@ -148,11 +148,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 914
-    energyKj: 3825
+    energyKcal: 916
+    energyKj: 3831
     protein_g: 52.8
-    fat_g: 51.6
-    satFat_g: 7.2
+    fat_g: 51.3
+    satFat_g: 7.3
     carbs_g: 67.5
     fiber_g: 11.4
     sugar_g: 19.3
@@ -173,20 +173,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 56.8
-    nr: 62.6
+    nrf: 58.2
+    nr: 63.9
     lim: 5.8
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
@@ -205,9 +205,9 @@ nutrition:
     niacin: 118
     vitB6: 105
     copper: 80
+    vitE: 77
     phosphorus: 65
     potassium: 65
-    vitE: 63
     magnesium: 63
     folate: 62
     vitA: 55
@@ -251,6 +251,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -112,9 +112,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 487
-    energyKj: 2038
+    energyKj: 2039
     protein_g: 15.4
-    fat_g: 20.9
+    fat_g: 20.8
     satFat_g: 8.2
     carbs_g: 62.5
     fiber_g: 6.6
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    method: fii v7
+    aromaticAdjustment: -0.013
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 38.2
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 38.7
     lim: 18.1
     penalties:
       satFat: 8.5
@@ -169,7 +169,7 @@ nutrition:
     riboflavin: 34
     vitB6: 29
     manganese: 28
-    vitE: 23
+    vitE: 26
     calcium: 23
     vitA: 21
     niacin: 21
@@ -182,7 +182,7 @@ nutrition:
     pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 31.8
+    minimallyProcessedPct: 31.9
     ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -213,6 +213,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

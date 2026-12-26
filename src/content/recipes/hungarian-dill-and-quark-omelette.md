@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp ground black pepper
@@ -104,9 +104,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 438
-    energyKj: 1833
+    energyKj: 1834
     protein_g: 29.6
-    fat_g: 32.8
+    fat_g: 32.7
     satFat_g: 14.5
     carbs_g: 6.1
     fiber_g: 1.2
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.04
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 42.6
+    nrf: 23
+    nr: 43.4
     lim: 20.4
     penalties:
       satFat: 16.6
@@ -163,8 +163,8 @@ nutrition:
     pantothenicAcid: 27
     calcium: 27
     zinc: 23
+    vitE: 21
     iron: 18
-    vitE: 17
     folate: 16
     copper: 15
     vitB6: 13
@@ -174,7 +174,7 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 75
-    ultraProcessedPct: 2.6
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -202,6 +202,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

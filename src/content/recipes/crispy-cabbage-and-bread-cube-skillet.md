@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp salt
@@ -82,15 +82,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1223
+    energyKcal: 293
+    energyKj: 1225
     protein_g: 6.8
-    fat_g: 13.1
+    fat_g: 13
     satFat_g: 1.9
     carbs_g: 40.5
     fiber_g: 7.9
     sugar_g: 12.5
-    sodium_mg: 796
+    sodium_mg: 795
     availableCarb_g: 32.5
   glycemic:
     gi: 49
@@ -109,22 +109,22 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.17
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 65
-    lim: 17.5
+    nrf: 48.3
+    nr: 66.6
+    lim: 18.3
     penalties:
       satFat: 3.3
-      freeSugar: 2.4
+      freeSugar: 3.2
       sodium: 11.8
     coverage: 1
     energySources:
       - name: "stale whole-wheat crescent rolls"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 31
       - name: "white cabbage"
@@ -132,9 +132,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 133
+    vitK: 132
     vitC: 71
-    vitE: 26
+    vitE: 31
     folate: 19
     manganese: 19
     vitB6: 15
@@ -172,6 +172,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

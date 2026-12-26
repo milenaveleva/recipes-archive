@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon (about 45 ml juice)
@@ -173,15 +173,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 885
-    energyKj: 3703
+    energyKcal: 886
+    energyKj: 3709
     protein_g: 31.6
-    fat_g: 44.1
+    fat_g: 43.8
     satFat_g: 11.9
     carbs_g: 101.9
     fiber_g: 21.2
     sugar_g: 28.5
-    sodium_mg: 1214
+    sodium_mg: 1213
     availableCarb_g: 80.6
   glycemic:
     gi: 46
@@ -198,15 +198,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 59.3
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 60.7
     lim: 13.2
     penalties:
       satFat: 6.7
@@ -233,11 +233,11 @@ nutrition:
     riboflavin: 63
     thiamin: 60
     vitB6: 58
+    vitE: 55
     pantothenicAcid: 55
     iron: 53
     phosphorus: 46
     zinc: 46
-    vitE: 41
     magnesium: 39
     potassium: 38
     vitB12: 35
@@ -276,6 +276,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

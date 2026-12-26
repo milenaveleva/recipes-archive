@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp grated lemon zest (from 3 lemons)
@@ -185,14 +185,14 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 533
-    energyKj: 2230
+    energyKj: 2232
     protein_g: 12.1
     fat_g: 29.6
     satFat_g: 8.8
@@ -216,14 +216,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 39.6
+    nrf: 19.2
+    nr: 40.1
     lim: 20.9
     penalties:
       satFat: 8.2
@@ -242,7 +242,7 @@ nutrition:
   micronutrients:
     vitK: 175
     manganese: 70
-    vitE: 47
+    vitE: 50
     vitA: 37
     selenium: 33
     copper: 31
@@ -262,7 +262,7 @@ nutrition:
     niacin: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 79.6
+    minimallyProcessedPct: 79.7
     ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)

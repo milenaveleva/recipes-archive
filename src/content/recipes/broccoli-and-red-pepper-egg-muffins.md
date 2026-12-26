@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 6 eggs
@@ -72,10 +72,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
+    energyKcal: 262
+    energyKj: 1095
     protein_g: 15
-    fat_g: 18.8
+    fat_g: 18.7
     satFat_g: 4.5
     carbs_g: 9
     fiber_g: 2.4
@@ -99,13 +99,13 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
-    score: 8
-    band: high
-    nrf: 85.2
-    nr: 96.5
+    score: 9
+    band: excellent
+    nrf: 86.7
+    nr: 98
     lim: 11.3
     penalties:
       satFat: 8.6
@@ -116,22 +116,22 @@ nutrition:
       - name: "eggs"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "fresh broccoli florets"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 123
-    vitK: 64
+    vitK: 63
     selenium: 59
     choline: 46
     riboflavin: 45
     pantothenicAcid: 34
     vitB12: 30
     vitA: 28
+    vitE: 28
     vitB6: 26
-    vitE: 24
     folate: 23
     phosphorus: 21
     zinc: 15
@@ -169,6 +169,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

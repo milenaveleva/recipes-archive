@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 180 g mixed salad leaves
@@ -145,15 +145,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
+    energyKcal: 590
+    energyKj: 2468
     protein_g: 23.8
-    fat_g: 16.4
+    fat_g: 16.3
     satFat_g: 3.9
     carbs_g: 94.5
     fiber_g: 14.5
@@ -177,13 +177,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 59.3
+    nrf: 55.4
+    nr: 60
     lim: 4.5
     penalties:
       satFat: 3.3
@@ -218,9 +218,9 @@ nutrition:
     zinc: 34
     choline: 31
     vitA: 21
+    vitE: 21
     vitB12: 20
     calcium: 18
-    vitE: 16
   processing:
     minimallyProcessedPct: 93.6
     ultraProcessedPct: 6.4

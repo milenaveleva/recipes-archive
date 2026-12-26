@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 50 ml plant-based cooking cream, for the sauce
@@ -116,9 +116,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 472
-    energyKj: 1974
+    energyKj: 1976
     protein_g: 6.2
-    fat_g: 25.7
+    fat_g: 25.6
     satFat_g: 3.6
     carbs_g: 59.5
     fiber_g: 1.7
@@ -140,14 +140,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.3
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -12
-    nr: 15.7
+    nrf: -11.3
+    nr: 16.4
     lim: 27.7
     penalties:
       satFat: 3.8
@@ -166,7 +166,7 @@ nutrition:
   micronutrients:
     copper: 35
     manganese: 35
-    vitE: 28
+    vitE: 31
     riboflavin: 12
     selenium: 11
     zinc: 10

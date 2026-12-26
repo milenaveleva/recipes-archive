@@ -56,7 +56,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 clove garlic
@@ -144,10 +144,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3015
+    energyKcal: 722
+    energyKj: 3019
     protein_g: 37
-    fat_g: 38.1
+    fat_g: 37.9
     satFat_g: 8.2
     carbs_g: 61.9
     fiber_g: 8
@@ -169,15 +169,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 33.9
+    nrf: 25.5
+    nr: 35.1
     lim: 9.6
     penalties:
       satFat: 5.7
@@ -198,12 +198,12 @@ nutrition:
     manganese: 109
     vitB12: 108
     niacin: 84
+    vitE: 50
     vitB6: 50
     copper: 50
     phosphorus: 47
     vitD: 44
     pantothenicAcid: 41
-    vitE: 40
     thiamin: 36
     magnesium: 31
     riboflavin: 30
@@ -213,8 +213,8 @@ nutrition:
     choline: 16
     iron: 16
     calcium: 15
-    vitK: 13
     potassium: 13
+    vitK: 12
   processing:
     minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
@@ -246,6 +246,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

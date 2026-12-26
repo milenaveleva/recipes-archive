@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -156,7 +156,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground sumac
@@ -201,9 +201,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 220
-    energyKj: 920
+    energyKj: 921
     protein_g: 4.7
-    fat_g: 10.8
+    fat_g: 10.7
     satFat_g: 1.4
     carbs_g: 30.8
     fiber_g: 5
@@ -225,18 +225,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 70.5
+    nrf: 65.9
+    nr: 72
     lim: 6.1
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 2.8
       sodium: 0.1
     coverage: 1
@@ -251,7 +251,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 37
-    vitE: 32
+    vitE: 36
     manganese: 27
     copper: 21
     vitA: 19

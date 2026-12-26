@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g grated smoked parenica cheese
@@ -95,11 +95,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 634
+    energyKcal: 152
+    energyKj: 635
     protein_g: 5
     fat_g: 9.3
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 12.1
     fiber_g: 1.9
     sugar_g: 0.2
@@ -120,14 +120,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 18.9
-    nr: 29.6
+    score: 3
+    band: low
+    nrf: 20.8
+    nr: 31.5
     lim: 10.7
     penalties:
       satFat: 8.7
@@ -145,6 +145,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 26
+    vitE: 10
     selenium: 10
   processing:
     minimallyProcessedPct: 76.5

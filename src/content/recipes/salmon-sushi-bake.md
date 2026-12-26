@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
@@ -150,9 +150,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 713
-    energyKj: 2982
+    energyKj: 2983
     protein_g: 31.8
-    fat_g: 33.9
+    fat_g: 33.8
     satFat_g: 9.7
     carbs_g: 71.4
     fiber_g: 5.3
@@ -174,14 +174,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 33.1
+    nrf: 23.3
+    nr: 33.3
     lim: 10
     penalties:
       satFat: 6.8
@@ -206,7 +206,7 @@ nutrition:
     vitD: 44
     magnesium: 42
     pantothenicAcid: 41
-    vitE: 32
+    vitE: 34
     riboflavin: 31
     vitK: 28
     thiamin: 24

@@ -1,0 +1,19 @@
+{
+  "_doc": "Hand-classified WHO free-sugar fractions (scripts/build-fii-food-classes.mjs) for sugar-bearing foods the decision tree cannot place from their name and category: label-derived condiments whose sugar source the name does not state. Each entry gives the fraction (fs) and the label or recipe evidence for it; the tree's own rule never overrides these. WHO 2015: free sugars are added sugars plus the sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates.",
+  "foods": {
+    "9000002": { "fs": 1, "name": "Gochujang", "reason": "rice or corn syrup and malt-saccharified glutinous rice are its sugar; the chilli powder carries under 1 g per 100 g" },
+    "9000003": { "fs": 1, "name": "Feta, plant-based (vegan)", "reason": "a coconut-oil and starch base with no intrinsic sugar; any sugar is added (WHO step 3)" },
+    "9000004": { "fs": 0, "name": "Chili oil", "reason": "oil infused with dried chilli; its trace sugar is the chilli's own" },
+    "9000122": { "fs": 1, "name": "Coconut aminos", "reason": "fermented coconut-blossom sap, a sap syrup like maple syrup" },
+    "9000126": { "fs": 1, "name": "Sweet chilli sauce", "reason": "sugar is the first ingredient on every label in the median; chilli and garlic carry under 5 % of the sugar" },
+    "9000127": { "fs": 1, "name": "Balsamic glaze", "reason": "reduced balsamic vinegar of concentrated grape must, a fruit juice concentrate under WHO 2015" },
+    "9000130": { "fs": 1, "name": "Vegetable broth", "reason": "a water extract of vegetables: the sugars are released from the cell structure, as in a vegetable juice" },
+    "9000135": { "fs": 0.25, "name": "Thai red curry paste", "reason": "a paste of fresh chilli, lemongrass, galangal and shallot with no added sugar on the median labels: the purée fraction (pureeFreeSugarFraction)" },
+    "9000137": { "fs": 1, "name": "Vegan fish sauce", "reason": "soy sauce sweetened with cane sugar on the median labels" },
+    "9000170": { "fs": 0.88, "name": "Cranberry-orange sauce", "reason": "Wanselius 2019 step 5 on a fresh basis against raw cranberries (4.27 g sugar per 100 g): (27.1 − 4.27) / (1 − 0.0427) = 23.9 g free of 27.1 g" },
+    "9000173": { "fs": 0, "name": "Tortillas, grain-free (cassava flour)", "reason": "cassava flour, water, oil and salt on the labels: the sugar is the cassava's own" },
+    "9000177": { "fs": 0, "name": "Pico de gallo", "reason": "fresh tomato, onion, chilli and coriander: intact vegetables" },
+    "82011194": { "fs": 1, "name": "Nuoc mam sauce (prepared)", "reason": "fish sauce diluted with sugar, lime and water: fish carries no intrinsic sugar, so the sugar is added (WHO step 3)" },
+    "167628": { "fs": 0, "name": "Cornmeal, blue (Navajo)", "reason": "a whole-grain meal: the sugar is the grain's own" }
+  }
+}

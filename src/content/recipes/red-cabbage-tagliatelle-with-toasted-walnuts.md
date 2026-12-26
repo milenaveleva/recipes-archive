@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2599
+    energyKcal: 622
+    energyKj: 2602
     protein_g: 19.6
-    fat_g: 31.8
-    satFat_g: 5.6
+    fat_g: 31.6
+    satFat_g: 5.7
     carbs_g: 71
     fiber_g: 10.7
     sugar_g: 8.2
@@ -141,16 +141,16 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.19
+    method: fii v7
+    aromaticAdjustment: -0.02
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 38.7
+    nrf: 33.7
+    nr: 39.9
     lim: 6.3
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
       sodium: 1.7
     coverage: 1
@@ -158,7 +158,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,22 +168,22 @@ nutrition:
     selenium: 121
     copper: 71
     vitC: 54
-    vitK: 42
+    vitK: 41
     vitB6: 37
     niacin: 32
     magnesium: 32
     phosphorus: 32
     zinc: 32
+    vitE: 28
     thiamin: 27
     riboflavin: 21
-    vitE: 20
     iron: 20
     pantothenicAcid: 19
     calcium: 19
     folate: 17
     potassium: 10
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

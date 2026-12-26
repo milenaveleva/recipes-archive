@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 38
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sunflower oil, for greasing the tray
@@ -82,9 +82,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 184
-    energyKj: 770
+    energyKj: 771
     protein_g: 6.3
-    fat_g: 5.3
+    fat_g: 5.2
     satFat_g: 0.9
     carbs_g: 27.9
     fiber_g: 4.1
@@ -106,14 +106,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 30.4
-    nr: 33
+    nrf: 31.2
+    nr: 33.8
     lim: 2.6
     penalties:
       satFat: 2.5

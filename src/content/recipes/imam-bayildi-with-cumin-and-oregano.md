@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 15 g parsley, fresh
@@ -140,15 +140,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1555
+    energyKcal: 373
+    energyKj: 1559
     protein_g: 6.8
-    fat_g: 24.8
-    satFat_g: 3.1
+    fat_g: 24.5
+    satFat_g: 3.2
     carbs_g: 37.1
     fiber_g: 13.1
     sugar_g: 20.4
-    sodium_mg: 593
+    sodium_mg: 592
     availableCarb_g: 23.6
   glycemic:
     gi: 21
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 55.4
+    nrf: 45.8
+    nr: 57.8
     lim: 11.9
     penalties:
       satFat: 4.2
@@ -193,8 +193,8 @@ nutrition:
     vitK: 82
     manganese: 76
     copper: 54
+    vitE: 43
     vitC: 37
-    vitE: 34
     vitB6: 30
     potassium: 26
     folate: 23
@@ -203,9 +203,9 @@ nutrition:
     thiamin: 20
     niacin: 19
     riboflavin: 15
-    iron: 14
     phosphorus: 14
     zinc: 14
+    iron: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -238,6 +238,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -109,7 +109,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 112
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 2-3 l vegetable broth
@@ -153,15 +153,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 932
-    energyKj: 3901
+    energyKcal: 934
+    energyKj: 3906
     protein_g: 35.8
-    fat_g: 54.4
+    fat_g: 54.1
     satFat_g: 10.7
     carbs_g: 75.7
     fiber_g: 5.9
     sugar_g: 7.5
-    sodium_mg: 2435
+    sodium_mg: 2434
     availableCarb_g: 69.8
   glycemic:
     gi: 59
@@ -178,20 +178,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
+    aromaticAdjustment: -0.009
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 33
+    nrf: 17
+    nr: 34.4
     lim: 17.4
     penalties:
       satFat: 5.7
       freeSugar: 0.4
-      sodium: 11.4
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -206,11 +206,11 @@ nutrition:
     manganese: 147
     vitB12: 105
     niacin: 87
+    vitE: 76
     vitB6: 69
-    vitE: 61
     thiamin: 59
     pantothenicAcid: 55
-    vitK: 54
+    vitK: 53
     selenium: 50
     phosphorus: 49
     copper: 48
@@ -222,9 +222,9 @@ nutrition:
     vitA: 21
     potassium: 21
     folate: 19
-    iron: 19
     choline: 18
     calcium: 18
+    iron: 18
   processing:
     minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
@@ -256,6 +256,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -41,7 +41,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 200 ml plant-based cooking cream
@@ -94,10 +94,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
+    energyKcal: 326
+    energyKj: 1364
     protein_g: 9.4
-    fat_g: 29.9
+    fat_g: 29.7
     satFat_g: 5.7
     carbs_g: 7.2
     fiber_g: 1.9
@@ -119,16 +119,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.14
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.008
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 33
-    lim: 21.4
+    nrf: 14.4
+    nr: 35.7
+    lim: 21.3
     penalties:
       satFat: 8.7
       freeSugar: 0.3
@@ -144,21 +144,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 46
     copper: 41
-    vitE: 36
     riboflavin: 32
     selenium: 30
     pantothenicAcid: 21
     niacin: 18
     phosphorus: 16
-    vitK: 14
     calcium: 14
+    vitK: 13
     vitA: 10
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 57.1
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 57.2
+    ultraProcessedPct: 23.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

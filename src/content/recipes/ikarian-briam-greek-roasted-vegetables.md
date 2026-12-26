@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 300
     milliliters: 325.3096
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tomatoes, sliced
@@ -133,15 +133,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2871
+    energyKcal: 689
+    energyKj: 2883
     protein_g: 5.6
-    fat_g: 60.8
-    satFat_g: 8.5
+    fat_g: 60.1
+    satFat_g: 8.6
     carbs_g: 35.2
     fiber_g: 8.3
     sugar_g: 13.7
-    sodium_mg: 21
+    sodium_mg: 20
     availableCarb_g: 25.9
   glycemic:
     gi: 42
@@ -160,13 +160,13 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.38
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
-    score: 6
-    band: moderate
-    nrf: 46
-    nr: 52.3
+    score: 7
+    band: high
+    nrf: 50.1
+    nr: 56.5
     lim: 6.3
     penalties:
       satFat: 6.2
@@ -182,8 +182,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 165
-    vitK: 86
-    vitE: 72
+    vitE: 104
+    vitK: 85
     vitB6: 46
     manganese: 37
     copper: 34
@@ -195,7 +195,7 @@ nutrition:
     thiamin: 18
     niacin: 18
     magnesium: 17
-    iron: 14
+    iron: 13
     phosphorus: 12
     zinc: 10
   processing:

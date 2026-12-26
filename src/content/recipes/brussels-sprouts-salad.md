@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.6
     cooking: raw
@@ -129,9 +129,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 137
-    energyKj: 572
+    energyKj: 573
     protein_g: 4.5
-    fat_g: 10.5
+    fat_g: 10.4
     satFat_g: 1.5
     carbs_g: 8.6
     fiber_g: 3.4
@@ -153,15 +153,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 90.5
+    nrf: 83.2
+    nr: 92.2
     lim: 9
     penalties:
       satFat: 5.5
@@ -170,7 +170,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "smoked almonds"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 33
       - name: "Brussels sprouts"
@@ -180,14 +180,14 @@ nutrition:
   micronutrients:
     vitK: 76
     vitC: 44
-    vitE: 22
+    vitE: 25
     copper: 16
     manganese: 15
     folate: 14
     vitA: 12
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 56
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

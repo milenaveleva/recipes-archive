@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 250 g baby carrots, trimmed and scrubbed
@@ -90,10 +90,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 219
+    energyKj: 915
     protein_g: 1.1
-    fat_g: 10.9
+    fat_g: 10.7
     satFat_g: 1.5
     carbs_g: 31.6
     fiber_g: 2.3
@@ -115,16 +115,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.04
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 47.5
-    lim: 29.7
+    nrf: 20.1
+    nr: 49.7
+    lim: 29.6
     penalties:
       satFat: 3.4
       freeSugar: 23
@@ -141,9 +141,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 44
-    vitK: 28
+    vitK: 27
     vitC: 21
-    vitE: 10
+    vitE: 16
     copper: 10
   processing:
     minimallyProcessedPct: 100

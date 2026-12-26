@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 120 g onion
@@ -116,10 +116,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 828
-    energyKj: 3465
+    energyKcal: 829
+    energyKj: 3470
     protein_g: 27.1
-    fat_g: 49.7
+    fat_g: 49.4
     satFat_g: 20.1
     carbs_g: 76.7
     fiber_g: 7.5
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 34.9
+    nrf: 23.6
+    nr: 36.1
     lim: 12.4
     penalties:
       satFat: 12.1
@@ -174,11 +174,11 @@ nutrition:
     pantothenicAcid: 47
     phosphorus: 44
     calcium: 43
+    vitE: 42
     niacin: 42
     thiamin: 41
     zinc: 40
     vitB6: 38
-    vitE: 31
     potassium: 19
     vitK: 18
     choline: 17
@@ -215,6 +215,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

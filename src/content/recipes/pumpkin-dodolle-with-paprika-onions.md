@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp black pepper
@@ -102,10 +102,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2142
+    energyKcal: 513
+    energyKj: 2145
     protein_g: 16.1
-    fat_g: 14.9
+    fat_g: 14.8
     satFat_g: 2.2
     carbs_g: 81.9
     fiber_g: 11.8
@@ -127,15 +127,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.22
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
     score: 7
     band: high
-    nrf: 60
-    nr: 62.4
+    nrf: 61.1
+    nr: 63.5
     lim: 2.4
     penalties:
       satFat: 2.1
@@ -146,7 +146,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "potatoes"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,13 +160,13 @@ nutrition:
     vitB6: 37
     thiamin: 35
     magnesium: 35
+    vitE: 33
     niacin: 33
     phosphorus: 31
     selenium: 30
     iron: 29
     potassium: 29
     zinc: 29
-    vitE: 27
     riboflavin: 23
     pantothenicAcid: 22
     folate: 20
@@ -199,6 +199,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

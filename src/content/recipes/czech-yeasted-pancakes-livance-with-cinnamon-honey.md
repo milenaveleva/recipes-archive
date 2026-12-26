@@ -63,7 +63,7 @@ ingredients:
     note: for frying and brushing
     grams: 23
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 g honey, for drizzling
@@ -89,7 +89,7 @@ nutrition:
     energyKcal: 492
     energyKj: 2059
     protein_g: 15.5
-    fat_g: 9.9
+    fat_g: 9.8
     satFat_g: 2
     carbs_g: 88.2
     fiber_g: 8.4
@@ -111,17 +111,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.3
-    nr: 27.8
+    nrf: 12.6
+    nr: 28.2
     lim: 15.6
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 12.8
       sodium: 0.7
     coverage: 1
@@ -149,7 +149,7 @@ nutrition:
     choline: 19
     folate: 18
     vitB6: 15
-    vitE: 11
+    vitE: 13
     vitB12: 11
   processing:
     minimallyProcessedPct: 92.3

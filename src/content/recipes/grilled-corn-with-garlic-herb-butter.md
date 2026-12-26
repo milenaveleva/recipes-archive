@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp basil, fresh, finely chopped
@@ -95,7 +95,7 @@ nutrition:
     energyKcal: 117
     energyKj: 488
     protein_g: 2.4
-    fat_g: 7.2
+    fat_g: 7.1
     satFat_g: 1.1
     carbs_g: 13.4
     fiber_g: 1.5
@@ -119,13 +119,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 30.7
+    nrf: 26.3
+    nr: 31.4
     lim: 5.1
     penalties:
       satFat: 4.7

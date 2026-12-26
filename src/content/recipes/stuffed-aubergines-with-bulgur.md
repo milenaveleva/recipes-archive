@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried thyme
@@ -172,9 +172,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 449
-    energyKj: 1877
+    energyKj: 1880
     protein_g: 11.7
-    fat_g: 23.6
+    fat_g: 23.4
     satFat_g: 4.3
     carbs_g: 54.2
     fiber_g: 16.7
@@ -196,15 +196,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 52.3
+    nrf: 46.2
+    nr: 53.7
     lim: 7.5
     penalties:
       satFat: 4.8
@@ -223,8 +223,8 @@ nutrition:
   micronutrients:
     manganese: 74
     copper: 59
-    vitK: 41
-    vitE: 31
+    vitK: 40
+    vitE: 38
     niacin: 31
     potassium: 30
     vitC: 29
@@ -237,7 +237,7 @@ nutrition:
     riboflavin: 18
     zinc: 18
     iron: 15
-    calcium: 13
+    calcium: 12
     selenium: 10
   processing:
     minimallyProcessedPct: 91

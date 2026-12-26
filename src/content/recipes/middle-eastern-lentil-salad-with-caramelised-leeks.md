@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -142,9 +142,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 682
-    energyKj: 2853
+    energyKj: 2856
     protein_g: 27.9
-    fat_g: 37.3
+    fat_g: 37.2
     satFat_g: 9.1
     carbs_g: 64.5
     fiber_g: 12.2
@@ -168,16 +168,16 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 39.7
+    nrf: 29.3
+    nr: 40.6
     lim: 11.4
     penalties:
-      satFat: 6.6
+      satFat: 6.7
       freeSugar: 0.1
       sodium: 4.6
     coverage: 1
@@ -198,13 +198,13 @@ nutrition:
     thiamin: 54
     riboflavin: 42
     vitB6: 41
-    iron: 41
+    iron: 40
     zinc: 38
     phosphorus: 36
     vitC: 31
     pantothenicAcid: 31
+    vitE: 30
     vitB12: 26
-    vitE: 23
     calcium: 23
     magnesium: 22
     niacin: 18
@@ -213,7 +213,7 @@ nutrition:
     choline: 15
     selenium: 14
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 85.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,6 +245,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

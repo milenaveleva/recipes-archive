@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 organic lemon (juice and zest)
@@ -111,9 +111,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 605
-    energyKj: 2530
+    energyKj: 2532
     protein_g: 21
-    fat_g: 27.5
+    fat_g: 27.3
     satFat_g: 6.1
     carbs_g: 78
     fiber_g: 12
@@ -135,15 +135,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.14
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.6
-    nr: 46.8
+    nrf: 39.7
+    nr: 47.8
     lim: 8.1
     penalties:
       satFat: 5.1
@@ -152,7 +152,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 20
       - name: "aged pecorino"
@@ -165,11 +165,11 @@ nutrition:
     vitK: 57
     niacin: 46
     magnesium: 46
-    vitE: 38
+    vitE: 45
     zinc: 38
     thiamin: 35
     phosphorus: 34
-    iron: 32
+    iron: 31
     riboflavin: 29
     potassium: 28
     pantothenicAcid: 26
@@ -209,6 +209,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

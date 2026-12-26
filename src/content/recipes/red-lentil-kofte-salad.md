@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 45 ml lemon juice (from 1 lemon)
@@ -159,10 +159,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
+    energyKcal: 435
+    energyKj: 1819
     protein_g: 18.2
-    fat_g: 13.7
+    fat_g: 13.5
     satFat_g: 2
     carbs_g: 65
     fiber_g: 11.7
@@ -184,15 +184,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 58.5
-    nr: 61.3
+    nrf: 59.7
+    nr: 62.6
     lim: 2.8
     penalties:
       satFat: 2.3
@@ -203,27 +203,27 @@ nutrition:
       - name: "red lentils"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "bulgur"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 207
+    vitK: 206
     copper: 75
     manganese: 70
     folate: 49
     vitA: 43
     vitC: 43
-    iron: 35
+    iron: 34
     thiamin: 28
     zinc: 27
+    vitE: 23
     phosphorus: 22
     potassium: 21
     vitB6: 20
     magnesium: 20
     niacin: 18
-    vitE: 17
     riboflavin: 13
     pantothenicAcid: 13
   processing:

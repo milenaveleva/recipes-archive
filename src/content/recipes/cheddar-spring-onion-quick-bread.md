@@ -82,7 +82,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 360 ml sparkling water
@@ -116,9 +116,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 213
-    energyKj: 892
+    energyKj: 893
     protein_g: 5.4
-    fat_g: 7.3
+    fat_g: 7.2
     satFat_g: 2
     carbs_g: 32.9
     fiber_g: 1.7
@@ -140,14 +140,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 27.1
+    nrf: 15.8
+    nr: 27.9
     lim: 12.2
     penalties:
       satFat: 4.6
@@ -201,6 +201,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

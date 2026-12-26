@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 50 g ground hazelnuts
@@ -95,9 +95,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 153
-    energyKj: 638
+    energyKj: 640
     protein_g: 2.7
-    fat_g: 9.5
+    fat_g: 9.4
     satFat_g: 1.2
     carbs_g: 15.1
     fiber_g: 1.6
@@ -119,14 +119,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 22.6
+    nrf: 15.1
+    nr: 24.6
     lim: 9.6
     penalties:
       satFat: 4
@@ -144,8 +144,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 28
+    vitE: 14
     copper: 14
-    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

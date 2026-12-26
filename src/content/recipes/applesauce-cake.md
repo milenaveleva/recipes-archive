@@ -65,7 +65,7 @@ ingredients:
     note: optional
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -194,10 +194,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2952
+    energyKcal: 707
+    energyKj: 2956
     protein_g: 9.7
-    fat_g: 32.1
+    fat_g: 31.8
     satFat_g: 4.9
     carbs_g: 102.9
     fiber_g: 4.8
@@ -219,18 +219,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -1.4
-    nr: 18.9
+    nrf: -0.1
+    nr: 20.1
     lim: 20.2
     penalties:
       satFat: 3.5
-      freeSugar: 16
+      freeSugar: 15.9
       sodium: 0.8
     coverage: 1
     energySources:
@@ -248,10 +248,10 @@ nutrition:
     phosphorus: 37
     magnesium: 32
     selenium: 32
+    vitE: 31
     thiamin: 26
     zinc: 25
-    vitE: 22
-    iron: 21
+    iron: 20
     vitK: 17
     vitB6: 15
     calcium: 12

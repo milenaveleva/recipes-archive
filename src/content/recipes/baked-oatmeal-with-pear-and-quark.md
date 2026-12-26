@@ -108,7 +108,7 @@ ingredients:
     note: for the dish
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 27.8
+    nrf: 14.3
+    nr: 27.9
     lim: 13.6
     penalties:
       satFat: 6.7

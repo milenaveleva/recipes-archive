@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -131,10 +131,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1820
+    energyKcal: 436
+    energyKj: 1825
     protein_g: 7
-    fat_g: 28.2
+    fat_g: 27.9
     satFat_g: 4
     carbs_g: 45.9
     fiber_g: 14.7
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.47
+    method: fii v7
+    aromaticAdjustment: -0.033
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 58.3
+    nrf: 43.3
+    nr: 61.2
     lim: 17.9
     penalties:
       satFat: 4.6
@@ -181,11 +181,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 141
+    vitK: 140
     vitC: 63
     manganese: 56
+    vitE: 54
     copper: 51
-    vitE: 40
     vitB6: 37
     potassium: 31
     folate: 28
@@ -194,8 +194,8 @@ nutrition:
     niacin: 20
     magnesium: 20
     riboflavin: 16
-    iron: 14
     phosphorus: 14
+    iron: 13
     vitA: 11
     zinc: 11
   processing:
@@ -229,6 +229,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

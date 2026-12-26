@@ -104,7 +104,7 @@ ingredients:
     note: for frying
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -130,10 +130,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
+    energyKcal: 325
+    energyKj: 1358
     protein_g: 15.4
-    fat_g: 17.3
+    fat_g: 17.2
     satFat_g: 7
     carbs_g: 28.4
     fiber_g: 5.2
@@ -155,15 +155,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 52.4
+    nrf: 30.6
+    nr: 53.3
     lim: 22.7
     penalties:
       satFat: 10.8
@@ -195,9 +195,9 @@ nutrition:
     pantothenicAcid: 18
     vitB12: 18
     magnesium: 18
+    vitE: 17
     iron: 17
     folate: 16
-    vitE: 13
     vitA: 12
     potassium: 12
     choline: 11
@@ -232,6 +232,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 600 ml vegetable broth
@@ -111,9 +111,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 245
-    energyKj: 1023
+    energyKj: 1024
     protein_g: 7.3
-    fat_g: 7.7
+    fat_g: 7.6
     satFat_g: 1
     carbs_g: 40.9
     fiber_g: 10.4
@@ -135,15 +135,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 63.3
+    nrf: 53.7
+    nr: 64.4
     lim: 10.7
     penalties:
       satFat: 2
@@ -173,7 +173,7 @@ nutrition:
     riboflavin: 14
     phosphorus: 14
     pantothenicAcid: 12
-    iron: 10
+    vitE: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 88

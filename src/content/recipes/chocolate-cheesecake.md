@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 340 g semisweet chocolate, finely chopped
@@ -161,7 +161,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1091
+    energyKj: 1092
     protein_g: 5.1
     fat_g: 18.7
     satFat_g: 8.6
@@ -185,14 +185,14 @@ nutrition:
     version: "2023"
     coverage: 0.82
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.8
-    nr: 21.2
+    nrf: -3.3
+    nr: 21.7
     lim: 25
     penalties:
       satFat: 16.5
@@ -214,7 +214,7 @@ nutrition:
     vitA: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 31.7
+    minimallyProcessedPct: 31.8
     ultraProcessedPct: 30.5
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -243,6 +243,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

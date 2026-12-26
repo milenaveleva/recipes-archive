@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 36.5
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ¾ tsp ground black pepper
@@ -115,14 +115,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 560
-    energyKj: 2342
+    energyKj: 2345
     protein_g: 20.2
-    fat_g: 21.4
+    fat_g: 21.2
     satFat_g: 5
     carbs_g: 79.1
     fiber_g: 11.4
     sugar_g: 11.5
-    sodium_mg: 281
+    sodium_mg: 280
     availableCarb_g: 67.7
   glycemic:
     gi: 54
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 38.6
+    score: 5
+    band: moderate
+    nrf: 33
+    nr: 39.9
     lim: 6.9
     penalties:
       satFat: 4.5
@@ -171,11 +171,11 @@ nutrition:
     vitB6: 35
     niacin: 34
     phosphorus: 34
+    vitE: 31
     zinc: 31
     magnesium: 30
     thiamin: 24
     iron: 24
-    vitE: 23
     pantothenicAcid: 20
     calcium: 20
     riboflavin: 19
@@ -214,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

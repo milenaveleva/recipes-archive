@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 ml white wine vinegar
@@ -154,14 +154,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 351
-    energyKj: 1467
+    energyKj: 1469
     protein_g: 13.9
     fat_g: 15.3
     satFat_g: 5.3
     carbs_g: 42.6
     fiber_g: 6.3
     sugar_g: 4.7
-    sodium_mg: 570
+    sodium_mg: 569
     availableCarb_g: 36.1
   glycemic:
     gi: 45
@@ -178,15 +178,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 45
+    nrf: 31.2
+    nr: 45.9
     lim: 14.7
     penalties:
       satFat: 7.6
@@ -217,12 +217,12 @@ nutrition:
     thiamin: 19
     pantothenicAcid: 18
     magnesium: 17
+    vitE: 15
     vitK: 13
     iron: 13
     calcium: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -252,6 +252,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

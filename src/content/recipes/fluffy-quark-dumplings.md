@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 21
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: zest of ½ lemon
@@ -110,10 +110,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2115
+    energyKcal: 506
+    energyKj: 2116
     protein_g: 26.6
-    fat_g: 22
+    fat_g: 21.9
     satFat_g: 10
     carbs_g: 51.8
     fiber_g: 3.1
@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.2
-    nr: 27.2
+    nrf: 8.7
+    nr: 27.7
     lim: 19.1
     penalties:
       satFat: 9.9
@@ -163,9 +163,9 @@ nutrition:
     manganese: 20
     magnesium: 19
     calcium: 14
+    vitE: 13
     choline: 12
     copper: 12
-    vitE: 11
     riboflavin: 11
     potassium: 10
   processing:
@@ -197,6 +197,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

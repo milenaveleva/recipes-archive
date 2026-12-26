@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 400 g apples (about 2 large)
@@ -112,10 +112,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1579
+    energyKcal: 378
+    energyKj: 1581
     protein_g: 11.4
-    fat_g: 14.4
+    fat_g: 14.3
     satFat_g: 3.2
     carbs_g: 55
     fiber_g: 7.1
@@ -137,17 +137,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 33.9
+    nrf: 23.2
+    nr: 34.8
     lim: 11.6
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 5.4
       sodium: 1.9
     coverage: 1
@@ -166,10 +166,10 @@ nutrition:
     riboflavin: 18
     choline: 17
     magnesium: 17
+    vitE: 16
     iron: 16
     vitB12: 14
     calcium: 14
-    vitE: 13
     pantothenicAcid: 12
     manganese: 12
   processing:

@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp salt
@@ -85,10 +85,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1269
+    energyKcal: 304
+    energyKj: 1273
     protein_g: 10.2
-    fat_g: 25.5
+    fat_g: 25.2
     satFat_g: 5.3
     carbs_g: 10.6
     fiber_g: 0.9
@@ -110,20 +110,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.14
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 1
     band: poor
-    nrf: 2.1
-    nr: 27.9
-    lim: 25.8
+    nrf: 5.4
+    nr: 31.1
+    lim: 25.7
     penalties:
       satFat: 8.7
       freeSugar: 0.1
-      sodium: 17
+      sodium: 16.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -135,10 +135,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 31
+    vitE: 31
     vitB12: 31
+    vitK: 30
     riboflavin: 26
-    vitE: 20
     selenium: 19
     pantothenicAcid: 15
     phosphorus: 14
@@ -176,6 +176,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sriracha
@@ -47,8 +47,8 @@ nutrition:
     energyKcal: 192
     energyKj: 802
     protein_g: 9.8
-    fat_g: 17
-    satFat_g: 2.9
+    fat_g: 16.9
+    satFat_g: 3
     carbs_g: 3.8
     fiber_g: 2
     sugar_g: 0.7
@@ -69,14 +69,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 53.5
+    nrf: 45
+    nr: 53.7
     lim: 8.7
     penalties:
       satFat: 7.7
@@ -124,6 +124,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

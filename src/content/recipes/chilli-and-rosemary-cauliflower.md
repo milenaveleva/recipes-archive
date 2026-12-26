@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 clove garlic
@@ -96,9 +96,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 121
-    energyKj: 507
+    energyKj: 508
     protein_g: 4.8
-    fat_g: 7.8
+    fat_g: 7.7
     satFat_g: 2.7
     carbs_g: 12.3
     fiber_g: 4.8
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 9
     band: excellent
-    nrf: 129.7
-    nr: 142.1
+    nrf: 131.5
+    nr: 143.9
     lim: 12.4
     penalties:
       satFat: 11.2
@@ -154,9 +154,10 @@ nutrition:
     choline: 15
     potassium: 15
     copper: 15
+    vitE: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

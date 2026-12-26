@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g rolled oats
@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1202
+    energyKj: 1203
     protein_g: 11.1
     fat_g: 10.4
     satFat_g: 2.5
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 38.8
+    nrf: 27.8
+    nr: 38.9
     lim: 11.1
     penalties:
       satFat: 4.3

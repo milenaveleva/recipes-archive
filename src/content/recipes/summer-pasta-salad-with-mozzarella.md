@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -119,10 +119,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1774
+    energyKcal: 425
+    energyKj: 1777
     protein_g: 13.7
-    fat_g: 28.6
+    fat_g: 28.3
     satFat_g: 8.5
     carbs_g: 31.2
     fiber_g: 4.8
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.7
-    nr: 37.9
+    nrf: 26.7
+    nr: 39.9
     lim: 13.2
     penalties:
       satFat: 10.1
@@ -171,11 +171,11 @@ nutrition:
   micronutrients:
     selenium: 52
     manganese: 50
+    vitE: 33
     vitB12: 30
     vitC: 28
     vitK: 26
     copper: 25
-    vitE: 23
     vitB6: 21
     zinc: 21
     riboflavin: 19
@@ -185,11 +185,11 @@ nutrition:
     folate: 15
     niacin: 14
     magnesium: 14
-    iron: 12
     thiamin: 11
     pantothenicAcid: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,6 +220,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

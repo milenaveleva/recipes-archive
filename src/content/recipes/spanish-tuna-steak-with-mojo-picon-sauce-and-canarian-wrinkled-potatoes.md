@@ -67,7 +67,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -140,15 +140,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2764
+    energyKcal: 662
+    energyKj: 2769
     protein_g: 44.1
-    fat_g: 29.1
+    fat_g: 28.8
     satFat_g: 4.3
     carbs_g: 57.3
     fiber_g: 8.1
     sugar_g: 8.2
-    sodium_mg: 1256
+    sodium_mg: 1255
     availableCarb_g: 48
   glycemic:
     gi: 58
@@ -165,20 +165,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 8
     band: high
-    nrf: 74.7
-    nr: 86.3
+    nrf: 76.6
+    nr: 88.2
     lim: 11.7
     penalties:
       satFat: 3.2
       freeSugar: 0.2
-      sodium: 8.3
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -193,19 +193,19 @@ nutrition:
     vitC: 263
     selenium: 250
     niacin: 199
-    vitK: 163
+    vitK: 162
     vitB6: 145
     vitB12: 117
+    vitE: 59
     phosphorus: 49
     copper: 49
-    vitE: 45
     potassium: 44
     manganese: 36
     thiamin: 35
     riboflavin: 35
     magnesium: 33
     vitA: 32
-    iron: 31
+    iron: 30
     pantothenicAcid: 28
     folate: 27
     choline: 25
@@ -243,6 +243,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

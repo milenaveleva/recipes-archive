@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -63,9 +63,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 267
-    energyKj: 1118
+    energyKj: 1119
     protein_g: 17.7
-    fat_g: 13.5
+    fat_g: 13.4
     satFat_g: 3.8
     carbs_g: 18
     fiber_g: 2.5
@@ -87,14 +87,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 45.5
+    nrf: 32.5
+    nr: 46
     lim: 13.4
     penalties:
       satFat: 7
@@ -103,7 +103,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 54
+        pct: 53
       - name: "whole-wheat sandwich bread"
         pct: 38
       - name: "extra virgin olive oil"
@@ -120,8 +120,8 @@ nutrition:
     phosphorus: 23
     vitA: 19
     copper: 19
+    vitE: 18
     zinc: 18
-    vitE: 17
     thiamin: 16
     iron: 16
     vitB6: 15

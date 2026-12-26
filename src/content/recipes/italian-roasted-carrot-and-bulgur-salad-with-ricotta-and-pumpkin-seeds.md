@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 20 g honey
@@ -110,15 +110,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 979
-    energyKj: 4095
+    energyKcal: 980
+    energyKj: 4102
     protein_g: 28.4
-    fat_g: 55.4
+    fat_g: 55
     satFat_g: 14.3
     carbs_g: 102.6
     fiber_g: 14.6
     sugar_g: 20.7
-    sodium_mg: 300
+    sodium_mg: 299
     availableCarb_g: 88
   glycemic:
     gi: 50
@@ -135,15 +135,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.8
-    nr: 56.3
+    score: 7
+    band: high
+    nrf: 47.3
+    nr: 57.7
     lim: 10.4
     penalties:
       satFat: 7.3
@@ -154,7 +154,7 @@ nutrition:
       - name: "bulgur"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "ricotta"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,27 +162,27 @@ nutrition:
   micronutrients:
     vitA: 200
     manganese: 120
-    vitK: 88
+    vitK: 87
     copper: 81
     magnesium: 63
+    vitE: 60
     phosphorus: 60
     zinc: 49
     niacin: 48
     riboflavin: 45
-    vitE: 44
     vitB12: 44
     calcium: 35
     pantothenicAcid: 34
     potassium: 34
     vitC: 33
-    iron: 33
+    iron: 32
     vitB6: 29
     folate: 29
     thiamin: 28
     selenium: 24
     choline: 15
   processing:
-    minimallyProcessedPct: 80.8
+    minimallyProcessedPct: 80.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

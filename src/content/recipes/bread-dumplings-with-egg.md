@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 eggs
@@ -61,10 +61,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 724
-    energyKj: 3030
+    energyKcal: 725
+    energyKj: 3035
     protein_g: 34
-    fat_g: 41
+    fat_g: 40.7
     satFat_g: 8.7
     carbs_g: 54.3
     fiber_g: 7.6
@@ -81,20 +81,20 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.1
-    nr: 36.9
+    nrf: 26.6
+    nr: 38.4
     lim: 11.8
     penalties:
       satFat: 6
@@ -107,7 +107,7 @@ nutrition:
       - name: "eggs"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -115,26 +115,26 @@ nutrition:
     manganese: 117
     choline: 74
     riboflavin: 67
+    vitE: 64
     pantothenicAcid: 53
-    vitE: 52
     vitB12: 47
     phosphorus: 45
     thiamin: 44
     copper: 44
     zinc: 37
     niacin: 34
-    iron: 32
     vitB6: 31
+    iron: 31
     vitA: 27
     folate: 26
     magnesium: 26
     calcium: 22
-    vitK: 20
+    vitK: 19
     vitD: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 41.8
+    minimallyProcessedPct: 58.3
+    ultraProcessedPct: 41.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -160,6 +160,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

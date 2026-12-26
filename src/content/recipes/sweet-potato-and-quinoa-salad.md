@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 36
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -140,15 +140,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2134
+    energyKcal: 511
+    energyKj: 2136
     protein_g: 14.2
-    fat_g: 27.2
+    fat_g: 27.1
     satFat_g: 4.1
     carbs_g: 57.6
     fiber_g: 10
     sugar_g: 10.3
-    sodium_mg: 103
+    sodium_mg: 102
     availableCarb_g: 47.6
   glycemic:
     gi: 46
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 49.4
+    nrf: 43.6
+    nr: 50.2
     lim: 6.6
     penalties:
       satFat: 4
@@ -191,20 +191,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 72
-    vitK: 69
     copper: 69
+    vitK: 68
     vitA: 40
     magnesium: 40
     folate: 38
+    vitE: 33
     pantothenicAcid: 33
     vitB6: 31
     phosphorus: 29
     vitC: 28
-    vitE: 28
     zinc: 25
     thiamin: 24
-    iron: 23
     potassium: 23
+    iron: 22
     riboflavin: 20
     niacin: 16
     choline: 11

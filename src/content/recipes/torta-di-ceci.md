@@ -41,7 +41,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp rosemary, chopped, fresh, optional
@@ -68,7 +68,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 177
-    energyKj: 740
+    energyKj: 741
     protein_g: 9.2
     fat_g: 4
     satFat_g: 0.5
@@ -92,14 +92,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 46.9
-    nr: 50.8
+    nrf: 47.1
+    nr: 51
     lim: 4
     penalties:
       satFat: 1.3

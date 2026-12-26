@@ -52,7 +52,7 @@ ingredients:
     note: for greasing the mug
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: microwaved
@@ -87,14 +87,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 321
-    energyKj: 1343
+    energyKj: 1344
     protein_g: 20.4
     fat_g: 25.2
-    satFat_g: 10.4
+    satFat_g: 10.5
     carbs_g: 2.5
     fiber_g: 0.6
     sugar_g: 0.9
-    sodium_mg: 382
+    sodium_mg: 381
     availableCarb_g: 1.9
   glycemic:
     gi: 10
@@ -113,13 +113,13 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 41.2
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 42
     lim: 21.4
     penalties:
       satFat: 16.3
@@ -146,7 +146,7 @@ nutrition:
     vitA: 24
     calcium: 23
     zinc: 23
-    vitE: 14
+    vitE: 17
     folate: 13
     iron: 13
     copper: 12
@@ -181,6 +181,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried thyme
@@ -117,7 +117,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 429
-    energyKj: 1795
+    energyKj: 1796
     protein_g: 20.1
     fat_g: 13.5
     satFat_g: 4.3
@@ -143,13 +143,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 38.9
+    nrf: 31
+    nr: 39.3
     lim: 8.3
     penalties:
       satFat: 5
@@ -176,14 +176,14 @@ nutrition:
     pantothenicAcid: 28
     vitK: 27
     magnesium: 25
-    iron: 23
     thiamin: 22
     choline: 22
+    iron: 22
     vitB12: 21
     vitB6: 20
     folate: 18
     vitA: 13
-    vitE: 11
+    vitE: 12
     vitC: 10
     calcium: 10
   processing:
@@ -217,6 +217,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

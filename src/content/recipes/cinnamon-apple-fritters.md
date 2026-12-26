@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp baking powder
@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 520
-    energyKj: 2176
+    energyKj: 2177
     protein_g: 11.6
     fat_g: 22.1
     satFat_g: 3.1
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 31.9
+    nrf: 24.3
+    nr: 32.4
     lim: 8.1
     penalties:
       satFat: 3
@@ -155,7 +155,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 89
-    vitE: 46
+    vitE: 49
     selenium: 36
     copper: 34
     phosphorus: 28

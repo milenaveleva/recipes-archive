@@ -40,7 +40,7 @@ ingredients:
     note: plus a little for the tin
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -106,10 +106,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1185
+    energyKcal: 284
+    energyKj: 1187
     protein_g: 4.7
-    fat_g: 10.7
+    fat_g: 10.6
     satFat_g: 1.7
     carbs_g: 43.4
     fiber_g: 3.2
@@ -131,18 +131,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 21.7
+    nrf: 5.5
+    nr: 23.3
     lim: 17.8
     penalties:
       satFat: 2.9
-      freeSugar: 13.7
+      freeSugar: 13.6
       sodium: 1.2
     coverage: 1
     energySources:
@@ -157,9 +157,9 @@ nutrition:
   micronutrients:
     manganese: 45
     copper: 20
+    vitE: 16
     phosphorus: 15
     selenium: 14
-    vitE: 11
     magnesium: 10
   processing:
     minimallyProcessedPct: 79.1

@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -91,7 +91,7 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 321
+    energyKcal: 322
     energyKj: 1345
     protein_g: 9.5
     fat_g: 21.1
@@ -116,20 +116,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 27.4
+    nrf: 15.5
+    nr: 27.7
     lim: 12.2
     penalties:
       satFat: 10
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -155,7 +155,7 @@ nutrition:
     vitC: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 20.2
+    minimallyProcessedPct: 20.3
     ultraProcessedPct: 65.2
     band: highly-processed
     method: NOVA (energy-weighted)

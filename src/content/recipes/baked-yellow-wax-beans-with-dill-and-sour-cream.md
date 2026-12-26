@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp whole-wheat breadcrumbs
@@ -130,8 +130,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2567
+    energyKcal: 614
+    energyKj: 2568
     protein_g: 23.2
     fat_g: 23.2
     satFat_g: 10
@@ -155,20 +155,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 40.6
+    nrf: 30.2
+    nr: 41
     lim: 10.9
     penalties:
       satFat: 8.1
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 2.6
     coverage: 0.73
     energySources:
       - name: "brown rice"
@@ -196,7 +196,7 @@ nutrition:
     pantothenicAcid: 22
     folate: 22
     iron: 22
-    vitE: 17
+    vitE: 20
     vitB12: 17
     potassium: 15
     choline: 14
@@ -232,6 +232,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

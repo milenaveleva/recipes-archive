@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 organic lemon, zest and juice
@@ -113,10 +113,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2316
+    energyKcal: 554
+    energyKj: 2318
     protein_g: 17.1
-    fat_g: 27.4
+    fat_g: 27.2
     satFat_g: 5.7
     carbs_g: 68.4
     fiber_g: 10.1
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.12
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 40.8
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 41.9
     lim: 9.4
     penalties:
       satFat: 5.1
@@ -169,11 +169,11 @@ nutrition:
     magnesium: 37
     zinc: 37
     vitC: 33
+    vitE: 32
     phosphorus: 30
     thiamin: 27
-    vitE: 26
     vitK: 24
-    iron: 22
+    iron: 21
     selenium: 19
     potassium: 18
     pantothenicAcid: 17
@@ -213,6 +213,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

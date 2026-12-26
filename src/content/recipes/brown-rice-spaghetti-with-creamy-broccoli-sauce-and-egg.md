@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp white wine vinegar
@@ -92,15 +92,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1897
+    energyKcal: 454
+    energyKj: 1898
     protein_g: 15.2
     fat_g: 13.5
     satFat_g: 2.8
     carbs_g: 70.8
     fiber_g: 11.5
     sugar_g: 3.2
-    sodium_mg: 106
+    sodium_mg: 105
     availableCarb_g: 59
   glycemic:
     gi: 55
@@ -117,16 +117,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 48.3
-    nr: 52.4
-    lim: 4.1
+    nrf: 49
+    nr: 53.1
+    lim: 4.2
     penalties:
       satFat: 3.1
       freeSugar: 0
@@ -142,7 +142,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 89
+    vitK: 88
     vitC: 84
     selenium: 44
     riboflavin: 30
@@ -154,10 +154,10 @@ nutrition:
     copper: 26
     vitB6: 23
     zinc: 23
+    vitE: 19
     folate: 19
     thiamin: 17
     vitB12: 16
-    vitE: 15
     vitA: 13
     niacin: 12
     iron: 12
@@ -193,6 +193,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

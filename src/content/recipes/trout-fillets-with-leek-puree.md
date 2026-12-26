@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 leek
@@ -96,9 +96,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 416
-    energyKj: 1739
+    energyKj: 1740
     protein_g: 34.8
-    fat_g: 23.5
+    fat_g: 23.4
     satFat_g: 5.7
     carbs_g: 15.5
     fiber_g: 1.9
@@ -115,20 +115,20 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.06
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 50.4
+    nrf: 42.4
+    nr: 51.2
     lim: 8.8
     penalties:
       satFat: 6.8
@@ -150,10 +150,10 @@ nutrition:
     selenium: 69
     niacin: 54
     pantothenicAcid: 44
+    vitE: 43
     vitB6: 41
-    vitE: 39
     phosphorus: 36
-    vitK: 35
+    vitK: 34
     copper: 24
     manganese: 22
     vitA: 21

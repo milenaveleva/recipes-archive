@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 114.8
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -53,9 +53,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 196
-    energyKj: 820
+    energyKj: 821
     protein_g: 4.1
-    fat_g: 5.1
+    fat_g: 5
     satFat_g: 0.7
     carbs_g: 34.8
     fiber_g: 2.3
@@ -77,14 +77,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 30.8
-    nr: 33.1
+    nrf: 31.9
+    nr: 34.2
     lim: 2.3
     penalties:
       satFat: 1.9
@@ -93,7 +93,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 73
+        pct: 72
       - name: "extra virgin olive oil"
         pct: 21
       - name: "oat milk"

@@ -50,7 +50,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 58.5
     milliliters: 64.0712044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 480 g farro, dry
@@ -170,10 +170,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2872
+    energyKcal: 687
+    energyKj: 2874
     protein_g: 29.7
-    fat_g: 25.6
+    fat_g: 25.5
     satFat_g: 3.5
     carbs_g: 97.5
     fiber_g: 16.5
@@ -195,18 +195,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.009
   balance:
     score: 7
     band: high
-    nrf: 50.1
-    nr: 54.2
+    nrf: 50.8
+    nr: 54.9
     lim: 4.1
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0.9
       sodium: 0.6
     coverage: 1
@@ -228,9 +228,9 @@ nutrition:
     thiamin: 49
     zinc: 47
     magnesium: 45
+    vitE: 42
     phosphorus: 41
-    iron: 37
-    vitE: 36
+    iron: 36
     vitB6: 34
     folate: 34
     selenium: 32

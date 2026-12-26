@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 250 g reduced-fat cream cheese
@@ -123,14 +123,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 188
-    energyKj: 785
+    energyKj: 786
     protein_g: 4
-    fat_g: 10
+    fat_g: 9.9
     satFat_g: 4.1
     carbs_g: 21.3
     fiber_g: 1
     sugar_g: 11.1
-    sodium_mg: 178
+    sodium_mg: 177
     availableCarb_g: 20.4
   glycemic:
     gi: 58
@@ -149,12 +149,12 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 18.6
+    nrf: -4.5
+    nr: 19.2
     lim: 23.6
     penalties:
       satFat: 10.8

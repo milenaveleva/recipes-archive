@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 160 g honey
@@ -111,7 +111,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 159
-    energyKj: 665
+    energyKj: 666
     protein_g: 2
     fat_g: 9.3
     satFat_g: 3.3
@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -2.6
-    nr: 23.8
+    nrf: -1.1
+    nr: 25.2
     lim: 26.3
     penalties:
       satFat: 10.3
@@ -162,8 +162,8 @@ nutrition:
     manganese: 18
     copper: 13
   processing:
-    minimallyProcessedPct: 69.9
-    ultraProcessedPct: 30.1
+    minimallyProcessedPct: 70
+    ultraProcessedPct: 30
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -193,6 +193,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

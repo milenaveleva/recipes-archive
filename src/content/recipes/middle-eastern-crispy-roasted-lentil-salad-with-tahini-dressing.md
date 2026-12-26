@@ -53,7 +53,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -149,15 +149,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 927
-    energyKj: 3878
+    energyKcal: 928
+    energyKj: 3884
     protein_g: 38
-    fat_g: 58.4
+    fat_g: 58.1
     satFat_g: 16.7
     carbs_g: 71.7
     fiber_g: 15.5
     sugar_g: 13
-    sodium_mg: 1456
+    sodium_mg: 1455
     availableCarb_g: 56.2
   glycemic:
     gi: 34
@@ -174,15 +174,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 44.1
+    nrf: 29.6
+    nr: 45.5
     lim: 16
     penalties:
       satFat: 9
@@ -207,12 +207,12 @@ nutrition:
     thiamin: 77
     phosphorus: 57
     zinc: 57
+    vitE: 56
     vitB12: 53
     vitB6: 51
-    iron: 51
+    iron: 50
     pantothenicAcid: 47
     vitA: 43
-    vitE: 42
     calcium: 42
     vitC: 41
     magnesium: 32
@@ -251,6 +251,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

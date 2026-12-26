@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 500 g plant-based mascarpone alternative
@@ -132,10 +132,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 361
-    energyKj: 1509
+    energyKj: 1511
     protein_g: 5.4
-    fat_g: 26.2
-    satFat_g: 12.2
+    fat_g: 26.1
+    satFat_g: 12.3
     carbs_g: 27.7
     fiber_g: 2.1
     sugar_g: 14.5
@@ -156,14 +156,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 35.6
+    nrf: 10.9
+    nr: 36.4
     lim: 25.5
     penalties:
       satFat: 17
@@ -182,13 +182,13 @@ nutrition:
   micronutrients:
     vitC: 55
     manganese: 21
+    vitE: 19
     vitA: 18
-    vitE: 15
     copper: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 24.1
-    ultraProcessedPct: 50
+    minimallyProcessedPct: 24.2
+    ultraProcessedPct: 49.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -217,6 +217,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

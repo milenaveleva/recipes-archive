@@ -71,15 +71,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2547
+    energyKcal: 610
+    energyKj: 2552
     protein_g: 14.5
-    fat_g: 35.1
+    fat_g: 34.8
     satFat_g: 8.8
     carbs_g: 63.2
     fiber_g: 7.6
@@ -101,14 +101,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.9
-    nr: 26.7
+    nrf: 9.9
+    nr: 28.7
     lim: 18.8
     penalties:
       satFat: 7.2
@@ -127,12 +127,12 @@ nutrition:
   micronutrients:
     copper: 90
     manganese: 81
+    vitE: 40
     phosphorus: 35
     magnesium: 31
     selenium: 28
-    vitE: 27
     zinc: 23
-    iron: 22
+    iron: 21
     vitK: 13
     thiamin: 13
     niacin: 13
@@ -167,6 +167,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

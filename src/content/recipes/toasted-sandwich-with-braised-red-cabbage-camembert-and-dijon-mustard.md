@@ -59,15 +59,15 @@ ingredients:
     note: for frying
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1826
+    energyKcal: 437
+    energyKj: 1827
     protein_g: 15
-    fat_g: 22.4
+    fat_g: 22.3
     satFat_g: 10.3
     carbs_g: 48.6
     fiber_g: 10.9
@@ -89,15 +89,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 50.4
-    lim: 27.3
+    nrf: 23.9
+    nr: 51.2
+    lim: 27.2
     penalties:
       satFat: 11.8
       freeSugar: 0.8
@@ -120,6 +120,7 @@ nutrition:
     riboflavin: 23
     phosphorus: 22
     zinc: 21
+    vitE: 15
     vitB12: 15
     iron: 15
     selenium: 15
@@ -127,11 +128,10 @@ nutrition:
     magnesium: 14
     thiamin: 13
     copper: 13
-    vitE: 12
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 15.4
+    minimallyProcessedPct: 15.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -158,6 +158,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

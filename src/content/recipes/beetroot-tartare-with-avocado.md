@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp Dijon mustard
@@ -132,15 +132,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1381
+    energyKcal: 331
+    energyKj: 1385
     protein_g: 7
-    fat_g: 22.5
+    fat_g: 22.3
     satFat_g: 3.4
     carbs_g: 27.3
     fiber_g: 6.5
     sugar_g: 8.8
-    sodium_mg: 583
+    sodium_mg: 582
     availableCarb_g: 20.7
   glycemic:
     gi: 67
@@ -157,20 +157,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.06
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 35.6
+    nrf: 24.5
+    nr: 38
     lim: 13.6
     penalties:
       satFat: 5.1
       freeSugar: 0.8
-      sodium: 7.7
+      sodium: 7.6
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -183,9 +183,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
+    vitE: 35
     folate: 32
     copper: 27
-    vitE: 26
     selenium: 19
     vitK: 17
     thiamin: 17
@@ -193,14 +193,14 @@ nutrition:
     pantothenicAcid: 15
     magnesium: 15
     vitB6: 14
-    iron: 12
     potassium: 12
     riboflavin: 11
+    iron: 11
     phosphorus: 11
     zinc: 11
   processing:
     minimallyProcessedPct: 72.8
-    ultraProcessedPct: 26.7
+    ultraProcessedPct: 26.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

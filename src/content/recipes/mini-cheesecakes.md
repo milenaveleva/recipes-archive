@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 120 g Greek yogurt
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 3.4
-    nr: 25.1
+    nrf: 4
+    nr: 25.6
     lim: 21.7
     penalties:
       satFat: 16.1
@@ -159,11 +159,11 @@ nutrition:
       - name: "gluten-free oat and orange biscuits"
         pct: 27
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 26.9
+    minimallyProcessedPct: 27
     ultraProcessedPct: 4.1
     band: moderately-processed
     method: NOVA (energy-weighted)

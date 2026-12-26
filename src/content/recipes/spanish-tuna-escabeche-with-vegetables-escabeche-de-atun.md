@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 60 ml white wine vinegar
@@ -131,15 +131,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2707
+    energyKcal: 649
+    energyKj: 2714
     protein_g: 51.9
-    fat_g: 38.8
-    satFat_g: 5.6
+    fat_g: 38.4
+    satFat_g: 5.7
     carbs_g: 21.5
     fiber_g: 5.6
     sugar_g: 8.7
-    sodium_mg: 322
+    sodium_mg: 321
     availableCarb_g: 15.9
   glycemic:
     gi: 21
@@ -156,18 +156,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.42
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 59.3
+    nrf: 55.4
+    nr: 62
     lim: 6.6
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
@@ -183,12 +183,12 @@ nutrition:
   micronutrients:
     selenium: 332
     niacin: 240
-    vitK: 238
+    vitK: 237
     vitB12: 156
     vitB6: 118
     vitA: 93
+    vitE: 66
     phosphorus: 51
-    vitE: 46
     vitC: 36
     potassium: 32
     thiamin: 28
@@ -197,8 +197,8 @@ nutrition:
     copper: 26
     magnesium: 25
     manganese: 25
-    iron: 21
     pantothenicAcid: 19
+    iron: 19
     vitD: 15
     folate: 13
     zinc: 13
@@ -234,6 +234,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

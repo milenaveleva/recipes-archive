@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -195,7 +195,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 150 ml plant-based cooking cream
@@ -218,11 +218,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2966
+    energyKcal: 710
+    energyKj: 2969
     protein_g: 35.8
-    fat_g: 22
-    satFat_g: 2.8
+    fat_g: 21.9
+    satFat_g: 2.9
     carbs_g: 97.5
     fiber_g: 21
     sugar_g: 7.7
@@ -243,15 +243,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 48.8
+    score: 7
+    band: high
+    nrf: 47.4
+    nr: 49.7
     lim: 2.3
     penalties:
       satFat: 2
@@ -262,7 +262,7 @@ nutrition:
       - name: "black lentils"
         pct: 37
       - name: "red kidney beans"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -271,18 +271,18 @@ nutrition:
     manganese: 102
     copper: 95
     folate: 72
-    iron: 61
+    iron: 60
     thiamin: 59
+    vitE: 42
     phosphorus: 38
     zinc: 38
     vitB6: 36
-    vitE: 35
     magnesium: 33
     potassium: 30
     pantothenicAcid: 27
     vitK: 25
-    choline: 23
     vitC: 22
+    choline: 22
     riboflavin: 20
     niacin: 19
     calcium: 11

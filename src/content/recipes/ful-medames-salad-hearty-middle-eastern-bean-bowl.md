@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (1 lemon)
@@ -140,11 +140,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1960
+    energyKcal: 469
+    energyKj: 1962
     protein_g: 17.6
-    fat_g: 16.3
-    satFat_g: 2.3
+    fat_g: 16.2
+    satFat_g: 2.4
     carbs_g: 69.5
     fiber_g: 12.1
     sugar_g: 10.3
@@ -167,13 +167,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 46.8
+    nrf: 42.6
+    nr: 48.1
     lim: 5.5
     penalties:
       satFat: 2.5
@@ -184,7 +184,7 @@ nutrition:
       - name: "whole-wheat pittas"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "chickpeas"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,13 +197,13 @@ nutrition:
     folate: 36
     vitC: 34
     thiamin: 33
-    iron: 30
+    iron: 29
+    vitE: 25
     magnesium: 25
     pantothenicAcid: 24
     vitB6: 24
     zinc: 23
     phosphorus: 21
-    vitE: 18
     potassium: 18
     niacin: 16
     riboflavin: 12

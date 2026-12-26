@@ -34,7 +34,7 @@ ingredients:
     note: for frying
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -46,7 +46,7 @@ ingredients:
     note: for basting
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -87,20 +87,20 @@ ingredients:
     note: for the purée
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2806
+    energyKcal: 673
+    energyKj: 2816
     protein_g: 39.5
-    fat_g: 49.5
-    satFat_g: 6.9
+    fat_g: 49
+    satFat_g: 7
     carbs_g: 19.7
     fiber_g: 5.3
     sugar_g: 9.9
-    sodium_mg: 736
+    sodium_mg: 735
     availableCarb_g: 14.4
   glycemic:
     gi: 25
@@ -117,24 +117,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: high
-    nrf: 51
-    nr: 61
-    lim: 10.1
+    nrf: 54.3
+    nr: 64.4
+    lim: 10
     penalties:
       satFat: 5.2
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 64
       - name: "pike-perch fillet"
         pct: 24
       - name: "carrots"
@@ -143,8 +143,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 160
-    vitE: 71
-    vitK: 46
+    vitE: 97
+    vitK: 45
     potassium: 27
     magnesium: 19
     vitB6: 16

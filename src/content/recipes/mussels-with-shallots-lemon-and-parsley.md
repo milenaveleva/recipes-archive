@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 ml vegetable broth
@@ -95,15 +95,15 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1780
+    energyKcal: 426
+    energyKj: 1784
     protein_g: 22.1
-    fat_g: 23.2
+    fat_g: 23
     satFat_g: 3.5
     carbs_g: 32.7
     fiber_g: 4.1
     sugar_g: 5.1
-    sodium_mg: 813
+    sodium_mg: 812
     availableCarb_g: 28.6
   glycemic:
     gi: 52
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.13
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 48.3
+    nrf: 36.8
+    nr: 50.4
     lim: 13.6
     penalties:
       satFat: 4.1
@@ -137,7 +137,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 39
       - name: "whole-wheat bread"
         pct: 30
       - name: "mussels"
@@ -149,9 +149,9 @@ nutrition:
     manganese: 219
     selenium: 116
     vitK: 68
-    iron: 36
+    vitE: 41
     thiamin: 35
-    vitE: 32
+    iron: 35
     riboflavin: 28
     zinc: 28
     copper: 28
@@ -166,7 +166,7 @@ nutrition:
     potassium: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 69.5
+    minimallyProcessedPct: 69.6
     ultraProcessedPct: 29.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,6 +195,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp red wine vinegar
@@ -103,15 +103,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1949
+    energyKcal: 467
+    energyKj: 1952
     protein_g: 22.3
-    fat_g: 34.4
+    fat_g: 34.3
     satFat_g: 15.8
     carbs_g: 20.2
     fiber_g: 8.7
     sugar_g: 11.9
-    sodium_mg: 992
+    sodium_mg: 991
     availableCarb_g: 11.1
   glycemic:
     gi: 10
@@ -128,19 +128,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 68.7
-    lim: 26.2
+    nrf: 43.9
+    nr: 70
+    lim: 26.1
     penalties:
       satFat: 16.9
       freeSugar: 0
-      sodium: 9.3
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -157,11 +157,11 @@ nutrition:
     riboflavin: 45
     vitA: 37
     copper: 35
+    vitE: 34
     calcium: 31
     zinc: 31
     manganese: 30
     phosphorus: 28
-    vitE: 27
     vitB6: 27
     folate: 25
     vitK: 23
@@ -172,7 +172,7 @@ nutrition:
     niacin: 14
     selenium: 13
   processing:
-    minimallyProcessedPct: 43.6
+    minimallyProcessedPct: 43.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,6 +202,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

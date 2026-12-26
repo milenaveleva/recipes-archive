@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -156,11 +156,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2759
+    energyKcal: 660
+    energyKj: 2761
     protein_g: 15.8
-    fat_g: 30.3
-    satFat_g: 4.2
+    fat_g: 30.2
+    satFat_g: 4.3
     carbs_g: 87.1
     fiber_g: 6.4
     sugar_g: 15
@@ -183,13 +183,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.23
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 34.1
+    nrf: 28.1
+    nr: 34.7
     lim: 6.6
     penalties:
       satFat: 3.2
@@ -210,8 +210,8 @@ nutrition:
     manganese: 73
     magnesium: 59
     copper: 44
+    vitE: 29
     phosphorus: 27
-    vitE: 25
     vitB6: 25
     vitC: 23
     iron: 21

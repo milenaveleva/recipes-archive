@@ -47,7 +47,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 80 g Parmesan
@@ -87,10 +87,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2387
+    energyKcal: 572
+    energyKj: 2392
     protein_g: 21
-    fat_g: 27.4
+    fat_g: 27.1
     satFat_g: 6.2
     carbs_g: 66.8
     fiber_g: 9.7
@@ -112,15 +112,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 40.2
+    nrf: 34.5
+    nr: 41.8
     lim: 7.3
     penalties:
       satFat: 5.4
@@ -143,17 +143,17 @@ nutrition:
     phosphorus: 36
     vitC: 35
     niacin: 34
+    vitE: 33
     zinc: 33
     magnesium: 32
     vitB6: 31
     riboflavin: 29
-    vitK: 28
+    vitK: 27
     thiamin: 26
-    vitE: 23
     calcium: 23
     pantothenicAcid: 22
     folate: 19
-    iron: 19
+    iron: 18
     potassium: 14
     vitB12: 10
   processing:
@@ -187,6 +187,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

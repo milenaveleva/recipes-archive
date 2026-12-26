@@ -65,7 +65,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -81,7 +81,7 @@ nutrition:
     energyKj: 668
     protein_g: 9
     fat_g: 8.6
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 17.7
     fiber_g: 8.2
     sugar_g: 8
@@ -102,15 +102,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.6
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 10
     band: excellent
-    nrf: 161.3
-    nr: 168
+    nrf: 161.9
+    nr: 168.6
     lim: 6.7
     penalties:
       satFat: 2.7
@@ -135,8 +135,8 @@ nutrition:
     vitA: 36
     iron: 36
     magnesium: 36
+    vitE: 30
     riboflavin: 30
-    vitE: 29
     thiamin: 28
     potassium: 27
     zinc: 21
@@ -172,8 +172,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

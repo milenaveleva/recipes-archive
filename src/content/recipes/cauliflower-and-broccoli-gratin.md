@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g whole-wheat flour
@@ -116,10 +116,10 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2475
+    energyKcal: 593
+    energyKj: 2481
     protein_g: 16.1
-    fat_g: 38.2
+    fat_g: 37.9
     satFat_g: 7.1
     carbs_g: 49.9
     fiber_g: 7.4
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 50.8
+    nrf: 45
+    nr: 53.2
     lim: 8.3
     penalties:
       satFat: 6
@@ -158,7 +158,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "oat milk"
         pct: 19
       - name: "whole-wheat flour"
@@ -167,9 +167,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 123
-    vitK: 105
+    vitK: 104
     manganese: 68
-    vitE: 42
+    vitE: 58
     copper: 31
     phosphorus: 28
     thiamin: 25
@@ -183,11 +183,11 @@ nutrition:
     zinc: 19
     niacin: 16
     potassium: 16
-    iron: 14
     choline: 13
+    iron: 13
   processing:
     minimallyProcessedPct: 70.9
-    ultraProcessedPct: 19.2
+    ultraProcessedPct: 19.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried thyme
@@ -99,9 +99,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 949
+    energyKj: 951
     protein_g: 7.8
-    fat_g: 13.8
+    fat_g: 13.7
     satFat_g: 3.4
     carbs_g: 21
     fiber_g: 7.1
@@ -123,15 +123,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 9
     band: excellent
-    nrf: 95.5
-    nr: 106
+    nrf: 97.5
+    nr: 108
     lim: 10.4
     penalties:
       satFat: 7.4
@@ -140,7 +140,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "Parmesan"
         pct: 22
       - name: "eggplants"
@@ -149,10 +149,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 116
+    vitE: 30
     manganese: 28
     vitB6: 27
     copper: 26
-    vitE: 25
     vitK: 20
     potassium: 16
     riboflavin: 15
@@ -194,6 +194,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

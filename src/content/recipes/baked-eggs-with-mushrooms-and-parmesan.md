@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 11.3
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g onion, finely chopped
@@ -96,11 +96,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
+    energyKcal: 265
+    energyKj: 1108
     protein_g: 13.5
-    fat_g: 21
-    satFat_g: 5.2
+    fat_g: 20.8
+    satFat_g: 5.3
     carbs_g: 6.6
     fiber_g: 1
     sugar_g: 2.5
@@ -121,16 +121,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.08
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 42
-    lim: 13.7
+    nrf: 30.7
+    nr: 44.3
+    lim: 13.6
     penalties:
       satFat: 9.9
       freeSugar: 0
@@ -147,16 +147,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 80
-    vitK: 62
+    vitK: 61
     copper: 61
     riboflavin: 56
     pantothenicAcid: 41
-    choline: 26
+    choline: 25
     phosphorus: 25
+    vitE: 23
     niacin: 22
     vitB12: 22
     zinc: 20
-    vitE: 16
     calcium: 16
     vitA: 13
     vitB6: 12
@@ -165,7 +165,7 @@ nutrition:
     iron: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 81.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,6 +194,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

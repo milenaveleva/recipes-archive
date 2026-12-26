@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -133,10 +133,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1625
+    energyKcal: 389
+    energyKj: 1628
     protein_g: 13.8
-    fat_g: 19.6
+    fat_g: 19.5
     satFat_g: 3.8
     carbs_g: 41.7
     fiber_g: 4.8
@@ -158,15 +158,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.16
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 34
+    nrf: 18.7
+    nr: 35.3
     lim: 16.6
     penalties:
       satFat: 4.9
@@ -188,10 +188,10 @@ nutrition:
     niacin: 49
     thiamin: 38
     pantothenicAcid: 31
+    vitE: 30
     riboflavin: 30
     folate: 29
     phosphorus: 28
-    vitE: 25
     vitB6: 23
     zinc: 18
     magnesium: 15
@@ -199,7 +199,7 @@ nutrition:
     calcium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 33.6
+    minimallyProcessedPct: 33.7
     ultraProcessedPct: 14.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -229,6 +229,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

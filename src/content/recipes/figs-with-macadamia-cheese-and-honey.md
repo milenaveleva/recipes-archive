@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 2.2
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp raw honey
@@ -112,15 +112,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 25.8
+    nrf: 17.9
+    nr: 25.9
     lim: 8
     penalties:
       satFat: 3.7
@@ -147,7 +147,7 @@ nutrition:
     potassium: 19
     vitK: 18
     vitC: 15
-    vitE: 13
+    vitE: 14
     niacin: 13
     calcium: 11
     iron: 11

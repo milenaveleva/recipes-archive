@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g Gruyère cheese, finely grated
@@ -69,10 +69,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 729
+    energyKcal: 175
+    energyKj: 731
     protein_g: 5.5
-    fat_g: 10.5
+    fat_g: 10.4
     satFat_g: 2.4
     carbs_g: 14.8
     fiber_g: 2.3
@@ -94,14 +94,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 28.7
+    nrf: 22.7
+    nr: 30.8
     lim: 8.2
     penalties:
       satFat: 6.9
@@ -119,6 +119,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 31
+    vitE: 13
     selenium: 12
     copper: 11
     thiamin: 10

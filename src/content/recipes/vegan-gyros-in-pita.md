@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: ½ red onion
@@ -149,9 +149,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 458
-    energyKj: 1916
+    energyKj: 1917
     protein_g: 34.7
-    fat_g: 12
+    fat_g: 11.9
     satFat_g: 1.9
     carbs_g: 58.7
     fiber_g: 8.8
@@ -175,14 +175,14 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 50.1
-    lim: 10.2
+    nrf: 40.7
+    nr: 50.8
+    lim: 10.1
     penalties:
       satFat: 2
       freeSugar: 0.9
@@ -204,8 +204,8 @@ nutrition:
     copper: 57
     vitK: 38
     thiamin: 29
+    vitE: 28
     iron: 27
-    vitE: 24
     zinc: 24
     magnesium: 23
     vitB6: 22
@@ -217,7 +217,7 @@ nutrition:
     riboflavin: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 55.5
+    minimallyProcessedPct: 55.6
     ultraProcessedPct: 7.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -248,6 +248,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

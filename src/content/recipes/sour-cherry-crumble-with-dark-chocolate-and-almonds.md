@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey, for the crumble
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2271
+    energyKcal: 544
+    energyKj: 2274
     protein_g: 9.1
-    fat_g: 26.5
+    fat_g: 26.3
     satFat_g: 5.7
     carbs_g: 72.3
     fiber_g: 7.1
     sugar_g: 44.5
-    sodium_mg: 99
+    sodium_mg: 98
     availableCarb_g: 65.2
   glycemic:
     gi: 62
@@ -128,14 +128,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 6.7
-    nr: 26.2
+    nrf: 8.2
+    nr: 27.6
     lim: 19.4
     penalties:
       satFat: 5.2
@@ -154,7 +154,7 @@ nutrition:
   micronutrients:
     manganese: 72
     copper: 57
-    vitE: 35
+    vitE: 43
     magnesium: 24
     selenium: 21
     iron: 20
@@ -193,6 +193,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

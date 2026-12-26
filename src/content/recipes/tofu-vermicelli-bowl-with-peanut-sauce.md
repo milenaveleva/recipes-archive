@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 30 g red cabbage, shredded
@@ -159,7 +159,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 776
-    energyKj: 3246
+    energyKj: 3247
     protein_g: 36.3
     fat_g: 34.1
     satFat_g: 5.5
@@ -183,14 +183,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 46.4
+    nrf: 37.5
+    nr: 46.6
     lim: 9.1
     penalties:
       satFat: 3.5
@@ -221,7 +221,7 @@ nutrition:
     niacin: 30
     iron: 30
     vitC: 29
-    vitE: 27
+    vitE: 29
     riboflavin: 27
     vitB6: 26
     pantothenicAcid: 21
@@ -256,6 +256,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

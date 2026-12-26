@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 60 g honey
@@ -140,10 +140,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1650
+    energyKcal: 395
+    energyKj: 1651
     protein_g: 8.7
-    fat_g: 25.9
+    fat_g: 25.8
     satFat_g: 7.2
     carbs_g: 35.5
     fiber_g: 4
@@ -165,15 +165,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 32.9
-    lim: 19
+    nrf: 14.4
+    nr: 33.3
+    lim: 18.9
     penalties:
       satFat: 9.1
       freeSugar: 9.5
@@ -191,7 +191,7 @@ nutrition:
   micronutrients:
     copper: 51
     vitK: 37
-    vitE: 29
+    vitE: 31
     manganese: 26
     magnesium: 24
     riboflavin: 15
@@ -226,6 +226,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

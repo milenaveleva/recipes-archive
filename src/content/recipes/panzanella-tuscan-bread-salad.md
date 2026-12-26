@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp red wine vinegar
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1823
+    energyKcal: 437
+    energyKj: 1827
     protein_g: 10.8
-    fat_g: 26
+    fat_g: 25.7
     satFat_g: 3.7
     carbs_g: 42.5
     fiber_g: 8.3
     sugar_g: 14.2
-    sodium_mg: 428
+    sodium_mg: 427
     availableCarb_g: 34.2
   glycemic:
     gi: 58
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 57.1
+    nrf: 49.7
+    nr: 59.3
     lim: 9.6
     penalties:
       satFat: 4.3
@@ -149,9 +149,9 @@ nutrition:
   micronutrients:
     manganese: 78
     vitC: 76
-    vitK: 49
+    vitK: 48
+    vitE: 47
     copper: 43
-    vitE: 36
     thiamin: 31
     selenium: 30
     niacin: 27
@@ -166,8 +166,8 @@ nutrition:
     zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 65.3
-    ultraProcessedPct: 34.7
+    minimallyProcessedPct: 65.4
+    ultraProcessedPct: 34.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -197,6 +197,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

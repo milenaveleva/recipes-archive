@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
@@ -60,9 +60,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 392
-    energyKj: 1640
+    energyKj: 1642
     protein_g: 11.5
-    fat_g: 15.8
+    fat_g: 15.7
     satFat_g: 6.5
     carbs_g: 54.9
     fiber_g: 7.1
@@ -79,24 +79,24 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 62.4
-    nr: 79.6
-    lim: 17.2
+    nrf: 63.2
+    nr: 80.4
+    lim: 17.1
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 8.9
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -120,9 +120,9 @@ nutrition:
     thiamin: 22
     phosphorus: 22
     potassium: 21
+    vitE: 18
     zinc: 18
     vitB12: 15
-    vitE: 14
     niacin: 14
     folate: 14
     selenium: 14

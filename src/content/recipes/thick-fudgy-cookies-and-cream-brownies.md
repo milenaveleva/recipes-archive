@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp canola oil
@@ -105,9 +105,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 275
-    energyKj: 1150
+    energyKj: 1151
     protein_g: 3.1
-    fat_g: 17
+    fat_g: 16.9
     satFat_g: 3.9
     carbs_g: 30.2
     fiber_g: 1.8
@@ -129,14 +129,14 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -2.8
-    nr: 16.5
+    nrf: -1.3
+    nr: 17.9
     lim: 19.3
     penalties:
       satFat: 7.1
@@ -154,8 +154,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 17
+    vitE: 16
     copper: 14
-    vitE: 12
   processing:
     minimallyProcessedPct: 85.3
     ultraProcessedPct: 14.7

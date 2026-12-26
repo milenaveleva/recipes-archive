@@ -100,7 +100,7 @@ ingredients:
     note: for the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.3
-    nr: 31.8
+    nrf: 12.4
+    nr: 31.9
     lim: 19.5
     penalties:
       satFat: 1.3

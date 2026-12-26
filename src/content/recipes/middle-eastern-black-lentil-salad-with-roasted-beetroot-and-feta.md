@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -161,10 +161,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 576
-    energyKj: 2408
+    energyKj: 2411
     protein_g: 25.4
-    fat_g: 33.7
-    satFat_g: 8.5
+    fat_g: 33.5
+    satFat_g: 8.6
     carbs_g: 52.9
     fiber_g: 19.2
     sugar_g: 14.5
@@ -185,15 +185,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.006
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.8
-    nr: 52.3
+    nrf: 39.9
+    nr: 53.4
     lim: 13.5
     penalties:
       satFat: 7.4
@@ -217,15 +217,15 @@ nutrition:
     selenium: 73
     folate: 56
     zinc: 36
-    iron: 34
+    iron: 33
     phosphorus: 32
     vitC: 31
     vitB6: 31
+    vitE: 30
     magnesium: 30
     thiamin: 29
     vitB12: 26
     pantothenicAcid: 24
-    vitE: 23
     potassium: 23
     vitA: 21
     calcium: 20
@@ -263,6 +263,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for greasing the tin
@@ -76,7 +76,7 @@ ingredients:
     note: for greasing the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -131,10 +131,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2080
+    energyKcal: 498
+    energyKj: 2083
     protein_g: 16.6
-    fat_g: 18
+    fat_g: 17.8
     satFat_g: 3.1
     carbs_g: 69.6
     fiber_g: 10.2
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.37
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.6
-    nr: 51.4
+    score: 7
+    band: high
+    nrf: 46.7
+    nr: 52.6
     lim: 5.9
     penalties:
       satFat: 3.1
@@ -187,13 +187,13 @@ nutrition:
     vitB6: 57
     copper: 54
     selenium: 36
+    vitE: 32
     thiamin: 30
     niacin: 29
     potassium: 28
     iron: 27
     magnesium: 26
     phosphorus: 26
-    vitE: 25
     pantothenicAcid: 25
     riboflavin: 22
     folate: 20
@@ -232,6 +232,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

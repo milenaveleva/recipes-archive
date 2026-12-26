@@ -32,7 +32,7 @@ ingredients:
     note: 1½ tbsp for the base, 1½ tbsp for the sauce
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 125 g cream cheese
@@ -84,10 +84,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 941
-    energyKj: 3937
+    energyKcal: 942
+    energyKj: 3941
     protein_g: 16.5
-    fat_g: 73.4
+    fat_g: 73.2
     satFat_g: 22.2
     carbs_g: 58.6
     fiber_g: 5.1
@@ -111,12 +111,12 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 21.8
+    nrf: 1.4
+    nr: 22.8
     lim: 21.4
     penalties:
       satFat: 11.8
@@ -133,7 +133,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 59
+    vitE: 70
     vitA: 29
     magnesium: 23
     vitK: 16
@@ -145,7 +145,7 @@ nutrition:
     phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 31.1
+    minimallyProcessedPct: 31.2
     ultraProcessedPct: 15.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,6 +174,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -100,11 +100,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1093
-    energyKj: 4573
+    energyKcal: 1094
+    energyKj: 4579
     protein_g: 37.5
-    fat_g: 70.6
-    satFat_g: 24.3
+    fat_g: 70.3
+    satFat_g: 24.4
     carbs_g: 88.8
     fiber_g: 15.8
     sugar_g: 16.8
@@ -125,15 +125,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 40.1
+    nrf: 28.6
+    nr: 41.2
     lim: 12.7
     penalties:
       satFat: 11.1
@@ -142,7 +142,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "burrata cheeses"
-        pct: 34
+        pct: 33
       - name: "whole-wheat orzo pasta"
         pct: 26
       - name: "extra virgin olive oil"
@@ -155,7 +155,7 @@ nutrition:
     selenium: 117
     copper: 88
     vitC: 80
-    vitE: 48
+    vitE: 62
     magnesium: 46
     niacin: 42
     folate: 40
@@ -165,7 +165,7 @@ nutrition:
     phosphorus: 36
     thiamin: 32
     pantothenicAcid: 31
-    iron: 30
+    iron: 29
     potassium: 26
     riboflavin: 24
     vitB6: 24

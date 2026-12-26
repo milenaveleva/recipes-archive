@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -151,7 +151,7 @@ nutrition:
     energyKcal: 333
     energyKj: 1393
     protein_g: 7.7
-    fat_g: 22.2
+    fat_g: 22.1
     satFat_g: 7.4
     carbs_g: 27.8
     fiber_g: 3.8
@@ -175,12 +175,12 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 6.9
-    nr: 26.5
+    nrf: 7.3
+    nr: 27
     lim: 19.7
     penalties:
       satFat: 11
@@ -200,7 +200,7 @@ nutrition:
     copper: 34
     manganese: 30
     magnesium: 16
-    vitE: 12
+    vitE: 13
     phosphorus: 12
     selenium: 11
     iron: 10
@@ -237,6 +237,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

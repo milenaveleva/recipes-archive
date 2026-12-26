@@ -23,7 +23,7 @@ ingredients:
     note: plus a little for the dish
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 570 g yellow potatoes, peeled
@@ -89,10 +89,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 671
+    energyKcal: 161
+    energyKj: 672
     protein_g: 4.6
-    fat_g: 5
+    fat_g: 4.9
     satFat_g: 1.4
     carbs_g: 25.7
     fiber_g: 3.8
@@ -108,21 +108,21 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 53.5
-    nr: 61
+    nrf: 54.5
+    nr: 62
     lim: 7.5
     penalties:
       satFat: 4.3

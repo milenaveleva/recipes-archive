@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 74 g green cabbage, cored and finely shredded
@@ -82,9 +82,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 279
-    energyKj: 1166
+    energyKj: 1168
     protein_g: 5.5
-    fat_g: 9.7
+    fat_g: 9.6
     satFat_g: 1.4
     carbs_g: 44.5
     fiber_g: 3.9
@@ -106,15 +106,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 40.2
+    nrf: 38.8
+    nr: 41.7
     lim: 3
     penalties:
       satFat: 2.5
@@ -137,10 +137,10 @@ nutrition:
     vitK: 23
     potassium: 19
     manganese: 18
+    vitE: 16
     thiamin: 14
     niacin: 14
     magnesium: 13
-    vitE: 11
     iron: 11
     pantothenicAcid: 10
     phosphorus: 10

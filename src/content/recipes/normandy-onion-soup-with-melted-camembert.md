@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -122,10 +122,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
+    energyKcal: 470
+    energyKj: 1966
     protein_g: 15.5
-    fat_g: 21.7
+    fat_g: 21.6
     satFat_g: 8.4
     carbs_g: 54.7
     fiber_g: 6.5
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.33
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 35.6
+    nrf: 16
+    nr: 36.6
     lim: 20.6
     penalties:
       satFat: 9
@@ -183,16 +183,16 @@ nutrition:
     niacin: 21
     calcium: 21
     zinc: 20
+    vitE: 19
     manganese: 19
     vitC: 18
     pantothenicAcid: 16
     magnesium: 16
-    vitE: 14
     vitK: 12
     vitB12: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 39
+    minimallyProcessedPct: 39.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -221,6 +221,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

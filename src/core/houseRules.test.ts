@@ -77,7 +77,7 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
     );
     const oil = fixed.value.ingredients[0];
     expect(oil.raw).toBe('2 tbsp extra virgin olive oil'); // 30 g oil ≈ 2.2 tbsp → 2 tbsp
-    expect(oil.fdcId).toBe(HOUSE_FOODS.oliveOil);
+    expect(oil.fdcId).toBe(HOUSE_FOODS.extraVirginOliveOil);
     expect(fixed.value.steps).toEqual(['Heat the olive oil in a pot.']);
     expect(fixed.value.ingredients.some((l) => /butter/i.test(l.raw))).toBe(false);
   });
@@ -89,7 +89,7 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
       }),
       'FORBIDDEN_INGREDIENT',
     );
-    expect(fixed.value.ingredients[0].fdcId).toBe(HOUSE_FOODS.oliveOil);
+    expect(fixed.value.ingredients[0].fdcId).toBe(HOUSE_FOODS.extraVirginOliveOil);
     expect(fixed.value.steps).toEqual(['Heat the olive oil in a pot.', 'Brush with the olive oil.']);
   });
 
@@ -215,6 +215,12 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
     const fixed = flagsAndFixes(main([{ raw: '800 g eggs', fdcId: 171287 }]), 'EGG_COUNT');
     expect(fixed.value.ingredients[0]).toMatchObject({ raw: '16 eggs', grams: 800 });
     expect(normalizeIngredient({ raw: '2 large eggs' }).value.raw).toBe('2 eggs');
+  });
+
+  it('pins an extra virgin olive oil line to the extra virgin record, a plain one to the generic record', () => {
+    expect(normalizeIngredient({ raw: '2 tbsp extra virgin olive oil', fdcId: HOUSE_FOODS.oliveOil }).value.fdcId).toBe(HOUSE_FOODS.extraVirginOliveOil);
+    expect(normalizeIngredient({ raw: '2 tbsp extra-virgin olive oil', fdcId: 84006177 }).value.fdcId).toBe(HOUSE_FOODS.extraVirginOliveOil);
+    expect(normalizeIngredient({ raw: '2 tbsp olive oil', fdcId: 84006177 }).value.fdcId).toBe(HOUSE_FOODS.oliveOil);
   });
 
   it('olive oil in grams → tablespoons (13.5 g/tbsp, ½ steps; tsp under ½ tbsp)', () => {
@@ -400,7 +406,7 @@ describe('coconut oil is extra virgin olive oil', () => {
       main([{ raw: '2 tbsp coconut oil, melted', fdcId: 171412, grams: 27.3 }, { raw: '400 g potatoes' }], { steps: ['Melt the coconut oil, then add the melted coconut oil to the coconut flakes.'] }),
       'FORBIDDEN_INGREDIENT',
     );
-    expect(fixed.value.ingredients[0]).toMatchObject({ raw: '2 tbsp extra virgin olive oil', fdcId: HOUSE_FOODS.oliveOil, grams: 27 });
+    expect(fixed.value.ingredients[0]).toMatchObject({ raw: '2 tbsp extra virgin olive oil', fdcId: HOUSE_FOODS.extraVirginOliveOil, grams: 27 });
     expect(fixed.value.steps).toEqual(['Heat the olive oil, then add the olive oil to the coconut flakes.']);
   });
 });
@@ -744,7 +750,7 @@ describe('auto-fixes keep the line fields', () => {
 
   it('keeps eatenFraction through a swap and the recipe-level fixes', () => {
     const r = normalizeRecipe(main([{ raw: '100 g butter, for frying', eatenFraction: 0.25, cooking: 'fried' }], { title: 'Fried fish' }), foodById);
-    expect(r.value.ingredients[0]).toMatchObject({ fdcId: HOUSE_FOODS.oliveOil, eatenFraction: 0.25, cooking: 'fried' });
+    expect(r.value.ingredients[0]).toMatchObject({ fdcId: HOUSE_FOODS.extraVirginOliveOil, eatenFraction: 0.25, cooking: 'fried' });
   });
 
   it('merges a butter swapped onto olive oil into the existing olive-oil line', () => {

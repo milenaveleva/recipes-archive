@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 50 g mixed salad leaves (lollo rosso, lollo biondo, lamb's lettuce, rocket)
@@ -110,7 +110,7 @@ ingredients:
     note: for the leaves
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp coriander, fresh, finely chopped
@@ -146,15 +146,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1024
-    energyKj: 4285
+    energyKcal: 1026
+    energyKj: 4291
     protein_g: 39.1
-    fat_g: 51.2
+    fat_g: 50.9
     satFat_g: 16.9
     carbs_g: 114.5
     fiber_g: 16.6
     sugar_g: 65.6
-    sodium_mg: 745
+    sodium_mg: 744
     availableCarb_g: 97.9
   glycemic:
     gi: 55
@@ -171,15 +171,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
+    aromaticAdjustment: -0.015
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 43
+    nrf: 24.8
+    nr: 44.2
     lim: 19.4
     penalties:
       satFat: 8.2
@@ -203,9 +203,10 @@ nutrition:
     potassium: 55
     magnesium: 53
     calcium: 52
-    iron: 50
+    iron: 49
     zinc: 49
     folate: 48
+    vitE: 46
     thiamin: 43
     vitK: 40
     vitB12: 38
@@ -214,7 +215,6 @@ nutrition:
     vitB6: 36
     vitA: 35
     pantothenicAcid: 35
-    vitE: 31
     vitC: 27
     choline: 20
   processing:
@@ -247,6 +247,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

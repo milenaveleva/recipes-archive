@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 sprigs rosemary, fresh
@@ -99,11 +99,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1323
+    energyKcal: 317
+    energyKj: 1326
     protein_g: 5.5
-    fat_g: 15.6
-    satFat_g: 2.2
+    fat_g: 15.5
+    satFat_g: 2.3
     carbs_g: 42
     fiber_g: 6.6
     sugar_g: 9.7
@@ -126,13 +126,13 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.48
+    method: fii v7
+    aromaticAdjustment: -0.033
   balance:
     score: 9
     band: excellent
-    nrf: 111.6
-    nr: 115.4
+    nrf: 113.7
+    nr: 117.5
     lim: 3.7
     penalties:
       satFat: 3.6
@@ -141,9 +141,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "potatoes"
-        pct: 37
+        pct: 36
       - name: "red bell peppers"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,19 +151,19 @@ nutrition:
   micronutrients:
     vitC: 228
     vitB6: 54
-    vitE: 32
+    vitE: 41
     copper: 32
     manganese: 29
     potassium: 23
-    vitK: 19
     niacin: 19
+    vitK: 18
     folate: 18
     thiamin: 17
     riboflavin: 17
     pantothenicAcid: 17
-    iron: 14
     magnesium: 14
     vitA: 13
+    iron: 13
     phosphorus: 12
   processing:
     minimallyProcessedPct: 100

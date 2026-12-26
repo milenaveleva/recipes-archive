@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g parmesan, finely grated
@@ -68,14 +68,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 238
-    energyKj: 994
+    energyKj: 997
     protein_g: 8.5
-    fat_g: 17.1
+    fat_g: 17
     satFat_g: 4.3
     carbs_g: 12.4
     fiber_g: 1.8
     sugar_g: 0.1
-    sodium_mg: 197
+    sodium_mg: 196
     availableCarb_g: 10.6
   glycemic:
     gi: 61
@@ -92,14 +92,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.6
-    nr: 29.2
+    nrf: 19.2
+    nr: 31.8
     lim: 12.6
     penalties:
       satFat: 9
@@ -110,19 +110,19 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 47
       - name: "parmesan"
-        pct: 28
+        pct: 27
       - name: "whole-wheat flour"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 26
+    vitE: 20
     calcium: 16
     phosphorus: 14
     selenium: 14
-    vitE: 13
   processing:
-    minimallyProcessedPct: 72.5
+    minimallyProcessedPct: 72.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -147,7 +147,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

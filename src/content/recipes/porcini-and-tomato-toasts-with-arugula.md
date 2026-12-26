@@ -71,7 +71,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: fresh basil, a little
@@ -117,7 +117,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 91.3
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -129,10 +129,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 725
-    energyKj: 3035
+    energyKcal: 727
+    energyKj: 3043
     protein_g: 14.7
-    fat_g: 50.8
+    fat_g: 50.3
     satFat_g: 6.8
     carbs_g: 57
     fiber_g: 8.9
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 33.1
+    nrf: 29.1
+    nr: 35.9
     lim: 6.8
     penalties:
       satFat: 4.7
@@ -179,8 +179,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 87
     copper: 67
-    vitE: 65
     vitK: 65
     thiamin: 61
     niacin: 56
@@ -195,12 +195,12 @@ nutrition:
     magnesium: 22
     potassium: 22
     vitD: 19
-    iron: 18
     zinc: 18
+    iron: 17
     vitA: 12
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 10.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

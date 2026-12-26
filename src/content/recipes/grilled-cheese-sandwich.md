@@ -37,15 +37,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 391
-    energyKj: 1635
+    energyKj: 1636
     protein_g: 21.2
-    fat_g: 22.5
+    fat_g: 22.4
     satFat_g: 10
     carbs_g: 25.6
     fiber_g: 3.6
@@ -67,15 +67,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17
-    nr: 38.9
-    lim: 22
+    nrf: 17.8
+    nr: 39.8
+    lim: 21.9
     penalties:
       satFat: 12.8
       freeSugar: 1.1
@@ -97,8 +97,8 @@ nutrition:
     phosphorus: 32
     zinc: 27
     riboflavin: 23
+    vitE: 22
     thiamin: 21
-    vitE: 18
     vitB12: 18
     copper: 18
     niacin: 17
@@ -132,7 +132,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

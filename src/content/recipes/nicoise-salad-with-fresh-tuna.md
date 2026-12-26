@@ -118,7 +118,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -153,10 +153,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 816
-    energyKj: 3415
+    energyKcal: 817
+    energyKj: 3420
     protein_g: 48.2
-    fat_g: 49.9
+    fat_g: 49.6
     satFat_g: 10.7
     carbs_g: 48.9
     fiber_g: 10.2
@@ -178,15 +178,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 60.1
-    nr: 70.9
+    nrf: 61.6
+    nr: 72.4
     lim: 10.8
     penalties:
       satFat: 6.6
@@ -210,12 +210,12 @@ nutrition:
     niacin: 110
     vitA: 79
     vitK: 61
+    vitE: 59
     riboflavin: 49
     pantothenicAcid: 49
-    iron: 48
     phosphorus: 48
+    iron: 47
     copper: 46
-    vitE: 45
     thiamin: 42
     potassium: 41
     magnesium: 34
@@ -255,6 +255,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

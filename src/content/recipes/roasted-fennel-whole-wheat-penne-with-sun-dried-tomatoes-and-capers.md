@@ -62,7 +62,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 36.5
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan cheese
@@ -93,10 +93,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2069
+    energyKcal: 495
+    energyKj: 2071
     protein_g: 20.3
-    fat_g: 15.7
+    fat_g: 15.6
     satFat_g: 3.9
     carbs_g: 76.7
     fiber_g: 12.6
@@ -118,15 +118,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 45.4
+    nrf: 38.7
+    nr: 46.3
     lim: 7.6
     penalties:
       satFat: 4
@@ -146,21 +146,21 @@ nutrition:
     manganese: 131
     selenium: 122
     copper: 84
-    vitK: 67
+    vitK: 66
     niacin: 43
     phosphorus: 36
     magnesium: 35
     zinc: 31
     thiamin: 28
     pantothenicAcid: 26
-    iron: 26
+    iron: 25
     potassium: 25
     riboflavin: 24
+    vitE: 20
     vitB6: 20
     calcium: 19
     vitC: 17
     folate: 17
-    vitE: 15
   processing:
     minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
@@ -193,6 +193,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

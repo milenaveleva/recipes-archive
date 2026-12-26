@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 28 g garlic
@@ -77,9 +77,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 294
-    energyKj: 1229
+    energyKj: 1231
     protein_g: 5.2
-    fat_g: 15.3
+    fat_g: 15.2
     satFat_g: 2.2
     carbs_g: 35.4
     fiber_g: 4.4
@@ -103,13 +103,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38
-    nr: 42
+    nrf: 39.8
+    nr: 43.8
     lim: 4
     penalties:
       satFat: 3.7
@@ -129,7 +129,7 @@ nutrition:
     vitB6: 37
     vitC: 33
     copper: 29
-    vitE: 20
+    vitE: 26
     manganese: 20
     potassium: 18
     thiamin: 12
@@ -169,6 +169,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

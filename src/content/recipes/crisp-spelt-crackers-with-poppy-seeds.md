@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 110 ml buttermilk
@@ -67,9 +67,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 841
+    energyKj: 843
     protein_g: 4.9
-    fat_g: 9.6
+    fat_g: 9.5
     satFat_g: 1.4
     carbs_g: 25.6
     fiber_g: 3.3
@@ -91,28 +91,29 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.1
-    nr: 29.9
+    nrf: 27
+    nr: 31.7
     lim: 4.7
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 59
+        pct: 58
       - name: "extra virgin olive oil"
         pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 13
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -142,6 +143,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

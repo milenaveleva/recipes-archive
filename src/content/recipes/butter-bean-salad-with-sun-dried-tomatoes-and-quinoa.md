@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -96,7 +96,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 561
-    energyKj: 2346
+    energyKj: 2347
     protein_g: 23.8
     fat_g: 13.8
     satFat_g: 1.6
@@ -122,26 +122,26 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 58.4
+    nrf: 56.1
+    nr: 58.9
     lim: 2.8
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 52
+        pct: 51
       - name: "butter beans"
         pct: 22
       - name: "sun-dried tomatoes"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     copper: 114
     folate: 67
     magnesium: 65
-    vitK: 47
+    vitK: 46
     phosphorus: 44
     potassium: 44
     iron: 43
@@ -158,9 +158,9 @@ nutrition:
     riboflavin: 37
     pantothenicAcid: 32
     vitC: 25
+    vitE: 24
     vitB6: 23
     niacin: 21
-    vitE: 20
     calcium: 15
     selenium: 15
     choline: 11

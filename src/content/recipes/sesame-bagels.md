@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp raw honey
@@ -119,10 +119,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2915
+    energyKcal: 698
+    energyKj: 2919
     protein_g: 9.8
-    fat_g: 35.6
+    fat_g: 35.3
     satFat_g: 7.6
     carbs_g: 90.5
     fiber_g: 15
@@ -144,14 +144,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 26.9
+    nrf: 18.9
+    nr: 28.4
     lim: 9.5
     penalties:
       satFat: 5.4
@@ -160,7 +160,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "cassava flour"
         pct: 23
       - name: "coconut flour"
@@ -172,8 +172,8 @@ nutrition:
     copper: 90
     magnesium: 38
     phosphorus: 37
+    vitE: 36
     selenium: 30
-    vitE: 25
     iron: 24
     zinc: 24
     calcium: 16
@@ -209,9 +209,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

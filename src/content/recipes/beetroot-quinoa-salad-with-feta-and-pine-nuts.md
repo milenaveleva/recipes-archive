@@ -93,15 +93,15 @@ ingredients:
     note: to serve
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 712
-    energyKj: 2977
+    energyKj: 2978
     protein_g: 23.6
-    fat_g: 33.8
+    fat_g: 33.7
     satFat_g: 9.4
     carbs_g: 84.2
     fiber_g: 11
@@ -123,18 +123,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 49.4
-    lim: 15.9
+    nrf: 32.4
+    nr: 49.8
+    lim: 17.4
     penalties:
       satFat: 6.6
-      freeSugar: 1.5
+      freeSugar: 3
       sodium: 7.7
     coverage: 1
     energySources:
@@ -157,8 +157,8 @@ nutrition:
     zinc: 49
     iron: 46
     vitB6: 43
+    vitE: 41
     vitA: 40
-    vitE: 37
     thiamin: 35
     vitB12: 35
     pantothenicAcid: 30

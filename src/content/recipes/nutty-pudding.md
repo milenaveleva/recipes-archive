@@ -151,16 +151,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 860
-    energyKj: 3597
+    energyKj: 3600
     protein_g: 55
-    fat_g: 56.1
-    satFat_g: 9.2
+    fat_g: 55.9
+    satFat_g: 9.3
     carbs_g: 43.1
     fiber_g: 17.1
     sugar_g: 20.5
@@ -181,14 +181,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 42.5
+    nrf: 33.3
+    nr: 43.2
     lim: 9.9
     penalties:
       satFat: 5.4
@@ -207,12 +207,12 @@ nutrition:
   micronutrients:
     manganese: 153
     copper: 100
-    iron: 67
+    iron: 66
     magnesium: 46
     phosphorus: 36
+    vitE: 30
     calcium: 26
     selenium: 26
-    vitE: 23
     zinc: 22
     thiamin: 17
     niacin: 17

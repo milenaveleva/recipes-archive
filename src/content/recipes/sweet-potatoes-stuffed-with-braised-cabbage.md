@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 small red cabbage, shredded
@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp raw honey
@@ -119,15 +119,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2186
+    energyKcal: 523
+    energyKj: 2188
     protein_g: 10.1
-    fat_g: 14.5
-    satFat_g: 2
+    fat_g: 14.4
+    satFat_g: 2.1
     carbs_g: 97.6
     fiber_g: 13.9
     sugar_g: 36.9
-    sodium_mg: 188
+    sodium_mg: 187
     availableCarb_g: 83.6
   glycemic:
     gi: 39
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.49
+    method: fii v7
+    aromaticAdjustment: -0.035
   balance:
     score: 9
     band: excellent
-    nrf: 92.4
-    nr: 99.4
+    nrf: 93.6
+    nr: 100.6
     lim: 7
     penalties:
       satFat: 2
@@ -179,10 +179,10 @@ nutrition:
     potassium: 38
     thiamin: 33
     riboflavin: 32
+    vitE: 28
     magnesium: 26
     iron: 25
     folate: 22
-    vitE: 21
     phosphorus: 20
     niacin: 18
     choline: 18

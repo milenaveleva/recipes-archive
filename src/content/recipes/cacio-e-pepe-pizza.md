@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella cheese
@@ -84,15 +84,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1035
-    energyKj: 4332
+    energyKcal: 1036
+    energyKj: 4335
     protein_g: 47
-    fat_g: 45.9
-    satFat_g: 20.4
+    fat_g: 45.7
+    satFat_g: 20.5
     carbs_g: 108.6
     fiber_g: 16.9
     sugar_g: 0.6
-    sodium_mg: 1183
+    sodium_mg: 1182
     availableCarb_g: 91.7
   glycemic:
     gi: 70
@@ -109,15 +109,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.07
+    method: fii v7
+    aromaticAdjustment: -0.007
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 35
+    score: 3
+    band: low
+    nrf: 20.8
+    nr: 35.6
     lim: 14.8
     penalties:
       satFat: 9.9
@@ -144,15 +144,15 @@ nutrition:
     calcium: 55
     niacin: 54
     riboflavin: 44
-    iron: 34
+    iron: 33
+    vitE: 29
     folate: 29
     vitB12: 29
     vitA: 27
     vitB6: 27
     pantothenicAcid: 23
-    vitE: 22
     potassium: 14
-    vitK: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
@@ -180,8 +180,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

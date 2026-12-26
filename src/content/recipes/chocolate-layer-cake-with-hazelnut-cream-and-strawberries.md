@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 209.3
     milliliters: 229.1954
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 230 g honey
@@ -174,16 +174,16 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2594
+    energyKcal: 621
+    energyKj: 2597
     protein_g: 11.6
-    fat_g: 44.3
+    fat_g: 44
     satFat_g: 11.4
     carbs_g: 48.8
     fiber_g: 6.8
@@ -205,18 +205,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 31.7
-    lim: 17.4
+    nrf: 15.7
+    nr: 33.1
+    lim: 17.3
     penalties:
       satFat: 9.2
-      freeSugar: 7.1
+      freeSugar: 7
       sodium: 1.1
     coverage: 1
     energySources:
@@ -231,13 +231,13 @@ nutrition:
   micronutrients:
     manganese: 146
     copper: 80
-    vitE: 49
+    vitE: 58
     magnesium: 26
     vitC: 24
     phosphorus: 24
     selenium: 21
-    iron: 19
     zinc: 19
+    iron: 18
     thiamin: 16
     vitK: 14
     vitA: 13
@@ -248,8 +248,8 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.4
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 12.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -277,6 +277,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

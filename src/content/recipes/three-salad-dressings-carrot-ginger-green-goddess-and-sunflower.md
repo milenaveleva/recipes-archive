@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 1/2 tsp toasted sesame oil
@@ -242,15 +242,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1234
+    energyKcal: 296
+    energyKj: 1236
     protein_g: 5.9
-    fat_g: 23
+    fat_g: 22.9
     satFat_g: 3.2
     carbs_g: 19.2
     fiber_g: 3.1
     sugar_g: 9.2
-    sodium_mg: 189
+    sodium_mg: 188
     availableCarb_g: 16
   glycemic:
     gi: 44
@@ -267,19 +267,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
+    aromaticAdjustment: -0.015
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 48
-    lim: 12.5
+    nrf: 37.2
+    nr: 49.8
+    lim: 12.6
     penalties:
       satFat: 5.3
-      freeSugar: 4.3
+      freeSugar: 4.4
       sodium: 2.8
     coverage: 1
     energySources:
@@ -293,7 +293,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 56
-    vitE: 43
+    vitE: 49
     vitK: 25
     vitA: 24
     manganese: 23

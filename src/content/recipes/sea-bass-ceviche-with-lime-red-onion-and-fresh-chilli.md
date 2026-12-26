@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 150 g tortilla chips
@@ -103,9 +103,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 398
-    energyKj: 1665
+    energyKj: 1666
     protein_g: 26.7
-    fat_g: 19.2
+    fat_g: 19.1
     satFat_g: 2.4
     carbs_g: 32.7
     fiber_g: 3.4
@@ -127,15 +127,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 40.4
+    nrf: 35.8
+    nr: 40.8
     lim: 5
     penalties:
       satFat: 3
@@ -155,7 +154,7 @@ nutrition:
     selenium: 84
     vitD: 35
     vitB6: 34
-    vitE: 25
+    vitE: 27
     vitK: 25
     pantothenicAcid: 24
     magnesium: 22
@@ -197,11 +196,11 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

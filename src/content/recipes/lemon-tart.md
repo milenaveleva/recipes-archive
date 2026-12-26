@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ cups gluten-free oat flour
@@ -132,7 +132,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 140 g raw cashews
@@ -165,10 +165,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 754
-    energyKj: 3154
+    energyKcal: 755
+    energyKj: 3158
     protein_g: 10.5
-    fat_g: 37.8
+    fat_g: 37.6
     satFat_g: 8.9
     carbs_g: 102.5
     fiber_g: 5.6
@@ -190,14 +190,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 1
-    nr: 21.2
+    nrf: 2.3
+    nr: 22.4
     lim: 20.1
     penalties:
       satFat: 5.9
@@ -206,7 +206,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "raw cashews"
         pct: 17
       - name: "+ 2 tbsp raw honey"
@@ -217,12 +217,12 @@ nutrition:
     manganese: 103
     copper: 90
     magnesium: 36
+    vitE: 34
     selenium: 34
     phosphorus: 28
     zinc: 27
     thiamin: 26
-    vitE: 24
-    iron: 24
+    iron: 23
     vitC: 21
     vitK: 18
     vitB6: 16

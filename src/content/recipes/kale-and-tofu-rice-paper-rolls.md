@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp lime juice
@@ -165,7 +165,7 @@ nutrition:
     energyKcal: 255
     energyKj: 1067
     protein_g: 16.9
-    fat_g: 12.5
+    fat_g: 12.4
     satFat_g: 1.8
     carbs_g: 23.6
     fiber_g: 4
@@ -189,12 +189,12 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 73.8
+    nrf: 65
+    nr: 74.4
     lim: 9.4
     penalties:
       satFat: 3.5
@@ -226,7 +226,7 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 49.8
+    minimallyProcessedPct: 49.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

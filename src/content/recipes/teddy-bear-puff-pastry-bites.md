@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 120 g quark
@@ -104,9 +104,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 515
-    energyKj: 2153
+    energyKj: 2154
     protein_g: 9.1
-    fat_g: 36
+    fat_g: 35.9
     satFat_g: 9.2
     carbs_g: 39.4
     fiber_g: 1.4
@@ -128,14 +128,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.2
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.9
-    nr: 11.1
+    nrf: -0.4
+    nr: 11.6
     lim: 12
     penalties:
       satFat: 8.9
@@ -158,6 +158,7 @@ nutrition:
     manganese: 17
     vitK: 13
     iron: 13
+    vitE: 11
     copper: 11
   processing:
     minimallyProcessedPct: 19.7
@@ -190,6 +191,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

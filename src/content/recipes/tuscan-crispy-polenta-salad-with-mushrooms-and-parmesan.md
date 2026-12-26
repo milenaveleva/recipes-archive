@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 69
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -114,15 +114,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 912
-    energyKj: 3817
+    energyKcal: 914
+    energyKj: 3824
     protein_g: 24.5
-    fat_g: 55.5
+    fat_g: 55.1
     satFat_g: 10.1
     carbs_g: 87.7
     fiber_g: 10.4
     sugar_g: 9
-    sodium_mg: 323
+    sodium_mg: 322
     availableCarb_g: 77.3
   glycemic:
     gi: 55
@@ -141,13 +141,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25
-    nr: 32.1
+    nrf: 26.8
+    nr: 33.9
     lim: 7.1
     penalties:
       satFat: 5.5
@@ -158,7 +158,7 @@ nutrition:
       - name: "whole-grain cornmeal"
         pct: 38
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,16 +169,16 @@ nutrition:
     manganese: 99
     riboflavin: 80
     vitK: 70
+    vitE: 65
     niacin: 58
     pantothenicAcid: 56
     phosphorus: 56
     zinc: 49
-    vitE: 47
     vitB6: 47
     magnesium: 46
     thiamin: 43
     calcium: 32
-    iron: 31
+    iron: 30
     potassium: 27
     folate: 25
     vitB12: 19
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -117,9 +117,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 384
-    energyKj: 1605
+    energyKj: 1608
     protein_g: 36.6
-    fat_g: 14.9
+    fat_g: 14.8
     satFat_g: 2.2
     carbs_g: 29.8
     fiber_g: 7.4
@@ -143,18 +143,18 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: high
-    nrf: 50.5
-    nr: 55.3
+    nrf: 52.1
+    nr: 57
     lim: 4.8
     penalties:
       satFat: 2.8
       freeSugar: 0.1
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "white beans"
@@ -169,9 +169,9 @@ nutrition:
     vitK: 112
     manganese: 45
     copper: 35
+    vitE: 28
     magnesium: 24
     potassium: 23
-    vitE: 21
     folate: 21
     iron: 18
     zinc: 14

@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 50 g parmesan, grated
@@ -114,15 +114,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 954
-    energyKj: 3992
+    energyKcal: 955
+    energyKj: 3997
     protein_g: 28.8
-    fat_g: 49.4
+    fat_g: 49.1
     satFat_g: 10.2
     carbs_g: 103.9
     fiber_g: 7.9
     sugar_g: 13.3
-    sodium_mg: 1050
+    sodium_mg: 1049
     availableCarb_g: 96
   glycemic:
     gi: 56
@@ -139,15 +139,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
-    nr: 29.5
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 30.7
     lim: 10.1
     penalties:
       satFat: 5.3
@@ -164,7 +164,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 60
+    vitE: 73
     copper: 59
     riboflavin: 45
     vitK: 39
@@ -182,10 +182,10 @@ nutrition:
     vitA: 16
     folate: 14
     thiamin: 13
-    iron: 12
+    iron: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 27.1
+    minimallyProcessedPct: 27.2
     ultraProcessedPct: 15.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

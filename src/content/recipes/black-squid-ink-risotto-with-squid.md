@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -138,7 +138,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 100 g roasted artichoke hearts in oil, drained
@@ -178,16 +178,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 848
-    energyKj: 3549
+    energyKcal: 850
+    energyKj: 3556
     protein_g: 37.1
-    fat_g: 42.8
-    satFat_g: 9.7
+    fat_g: 42.4
+    satFat_g: 9.8
     carbs_g: 78.8
     fiber_g: 5.3
     sugar_g: 6.4
@@ -208,15 +208,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.35
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 35.1
+    score: 3
+    band: low
+    nrf: 21.7
+    nr: 36.9
     lim: 15.1
     penalties:
       satFat: 5.7
@@ -227,7 +227,7 @@ nutrition:
       - name: "brown arborio rice"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -236,11 +236,11 @@ nutrition:
     copper: 275
     manganese: 144
     selenium: 106
-    vitK: 91
+    vitK: 90
     vitB12: 67
+    vitE: 64
     phosphorus: 57
     riboflavin: 52
-    vitE: 48
     magnesium: 44
     zinc: 42
     niacin: 41
@@ -249,13 +249,13 @@ nutrition:
     calcium: 35
     thiamin: 34
     vitC: 23
-    iron: 21
+    iron: 20
     potassium: 17
     vitA: 16
     choline: 16
     folate: 12
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -286,6 +286,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 80 g red onion
@@ -152,15 +152,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.31
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 46.8
+    nrf: 38
+    nr: 47.1
     lim: 9.1
     penalties:
       satFat: 4.5
@@ -188,16 +188,16 @@ nutrition:
     magnesium: 31
     thiamin: 26
     calcium: 25
-    iron: 25
     riboflavin: 24
+    iron: 24
     pantothenicAcid: 20
+    vitE: 16
     folate: 15
-    vitE: 14
     vitC: 13
     vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 67.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

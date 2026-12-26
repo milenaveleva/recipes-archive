@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp poppy seeds
@@ -124,10 +124,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1029
-    energyKj: 4306
+    energyKcal: 1030
+    energyKj: 4308
     protein_g: 25.8
-    fat_g: 54.2
+    fat_g: 54.1
     satFat_g: 8.2
     carbs_g: 125.2
     fiber_g: 25.1
@@ -149,19 +149,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.15
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 50.3
-    lim: 6.6
+    nrf: 43.9
+    nr: 50.7
+    lim: 6.8
     penalties:
       satFat: 4
-      freeSugar: 1.6
+      freeSugar: 1.7
       sodium: 1.1
     coverage: 1
     energySources:
@@ -184,8 +183,8 @@ nutrition:
     magnesium: 70
     thiamin: 67
     phosphorus: 61
+    vitE: 58
     potassium: 58
-    vitE: 53
     riboflavin: 49
     zinc: 46
     niacin: 40
@@ -238,7 +237,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

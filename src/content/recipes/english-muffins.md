@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 g brown rice flour, for dusting
@@ -109,12 +109,12 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 33.5
+    nrf: 31.5
+    nr: 33.7
     lim: 2.3
     penalties:
       satFat: 1.5
@@ -139,7 +139,7 @@ nutrition:
     magnesium: 18
     zinc: 18
     phosphorus: 17
-    vitE: 12
+    vitE: 13
     iron: 12
   processing:
     minimallyProcessedPct: 93.2

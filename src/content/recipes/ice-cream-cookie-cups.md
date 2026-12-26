@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 187
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp Dutch-process cocoa powder
@@ -108,15 +108,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2060
+    energyKcal: 493
+    energyKj: 2064
     protein_g: 10.5
-    fat_g: 28.3
+    fat_g: 28.1
     satFat_g: 7.6
     carbs_g: 50.5
     fiber_g: 5.9
     sugar_g: 13.2
-    sodium_mg: 125
+    sodium_mg: 124
     availableCarb_g: 44.5
   glycemic:
     gi: 64
@@ -133,14 +133,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 26.3
+    nrf: 15.3
+    nr: 28.2
     lim: 12.8
     penalties:
       satFat: 7.7
@@ -159,17 +159,17 @@ nutrition:
   micronutrients:
     manganese: 83
     copper: 33
+    vitE: 32
     phosphorus: 29
     selenium: 26
-    vitE: 23
     magnesium: 20
     thiamin: 19
     zinc: 19
     niacin: 16
     riboflavin: 14
     iron: 14
-    vitK: 13
     calcium: 13
+    vitK: 12
     vitB6: 10
     vitB12: 10
   processing:

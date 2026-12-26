@@ -53,7 +53,7 @@ ingredients:
     note: for the dressing
     grams: 101.3
     milliliters: 110.901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -105,10 +105,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2225
+    energyKcal: 533
+    energyKj: 2230
     protein_g: 8.8
-    fat_g: 41.4
+    fat_g: 41.1
     satFat_g: 11.1
     carbs_g: 35
     fiber_g: 5.4
@@ -130,15 +130,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.11
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
-    score: 8
-    band: high
-    nrf: 84.9
-    nr: 97.4
+    score: 9
+    band: excellent
+    nrf: 87
+    nr: 99.6
     lim: 12.5
     penalties:
       satFat: 10.4
@@ -156,7 +156,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 332
-    vitE: 66
+    vitE: 79
     manganese: 55
     vitB6: 48
     vitA: 33
@@ -171,11 +171,11 @@ nutrition:
     magnesium: 15
     phosphorus: 14
     potassium: 14
-    iron: 13
+    iron: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 19
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 18.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -204,6 +204,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

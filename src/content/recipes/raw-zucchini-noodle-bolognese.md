@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 medjool date, pitted
@@ -138,7 +138,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 373
-    energyKj: 1561
+    energyKj: 1562
     protein_g: 20.5
     fat_g: 7
     satFat_g: 1.2
@@ -162,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 10
     band: excellent
-    nrf: 147.3
-    nr: 150.9
+    nrf: 147.6
+    nr: 151.1
     lim: 3.5
     penalties:
       satFat: 1.7
@@ -205,7 +205,7 @@ nutrition:
     choline: 27
     selenium: 27
     vitA: 25
-    vitE: 19
+    vitE: 20
     calcium: 17
   processing:
     minimallyProcessedPct: 100
@@ -239,6 +239,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

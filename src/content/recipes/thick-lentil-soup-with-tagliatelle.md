@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -80,9 +80,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 504
-    energyKj: 2107
+    energyKj: 2108
     protein_g: 25.6
-    fat_g: 9
+    fat_g: 8.9
     satFat_g: 1.3
     carbs_g: 85
     fiber_g: 12.8
@@ -104,20 +104,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.21
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 34
+    nrf: 33.3
+    nr: 34.6
     lim: 1.3
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "lentils"
@@ -135,15 +135,15 @@ nutrition:
     folate: 46
     thiamin: 44
     zinc: 33
-    iron: 30
+    iron: 29
     niacin: 26
     pantothenicAcid: 26
     phosphorus: 26
     vitB6: 24
     magnesium: 19
     riboflavin: 15
+    vitE: 14
     choline: 13
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -175,6 +175,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

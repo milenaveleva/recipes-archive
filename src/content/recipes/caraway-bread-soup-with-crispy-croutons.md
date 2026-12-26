@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -131,14 +131,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 347
-    energyKj: 1451
+    energyKj: 1452
     protein_g: 15.8
-    fat_g: 13
+    fat_g: 12.9
     satFat_g: 2.5
     carbs_g: 42.4
     fiber_g: 6.4
     sugar_g: 6.2
-    sodium_mg: 1086
+    sodium_mg: 1085
     availableCarb_g: 36
   glycemic:
     gi: 62
@@ -155,16 +155,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 47.1
-    lim: 19.1
+    nrf: 29
+    nr: 48
+    lim: 19
     penalties:
       satFat: 3.5
       freeSugar: 1.9
@@ -172,7 +172,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "stale whole-grain sourdough bread"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 17
       - name: "eggs"
@@ -185,8 +185,8 @@ nutrition:
     selenium: 52
     copper: 33
     thiamin: 32
+    vitE: 27
     niacin: 25
-    vitE: 24
     riboflavin: 24
     pantothenicAcid: 21
     phosphorus: 21
@@ -231,6 +231,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -60,7 +60,7 @@ ingredients:
     note: for greasing the pan
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.6
     cooking: fried
@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cinnamon
@@ -124,9 +124,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 587
-    energyKj: 2454
+    energyKj: 2455
     protein_g: 15.1
-    fat_g: 24.4
+    fat_g: 24.3
     satFat_g: 3.2
     carbs_g: 81.2
     fiber_g: 12.6
@@ -148,17 +148,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 28.8
+    nrf: 23.8
+    nr: 29.3
     lim: 5.5
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 2.2
       sodium: 0.6
     coverage: 1
@@ -183,9 +183,9 @@ nutrition:
     niacin: 19
     vitB6: 19
     iron: 19
+    vitE: 18
     choline: 17
     pantothenicAcid: 16
-    vitE: 15
     folate: 12
     potassium: 12
     vitK: 11

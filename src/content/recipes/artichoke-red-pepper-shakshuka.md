@@ -20,7 +20,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 white onion, cut into large slices
@@ -109,10 +109,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1248
+    energyKcal: 299
+    energyKj: 1251
     protein_g: 11.4
-    fat_g: 19.4
+    fat_g: 19.2
     satFat_g: 3.7
     carbs_g: 24
     fiber_g: 6.5
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.3
+    method: fii v7
+    aromaticAdjustment: -0.016
   balance:
     score: 8
     band: high
-    nrf: 73.2
-    nr: 87.7
+    nrf: 75.3
+    nr: 89.8
     lim: 14.5
     penalties:
       satFat: 6.3
@@ -162,14 +162,14 @@ nutrition:
     vitC: 83
     vitK: 71
     copper: 54
-    vitE: 41
+    vitE: 48
     vitB6: 32
     selenium: 31
     riboflavin: 30
     pantothenicAcid: 27
     choline: 27
-    iron: 26
     manganese: 26
+    iron: 25
     folate: 21
     vitA: 20
     niacin: 20
@@ -181,7 +181,7 @@ nutrition:
     zinc: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.5
+    minimallyProcessedPct: 75.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,6 +212,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

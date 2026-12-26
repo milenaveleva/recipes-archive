@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 15 g whole-wheat flour
@@ -154,10 +154,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 267
+    energyKj: 1117
     protein_g: 6.8
-    fat_g: 19.5
+    fat_g: 19.4
     satFat_g: 2.6
     carbs_g: 19.9
     fiber_g: 2.8
@@ -179,15 +179,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.019
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.3
-    nr: 41.9
+    nrf: 27.8
+    nr: 44.3
     lim: 16.6
     penalties:
       satFat: 4.9
@@ -206,11 +206,11 @@ nutrition:
   micronutrients:
     copper: 110
     selenium: 66
-    vitK: 62
+    vitK: 61
     pantothenicAcid: 55
     riboflavin: 54
+    vitE: 34
     niacin: 34
-    vitE: 27
     manganese: 25
     zinc: 20
     vitB6: 19
@@ -219,7 +219,6 @@ nutrition:
     thiamin: 17
     vitC: 12
     folate: 12
-    iron: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 74.4

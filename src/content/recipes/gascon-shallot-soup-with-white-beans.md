@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp dried thyme
@@ -115,9 +115,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 404
-    energyKj: 1689
+    energyKj: 1691
     protein_g: 13.3
-    fat_g: 11.2
+    fat_g: 11.1
     satFat_g: 1.5
     carbs_g: 66.9
     fiber_g: 10
@@ -139,20 +139,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.27
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.012
   balance:
     score: 4
     band: low
-    nrf: 26.8
-    nr: 38.8
+    nrf: 28
+    nr: 40
     lim: 12
     penalties:
       satFat: 1.9
       freeSugar: 0.3
-      sodium: 9.8
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -176,10 +176,10 @@ nutrition:
     niacin: 19
     phosphorus: 19
     zinc: 18
+    vitE: 17
     potassium: 17
     vitK: 16
     vitC: 12
-    vitE: 12
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 60.3

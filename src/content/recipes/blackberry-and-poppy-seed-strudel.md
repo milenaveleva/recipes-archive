@@ -89,7 +89,7 @@ ingredients:
     note: for brushing
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.95
     cooking: baked
@@ -105,9 +105,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 509
-    energyKj: 2128
+    energyKj: 2129
     protein_g: 10.3
-    fat_g: 33.5
+    fat_g: 33.4
     satFat_g: 7.2
     carbs_g: 46.6
     fiber_g: 10.7
@@ -129,14 +129,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 43.1
+    nrf: 31.1
+    nr: 43.7
     lim: 12.6
     penalties:
       satFat: 7.1
@@ -158,10 +158,10 @@ nutrition:
     calcium: 40
     magnesium: 33
     iron: 29
+    vitE: 28
     thiamin: 28
     zinc: 28
     phosphorus: 26
-    vitE: 24
     vitA: 15
     selenium: 14
     vitK: 12

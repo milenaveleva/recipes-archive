@@ -79,7 +79,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 20 ml balsamic vinegar
@@ -113,11 +113,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 898
-    energyKj: 3756
+    energyKcal: 899
+    energyKj: 3760
     protein_g: 25.7
-    fat_g: 47.8
-    satFat_g: 13.5
+    fat_g: 47.5
+    satFat_g: 13.6
     carbs_g: 99.2
     fiber_g: 11.4
     sugar_g: 29
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 31.1
+    nrf: 22
+    nr: 32.2
     lim: 10.2
     penalties:
       satFat: 7.5
@@ -165,8 +165,8 @@ nutrition:
   micronutrients:
     copper: 107
     manganese: 87
-    vitE: 58
-    vitK: 55
+    vitE: 69
+    vitK: 54
     magnesium: 40
     riboflavin: 33
     phosphorus: 33
@@ -177,13 +177,13 @@ nutrition:
     vitB6: 26
     vitA: 25
     thiamin: 23
-    iron: 22
+    iron: 21
     pantothenicAcid: 19
     potassium: 15
     vitC: 14
     calcium: 14
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,6 +213,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp white wine vinegar
@@ -131,15 +131,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 592
-    energyKj: 2478
+    energyKcal: 593
+    energyKj: 2480
     protein_g: 22.3
-    fat_g: 26.1
+    fat_g: 26
     satFat_g: 6.7
     carbs_g: 76.3
     fiber_g: 12.4
     sugar_g: 12
-    sodium_mg: 382
+    sodium_mg: 381
     availableCarb_g: 63.9
   glycemic:
     gi: 50
@@ -156,14 +156,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 44.9
+    nrf: 37.2
+    nr: 45.7
     lim: 8.5
     penalties:
       satFat: 5.7
@@ -172,7 +172,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 15
       - name: "mozzarella"
@@ -191,10 +191,10 @@ nutrition:
     iron: 33
     thiamin: 32
     riboflavin: 31
+    vitE: 28
     vitC: 27
     pantothenicAcid: 27
     folate: 26
-    vitE: 23
     potassium: 23
     vitB12: 22
     vitB6: 19
@@ -231,6 +231,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

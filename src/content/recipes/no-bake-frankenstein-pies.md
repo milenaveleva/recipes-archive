@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 g dark chocolate
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3093
+    energyKcal: 741
+    energyKj: 3098
     protein_g: 10.8
-    fat_g: 58.4
+    fat_g: 58.1
     satFat_g: 9.7
     carbs_g: 48.8
     fiber_g: 7
@@ -137,14 +137,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 27
+    nrf: 16.9
+    nr: 28.7
     lim: 11.8
     penalties:
       satFat: 6.5
@@ -164,8 +164,8 @@ nutrition:
     copper: 155
     vitK: 137
     manganese: 85
+    vitE: 48
     magnesium: 44
-    vitE: 33
     zinc: 28
     iron: 27
     phosphorus: 25
@@ -210,6 +210,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

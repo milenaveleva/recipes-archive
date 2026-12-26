@@ -63,7 +63,7 @@ ingredients:
     note: for the dish
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp ground paprika
@@ -87,7 +87,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 465
-    energyKj: 1945
+    energyKj: 1946
     protein_g: 18.7
     fat_g: 24.5
     satFat_g: 8.4
@@ -111,15 +111,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.04
+    method: fii v7
+    aromaticAdjustment: -0.004
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 49.4
+    nrf: 37.9
+    nr: 49.8
     lim: 11.9
     penalties:
       satFat: 9.1
@@ -140,16 +140,16 @@ nutrition:
     copper: 42
     vitC: 38
     selenium: 37
+    vitE: 31
     phosphorus: 31
-    vitE: 29
     vitK: 29
     riboflavin: 29
     manganese: 29
     choline: 27
     pantothenicAcid: 25
     vitB12: 25
-    iron: 23
     vitA: 22
+    iron: 22
     potassium: 22
     zinc: 22
     calcium: 21
@@ -188,6 +188,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

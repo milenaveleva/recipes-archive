@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 400 g canned chopped tomatoes
@@ -119,10 +119,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1885
+    energyKcal: 451
+    energyKj: 1887
     protein_g: 22.4
-    fat_g: 23.7
+    fat_g: 23.6
     satFat_g: 8.8
     carbs_g: 40.5
     fiber_g: 11.1
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 55.2
+    nrf: 38.8
+    nr: 56.2
     lim: 17.4
     penalties:
       satFat: 9.7
@@ -172,10 +172,10 @@ nutrition:
     manganese: 80
     copper: 55
     selenium: 41
+    vitE: 38
     vitK: 38
     riboflavin: 34
     calcium: 34
-    vitE: 32
     phosphorus: 32
     thiamin: 29
     niacin: 29
@@ -191,7 +191,7 @@ nutrition:
     vitC: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 36.3
+    minimallyProcessedPct: 36.4
     ultraProcessedPct: 25.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -222,6 +222,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

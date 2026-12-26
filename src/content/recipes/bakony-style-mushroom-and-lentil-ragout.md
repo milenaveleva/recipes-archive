@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -146,9 +146,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 412
-    energyKj: 1722
+    energyKj: 1723
     protein_g: 23.8
-    fat_g: 9
+    fat_g: 8.9
     satFat_g: 1.3
     carbs_g: 63
     fiber_g: 11.3
@@ -170,15 +170,15 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.27
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 53.9
+    nrf: 47.5
+    nr: 54.7
     lim: 7.2
     penalties:
       satFat: 1.6
@@ -189,7 +189,7 @@ nutrition:
       - name: "brown lentils"
         pct: 64
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,8 +208,8 @@ nutrition:
     vitB6: 27
     phosphorus: 26
     potassium: 20
+    vitE: 18
     choline: 17
-    vitE: 14
     magnesium: 14
     vitA: 10
   processing:
@@ -243,6 +243,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

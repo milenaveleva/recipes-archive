@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 101.3
     milliliters: 110.901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp water
@@ -63,15 +63,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1207
+    energyKcal: 290
+    energyKj: 1213
     protein_g: 0.1
-    fat_g: 25.4
+    fat_g: 25.1
     satFat_g: 3.5
     carbs_g: 16.3
     fiber_g: 0.1
     sugar_g: 16.3
-    sodium_mg: 22
+    sodium_mg: 21
     availableCarb_g: 16.3
   glycemic:
     gi: 62
@@ -88,18 +88,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 9.7
-    lim: 15.5
+    nrf: -1.4
+    nr: 14
+    lim: 15.4
     penalties:
       satFat: 6.1
-      freeSugar: 9.1
+      freeSugar: 9
       sodium: 0.3
     coverage: 1
     energySources:
@@ -112,9 +112,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 24
+    vitE: 38
     vitB6: 16
-    vitK: 13
+    vitK: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -144,6 +144,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 150 g zucchini
@@ -96,10 +96,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1608
+    energyKcal: 385
+    energyKj: 1610
     protein_g: 10.2
-    fat_g: 14.4
+    fat_g: 14.2
     satFat_g: 2
     carbs_g: 57.7
     fiber_g: 8.2
@@ -121,33 +121,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 33
+    nrf: 24.9
+    nr: 34.4
     lim: 9.5
     penalties:
       satFat: 2.6
       freeSugar: 0.4
-      sodium: 6.6
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole spelt flour"
         pct: 69
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 22
     folate: 22
     magnesium: 22
     iron: 19
-    vitE: 16
     thiamin: 16
     potassium: 10
   processing:

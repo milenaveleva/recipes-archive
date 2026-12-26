@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 500 g fresh spinach
@@ -126,7 +126,7 @@ ingredients:
     note: for the filling
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -142,9 +142,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 590
-    energyKj: 2467
+    energyKj: 2469
     protein_g: 27.7
-    fat_g: 30.6
+    fat_g: 30.5
     satFat_g: 12.3
     carbs_g: 54.2
     fiber_g: 9.3
@@ -166,15 +166,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.3
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 65.9
+    nrf: 48.4
+    nr: 66.7
     lim: 18.3
     penalties:
       satFat: 10.4
@@ -191,7 +191,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 510
+    vitK: 509
     manganese: 141
     copper: 81
     vitA: 80
@@ -202,18 +202,18 @@ nutrition:
     phosphorus: 47
     pantothenicAcid: 46
     zinc: 40
+    vitE: 39
     calcium: 39
     vitB6: 38
     iron: 37
     vitC: 36
     niacin: 35
-    vitE: 33
     thiamin: 33
     potassium: 28
     vitB12: 23
     choline: 21
   processing:
-    minimallyProcessedPct: 62.9
+    minimallyProcessedPct: 63
     ultraProcessedPct: 5.8
     band: moderately-processed
     method: NOVA (energy-weighted)

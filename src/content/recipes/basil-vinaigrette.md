@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 184
     milliliters: 199.6218
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground white pepper
@@ -76,15 +76,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
+    energyKcal: 287
+    energyKj: 1203
     protein_g: 0.5
-    fat_g: 30.7
-    satFat_g: 4.2
+    fat_g: 30.4
+    satFat_g: 4.3
     carbs_g: 3.3
     fiber_g: 0.6
     sugar_g: 1.3
-    sodium_mg: 3
+    sodium_mg: 2
     availableCarb_g: 2.7
   glycemic:
     gi: 58
@@ -96,20 +96,20 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.15
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.01
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8
-    nr: 15.6
+    nrf: 13.3
+    nr: 20.9
     lim: 7.6
     penalties:
       satFat: 7.4
@@ -122,7 +122,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 30
+    vitE: 46
     vitK: 24
   processing:
     minimallyProcessedPct: 100
@@ -155,6 +155,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

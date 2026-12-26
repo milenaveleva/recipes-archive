@@ -33,7 +33,7 @@ ingredients:
     note: for the base
     grams: 97.5
     milliliters: 107.20429999999999
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ¾ tbsp extra virgin olive oil, for the sauce
@@ -44,7 +44,7 @@ ingredients:
     note: for the sauce
     grams: 11.3
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: medium
     cooking: boiled
   - raw: 900 g cream cheese
@@ -115,10 +115,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2704
+    energyKcal: 647
+    energyKj: 2707
     protein_g: 13.7
-    fat_g: 51.9
+    fat_g: 51.8
     satFat_g: 21.9
     carbs_g: 33.1
     fiber_g: 2.7
@@ -140,14 +140,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 20.3
+    nrf: -4.3
+    nr: 21.1
     lim: 25.4
     penalties:
       satFat: 17
@@ -165,16 +165,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 33
+    vitE: 28
     selenium: 26
     riboflavin: 23
-    vitE: 22
     pantothenicAcid: 13
     choline: 12
     magnesium: 12
     phosphorus: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 28.9
+    minimallyProcessedPct: 29
     ultraProcessedPct: 3.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,6 +203,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

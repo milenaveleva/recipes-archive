@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp pink peppercorns
@@ -92,7 +92,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 344
-    energyKj: 1439
+    energyKj: 1440
     protein_g: 13.6
     fat_g: 22.8
     satFat_g: 9.4
@@ -116,15 +116,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -0.2
+    band: neutral
+    method: fii v7
+    aromaticAdjustment: -0.005
   balance:
     score: 4
     band: low
-    nrf: 26.2
-    nr: 46
+    nrf: 26.6
+    nr: 46.3
     lim: 19.8
     penalties:
       satFat: 13.6
@@ -150,11 +150,11 @@ nutrition:
     folate: 21
     calcium: 21
     phosphorus: 21
+    vitE: 20
     vitK: 20
     vitC: 19
     niacin: 19
     zinc: 19
-    vitE: 18
     vitB6: 18
     thiamin: 17
     magnesium: 14

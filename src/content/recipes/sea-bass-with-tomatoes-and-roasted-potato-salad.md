@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 shallot
@@ -127,10 +127,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
+    energyKcal: 519
+    energyKj: 2171
     protein_g: 32.6
-    fat_g: 27.8
+    fat_g: 27.7
     satFat_g: 4.2
     carbs_g: 35.3
     fiber_g: 5.3
@@ -152,15 +152,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.39
+    method: fii v7
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 49
+    nrf: 43.7
+    nr: 50
     lim: 6.4
     penalties:
       satFat: 4.1
@@ -181,8 +181,8 @@ nutrition:
     vitK: 101
     vitB6: 66
     vitC: 50
+    vitE: 39
     vitD: 38
-    vitE: 33
     phosphorus: 33
     copper: 32
     pantothenicAcid: 29
@@ -199,7 +199,7 @@ nutrition:
     folate: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,6 +230,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -22,7 +22,7 @@ ingredients:
     note: for greasing
     grams: 2.2
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 large sweet potato, cut into 3 mm slices
@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 small white onion, diced
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.05
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 7
     band: high
-    nrf: 63.3
-    nr: 77.4
+    nrf: 63.6
+    nr: 77.7
     lim: 14.1
     penalties:
       satFat: 9.9
@@ -146,7 +146,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 43
+        pct: 42
       - name: "sweet potato"
         pct: 26
       - name: "goat cheese"
@@ -167,7 +167,7 @@ nutrition:
     vitB12: 15
     vitB6: 14
     phosphorus: 13
-    vitE: 10
+    vitE: 11
     iron: 10
   processing:
     minimallyProcessedPct: 81.6

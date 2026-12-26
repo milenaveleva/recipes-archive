@@ -52,7 +52,7 @@ ingredients:
     note: 7½ tbsp for the base, 2 tbsp for the glaze
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 100 g dark chocolate (at least 70% cocoa)
@@ -68,9 +68,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1091
+    energyKj: 1093
     protein_g: 1.8
-    fat_g: 25
+    fat_g: 24.9
     satFat_g: 13.1
     carbs_g: 9.3
     fiber_g: 3.6
@@ -92,14 +92,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -9
-    nr: 18.8
+    nrf: -7
+    nr: 20.8
     lim: 27.8
     penalties:
       satFat: 25
@@ -118,7 +118,7 @@ nutrition:
   micronutrients:
     copper: 31
     manganese: 27
-    vitE: 11
+    vitE: 17
   processing:
     minimallyProcessedPct: 80.9
     ultraProcessedPct: 19.1
@@ -146,6 +146,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

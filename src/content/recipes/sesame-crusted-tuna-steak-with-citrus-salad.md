@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
@@ -135,11 +135,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
+    energyKcal: 591
+    energyKj: 2474
     protein_g: 44.6
-    fat_g: 33.8
-    satFat_g: 4.9
+    fat_g: 33.5
+    satFat_g: 5
     carbs_g: 31.8
     fiber_g: 7.9
     sugar_g: 21
@@ -162,13 +162,13 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.26
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 61.9
+    nrf: 55.8
+    nr: 63.4
     lim: 7.6
     penalties:
       satFat: 4.2
@@ -193,9 +193,9 @@ nutrition:
     copper: 58
     phosphorus: 50
     magnesium: 39
+    vitE: 38
     thiamin: 36
     vitK: 33
-    vitE: 28
     potassium: 28
     manganese: 28
     pantothenicAcid: 24
@@ -239,6 +239,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

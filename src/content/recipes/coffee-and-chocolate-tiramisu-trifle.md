@@ -193,16 +193,16 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5
+    nrf: 4.9
     nr: 24.7
-    lim: 19.7
+    lim: 19.8
     penalties:
       satFat: 8
-      freeSugar: 10.5
+      freeSugar: 10.6
       sodium: 1.1
     coverage: 0.99
     energySources:

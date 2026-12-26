@@ -35,7 +35,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 85 g Dutch-process cocoa powder
@@ -73,10 +73,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
+    energyKcal: 262
     energyKj: 1094
     protein_g: 6
-    fat_g: 17.3
+    fat_g: 17.2
     satFat_g: 8.1
     carbs_g: 21.8
     fiber_g: 4.4
@@ -98,14 +98,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.8
-    nr: 35.7
+    nrf: 10.3
+    nr: 36.3
     lim: 26
     penalties:
       satFat: 15.5
@@ -115,9 +115,9 @@ nutrition:
     energySources:
       - name: "dark chocolate"
         pct: 57
-      - name: "Dutch-process cocoa powder"
+      - name: "extra virgin olive oil"
         pct: 11
-      - name: "eggs"
+      - name: "Dutch-process cocoa powder"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -131,8 +131,8 @@ nutrition:
     phosphorus: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 42.2
-    ultraProcessedPct: 57.8
+    minimallyProcessedPct: 42.3
+    ultraProcessedPct: 57.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -158,6 +158,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

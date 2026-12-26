@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 250 g whole-wheat flour
@@ -109,9 +109,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 465
-    energyKj: 1944
+    energyKj: 1945
     protein_g: 17.6
-    fat_g: 13.2
+    fat_g: 13.1
     satFat_g: 3
     carbs_g: 70.7
     fiber_g: 9.1
@@ -133,17 +133,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 41.4
+    nrf: 35.5
+    nr: 41.9
     lim: 6.4
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 2.2
       sodium: 1
     coverage: 1
@@ -171,7 +171,7 @@ nutrition:
     pantothenicAcid: 23
     vitB6: 23
     iron: 21
-    vitE: 16
+    vitE: 19
     vitB12: 16
     folate: 13
     vitK: 12

@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 30 ml plant-based whipping cream
@@ -103,7 +103,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 494
-    energyKj: 2067
+    energyKj: 2069
     protein_g: 6.8
     fat_g: 18.7
     satFat_g: 4.9
@@ -127,14 +127,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 26.5
+    nrf: 5.7
+    nr: 27
     lim: 21.3
     penalties:
       satFat: 4.9
@@ -153,7 +153,7 @@ nutrition:
   micronutrients:
     copper: 49
     manganese: 26
-    vitE: 18
+    vitE: 20
     iron: 17
     magnesium: 17
     vitC: 16
@@ -190,6 +190,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

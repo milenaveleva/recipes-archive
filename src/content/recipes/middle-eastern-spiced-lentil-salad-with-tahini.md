@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -151,15 +151,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2327
+    energyKcal: 557
+    energyKj: 2330
     protein_g: 21
-    fat_g: 28.7
+    fat_g: 28.5
     satFat_g: 3.6
     carbs_g: 58.9
     fiber_g: 11.8
     sugar_g: 9.5
-    sodium_mg: 21
+    sodium_mg: 20
     availableCarb_g: 47
   glycemic:
     gi: 34
@@ -176,15 +176,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.29
+    method: fii v7
+    aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 35.5
+    nrf: 33.2
+    nr: 36.7
     lim: 3.5
     penalties:
       satFat: 3.2
@@ -195,24 +195,24 @@ nutrition:
       - name: "brown lentils"
         pct: 40
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 89
-    vitK: 84
+    vitK: 83
     manganese: 77
     thiamin: 48
     folate: 48
-    iron: 30
+    iron: 29
     zinc: 27
+    vitE: 25
     vitB6: 25
     phosphorus: 25
     vitC: 23
     pantothenicAcid: 23
-    vitE: 18
     riboflavin: 17
     magnesium: 17
     niacin: 14

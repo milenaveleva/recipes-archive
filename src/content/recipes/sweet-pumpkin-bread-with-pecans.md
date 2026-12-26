@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 vanilla pod
@@ -140,9 +140,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 546
-    energyKj: 2283
+    energyKj: 2285
     protein_g: 11.7
-    fat_g: 30.1
+    fat_g: 30
     satFat_g: 3.9
     carbs_g: 62.4
     fiber_g: 8.9
@@ -164,15 +164,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.03
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 29.9
+    nrf: 18.7
+    nr: 31
     lim: 12.2
     penalties:
       satFat: 3.6
@@ -191,22 +191,21 @@ nutrition:
   micronutrients:
     manganese: 110
     copper: 52
+    vitE: 33
     phosphorus: 31
     selenium: 29
-    vitE: 26
     zinc: 24
     thiamin: 23
     magnesium: 22
     niacin: 17
-    iron: 17
     riboflavin: 16
     vitB6: 16
+    iron: 16
     pantothenicAcid: 15
     vitA: 12
     choline: 12
     calcium: 12
     potassium: 12
-    vitK: 10
     folate: 10
   processing:
     minimallyProcessedPct: 93.7

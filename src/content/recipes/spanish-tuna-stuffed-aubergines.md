@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -110,15 +110,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1169
+    energyKcal: 280
+    energyKj: 1171
     protein_g: 18.2
-    fat_g: 17.2
+    fat_g: 17.1
     satFat_g: 5.7
     carbs_g: 16.2
     fiber_g: 6.4
     sugar_g: 8.7
-    sodium_mg: 342
+    sodium_mg: 341
     availableCarb_g: 9.7
   glycemic:
     gi: 12
@@ -135,18 +135,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.5
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.3
+    method: fii v7
+    aromaticAdjustment: -0.02
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 56.9
+    nrf: 43.1
+    nr: 58.6
     lim: 15.6
     penalties:
-      satFat: 10.3
+      satFat: 10.2
       freeSugar: 0
       sodium: 5.3
     coverage: 1
@@ -167,8 +167,8 @@ nutrition:
     copper: 29
     manganese: 26
     vitB6: 25
+    vitE: 24
     riboflavin: 20
-    vitE: 19
     phosphorus: 17
     vitC: 16
     zinc: 15
@@ -181,7 +181,7 @@ nutrition:
     magnesium: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 51.3
+    minimallyProcessedPct: 51.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,6 +211,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -113,7 +113,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp dried oregano
@@ -184,14 +184,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 459
-    energyKj: 1920
+    energyKj: 1922
     protein_g: 17.3
-    fat_g: 13.6
+    fat_g: 13.4
     satFat_g: 2.7
     carbs_g: 75.4
     fiber_g: 15.2
     sugar_g: 16.6
-    sodium_mg: 1035
+    sodium_mg: 1034
     availableCarb_g: 59
   glycemic:
     gi: 39
@@ -208,15 +208,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.1
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.36
+    method: fii v7
+    aromaticAdjustment: -0.027
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 91.5
+    nrf: 79.4
+    nr: 92.5
     lim: 13
     penalties:
       satFat: 2.9
@@ -236,12 +236,12 @@ nutrition:
     vitA: 117
     manganese: 81
     copper: 74
-    vitK: 68
+    vitK: 67
     vitC: 51
+    vitE: 45
     vitB6: 45
     selenium: 44
     thiamin: 41
-    vitE: 39
     niacin: 38
     magnesium: 37
     iron: 34
@@ -285,6 +285,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

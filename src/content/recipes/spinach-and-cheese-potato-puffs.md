@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp rapeseed oil
@@ -121,8 +121,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1144
+    energyKcal: 274
+    energyKj: 1145
     protein_g: 9.8
     fat_g: 15.3
     satFat_g: 4.7
@@ -146,20 +146,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.1
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 47.8
+    nrf: 37.1
+    nr: 48.4
     lim: 11.3
     penalties:
       satFat: 8.7
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -177,11 +176,11 @@ nutrition:
     vitA: 18
     choline: 18
     selenium: 18
+    vitE: 16
     folate: 15
     phosphorus: 15
     copper: 15
     manganese: 15
-    vitE: 14
     riboflavin: 14
     vitB12: 14
     calcium: 14
@@ -230,7 +229,6 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -32,7 +32,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 30
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -41,7 +41,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 40
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp smoked paprika
@@ -161,15 +161,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1409
+    energyKcal: 338
+    energyKj: 1412
     protein_g: 8.8
-    fat_g: 28
-    satFat_g: 4.3
+    fat_g: 27.8
+    satFat_g: 4.4
     carbs_g: 18.1
     fiber_g: 6.4
     sugar_g: 7.1
-    sodium_mg: 46
+    sodium_mg: 45
     availableCarb_g: 9.2
   glycemic:
     gi: 27
@@ -186,15 +186,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.16
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.017
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 61.6
+    nrf: 56.9
+    nr: 64
     lim: 7.1
     penalties:
       satFat: 6.4
@@ -214,12 +214,12 @@ nutrition:
     vitC: 89
     vitK: 70
     copper: 42
+    vitE: 31
     vitB6: 30
     folate: 28
     pantothenicAcid: 27
     manganese: 27
     thiamin: 25
-    vitE: 22
     phosphorus: 19
     riboflavin: 18
     potassium: 16
@@ -228,7 +228,7 @@ nutrition:
     zinc: 13
     niacin: 11
     calcium: 11
-    iron: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

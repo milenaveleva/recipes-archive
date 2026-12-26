@@ -62,7 +62,7 @@ ingredients:
     note: for greasing the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -122,12 +122,12 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 57.8
+    nrf: 35.2
+    nr: 58.2
     lim: 23
     penalties:
       satFat: 17.7
@@ -158,9 +158,9 @@ nutrition:
     iron: 15
     folate: 14
     copper: 14
+    vitE: 12
     vitB6: 12
     vitD: 11
-    vitE: 11
   processing:
     minimallyProcessedPct: 60.4
     ultraProcessedPct: 5.8
@@ -191,6 +191,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 240 g plain soy yogurt, unsweetened
@@ -195,7 +195,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 10 g mint, fresh, chopped
@@ -238,10 +238,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1603
+    energyKcal: 384
+    energyKj: 1607
     protein_g: 13.4
-    fat_g: 27
+    fat_g: 26.7
     satFat_g: 3.7
     carbs_g: 29.1
     fiber_g: 10.4
@@ -263,18 +263,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.5
+    method: fii v7
+    aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 86.9
-    nr: 93
+    nrf: 89.5
+    nr: 95.7
     lim: 6.2
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0.3
       sodium: 1
     coverage: 1
@@ -289,16 +289,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 167
-    vitK: 73
+    vitK: 72
     manganese: 54
     folate: 48
+    vitE: 45
     pantothenicAcid: 42
     copper: 42
     vitB6: 40
-    vitE: 33
     potassium: 28
     choline: 26
-    iron: 26
+    iron: 25
     magnesium: 21
     phosphorus: 19
     riboflavin: 18

@@ -153,15 +153,15 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 393
-    energyKj: 1645
+    energyKj: 1646
     protein_g: 6
-    fat_g: 29.3
+    fat_g: 29.2
     satFat_g: 9.9
     carbs_g: 27.1
     fiber_g: 4.4
@@ -183,14 +183,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 11.7
-    nr: 31
+    nrf: 12.1
+    nr: 31.3
     lim: 19.2
     penalties:
       satFat: 12.6
@@ -209,7 +209,7 @@ nutrition:
   micronutrients:
     copper: 74
     manganese: 47
-    vitE: 27
+    vitE: 28
     iron: 25
     magnesium: 23
     phosphorus: 17
@@ -246,6 +246,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 75 ml malt vinegar
@@ -45,15 +45,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 758
+    energyKcal: 182
+    energyKj: 762
     protein_g: 0
-    fat_g: 20.3
+    fat_g: 20
     satFat_g: 2.8
     carbs_g: 0.1
     fiber_g: 0
     sugar_g: 0
-    sodium_mg: 1
+    sodium_mg: 0
     availableCarb_g: 0.1
   glycemic:
     gi: 15
@@ -70,15 +70,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.7
-    nr: 11.4
+    nrf: 9.1
+    nr: 16.9
     lim: 7.7
     penalties:
       satFat: 7.7
@@ -91,7 +91,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
+    vitE: 30
     vitK: 10
   processing:
     minimallyProcessedPct: 100
@@ -122,6 +122,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

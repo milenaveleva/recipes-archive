@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 15
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 150 g plain yogurt
@@ -129,15 +129,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 36
-    lim: 9.8
+    nrf: 26.9
+    nr: 36.6
+    lim: 9.7
     penalties:
       satFat: 4.5
       freeSugar: 3.1

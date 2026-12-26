@@ -88,7 +88,7 @@ ingredients:
     note: for dipping
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp hot sauce, plus extra to serve
@@ -104,9 +104,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 155
-    energyKj: 647
+    energyKj: 649
     protein_g: 13.7
-    fat_g: 9.9
+    fat_g: 9.8
     satFat_g: 1.6
     carbs_g: 3.3
     fiber_g: 0.3
@@ -128,14 +128,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 53
+    nrf: 41.9
+    nr: 55.1
     lim: 13.2
     penalties:
       satFat: 5.1
@@ -144,7 +144,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "shell-on prawns"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 39
       - name: "garlic-infused olive oil"
@@ -152,7 +152,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
+    vitE: 22
     iron: 10
   processing:
     minimallyProcessedPct: 99.9
@@ -183,6 +183,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp garlic powder
@@ -60,10 +60,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 574
+    energyKcal: 138
+    energyKj: 576
     protein_g: 3.8
-    fat_g: 7.8
+    fat_g: 7.7
     satFat_g: 1.2
     carbs_g: 13.3
     fiber_g: 1.9
@@ -85,15 +85,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
-    method: fii v6
-    aromaticAdjustment: -0.09
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.009
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 31.4
+    nrf: 23.6
+    nr: 33.8
     lim: 10.2
     penalties:
       satFat: 4.2
@@ -104,17 +104,17 @@ nutrition:
       - name: "whole-wheat bread"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 30
+    vitE: 15
     selenium: 14
-    vitE: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 44.9
-    ultraProcessedPct: 55.1
+    minimallyProcessedPct: 45.1
+    ultraProcessedPct: 54.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -140,6 +140,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -52,7 +52,7 @@ ingredients:
     note: melted, for greasing
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -107,7 +107,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 385
-    energyKj: 1611
+    energyKj: 1612
     protein_g: 13.9
     fat_g: 17.5
     satFat_g: 8
@@ -131,14 +131,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 48.2
+    nrf: 23.6
+    nr: 48.6
     lim: 25
     penalties:
       satFat: 10.4
@@ -166,6 +166,7 @@ nutrition:
     zinc: 15
     potassium: 12
     vitC: 11
+    vitE: 11
   processing:
     minimallyProcessedPct: 59.4
     ultraProcessedPct: 40.6

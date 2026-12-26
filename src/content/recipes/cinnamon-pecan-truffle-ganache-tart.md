@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 539 g semisweet chocolate (50–55 %), very finely chopped
@@ -98,9 +98,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 839
+    energyKj: 840
     protein_g: 2.6
-    fat_g: 14.1
+    fat_g: 14
     satFat_g: 3.8
     carbs_g: 20.2
     fiber_g: 2.2
@@ -116,20 +116,20 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 0.55
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 21.9
+    nrf: 11.4
+    nr: 22.5
     lim: 11.1
     penalties:
       satFat: 9.6
@@ -147,6 +147,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 13
+    vitE: 10
   processing:
     minimallyProcessedPct: 18.6
     ultraProcessedPct: 64.6

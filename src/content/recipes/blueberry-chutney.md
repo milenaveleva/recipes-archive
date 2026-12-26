@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp black mustard seeds
@@ -94,7 +94,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 69
-    energyKj: 287
+    energyKj: 288
     protein_g: 0.6
     fat_g: 3.7
     satFat_g: 0.5
@@ -120,16 +120,16 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.02
+    method: fii v7
+    aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 38.8
+    nrf: 36.3
+    nr: 41.1
     lim: 4.8
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0.6
       sodium: 0.6
     coverage: 1
@@ -137,7 +137,7 @@ nutrition:
       - name: "blueberries"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,6 +171,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

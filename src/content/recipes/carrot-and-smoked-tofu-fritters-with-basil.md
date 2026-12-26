@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -86,10 +86,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1219
+    energyKcal: 292
+    energyKj: 1221
     protein_g: 16.3
-    fat_g: 17
+    fat_g: 16.9
     satFat_g: 3.3
     carbs_g: 19.3
     fiber_g: 3.8
@@ -111,14 +111,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v6
+    method: fii v7
   balance:
     score: 7
     band: high
-    nrf: 56.5
-    nr: 66.3
+    nrf: 57.6
+    nr: 67.4
     lim: 9.8
     penalties:
       satFat: 5.7
@@ -131,7 +131,7 @@ nutrition:
       - name: "eggs"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,18 +141,18 @@ nutrition:
     magnesium: 25
     choline: 24
     copper: 23
+    vitE: 20
     vitK: 20
     riboflavin: 20
     pantothenicAcid: 18
     phosphorus: 18
-    vitE: 17
     vitB12: 16
     iron: 16
     zinc: 14
     vitB6: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

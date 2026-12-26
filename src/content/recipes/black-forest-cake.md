@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 40 g cocoa powder, unsweetened
@@ -112,7 +112,7 @@ ingredients:
     note: for greasing the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -192,8 +192,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2236
+    energyKcal: 535
+    energyKj: 2237
     protein_g: 9.7
     fat_g: 29.4
     satFat_g: 10.8
@@ -217,14 +217,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0.1
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 30.6
+    nrf: 8.3
+    nr: 31
     lim: 22.7
     penalties:
       satFat: 10.1
@@ -243,9 +243,9 @@ nutrition:
   micronutrients:
     copper: 100
     manganese: 56
-    iron: 32
+    iron: 31
+    vitE: 29
     magnesium: 29
-    vitE: 26
     phosphorus: 22
     selenium: 21
     zinc: 20
@@ -285,6 +285,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

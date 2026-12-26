@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 32 g capers, drained and patted dry
@@ -89,7 +89,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 40 ml lemon juice
@@ -151,10 +151,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 331
-    energyKj: 1384
+    energyKj: 1387
     protein_g: 18.9
-    fat_g: 24.1
-    satFat_g: 4.7
+    fat_g: 24
+    satFat_g: 4.8
     carbs_g: 10.1
     fiber_g: 3.6
     sugar_g: 1.8
@@ -175,15 +175,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.01
+    score: -1
+    band: anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 48.9
+    nrf: 38.7
+    nr: 50.6
     lim: 12
     penalties:
       satFat: 7.2
@@ -205,10 +205,10 @@ nutrition:
     selenium: 49
     niacin: 38
     pantothenicAcid: 38
+    vitE: 35
     folate: 32
     vitB6: 31
     vitD: 29
-    vitE: 29
     choline: 28
     riboflavin: 27
     vitC: 21
@@ -252,6 +252,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

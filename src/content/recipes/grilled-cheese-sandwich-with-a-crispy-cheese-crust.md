@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp Dijon mustard
@@ -76,10 +76,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1198
-    energyKj: 5012
+    energyKcal: 1199
+    energyKj: 5015
     protein_g: 72.5
-    fat_g: 85.7
+    fat_g: 85.5
     satFat_g: 46.7
     carbs_g: 35.1
     fiber_g: 5.3
@@ -101,19 +101,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 12.4
-    nr: 38.6
+    nrf: 12.8
+    nr: 39.1
     lim: 26.2
     penalties:
       satFat: 19.5
       freeSugar: 0.5
-      sodium: 6.3
+      sodium: 6.2
     coverage: 0.71
     energySources:
       - name: "Comté"
@@ -134,8 +134,8 @@ nutrition:
     selenium: 78
     riboflavin: 76
     vitA: 43
+    vitE: 40
     magnesium: 35
-    vitE: 34
     thiamin: 31
     vitK: 26
     niacin: 24
@@ -145,7 +145,7 @@ nutrition:
     iron: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 9.4
+    minimallyProcessedPct: 9.5
     ultraProcessedPct: 16.8
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -49,7 +49,7 @@ ingredients:
     note: divided
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
@@ -79,17 +79,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 20.7
-    nr: 27.4
+    nrf: 21.5
+    nr: 28.2
     lim: 6.7
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
       sodium: 1.7
     coverage: 1

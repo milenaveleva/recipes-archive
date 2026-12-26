@@ -148,6 +148,9 @@ function readDataset(dir, ds, derivationCode, log) {
       const v = m.get(nbr);
       if (per100g[field] == null && v && v.amount >= 0) set(field, v);
     }
+    // Undifferentiated 18:3 also counts gamma-linolenic acid (685, 18:3 n-6 c,c,c; borage,
+    // evening-primrose, blackcurrant-seed and hemp oils): take it out of the ALA stand-in.
+    if (!m.has('851') && m.get('619')?.amount >= 0 && m.get('685')?.amount >= 0) per100g.ala_g = round(Math.max(0, m.get('619').amount - m.get('685').amount));
     const gos = GOS_PARTS.map((k) => m.get(k)).filter((v) => v && v.amount >= 0);
     if (gos.length) {
       per100g.gos_g = round(gos.reduce((s, v) => s + v.amount, 0));

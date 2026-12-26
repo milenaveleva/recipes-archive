@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: raw
   - raw: 800 ml oat milk, unsweetened (150 ml for the base, 650 ml for the pudding)
@@ -84,9 +84,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 299
-    energyKj: 1251
+    energyKj: 1253
     protein_g: 3.5
-    fat_g: 15.1
+    fat_g: 15
     satFat_g: 2.8
     carbs_g: 37.6
     fiber_g: 2.5
@@ -108,14 +108,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
-    method: fii v6
+    score: 0
+    band: neutral
+    method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 5.7
-    nr: 15.8
+    nrf: 6.9
+    nr: 17.1
     lim: 10.1
     penalties:
       satFat: 4.7
@@ -132,8 +132,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 14
     copper: 13
-    vitE: 10
     magnesium: 10
     manganese: 10
   processing:

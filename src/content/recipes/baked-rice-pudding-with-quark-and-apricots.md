@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -131,10 +131,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3866
+    energyKcal: 925
+    energyKj: 3870
     protein_g: 29.2
-    fat_g: 39.2
+    fat_g: 38.9
     satFat_g: 13
     carbs_g: 118.9
     fiber_g: 4.5
@@ -156,14 +156,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
-    method: fii v6
+    method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 23.6
+    nrf: 9.9
+    nr: 24.5
     lim: 14.7
     penalties:
       satFat: 7
@@ -172,7 +172,7 @@ nutrition:
     coverage: 0.75
     energySources:
       - name: "short-grain brown rice"
-        pct: 25
+        pct: 24
       - name: "quark"
         pct: 21
       - name: "extra virgin olive oil"
@@ -180,26 +180,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 39
     magnesium: 32
     selenium: 30
-    vitE: 29
     phosphorus: 29
     vitA: 22
     riboflavin: 22
     choline: 22
     copper: 21
-    iron: 18
     pantothenicAcid: 17
+    iron: 17
     manganese: 17
     calcium: 16
     potassium: 16
     vitB12: 15
-    vitK: 13
+    vitK: 12
     vitB6: 11
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 66.4
     ultraProcessedPct: 6.9
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -32,7 +32,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, chopped
@@ -214,10 +214,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1604
+    energyKcal: 384
+    energyKj: 1605
     protein_g: 17.6
-    fat_g: 8
+    fat_g: 7.9
     satFat_g: 1.1
     carbs_g: 67.4
     fiber_g: 12.2
@@ -239,20 +239,20 @@ nutrition:
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.33
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v7
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 66.7
+    nrf: 56.2
+    nr: 67.4
     lim: 11.2
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0.4
-      sodium: 9
+      sodium: 8.9
     coverage: 0.76
     energySources:
       - name: "small whole-wheat pasta"
@@ -279,8 +279,8 @@ nutrition:
     phosphorus: 23
     niacin: 22
     zinc: 20
+    vitE: 18
     riboflavin: 16
-    vitE: 15
     pantothenicAcid: 14
     calcium: 12
   processing:

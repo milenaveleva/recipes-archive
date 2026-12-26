@@ -109,8 +109,8 @@ nutrition:
   inflammation:
     score: 1.1
     band: pro-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.03
+    method: fii v7
+    aromaticAdjustment: -0.003
   balance:
     score: 1
     band: poor

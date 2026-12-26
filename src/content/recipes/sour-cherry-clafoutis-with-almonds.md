@@ -79,7 +79,7 @@ ingredients:
     note: for the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -115,9 +115,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 362
-    energyKj: 1513
+    energyKj: 1514
     protein_g: 11.7
-    fat_g: 15.7
+    fat_g: 15.6
     satFat_g: 2.5
     carbs_g: 45
     fiber_g: 3.7
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v6
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 36.3
+    nrf: 25.4
+    nr: 36.6
     lim: 11.3
     penalties:
       satFat: 3.5
@@ -165,8 +165,8 @@ nutrition:
   micronutrients:
     manganese: 48
     copper: 37
+    vitE: 30
     selenium: 30
-    vitE: 29
     riboflavin: 22
     choline: 18
     phosphorus: 18

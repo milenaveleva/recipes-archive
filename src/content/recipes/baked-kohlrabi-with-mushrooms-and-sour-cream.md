@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp sunflower oil
@@ -140,9 +140,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 710
-    energyKj: 2969
+    energyKj: 2970
     protein_g: 27.2
-    fat_g: 30.2
+    fat_g: 30.1
     satFat_g: 10.7
     carbs_g: 86.6
     fiber_g: 10.1
@@ -164,15 +164,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v6
-    aromaticAdjustment: -0.25
+    method: fii v7
+    aromaticAdjustment: -0.011
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 57.6
+    nrf: 48
+    nr: 58
     lim: 9.9
     penalties:
       satFat: 7.5
@@ -202,7 +202,7 @@ nutrition:
     magnesium: 47
     zinc: 44
     thiamin: 41
-    vitE: 37
+    vitE: 40
     potassium: 36
     calcium: 32
     iron: 24
@@ -243,6 +243,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
