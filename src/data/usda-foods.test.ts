@@ -39,8 +39,8 @@ describe('usda-foods.json nutrient data', () => {
     expect(bad).toEqual([]);
   });
 
-  it('carries no salted food (the recipes use unsalted foods only)', () => {
-    const salted = FOODS.filter((f) => /\bsalted\b/i.test(f.description)).map((f) => `${f.fdcId} ${f.description}`);
+  it('carries no salted food that is not desalted (the recipes use unsalted foods only)', () => {
+    const salted = FOODS.filter((f) => /\bsalted\b/i.test(f.description) && !/\bdesalted\b/i.test(f.description)).map((f) => `${f.fdcId} ${f.description}`);
     expect(salted).toEqual([]);
   });
 

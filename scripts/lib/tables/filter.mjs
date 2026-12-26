@@ -5,9 +5,9 @@
  * review).
  *
  * Order: a salted food (the word "salted" in its name, English where the table has one; not
- * "unsalted") is dropped first, whatever a hand decision says, since the recipes use unsalted
- * foods only; then a hand decision in filter-overrides/<table>.json ("<source>:<code>" →
- * { keep, reason }) wins; then the data rules and the land-animal meat categories; then the keep-list of named
+ * "unsalted", and not a food the name also calls "desalted") is dropped first, whatever a hand
+ * decision says, since the recipes use unsalted foods only; then a hand decision in
+ * filter-overrides/<table>.json ("<source>:<code>" → { keep, reason }) wins; then the data rules and the land-animal meat categories; then the keep-list of named
  * ingredients (leavening, pectin, plain sweeteners, mayonnaise, whole-wheat buns, plain protein
  * powder, collagen and gelatine), which no later rule may remove; then the remaining drop rules
  * (dish and category first), first match wins; a food no rule drops is kept.
@@ -153,14 +153,16 @@ export function isBorrowed(food) {
   return stated.length >= 3 && stated.filter((k) => q[k] === 'borrowed').length > stated.length / 2;
 }
 
-// A salted food: "salted", "lightly salted", "salted and dried", "salted, desalted", "salted
-// fermented"; "unsalted" has no word boundary before "salted" and stays.
+// A salted food: "salted", "lightly salted", "salted and dried", "salted fermented"; "unsalted"
+// and "desalted" have no word boundary before "salted", and a food salted then desalted ("salted,
+// desalted") has had most of its salt soaked out, so it stays.
 const SALTED = /\bsalted\b/i;
+const DESALTED = /\bdesalted\b/i;
 
 /** `{ keep, rule }` for one TableFood. */
 export function filterFood(food) {
   const name = food.name ?? food.nameNative ?? '';
-  if (SALTED.test(name)) return { keep: false, rule: 'salted: the recipes use unsalted foods only' };
+  if (SALTED.test(name) && !DESALTED.test(name)) return { keep: false, rule: 'salted: the recipes use unsalted foods only' };
   const key = `${food.source}:${food.code}`;
   const o = OVERRIDES[key];
   if (o) return { keep: o.keep, rule: `override: ${o.reason}` };

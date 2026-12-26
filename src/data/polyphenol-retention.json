@@ -150,21 +150,21 @@
     "fried": 0.57
    }
   },
-  "1999632": {
-   "flavonols_mg": {
-    "boiled": 0.6,
-    "steamed": 1.22,
-    "microwaved": 0.59
-   }
-  },
   "2685568": {
    "flavonols_mg": {
     "boiled": 0.65
    }
   },
-  "2710823": {
+  "84000155": {
    "flavonols_mg": {
     "boiled": 24.89
+   }
+  },
+  "84008749": {
+   "flavonols_mg": {
+    "boiled": 0.6,
+    "steamed": 1.22,
+    "microwaved": 0.59
    }
   }
  }

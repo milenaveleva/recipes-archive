@@ -7765,6 +7765,10 @@
    "fv": true,
    "age": "produce"
   },
+  "81006152": {
+   "fv": true,
+   "age": "produce"
+  },
   "81006154": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -9007,6 +9011,10 @@
    "fv": true,
    "age": "produce"
   },
+  "81009010": {
+   "fv": true,
+   "age": "produce"
+  },
   "81009011": {
    "fv": true,
    "age": "produce"
@@ -9071,6 +9079,14 @@
    "fv": true,
    "age": "produce"
   },
+  "81009029": {
+   "fv": true,
+   "age": "produce"
+  },
+  "81009030": {
+   "fv": true,
+   "age": "produce"
+  },
   "81009032": {
    "fv": true,
    "age": "produce"
@@ -9080,6 +9096,18 @@
    "age": "produce"
   },
   "81009035": {
+   "fv": true,
+   "age": "produce"
+  },
+  "81009036": {
+   "fv": true,
+   "age": "produce"
+  },
+  "81009037": {
+   "fv": true,
+   "age": "produce"
+  },
+  "81009038": {
    "fv": true,
    "age": "produce"
   },
@@ -9106,6 +9134,14 @@
    "age": "produce"
   },
   "81009044": {
+   "fv": true,
+   "age": "produce"
+  },
+  "81009045": {
+   "fv": true,
+   "age": "produce"
+  },
+  "81009046": {
    "fv": true,
    "age": "produce"
   },
@@ -25272,6 +25308,9 @@
   "95734864": {
    "fs": 0.5,
    "fsRule": "last-resort"
+  },
+  "95735539": {
+   "age": "meat"
   },
   "95747697": {
    "age": "starch",
