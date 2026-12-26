@@ -134,15 +134,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.044
+    load: 3.051
     ratios:
-      oligos: 2.593
+      oligos: 2.6
       fructose: 0
       polyols: 0.901
       lactose: 0
     perServing:
       fructan_g: 0.4
-      gos_g: 0.336
+      gos_g: 0.337
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.18
@@ -152,7 +152,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

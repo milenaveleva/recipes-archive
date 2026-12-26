@@ -4,8 +4,10 @@
  * returns `{ keep, rule }`, `rule` naming the first rule that decided (for the report and for
  * review).
  *
- * Order: a hand decision in filter-overrides/<table>.json ("<source>:<code>" → { keep, reason })
- * wins; then the data rules and the land-animal meat categories; then the keep-list of named
+ * Order: a salted food (the word "salted" in its name, English where the table has one; not
+ * "unsalted") is dropped first, whatever a hand decision says, since the recipes use unsalted
+ * foods only; then a hand decision in filter-overrides/<table>.json ("<source>:<code>" →
+ * { keep, reason }) wins; then the data rules and the land-animal meat categories; then the keep-list of named
  * ingredients (leavening, pectin, plain sweeteners, mayonnaise, whole-wheat buns, plain protein
  * powder, collagen and gelatine), which no later rule may remove; then the remaining drop rules
  * (dish and category first), first match wins; a food no rule drops is kept.
@@ -151,12 +153,17 @@ export function isBorrowed(food) {
   return stated.length >= 3 && stated.filter((k) => q[k] === 'borrowed').length > stated.length / 2;
 }
 
+// A salted food: "salted", "lightly salted", "salted and dried", "salted, desalted", "salted
+// fermented"; "unsalted" has no word boundary before "salted" and stays.
+const SALTED = /\bsalted\b/i;
+
 /** `{ keep, rule }` for one TableFood. */
 export function filterFood(food) {
+  const name = food.name ?? food.nameNative ?? '';
+  if (SALTED.test(name)) return { keep: false, rule: 'salted: the recipes use unsalted foods only' };
   const key = `${food.source}:${food.code}`;
   const o = OVERRIDES[key];
   if (o) return { keep: o.keep, rule: `override: ${o.reason}` };
-  const name = food.name ?? food.nameNative ?? '';
   const p = food.per100g ?? {};
 
   if (p.energyKcal == null || (p.protein_g == null && p.fat_g == null && p.carbs_g == null)) return { keep: false, rule: 'data: missing energy or every macronutrient' };

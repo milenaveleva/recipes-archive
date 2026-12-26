@@ -97,21 +97,21 @@ ingredients:
     unit: g
     item: tortilla chips
     grams: 150
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1700
+    energyKcal: 398
+    energyKj: 1665
     protein_g: 26.7
     fat_g: 19.2
-    satFat_g: 2.8
-    carbs_g: 32.1
-    fiber_g: 2.4
+    satFat_g: 2.4
+    carbs_g: 32.7
+    fiber_g: 3.4
     sugar_g: 4.3
-    sodium_mg: 238
-    availableCarb_g: 29.6
+    sodium_mg: 95
+    availableCarb_g: 29.3
   glycemic:
     gi: 32
     gl: 9
@@ -119,7 +119,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -3
@@ -127,24 +127,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 38.5
-    lim: 6.9
+    score: 5
+    band: moderate
+    nrf: 35.4
+    nr: 40.4
+    lim: 5
     penalties:
-      satFat: 3.4
+      satFat: 3
       freeSugar: 0.9
-      sodium: 2.5
+      sodium: 1
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 46
+        pct: 45
       - name: "fresh sea bass fillet"
         pct: 30
       - name: "red chilli"
@@ -166,10 +166,10 @@ nutrition:
     choline: 15
     vitC: 14
     niacin: 14
-    potassium: 13
+    potassium: 12
   processing:
-    minimallyProcessedPct: 53.8
-    ultraProcessedPct: 46.2
+    minimallyProcessedPct: 55
+    ultraProcessedPct: 45
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

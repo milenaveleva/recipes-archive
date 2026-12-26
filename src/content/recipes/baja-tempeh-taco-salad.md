@@ -170,7 +170,7 @@ ingredients:
     unit: g
     item: corn tortilla chips
     grams: 50
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp pumpkin seeds
@@ -232,16 +232,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2457
+    energyKcal: 582
+    energyKj: 2434
     protein_g: 27.4
     fat_g: 33.8
-    satFat_g: 4.6
-    carbs_g: 51.1
-    fiber_g: 12.5
+    satFat_g: 4.4
+    carbs_g: 51.6
+    fiber_g: 13.2
     sugar_g: 7.8
-    sodium_mg: 231
-    availableCarb_g: 38.6
+    sodium_mg: 136
+    availableCarb_g: 38.3
   glycemic:
     gi: 42
     gl: 16
@@ -252,33 +252,33 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 57
-    lim: 6.7
+    nrf: 52.1
+    nr: 58
+    lim: 5.9
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 1.1
-      sodium: 1.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "tempeh"
         pct: 30
+      - name: "garlic-infused olive oil"
+        pct: 21
       - name: "corn tortilla chips"
         pct: 21
-      - name: "garlic-infused olive oil"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -299,10 +299,10 @@ nutrition:
     zinc: 25
     potassium: 21
     pantothenicAcid: 19
-    calcium: 17
+    calcium: 18
   processing:
-    minimallyProcessedPct: 48.3
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 48.8
+    ultraProcessedPct: 20.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

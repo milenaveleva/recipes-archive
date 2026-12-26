@@ -110,8 +110,8 @@ nutrition:
     version: "2023"
     coverage: 0.87
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6

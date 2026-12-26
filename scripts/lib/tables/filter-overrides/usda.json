@@ -402,5 +402,9 @@
   "US-FDC:173581": {
     "keep": false,
     "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "US-FDC:175036": {
+    "keep": false,
+    "reason": "corn tortillas with salt (the salted twin of 173241, without added salt): the recipes use unsalted foods only"
   }
 }

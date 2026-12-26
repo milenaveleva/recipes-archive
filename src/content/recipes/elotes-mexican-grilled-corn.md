@@ -86,7 +86,7 @@ ingredients:
     item: tortilla chips
     note: nachos
     grams: 18
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: high
     cooking: raw
   - raw: ¾ tbsp extra virgin olive oil
@@ -101,15 +101,15 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1098
+    energyKcal: 261
+    energyKj: 1094
     protein_g: 11.6
     fat_g: 11.1
     satFat_g: 3.6
-    carbs_g: 34.7
-    fiber_g: 3.7
+    carbs_g: 34.8
+    fiber_g: 3.8
     sugar_g: 11
-    sodium_mg: 127
+    sodium_mg: 110
     availableCarb_g: 31
   glycemic:
     gi: 49
@@ -131,15 +131,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 41
-    lim: 9.1
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 41.3
+    lim: 8.8
     penalties:
       satFat: 6.9
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sweetcorn"
@@ -167,8 +167,8 @@ nutrition:
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 13.7
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 13.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

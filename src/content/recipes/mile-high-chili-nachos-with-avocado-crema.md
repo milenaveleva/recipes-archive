@@ -162,7 +162,7 @@ ingredients:
     unit: g
     item: tortilla chips
     grams: 455
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: baked
   - raw: 340 g cheddar, shredded
@@ -286,27 +286,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2313
+    energyKcal: 540
+    energyKj: 2261
     protein_g: 18.8
     fat_g: 33.6
-    satFat_g: 10.4
-    carbs_g: 45.9
-    fiber_g: 4.7
+    satFat_g: 9.9
+    carbs_g: 46.9
+    fiber_g: 6.2
     sugar_g: 3
-    sodium_mg: 563
-    availableCarb_g: 41.2
+    sodium_mg: 346
+    availableCarb_g: 40.7
   glycemic:
     gi: 38
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 0.93
@@ -317,42 +317,42 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 34.4
-    lim: 13.8
+    nrf: 24.5
+    nr: 36.4
+    lim: 12
     penalties:
-      satFat: 9.4
+      satFat: 9.1
       freeSugar: 0
-      sodium: 4.4
+      sodium: 2.8
     coverage: 0.93
     energySources:
       - name: "tortilla chips"
-        pct: 51
+        pct: 50
       - name: "cheddar"
-        pct: 31
+        pct: 32
       - name: "tempeh"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 27
+    calcium: 30
     vitA: 25
     vitE: 25
     selenium: 23
     phosphorus: 21
     copper: 21
     riboflavin: 20
-    magnesium: 20
+    magnesium: 19
     zinc: 18
     manganese: 16
     vitC: 15
-    iron: 14
+    iron: 13
     vitK: 12
     vitB12: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 10.1
-    ultraProcessedPct: 53
+    minimallyProcessedPct: 10.3
+    ultraProcessedPct: 51.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

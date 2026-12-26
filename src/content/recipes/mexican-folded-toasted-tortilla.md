@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: tortilla chips
     grams: 40
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: grilled
   - raw: 1 avocado
@@ -66,16 +66,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2174
+    energyKcal: 517
+    energyKj: 2165
     protein_g: 21.2
     fat_g: 26.4
-    satFat_g: 11
-    carbs_g: 51.1
-    fiber_g: 12
+    satFat_g: 10.9
+    carbs_g: 51.3
+    fiber_g: 12.3
     sugar_g: 2.1
-    sodium_mg: 810
-    availableCarb_g: 39.1
+    sodium_mg: 772
+    availableCarb_g: 39
   glycemic:
     gi: 48
     gl: 19
@@ -97,13 +97,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
-    nr: 39.8
-    lim: 17.7
+    nrf: 22.9
+    nr: 40.2
+    lim: 17.4
     penalties:
-      satFat: 10.6
+      satFat: 10.5
       freeSugar: 0.3
-      sodium: 6.8
+      sodium: 6.5
     coverage: 0.6
     energySources:
       - name: "whole-wheat tortillas"
@@ -134,8 +134,8 @@ nutrition:
     pantothenicAcid: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 11.7
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 11.8
+    ultraProcessedPct: 9.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

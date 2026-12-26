@@ -780,6 +780,10 @@
     "NO-MVT:13.017": {
       "into": "AU-AFCD:F009571",
       "reason": "red wine"
+    },
+    "CA-CNF:4048": {
+      "into": "US-FDC:173241",
+      "reason": "corn tortillas, ready-to-bake or -fry, without added salt"
     }
   }
 }

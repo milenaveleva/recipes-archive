@@ -4605,15 +4605,6 @@
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
   },
-  "9000131": {
-    "item": "tortilla chips",
-    "image": "9000131.webp",
-    "file": "File:4003 - Zermatt - Restaurant Weisshorn.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:4003_-_Zermatt_-_Restaurant_Weisshorn.JPG",
-    "author": "Andrew Bossi",
-    "licence": "CC BY-SA 2.5",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5"
-  },
   "9000132": {
     "item": "dried cherries",
     "image": "9000132.webp",
@@ -5073,6 +5064,15 @@
     "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "9000185": {
+    "item": "tortilla chips",
+    "image": "9000185.webp",
+    "file": "File:4003 - Zermatt - Restaurant Weisshorn.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:4003_-_Zermatt_-_Restaurant_Weisshorn.JPG",
+    "author": "Andrew Bossi",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5"
   },
   "81001079": {
     "item": "whole-wheat panko breadcrumbs",

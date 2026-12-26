@@ -137,7 +137,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -190,15 +190,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.917
+    load: 9.017
     ratios:
-      oligos: 7.993
+      oligos: 8.093
       fructose: 1.847
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.824
-      gos_g: 0.558
+      gos_g: 0.588
       excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0

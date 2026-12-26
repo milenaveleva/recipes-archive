@@ -182,8 +182,11 @@ for (const [rel, spaced] of [
     const to = home.get(Number(k));
     if (to == null || from[String(to)] !== k) removals.push(v.image);
   }
+  // A picture follows its entry to the new id; an entry that stays on its own id and shows
+  // another food's picture (a `sameAs` override) keeps pointing at that file.
+  const shown = new Set(Object.entries(out).filter(([k, v]) => from[k] === k && v.image).map(([, v]) => v.image));
   for (const [k, v] of Object.entries(out)) {
-    if (!isId(k) || !v.image || v.image === `${k}.webp`) continue;
+    if (!isId(k) || !v.image || v.image === `${k}.webp` || from[k] === k || shown.has(v.image)) continue;
     moves.push([v.image, `${k}.webp`]);
     out[k] = { ...v, image: `${k}.webp` };
   }
@@ -191,7 +194,8 @@ for (const [rel, spaced] of [
   log(`  pictures: ${moves.length} renamed, ${removals.length} removed`);
   if (WRITE) {
     const pic = (f) => `public/ingredients/${f}`;
-    for (const f of removals) if (existsSync(ROOT + pic(f))) execFileSync('git', ['rm', '-q', pic(f)], { cwd: ROOT });
+    const kept = new Set(Object.values(out).map((v) => v.image));
+    for (const f of removals) if (!kept.has(f) && existsSync(ROOT + pic(f))) execFileSync('git', ['rm', '-q', pic(f)], { cwd: ROOT });
     // Two passes through a temporary name, so a rename never lands on a file still to be moved.
     for (const [a] of moves) execFileSync('git', ['mv', pic(a), pic(`${a}.tmp`)], { cwd: ROOT });
     for (const [a, b] of moves) execFileSync('git', ['mv', pic(`${a}.tmp`), pic(b)], { cwd: ROOT });

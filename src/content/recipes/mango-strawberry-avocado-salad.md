@@ -128,21 +128,21 @@ ingredients:
     unit: g
     item: tortilla chips
     grams: 85
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
+    energyKcal: 462
+    energyKj: 1932
     protein_g: 11.6
     fat_g: 25.3
-    satFat_g: 3.8
-    carbs_g: 55.5
-    fiber_g: 10.6
+    satFat_g: 3.6
+    carbs_g: 56
+    fiber_g: 11.3
     sugar_g: 25.6
-    sodium_mg: 120
-    availableCarb_g: 44.9
+    sodium_mg: 12
+    availableCarb_g: 44.7
   glycemic:
     gi: 42
     gl: 19
@@ -153,7 +153,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.4
-    nr: 61.5
-    lim: 6.2
+    nrf: 58.1
+    nr: 63.1
+    lim: 5
     penalties:
-      satFat: 4.1
+      satFat: 3.9
       freeSugar: 1
-      sodium: 1.1
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 30
+        pct: 29
       - name: "avocado"
         pct: 23
       - name: "mangoes"
@@ -191,8 +191,8 @@ nutrition:
     pantothenicAcid: 32
     vitE: 31
     vitB6: 28
-    magnesium: 24
     riboflavin: 23
+    magnesium: 23
     potassium: 22
     niacin: 18
     thiamin: 15
@@ -202,9 +202,9 @@ nutrition:
     vitA: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 69.7
-    ultraProcessedPct: 30.3
-    band: highly-processed
+    minimallyProcessedPct: 70.7
+    ultraProcessedPct: 29.3
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

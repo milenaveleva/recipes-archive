@@ -143,7 +143,7 @@ ingredients:
     unit: g
     item: corn tortilla chips
     grams: 455
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: grilled
   - raw: 63 g black olives, pitted and sliced
@@ -167,19 +167,19 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2458
+    energyKcal: 575
+    energyKj: 2406
     protein_g: 18.6
     fat_g: 38.7
-    satFat_g: 13.8
-    carbs_g: 43.3
-    fiber_g: 4.9
+    satFat_g: 13.3
+    carbs_g: 44.4
+    fiber_g: 6.5
     sugar_g: 2.3
-    sodium_mg: 677
-    availableCarb_g: 38.5
+    sodium_mg: 461
+    availableCarb_g: 37.9
   glycemic:
     gi: 38
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
@@ -187,53 +187,52 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 10
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.3
-    nr: 35.1
-    lim: 16.8
+    score: 3
+    band: low
+    nrf: 21.9
+    nr: 37
+    lim: 15.1
     penalties:
-      satFat: 11.8
+      satFat: 11.6
       freeSugar: 0
-      sodium: 5
+      sodium: 3.5
     coverage: 0.85
     energySources:
       - name: "corn tortilla chips"
-        pct: 48
+        pct: 47
       - name: "sharp cheddar"
-        pct: 19
+        pct: 20
       - name: "Havarti"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 39
-    calcium: 34
+    calcium: 37
     vitA: 26
     vitC: 24
     vitE: 23
     folate: 19
     magnesium: 18
-    iron: 17
+    iron: 16
     riboflavin: 15
     selenium: 15
     phosphorus: 14
     zinc: 13
     copper: 12
     pantothenicAcid: 11
-    potassium: 10
   processing:
-    minimallyProcessedPct: 9.3
-    ultraProcessedPct: 50.1
+    minimallyProcessedPct: 9.5
+    ultraProcessedPct: 49
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

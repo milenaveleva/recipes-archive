@@ -963,7 +963,7 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   81006183: 84009190, // Tomato, cherry, red → Tomato, cherry, raw
   84002982: 170580, // Coconut, cream, regular fat → Nuts, coconut cream, raw
   171955: 95401253, // Fish, cod, Atlantic, raw → Cod, fresh, raw
-  2758997: 175036, // Tortilla, corn, shelf stable → Tortillas, corn
+  2758997: 173241, // Tortilla, corn, shelf stable → Tortillas, corn, without added salt
   92013069: 82018071, // Espresso, single → Espresso coffee
   172885: 171606, // Soup, stock, fish → Fish broth
   93000514: 175042, // Yeast, baker's, compressed (BR) → Leavening agents, yeast, compressed

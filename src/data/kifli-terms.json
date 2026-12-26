@@ -17935,16 +17935,6 @@
    "alaple"
   ]
  },
- "9000131": {
-  "any": [
-   "tortilla chips",
-   "nachos",
-   "tortilla chip"
-  ],
-  "not": [
-   "edes"
-  ]
- },
  "9000132": {
   "any": [
    "aszalt cseresznye",
@@ -18557,6 +18547,16 @@
    "leben",
    "konzerv",
    "sos leben"
+  ]
+ },
+ "9000185": {
+  "any": [
+   "tortilla chips",
+   "nachos",
+   "tortilla chip"
+  ],
+  "not": [
+   "edes"
   ]
  },
  "81001002": {

@@ -39,7 +39,7 @@ ingredients:
     item: salted potato chips
     note: finely crushed
     grams: 170
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1823
+    energyKcal: 426
+    energyKj: 1784
     protein_g: 26.7
     fat_g: 13.8
-    satFat_g: 2.1
-    carbs_g: 51
-    fiber_g: 1.9
+    satFat_g: 1.7
+    carbs_g: 51.7
+    fiber_g: 3
     sugar_g: 9.4
-    sodium_mg: 509
-    availableCarb_g: 49.1
+    sodium_mg: 347
+    availableCarb_g: 48.7
   glycemic:
     gi: 47
     gl: 23
@@ -90,29 +90,29 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 51
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 31.1
-    lim: 11.3
+    score: 3
+    band: low
+    nrf: 23.4
+    nr: 32.8
+    lim: 9.4
     penalties:
-      satFat: 2.4
-      freeSugar: 3.8
-      sodium: 5.1
+      satFat: 2
+      freeSugar: 3.9
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "salted potato chips"
-        pct: 49
+        pct: 48
       - name: "cod fillets"
         pct: 20
       - name: "potato starch"
@@ -128,8 +128,8 @@ nutrition:
     riboflavin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 40.8
-    ultraProcessedPct: 59.2
+    minimallyProcessedPct: 41.7
+    ultraProcessedPct: 58.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -201,7 +201,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.37
@@ -245,7 +245,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.856
+    load: 23.857
     ratios:
       oligos: 23.778
       fructose: 0.155

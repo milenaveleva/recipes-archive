@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: tortilla chips
     grams: 200
-    fdcId: 9000131
+    fdcId: 9000185
     matchConfidence: medium
     cooking: raw
   - raw: 80 g feta
@@ -100,16 +100,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2019
+    energyKcal: 471
+    energyKj: 1973
     protein_g: 11
     fat_g: 29.1
-    satFat_g: 6
-    carbs_g: 45.8
-    fiber_g: 5
+    satFat_g: 5.5
+    carbs_g: 46.7
+    fiber_g: 6.4
     sugar_g: 1.7
-    sodium_mg: 569
-    availableCarb_g: 40.8
+    sodium_mg: 378
+    availableCarb_g: 40.3
   glycemic:
     gi: 40
     gl: 16
@@ -120,29 +120,29 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 25.3
-    lim: 11.3
+    nrf: 17.7
+    nr: 27
+    lim: 9.4
     penalties:
-      satFat: 6.2
+      satFat: 5.8
       freeSugar: 0.1
-      sodium: 5.1
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 22
       - name: "black beans"
@@ -152,19 +152,19 @@ nutrition:
   micronutrients:
     vitE: 27
     riboflavin: 16
-    iron: 16
-    magnesium: 15
+    iron: 15
     copper: 15
     vitB12: 14
+    magnesium: 14
     thiamin: 12
+    calcium: 12
     phosphorus: 12
     manganese: 12
     folate: 11
     vitB6: 10
-    calcium: 10
   processing:
-    minimallyProcessedPct: 37
-    ultraProcessedPct: 51.8
+    minimallyProcessedPct: 37.9
+    ultraProcessedPct: 50.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
