@@ -233,7 +233,7 @@ nutrition:
       lactose_g: 0.023
       sorbitol_g: 0.306
       mannitol_g: 0.204
-      total_g: 4.03
+      total_g: 4.031
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

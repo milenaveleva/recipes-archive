@@ -1137,24 +1137,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "169418": {
-    "item": "salted sunflower seeds",
-    "image": "169418.webp",
-    "file": "File:2020-06-10 16 36 27 Roasted salted sunflower seeds from Giant in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:2020-06-10_16_36_27_Roasted_salted_sunflower_seeds_from_Giant_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
-    "author": "Famartin",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "169426": {
-    "item": "salted pistachios",
-    "image": "169426.webp",
-    "file": "File:Salted Pistachio.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Salted_Pistachio.jpg",
-    "author": "Mervat Salman",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "169593": {
     "item": "cocoa powder",
     "image": "169593.webp",
@@ -1807,6 +1789,15 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
+  "170185": {
+    "item": "salted pistachios",
+    "image": "170185.webp",
+    "file": "File:Salted Pistachio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salted_Pistachio.jpg",
+    "author": "Mervat Salman",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "170187": {
     "item": "walnuts",
     "image": "170187.webp",
@@ -2117,6 +2108,15 @@
     "file": "File:Pepita de calabaza.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Pepita_de_calabaza.jpg",
     "author": "Dmitry Makeev",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "170563": {
+    "item": "salted sunflower seeds",
+    "image": "170563.webp",
+    "file": "File:2020-06-10 16 36 27 Roasted salted sunflower seeds from Giant in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-06-10_16_36_27_Roasted_salted_sunflower_seeds_from_Giant_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+    "author": "Famartin",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -2715,15 +2715,6 @@
     "author": "Hannes Grobe (talk)",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-  },
-  "171595": {
-    "item": "jar sun-dried tomato and cranberry vegetable spread",
-    "image": "171595.webp",
-    "file": "File:Lunch sauces.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Lunch_sauces.jpg",
-    "author": "Cryst(a)l, Bloomington, USA",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "171597": {
     "item": "marinara sauce",
@@ -3482,6 +3473,15 @@
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "query": "black-eyed peas dried"
   },
+  "173806": {
+    "item": "salted roasted peanuts",
+    "image": "173806.webp",
+    "file": "File:Roasted peanuts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_peanuts.jpg",
+    "author": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "173933": {
     "item": "apple juice",
     "image": "173933.webp",
@@ -3733,15 +3733,6 @@
     "author": "Fumikas Sagisavas",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "174262": {
-    "item": "salted roasted peanuts",
-    "image": "174262.webp",
-    "file": "File:Roasted peanuts.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Roasted_peanuts.jpg",
-    "author": "Vis M",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "174267": {
     "item": "powdered peanut butter",
@@ -5307,15 +5298,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "81006186": {
-    "item": "mixed tomatoes",
-    "image": "81006186.webp",
-    "file": "File:Organic home-grown tomatoes - unripe to ripe.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Organic_home-grown_tomatoes_-_unripe_to_ripe.jpg",
-    "author": "Michal Klajban",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "81006260": {
     "item": "Indian broad beans",
     "image": "81006260.webp",
@@ -5351,6 +5333,15 @@
     "author": "David Weston",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "81006341": {
+    "item": "mixed tomatoes",
+    "image": "81006341.webp",
+    "file": "File:Organic home-grown tomatoes - unripe to ripe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Organic_home-grown_tomatoes_-_unripe_to_ripe.jpg",
+    "author": "Michal Klajban",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "81006361": {
     "item": "head iceberg lettuce",
@@ -7840,6 +7831,15 @@
     "author": "HemaLutchoomun",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "91001968": {
+    "item": "jar sun-dried tomato and cranberry vegetable spread",
+    "image": "91001968.webp",
+    "file": "File:Lunch sauces.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lunch_sauces.jpg",
+    "author": "Cryst(a)l, Bloomington, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "91003786": {
     "item": "whole-grain spelt flour",

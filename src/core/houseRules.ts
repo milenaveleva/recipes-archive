@@ -980,7 +980,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   172202: 171287, // Egg, whole, raw, frozen, pasteurized → Egg, whole, raw, fresh
   748967: 171287, // Eggs, Grade A, Large, egg whole → Egg, whole, raw, fresh
   84008749: 168462, // Spinach, baby → Spinach, raw
-  2685578: 170501, // Tomatoes, whole, canned, solids and liquids,  → Tomatoes, crushed, canned
   84005700: 173475, // Mint, fresh → Spearmint, fresh
   82011083: 94402918, // Salt, grey sea → Salt, table
   82015044: 170184, // Pistachios, roasted → Nuts, pistachio nuts, raw

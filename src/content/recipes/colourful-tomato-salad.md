@@ -20,7 +20,7 @@ ingredients:
     item: mixed tomatoes
     note: different colours and sizes
     grams: 1000
-    fdcId: 81006186
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 50 g red onion
@@ -68,23 +68,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1076
-    protein_g: 1.8
-    fat_g: 18.4
-    satFat_g: 2.6
-    carbs_g: 22.1
-    fiber_g: 2.1
-    sugar_g: 17.7
-    sodium_mg: 208
-    availableCarb_g: 20
+    energyKcal: 258
+    energyKj: 1079
+    protein_g: 2.5
+    fat_g: 18.9
+    satFat_g: 2.7
+    carbs_g: 21.1
+    fiber_g: 3.4
+    sugar_g: 17.3
+    sodium_mg: 16
+    availableCarb_g: 17.8
   glycemic:
-    gi: 46
+    gi: 48
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: -3
@@ -92,19 +92,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 18.7
-    nr: 40.6
-    lim: 22
+    nrf: 40.4
+    nr: 53.8
+    lim: 13.4
     penalties:
-      satFat: 5
-      freeSugar: 13.4
-      sodium: 3.5
+      satFat: 5.2
+      freeSugar: 8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -116,36 +116,41 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 43
-    vitE: 41
-    vitC: 13
-    potassium: 12
-    vitA: 10
+    vitK: 60
+    vitC: 43
+    vitE: 37
+    copper: 19
+    potassium: 14
+    vitA: 13
+    manganese: 13
+    niacin: 12
+    vitB6: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 82.3
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.789
+    load: 6.325
     estimatedShare: 0
     ratios:
-      oligos: 2.617
-      fructose: 7.788
+      oligos: 2.613
+      fructose: 6.325
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.494
+      fructan_g: 0.493
       gos_g: 0.029
-      excessFructose_g: 1.168
+      excessFructose_g: 0.949
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.692
+      total_g: 1.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

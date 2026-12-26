@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: salted roasted peanuts
     grams: 36
-    fdcId: 174262
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp cocoa powder
@@ -60,23 +60,23 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2765
-    protein_g: 37
-    fat_g: 35.1
-    satFat_g: 6.2
-    carbs_g: 55.5
+    energyKcal: 654
+    energyKj: 2736
+    protein_g: 37.5
+    fat_g: 34.9
+    satFat_g: 5.6
+    carbs_g: 53.7
     fiber_g: 12.6
     sugar_g: 37.5
-    sodium_mg: 363
-    availableCarb_g: 43
+    sodium_mg: 222
+    availableCarb_g: 41.1
   glycemic:
-    gi: 44
+    gi: 46
     gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: E
     points: 10
@@ -90,13 +90,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 51.1
-    lim: 9.5
+    nrf: 45.8
+    nr: 54.1
+    lim: 8.2
     penalties:
-      satFat: 4.7
+      satFat: 4.3
       freeSugar: 2.4
-      sodium: 2.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -104,28 +104,28 @@ nutrition:
       - name: "salted roasted peanuts"
         pct: 33
       - name: "Medjool dates"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 147
-    manganese: 129
-    niacin: 82
-    calcium: 79
+    copper: 175
+    manganese: 131
+    calcium: 80
+    niacin: 77
     magnesium: 57
-    selenium: 54
-    phosphorus: 42
-    zinc: 39
-    iron: 37
-    thiamin: 26
-    vitB6: 25
-    riboflavin: 23
-    potassium: 23
-    folate: 22
-    vitE: 21
-    pantothenicAcid: 20
+    selenium: 52
+    iron: 43
+    phosphorus: 43
+    thiamin: 41
+    zinc: 41
+    folate: 35
+    vitE: 29
+    pantothenicAcid: 25
+    potassium: 24
+    vitB6: 23
+    riboflavin: 21
   processing:
-    minimallyProcessedPct: 27.9
+    minimallyProcessedPct: 28.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -134,25 +134,26 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.6
-    estimatedShare: 0.782
+    load: 2.561
+    estimatedShare: 0.779
     ratios:
-      oligos: 2.6
+      oligos: 2.561
       fructose: 0
       polyols: 0.901
       lactose: 0
     perServing:
-      fructan_g: 0.4
-      gos_g: 0.337
+      fructan_g: 0.39
+      gos_g: 0.336
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.18
       mannitol_g: 0
-      total_g: 0.918
+      total_g: 0.906
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

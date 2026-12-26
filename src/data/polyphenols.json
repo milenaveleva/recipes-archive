@@ -1530,14 +1530,6 @@
   "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "174261": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0.66,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 16089 (Peanuts, all types, oil-roasted, with salt)"
- },
  "174263": {
   "isoflavones_mg": 0.51,
   "source": "Phenol-Explorer isoflavones as aglycones (Peanut)"
@@ -1834,11 +1826,6 @@
   "flavonols_mg": 6.42,
   "source": "USDA Flavonoid R3.3 NDB 11116 (Cabbage, chinese (pak-choi), raw)"
  },
- "2685578": {
-  "flavones_mg": 0.03,
-  "flavonols_mg": 0.54,
-  "source": "USDA Flavonoid R3.3 NDB 11531 (Tomatoes, red, ripe, canned, packed in tomato juice; reviewed: whole canned tomatoes → canned tomatoes packed in tomato juice)"
- },
  "9000102": {
   "isoflavones_mg": 10.83,
   "source": "Phenol-Explorer isoflavones as aglycones (Soy, milk)"
@@ -2026,9 +2013,9 @@
   "source": "USDA Flavonoid R3.3 NDB 09146 (Jujube, raw)"
  },
  "83140130": {
-  "flavanones_mg": 12.88,
-  "flavones_mg": 0.49,
-  "flavonols_mg": 0.43,
+  "flavanones_mg": 13.4,
+  "flavones_mg": 0.51,
+  "flavonols_mg": 0.45,
   "source": "USDA Flavonoid R3.3 NDB 09150 (Lemons, raw, without peel); borrowed: lemon flesh weighed with peel and pips → lemons, raw, without peel, scaled by the record's energy against the flesh's (the share of flesh in the weighed mass; its water includes the peel's)",
   "borrowed": true
  },

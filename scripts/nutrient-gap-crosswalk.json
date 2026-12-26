@@ -106,7 +106,6 @@
   "2346389": [{"source":"DK-FRIDA","code":"600","name":"Lettuce, Cos or romaine, raw","match":"exact","exclude":["selenium_ug"]}],
   "2346396": [{"source":"USDA-SR","code":"169705","name":"Oats (Includes foods for USDA's Food Distribution Program)","match":"exact"},{"source":"FR-CIQUAL","code":"9311","name":"Oatmeal flakes","match":"exact"}],
   "2644288": [{"source":"USDA-SR","code":"173801","name":"Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water","match":"exact"}],
-  "2685578": [{"source":"USDA-SR","code":"170051","name":"Tomatoes, red, ripe, canned, packed in tomato juice","match":"exact"}],
   "2710828": [{"source":null,"note":"Pearled farro (emmer): not in Ciqual/MEXT/SR/CoFID/AFCD/Swiss; spelt (Ciqual, AFCD, Swiss) is a different species"}],
   "2758989": [{"source":"USDA-SR","code":"174294","name":"Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)","match":"exact"},{"source":"FR-CIQUAL","code":"15202","name":"Peanut butter or peanut paste","match":"exact"}],
   "9000103": [{"source":null,"note":"Refrigerated unsweetened oat milk: other oat drinks are different formulations (oil, fortification, enzyme treatment); AFCD oat beverages carry 0.8–1.6 g vs 2.75 g fat"}],

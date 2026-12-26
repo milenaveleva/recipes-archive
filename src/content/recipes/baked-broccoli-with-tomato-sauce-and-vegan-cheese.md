@@ -22,7 +22,7 @@ ingredients:
     quantity: 1
     item: jar sun-dried tomato and cranberry vegetable spread
     grams: 200
-    fdcId: 171595
+    fdcId: 91001968
     matchConfidence: high
     cooking: baked
   - raw: 1 head broccoli
@@ -98,16 +98,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1015
-    protein_g: 5.5
-    fat_g: 14.1
+    energyKcal: 239
+    energyKj: 999
+    protein_g: 5
+    fat_g: 14.2
     satFat_g: 6.8
-    carbs_g: 26.2
-    fiber_g: 5.3
-    sugar_g: 12.2
-    sodium_mg: 928
-    availableCarb_g: 20.5
+    carbs_g: 25.3
+    fiber_g: 4.7
+    sugar_g: 13
+    sodium_mg: 689
+    availableCarb_g: 20.2
   glycemic:
     gi: 52
     gl: 10
@@ -117,55 +117,53 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 64
-    nr: 98.4
-    lim: 34.4
+    nrf: 68.9
+    nr: 101.3
+    lim: 32.3
     penalties:
-      satFat: 14
-      freeSugar: 3.8
-      sodium: 16.6
+      satFat: 14.3
+      freeSugar: 5.5
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "vegan cheese"
         pct: 31
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "jar sun-dried tomato and cranberry vegetable spread"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 121
+    vitK: 119
     vitC: 112
-    vitE: 35
-    folate: 24
-    copper: 19
-    niacin: 17
-    vitB6: 17
+    vitE: 34
+    folate: 23
+    vitA: 21
     potassium: 17
     manganese: 17
-    vitA: 14
-    riboflavin: 14
     pantothenicAcid: 14
-    thiamin: 12
-    magnesium: 11
-    iron: 10
-    phosphorus: 10
+    vitB6: 13
+    iron: 12
+    magnesium: 12
+    copper: 12
+    riboflavin: 11
+    niacin: 11
   processing:
-    minimallyProcessedPct: 51.4
-    ultraProcessedPct: 48.6
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 47.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,21 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.925
-    estimatedShare: 0.288
+    load: 6.917
+    estimatedShare: 0.289
     ratios:
       oligos: 5.031
-      fructose: 5.31
+      fructose: 5.303
       polyols: 1.614
       lactose: 0.184
     perServing:
       fructan_g: 0.606
       gos_g: 0.4
-      excessFructose_g: 0.797
+      excessFructose_g: 0.795
       lactose_g: 0.184
       sorbitol_g: 0.323
       mannitol_g: 0
-      total_g: 2.309
+      total_g: 2.308
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -1,6 +1,6 @@
 {
   "_doc": "Recipe foods with no merged record (cooked forms, Frida records, fortified or sweetened variants): old fdcId → the merged food a recipe line on it re-points to, with the reason. `override: true` re-points a record the merge folded into a different food.",
-  "88494786": { "to": 174262, "why": "Taiwan salted crisp-fried peanut kernels (36 g fat; filtered out as a fried product) → Peanuts, all types, dry-roasted, with salt (the lines say salted roasted peanuts)" },
+  "88494786": { "to": 172430, "why": "Taiwan salted crisp-fried peanut kernels (36 g fat; filtered out as a fried product) → Peanuts, raw, the record the house rules keep for unsalted roasted peanuts (salted foods are filtered out)" },
   "170390": { "to": 2685572, "override": true, "why": "pak-choi → Cabbage, bok choy, raw (the merge folds it into napa cabbage under the shared name 'Cabbage, chinese')" },
   "86000043": { "to": 169145, "why": "Frida beets → Beets, raw" },
   "86001831": { "to": 92006844, "why": "Frida mixed frozen berries → Berries, mixed, frozen" },
@@ -152,5 +152,10 @@
   "9000131": { "to": 9000185, "why": "plain salted corn tortilla chips → Tortilla chips, corn, plain, unsalted (salted foods are filtered out)" },
   "87003997": { "to": 173241, "why": "CNF salted corn tortillas → Tortillas, ready-to-bake or -fry, corn, without added salt (salted foods are filtered out)" },
   "175036": { "to": 173241, "why": "Tortillas, ready-to-bake or -fry, corn (with salt) → its twin without added salt (salted foods are filtered out)" },
-  "81005021": { "to": 169407, "why": "MEXT roasted salted watermelon seeds → Seeds, watermelon seed kernels, dried (salted foods are filtered out)" }
+  "81005021": { "to": 169407, "why": "MEXT roasted salted watermelon seeds → Seeds, watermelon seed kernels, dried (salted foods are filtered out)" },
+  "174262": { "to": 172430, "why": "Peanuts, all types, dry-roasted, with salt → Peanuts, raw, the record the house rules keep for unsalted roasted peanuts (salted foods are filtered out)" },
+  "169418": { "to": 170563, "why": "Seeds, sunflower seed kernels, dry roasted, with salt added → its twin without salt (salted foods are filtered out)" },
+  "169426": { "to": 170184, "why": "Nuts, pistachio nuts, dry roasted, with salt added → Nuts, pistachio nuts, raw, the record the house rules keep for unsalted roasted pistachios (salted foods are filtered out)" },
+  "171595": { "to": 91001968, "why": "Sauce, tomato chili sauce, bottled, with salt → SE-SLV Chili sauce w/ tomato, the same bottled sauce with no salt claim (salted foods are filtered out; no unsalted USDA twin)" },
+  "81006186": { "to": 81006341, "why": "MEXT tomato and vegetable juice (mixed), salt added → its twin with no salt added (salted foods are filtered out)" }
 }

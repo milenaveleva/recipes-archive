@@ -172,7 +172,7 @@ nutrition:
       lactose: 0.515
     perServing:
       fructan_g: 0.109
-      gos_g: 0.346
+      gos_g: 0.345
       excessFructose_g: 0.936
       lactose_g: 0.515
       sorbitol_g: 0

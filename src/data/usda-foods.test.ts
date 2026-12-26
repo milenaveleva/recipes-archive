@@ -83,9 +83,15 @@ describe('usda-foods.json nutrient data', () => {
     for (const home of [84006143, 169410, 169251, 84006177]) expect(ids.has(home), String(home)).toBe(true);
   });
 
-  it('carries no salted food that is not desalted (the recipes use unsalted foods only)', () => {
-    const salted = FOODS.filter((f) => /\bsalted\b/i.test(f.description) && !/\bdesalted\b/i.test(f.description)).map((f) => `${f.fdcId} ${f.description}`);
+  it('carries no food whose name says salt was added (the recipes use unsalted foods only)', () => {
+    const SALTED = /\bsalted\b|\bwith (?:added )?salt\b|\bsalt added\b|\badded salt\b|\bw\/ salt\b|, salt$/i;
+    const SALT_FREE = /\b(?:unsalted|desalted|without (?:added )?salt|w\/o salt|no salt|no added (?:\w+ (?:or|and|&) )*salt|low[- ](?:salt|sodium))\b/i;
+    const salted = FOODS.filter((f) => SALTED.test(f.description) && !SALT_FREE.test(f.description)).map((f) => `${f.fdcId} ${f.description}`);
     expect(salted).toEqual([]);
+    // Salt itself, salt-pickled foods and merely salty foods stay.
+    for (const keep of ['Salt, black (kala namak)', 'Cucumber, salt-pickled', 'Cod, salted, dried, desalted, raw', 'Butter, plain, no added salt', 'Bulgur, soaked in water, no added fat or salt']) {
+      expect(SALTED.test(keep) && !SALT_FREE.test(keep), keep).toBe(false);
+    }
   });
 
   it('records allowed provenance for every gap-filled value, and none is imputed', () => {

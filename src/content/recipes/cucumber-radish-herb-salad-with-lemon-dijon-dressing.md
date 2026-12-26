@@ -117,21 +117,21 @@ ingredients:
     item: salted sunflower seeds
     grams: 16
     milliliters: 29.5736
-    fdcId: 169418
+    fdcId: 170563
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 192
-    energyKj: 803
+    energyKj: 802
     protein_g: 2.7
     fat_g: 16.5
     satFat_g: 2.2
     carbs_g: 9.5
-    fiber_g: 2.6
+    fiber_g: 2.7
     sugar_g: 4.4
-    sodium_mg: 226
-    availableCarb_g: 6.9
+    sodium_mg: 200
+    availableCarb_g: 6.8
   glycemic:
     gi: 38
     gl: 2
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.9
-    nr: 67.4
-    lim: 13.4
+    nrf: 54.7
+    nr: 67.6
+    lim: 12.9
     penalties:
       satFat: 5.8
       freeSugar: 2.5
-      sodium: 5.1
+      sodium: 4.5
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
@@ -210,6 +210,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

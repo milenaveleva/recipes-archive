@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: salted pistachios
     grams: 30
-    fdcId: 169426
+    fdcId: 170184
     matchConfidence: medium
     cooking: raw
   - raw: 1 avocado, diced
@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
+    energyKcal: 635
+    energyKj: 2658
     protein_g: 22.7
-    fat_g: 29.7
+    fat_g: 30.3
     satFat_g: 4.5
-    carbs_g: 79.1
-    fiber_g: 19.8
-    sugar_g: 10.7
-    sodium_mg: 126
-    availableCarb_g: 59.3
+    carbs_g: 77.7
+    fiber_g: 19.6
+    sugar_g: 10.6
+    sodium_mg: 62
+    availableCarb_g: 58.1
   glycemic:
     gi: 48
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -4
@@ -169,16 +169,16 @@ nutrition:
     score: 7
     band: moderate
     nrf: 67
-    nr: 71.6
-    lim: 4.6
+    nr: 71.2
+    lim: 4.2
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 0.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 45
+        pct: 44
       - name: "avocado"
         pct: 19
       - name: "salted pistachios"
@@ -186,28 +186,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 348
-    manganese: 141
+    vitK: 349
+    manganese: 140
     copper: 128
     vitC: 113
     folate: 67
-    riboflavin: 63
-    vitB6: 61
-    thiamin: 60
+    vitB6: 66
+    thiamin: 62
+    riboflavin: 62
     niacin: 58
     magnesium: 58
     phosphorus: 52
     pantothenicAcid: 48
     zinc: 41
     potassium: 40
-    vitE: 35
+    vitE: 34
     iron: 34
     vitA: 33
     calcium: 25
-    selenium: 23
-    choline: 16
+    selenium: 22
+    choline: 14
   processing:
-    minimallyProcessedPct: 86.1
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,21 +216,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.906
-    estimatedShare: 0.367
+    load: 10.846
+    estimatedShare: 0.363
     ratios:
-      oligos: 10.906
-      fructose: 2.91
+      oligos: 10.846
+      fructose: 3.111
       polyols: 0.573
       lactose: 0
     perServing:
-      fructan_g: 1.527
-      gos_g: 1.086
-      excessFructose_g: 0.437
+      fructan_g: 1.525
+      gos_g: 1.07
+      excessFructose_g: 0.467
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 0.075
-      total_g: 3.239
+      total_g: 3.251
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

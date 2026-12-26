@@ -72,7 +72,7 @@ ingredients:
     item: salted roasted peanuts
     note: chopped
     grams: 48
-    fdcId: 174262
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: ¾ cup natural peanut butter
@@ -139,18 +139,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2194
-    protein_g: 24.7
+    energyKcal: 522
+    energyKj: 2184
+    protein_g: 24.8
     fat_g: 34.6
-    satFat_g: 6.5
-    carbs_g: 32.9
+    satFat_g: 6.3
+    carbs_g: 32.3
     fiber_g: 8.9
     sugar_g: 16.3
-    sodium_mg: 437
-    availableCarb_g: 24
+    sodium_mg: 390
+    availableCarb_g: 23.4
   glycemic:
-    gi: 29
+    gi: 30
     gl: 7
     giBand: low
     glBand: low
@@ -163,20 +163,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
-    nr: 46.3
-    lim: 12.1
+    nrf: 35.9
+    nr: 47.5
+    lim: 11.6
     penalties:
-      satFat: 6.2
+      satFat: 6
       freeSugar: 2.4
-      sodium: 3.6
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -189,52 +189,53 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 98
-    niacin: 82
-    folate: 61
-    copper: 61
+    niacin: 80
+    copper: 70
+    folate: 66
     vitK: 57
-    magnesium: 43
-    vitE: 39
+    magnesium: 42
+    vitE: 41
     riboflavin: 39
     phosphorus: 29
     vitC: 28
-    vitB6: 27
-    zinc: 27
-    pantothenicAcid: 26
-    thiamin: 21
+    pantothenicAcid: 28
+    zinc: 28
+    thiamin: 26
+    vitB6: 26
+    iron: 21
     potassium: 21
-    iron: 19
     choline: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 85.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.53
-    estimatedShare: 0.567
+    load: 2.517
+    estimatedShare: 0.565
     ratios:
-      oligos: 2.53
+      oligos: 2.517
       fructose: 1.832
       polyols: 0.096
       lactose: 0
     perServing:
-      fructan_g: 0.428
+      fructan_g: 0.425
       gos_g: 0.327
       excessFructose_g: 0.275
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0.005
-      total_g: 1.055
+      total_g: 1.051
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -397,18 +397,6 @@
       "into": "US-FDC:173039",
       "reason": "grapefruit juice"
     },
-    "PT-INSA:617": {
-      "into": "US-FDC:170458",
-      "reason": "tomato juice with added salt (220-253 mg sodium)"
-    },
-    "FR-CIQUAL:2032": {
-      "into": "US-FDC:170458",
-      "reason": "tomato juice with added salt (220-253 mg sodium)"
-    },
-    "JP-MEXT:06185": {
-      "into": "FR-CIQUAL:2026",
-      "reason": "tomato juice, lightly salted (about 120 mg sodium)"
-    },
     "FR-CIQUAL:2034": {
       "into": "US-FDC:169925",
       "reason": "mandarin (tangerine, clementine, satsuma) juice"

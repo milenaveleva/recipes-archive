@@ -358,5 +358,9 @@
   "PT-INSA:385": {
     "keep": false,
     "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "PT-INSA:617": {
+    "keep": false,
+    "reason": "tomato juice with added salt (220 mg sodium; the name does not say so)"
   }
 }

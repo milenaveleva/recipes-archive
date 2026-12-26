@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: salted roasted peanuts
     grams: 73
-    fdcId: 174262
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lime juice
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2398
-    protein_g: 17.7
+    energyKcal: 570
+    energyKj: 2384
+    protein_g: 18
     fat_g: 24.5
-    satFat_g: 3.6
-    carbs_g: 73.4
+    satFat_g: 3.3
+    carbs_g: 72.4
     fiber_g: 5.9
-    sugar_g: 9.3
-    sodium_mg: 771
-    availableCarb_g: 67.4
+    sugar_g: 9.2
+    sodium_mg: 700
+    availableCarb_g: 66.5
   glycemic:
-    gi: 56
+    gi: 57
     gl: 37
     giBand: medium
     glBand: high
@@ -136,48 +136,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 17.3
-    nr: 28.6
-    lim: 11.2
+    nrf: 19.6
+    nr: 30.1
+    lim: 10.5
     penalties:
-      satFat: 3.1
-      freeSugar: 2.2
-      sodium: 5.8
+      satFat: 2.9
+      freeSugar: 2.3
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 47
+        pct: 48
       - name: "toasted sesame oil"
         pct: 21
       - name: "salted roasted peanuts"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 82
-    niacin: 48
+    manganese: 83
+    copper: 47
+    niacin: 46
+    thiamin: 34
     vitK: 33
     vitC: 32
-    copper: 32
-    magnesium: 28
-    thiamin: 27
-    riboflavin: 24
+    magnesium: 27
+    pantothenicAcid: 24
+    folate: 24
+    riboflavin: 23
     phosphorus: 22
-    pantothenicAcid: 21
-    vitB6: 21
-    zinc: 20
-    folate: 17
-    iron: 14
-    vitE: 13
+    zinc: 21
+    vitB6: 20
+    vitE: 18
+    iron: 17
   processing:
-    minimallyProcessedPct: 31.9
+    minimallyProcessedPct: 32.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -186,25 +186,26 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.094
-    estimatedShare: 0.846
+    load: 1.074
+    estimatedShare: 0.843
     ratios:
-      oligos: 1.094
+      oligos: 1.074
       fructose: 0.015
       polyols: 0.403
       lactose: 0
     perServing:
-      fructan_g: 0.293
-      gos_g: 0.028
+      fructan_g: 0.288
+      gos_g: 0.027
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0.054
       mannitol_g: 0.081
-      total_g: 0.458
+      total_g: 0.452
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
