@@ -66,7 +66,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 40 g whole-wheat breadcrumbs
@@ -129,15 +129,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1619
-    protein_g: 16.8
-    fat_g: 24.2
-    satFat_g: 8.8
+    energyKcal: 385
+    energyKj: 1609
+    protein_g: 16.6
+    fat_g: 24
+    satFat_g: 8.6
     carbs_g: 29.7
     fiber_g: 12.4
-    sugar_g: 13.6
-    sodium_mg: 680
+    sugar_g: 13.5
+    sodium_mg: 628
     availableCarb_g: 17.2
   glycemic:
     gi: 31
@@ -149,7 +149,7 @@ nutrition:
     measuredGiPct: 33
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -159,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.8
-    nr: 58.2
-    lim: 19.4
+    nrf: 39.6
+    nr: 58.1
+    lim: 18.6
     penalties:
-      satFat: 11.4
+      satFat: 11.2
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7.1
     coverage: 0.97
     energySources:
       - name: "mozzarella"
@@ -183,24 +183,24 @@ nutrition:
     copper: 40
     vitK: 31
     riboflavin: 27
-    calcium: 27
+    calcium: 26
     vitC: 25
     phosphorus: 24
     pantothenicAcid: 22
     vitB6: 22
     vitE: 21
     folate: 21
-    zinc: 21
     potassium: 20
+    zinc: 20
     magnesium: 19
     thiamin: 18
     niacin: 18
-    vitB12: 18
     iron: 18
     selenium: 18
-    vitA: 17
+    vitB12: 17
+    vitA: 16
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 47.6
     ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,17 +208,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.094
+    load: 4.092
     ratios:
       oligos: 2.298
       fructose: 1.286
       polyols: 1.65
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 0.446
       gos_g: 0.037
       excessFructose_g: 0.193
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0.33
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

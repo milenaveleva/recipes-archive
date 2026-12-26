@@ -89,20 +89,20 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2325
-    protein_g: 17.8
-    fat_g: 27.9
-    satFat_g: 4.9
+    energyKcal: 554
+    energyKj: 2316
+    protein_g: 17.6
+    fat_g: 27.7
+    satFat_g: 4.6
     carbs_g: 64.4
     fiber_g: 8.9
-    sugar_g: 3.2
-    sodium_mg: 290
+    sugar_g: 3.1
+    sodium_mg: 238
     availableCarb_g: 55.5
   glycemic:
     gi: 48
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 30.3
-    lim: 6.7
+    nrf: 24.1
+    nr: 30.2
+    lim: 6.1
     penalties:
-      satFat: 4.4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 2.3
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -148,9 +148,9 @@ nutrition:
     manganese: 128
     selenium: 120
     copper: 87
-    zinc: 32
     niacin: 31
-    phosphorus: 30
+    zinc: 31
+    phosphorus: 29
     magnesium: 28
     vitE: 27
     thiamin: 23
@@ -161,7 +161,7 @@ nutrition:
     riboflavin: 16
     calcium: 13
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,17 +169,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.922
+    load: 3.92
     ratios:
       oligos: 3.455
       fructose: 0.919
       polyols: 0
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 0.659
       gos_g: 0.109
       excessFructose_g: 0.138
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

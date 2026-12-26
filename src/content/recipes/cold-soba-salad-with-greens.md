@@ -75,7 +75,7 @@ ingredients:
     item: spring onion greens
     note: cut into long strips, divided
     grams: 30
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 Persian cucumber, cut into long thin ribbons
@@ -115,18 +115,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 680
-    protein_g: 6.6
+    energyKcal: 162
+    energyKj: 679
+    protein_g: 6.5
     fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 25.9
-    fiber_g: 1.3
-    sugar_g: 1.1
+    carbs_g: 25.8
+    fiber_g: 1.2
+    sugar_g: 1.2
     sodium_mg: 386
     availableCarb_g: 24.6
   glycemic:
-    gi: 46
+    gi: 47
     gl: 11
     giBand: low
     glBand: low
@@ -146,31 +146,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 54.3
+    nrf: 41.3
+    nr: 54.1
     lim: 12.8
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0.1
-      sodium: 10.3
+      sodium: 10.4
     coverage: 0.63
     energySources:
       - name: "soba noodles"
-        pct: 59
+        pct: 60
       - name: "toasted sesame oil"
-        pct: 18
+        pct: 19
       - name: "toasted sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 107
-    vitC: 27
+    vitK: 103
     manganese: 27
-    copper: 18
+    vitC: 26
+    copper: 17
     thiamin: 13
     magnesium: 12
-    pantothenicAcid: 10
+    pantothenicAcid: 11
+    vitA: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 97.4
@@ -178,19 +179,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.719
+    load: 1.864
     ratios:
-      oligos: 2.415
-      fructose: 0.282
+      oligos: 1.47
+      fructose: 0.463
       polyols: 0.325
       lactose: 0
     perServing:
-      fructan_g: 0.461
-      gos_g: 0.062
-      excessFructose_g: 0.042
+      fructan_g: 0.269
+      gos_g: 0.065
+      excessFructose_g: 0.069
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0.054

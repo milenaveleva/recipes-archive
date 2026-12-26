@@ -96,7 +96,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 40 g whole-wheat breadcrumbs
@@ -120,15 +120,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1163
-    protein_g: 11.6
-    fat_g: 17
-    satFat_g: 4.5
-    carbs_g: 23.3
+    energyKcal: 274
+    energyKj: 1148
+    protein_g: 11.3
+    fat_g: 16.6
+    satFat_g: 4.1
+    carbs_g: 23.2
     fiber_g: 7
-    sugar_g: 8.7
-    sodium_mg: 335
+    sugar_g: 8.6
+    sodium_mg: 257
     availableCarb_g: 16.1
   glycemic:
     gi: 36
@@ -150,63 +150,63 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38
-    nr: 51.6
-    lim: 13.7
+    nrf: 39.6
+    nr: 51.5
+    lim: 11.9
     penalties:
-      satFat: 8
+      satFat: 7.4
       freeSugar: 0.4
-      sodium: 5.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 38
       - name: "Parmesan"
-        pct: 22
-      - name: "whole-wheat breadcrumbs"
+        pct: 21
+      - name: "aubergines"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 64
+    copper: 63
     vitK: 51
     selenium: 51
     manganese: 42
     riboflavin: 39
     pantothenicAcid: 32
     niacin: 27
-    phosphorus: 23
-    calcium: 20
+    phosphorus: 22
     vitE: 19
+    calcium: 19
     vitB6: 18
-    zinc: 18
     thiamin: 17
     potassium: 17
+    zinc: 17
     folate: 14
     magnesium: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 64.5
+    ultraProcessedPct: 14.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.862
+    load: 8.859
     ratios:
       oligos: 6.954
       fructose: 0.054
       polyols: 3.739
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 1.323
       gos_g: 0.091
       excessFructose_g: 0.008
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0.236
       mannitol_g: 1.259
     method: FODMAP v1 (Varney 2017 cut-offs)

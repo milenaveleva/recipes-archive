@@ -41,7 +41,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 50 g aged pecorino, finely grated
@@ -105,15 +105,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2234
-    protein_g: 20.1
-    fat_g: 23.3
-    satFat_g: 6.8
+    energyKcal: 531
+    energyKj: 2222
+    protein_g: 19.9
+    fat_g: 23
+    satFat_g: 6.4
     carbs_g: 66.3
     fiber_g: 9.7
-    sugar_g: 6.7
-    sodium_mg: 497
+    sugar_g: 6.6
+    sodium_mg: 432
     availableCarb_g: 56.7
   glycemic:
     gi: 47
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.4
-    nr: 40.7
-    lim: 10.4
+    nrf: 31
+    nr: 40.6
+    lim: 9.6
     penalties:
-      satFat: 6.3
+      satFat: 6.1
       freeSugar: 0
-      sodium: 4.1
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -151,7 +151,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "Parmesan"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,21 +160,21 @@ nutrition:
     copper: 50
     vitC: 35
     niacin: 32
-    phosphorus: 30
+    phosphorus: 29
     magnesium: 28
     zinc: 28
-    calcium: 25
     thiamin: 24
+    calcium: 24
     vitK: 21
-    pantothenicAcid: 19
     vitE: 18
+    pantothenicAcid: 18
     iron: 18
     vitB6: 17
     riboflavin: 16
     folate: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 81.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.178
+    load: 4.175
     ratios:
       oligos: 2.621
       fructose: 2.857
       polyols: 0.001
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.545
       gos_g: 0.035
       excessFructose_g: 0.429
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

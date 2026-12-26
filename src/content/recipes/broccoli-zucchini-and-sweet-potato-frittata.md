@@ -49,7 +49,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 15
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 300 g broccoli florets, chopped
@@ -132,11 +132,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 267
+    energyKcal: 266
     energyKj: 1115
     protein_g: 16
     fat_g: 16.7
-    satFat_g: 5
+    satFat_g: 5.1
     carbs_g: 17
     fiber_g: 5.7
     sugar_g: 5.7
@@ -164,13 +164,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.5
+    nrf: 95.4
     nr: 111
     lim: 15.5
     penalties:
       satFat: 9.5
       freeSugar: 0
-      sodium: 6
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "eggs"
@@ -184,14 +184,14 @@ nutrition:
   micronutrients:
     vitC: 121
     selenium: 39
-    riboflavin: 38
+    riboflavin: 37
     vitA: 36
-    vitK: 35
+    vitK: 33
     choline: 31
     vitE: 28
     pantothenicAcid: 26
     vitB12: 25
-    vitB6: 20
+    vitB6: 21
     phosphorus: 18
     copper: 18
     potassium: 17
@@ -210,16 +210,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.58
+    load: 7.434
     ratios:
-      oligos: 2.997
-      fructose: 4.284
+      oligos: 2.524
+      fructose: 4.374
       polyols: 1.796
       lactose: 0.004
     perServing:
-      fructan_g: 0.45
-      gos_g: 0.151
-      excessFructose_g: 0.643
+      fructan_g: 0.354
+      gos_g: 0.152
+      excessFructose_g: 0.656
       lactose_g: 0.004
       sorbitol_g: 0.359
       mannitol_g: 0

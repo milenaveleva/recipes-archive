@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon, zest and a little juice
@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2544
-    protein_g: 18.9
-    fat_g: 27
-    satFat_g: 4.7
-    carbs_g: 79.3
+    energyKcal: 606
+    energyKj: 2534
+    protein_g: 18.7
+    fat_g: 26.8
+    satFat_g: 4.5
+    carbs_g: 79.2
     fiber_g: 10
-    sugar_g: 12.4
-    sodium_mg: 177
-    availableCarb_g: 69.3
+    sugar_g: 12.3
+    sodium_mg: 125
+    availableCarb_g: 69.2
   glycemic:
     gi: 54
     gl: 37
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 31.7
-    lim: 5.2
+    nrf: 27
+    nr: 31.6
+    lim: 4.6
     penalties:
-      satFat: 3.9
+      satFat: 3.7
       freeSugar: 0
-      sodium: 1.3
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -148,7 +148,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "walnuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,9 +159,9 @@ nutrition:
     thiamin: 36
     iron: 34
     phosphorus: 34
-    magnesium: 31
+    magnesium: 30
     zinc: 29
-    pantothenicAcid: 23
+    pantothenicAcid: 22
     vitB6: 21
     riboflavin: 19
     vitE: 18
@@ -169,7 +169,7 @@ nutrition:
     calcium: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,17 +177,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 108.387
+    load: 108.385
     ratios:
       oligos: 108.183
       fructose: 0.393
       polyols: 0
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 14.162
       gos_g: 7.552
       excessFructose_g: 0.059
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

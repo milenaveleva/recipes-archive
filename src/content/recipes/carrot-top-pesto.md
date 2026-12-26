@@ -45,7 +45,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -69,15 +69,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1486
-    protein_g: 7
-    fat_g: 35.6
-    satFat_g: 6.2
+    energyKcal: 352
+    energyKj: 1474
+    protein_g: 6.8
+    fat_g: 35.3
+    satFat_g: 5.9
     carbs_g: 3.3
     fiber_g: 1.4
-    sugar_g: 0.6
-    sodium_mg: 221
+    sugar_g: 0.5
+    sodium_mg: 156
     availableCarb_g: 1.9
   glycemic:
     gi: 19
@@ -88,8 +88,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -99,15 +99,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 30.9
-    lim: 11.5
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 30.7
+    lim: 10.3
     penalties:
-      satFat: 8.8
+      satFat: 8.4
       freeSugar: 0
-      sodium: 2.7
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -115,7 +115,7 @@ nutrition:
       - name: "walnuts or pine nuts"
         pct: 25
       - name: "parmesan"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -124,11 +124,11 @@ nutrition:
     vitE: 24
     vitC: 22
     manganese: 20
-    calcium: 15
-    phosphorus: 12
+    calcium: 14
+    phosphorus: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -136,17 +136,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.9
+    load: 0.897
     ratios:
       oligos: 0.884
       fructose: 0.012
       polyols: 0
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.178
       gos_g: 0.02
       excessFructose_g: 0.002
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

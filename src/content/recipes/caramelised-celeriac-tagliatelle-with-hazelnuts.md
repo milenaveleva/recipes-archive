@@ -89,21 +89,21 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3539
-    protein_g: 27.1
-    fat_g: 49.1
-    satFat_g: 9.5
-    carbs_g: 84.1
+    energyKcal: 840
+    energyKj: 3515
+    protein_g: 26.6
+    fat_g: 48.5
+    satFat_g: 8.9
+    carbs_g: 84
     fiber_g: 14
-    sugar_g: 6.6
-    sodium_mg: 628
-    availableCarb_g: 65.7
+    sugar_g: 6.4
+    sodium_mg: 498
+    availableCarb_g: 65.6
   glycemic:
     gi: 44
     gl: 29
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -126,17 +126,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 38
-    lim: 8.8
+    nrf: 30
+    nr: 37.8
+    lim: 7.9
     penalties:
-      satFat: 5.6
+      satFat: 5.3
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 33
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 28
       - name: "hazelnuts"
@@ -145,26 +145,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 184
-    selenium: 128
-    copper: 101
+    selenium: 127
+    copper: 100
     vitK: 87
     phosphorus: 56
     vitE: 54
-    magnesium: 43
-    vitB6: 41
-    zinc: 41
+    magnesium: 42
     niacin: 40
-    calcium: 36
+    vitB6: 40
+    zinc: 40
     thiamin: 35
-    pantothenicAcid: 33
+    calcium: 35
     iron: 33
+    pantothenicAcid: 32
     riboflavin: 29
     vitC: 24
     potassium: 20
     folate: 18
-    vitB12: 15
+    vitB12: 13
   processing:
-    minimallyProcessedPct: 87.7
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,17 +172,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.826
+    load: 15.821
     ratios:
       oligos: 4.009
       fructose: 1.702
       polyols: 12.1
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 0.813
       gos_g: 0.101
       excessFructose_g: 0.255
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0.44
       mannitol_g: 4.4
     method: FODMAP v1 (Varney 2017 cut-offs)

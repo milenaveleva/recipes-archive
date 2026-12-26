@@ -1,0 +1,240 @@
+---
+title: Roasted Pumpkin Baked Pasta with Sage
+description: Roasted kabocha squash and red pepper folded through pasta, kale, marinara and cottage cheese, topped with torn mozzarella and crisp sage leaves and baked until bubbling.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/09/close-overhead-shot-of-baked-pasta-with-roasted-pumpkin-fresh-mozzarella-and-sage-in-white-baking-pan-on-rack.jpg
+imageAlt: Roasted Pumpkin Baked Pasta with Sage
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-roasted-pumpkin-baked-pasta-with-sage/
+  kcalPerServing: 434
+servings: 8
+prepTime: PT15M
+cookTime: PT1H
+totalTime: PT1H15M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g kabocha squash, peeled, seeded and cut into bite-sized cubes
+    quantity: 455
+    unit: g
+    item: kabocha squash
+    note: peeled, seeded and cut into bite-sized cubes
+    grams: 455
+    fdcId: 81006048
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 red bell pepper, cored, seeded and diced
+    quantity: 1
+    item: red bell pepper
+    note: cored, seeded and diced
+    grams: 120
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp garlic-infused olive oil, divided
+    quantity: 3
+    unit: tbsp
+    item: garlic-infused olive oil
+    note: divided
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 32 g spring onion greens, chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: baked
+  - raw: 640 g whole-wheat penne
+    quantity: 640
+    unit: g
+    item: whole-wheat penne
+    grams: 640
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g lacinato kale, stemmed and chopped
+    quantity: 100
+    unit: g
+    item: lacinato kale
+    note: stemmed and chopped
+    grams: 100
+    fdcId: 168421
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 680 g marinara sauce
+    quantity: 680
+    unit: g
+    item: marinara sauce
+    grams: 680
+    fdcId: 171597
+    matchConfidence: high
+    cooking: baked
+  - raw: 340 g cottage cheese
+    quantity: 340
+    unit: g
+    item: cottage cheese
+    grams: 340
+    fdcId: 172179
+    matchConfidence: high
+    cooking: baked
+  - raw: 340 g fresh mozzarella
+    quantity: 340
+    unit: g
+    item: fresh mozzarella
+    grams: 340
+    fdcId: 83120360
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8 g sage leaves, fresh, divided
+    quantity: 8
+    unit: g
+    item: sage leaves
+    note: fresh, divided
+    grams: 8
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 575
+    energyKj: 2404
+    protein_g: 26.6
+    fat_g: 19.4
+    satFat_g: 7.8
+    carbs_g: 80.7
+    fiber_g: 11.8
+    sugar_g: 13.1
+    sodium_mg: 336
+    availableCarb_g: 68.8
+  glycemic:
+    gi: 50
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.6
+    nr: 54.1
+    lim: 10.5
+    penalties:
+      satFat: 6.8
+      freeSugar: 1.1
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 49
+      - name: "fresh mozzarella"
+        pct: 19
+      - name: "kabocha squash"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 127
+    manganese: 116
+    vitK: 60
+    vitC: 51
+    niacin: 51
+    copper: 51
+    vitE: 39
+    vitA: 37
+    riboflavin: 37
+    phosphorus: 36
+    zinc: 36
+    magnesium: 31
+    vitB6: 26
+    thiamin: 23
+    vitB12: 21
+    calcium: 21
+    pantothenicAcid: 19
+    iron: 19
+    folate: 18
+    potassium: 16
+  processing:
+    minimallyProcessedPct: 66.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.136
+    ratios:
+      oligos: 3.175
+      fructose: 0.491
+      polyols: 6.49
+      lactose: 1.135
+    perServing:
+      fructan_g: 0.73
+      gos_g: 0.076
+      excessFructose_g: 0.074
+      lactose_g: 1.135
+      sorbitol_g: 0.016
+      mannitol_g: 1.282
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the centre of the oven and heat it to 200°C (400°F). Grease a 33 x 23 cm baking dish with oil spray.
+2. Toss the squash and red pepper with 1 tbsp of the oil in the dish, grind over some pepper and roast for 15 minutes. Stir in the spring onion greens with another 1 tbsp oil and roast for 15 minutes more, until the squash is soft.
+3. Meanwhile boil the pasta in a large pan of water; after 6 minutes drop in the kale and keep boiling until the pasta is still quite firm to the bite. Drain and return everything to the pan.
+4. Tip the roasted vegetables into the pan with the marinara, cottage cheese, half the mozzarella torn into pieces and 4 sage leaves, torn. Mix thoroughly, season with pepper and spread it evenly in the baking dish. Tear the rest of the mozzarella over the top, rub the remaining sage leaves in the last 1 tbsp oil and dot them over the surface.
+5. Bake for 20 to 30 minutes, until golden on top and the cheese has melted, and serve hot with a green salad.
+6. The assembled, unbaked dish keeps covered in the fridge for a day, or frozen for a month; thaw it overnight in the fridge and add a little extra sauce if it looks dry before baking.

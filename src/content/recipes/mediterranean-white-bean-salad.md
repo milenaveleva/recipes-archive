@@ -36,7 +36,7 @@ ingredients:
     item: Kalamata olives
     note: pitted and diced
     grams: 28
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: high
     cooking: raw
   - raw: 35 g celery, thinly sliced
@@ -119,15 +119,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 472
-    energyKj: 1977
-    protein_g: 21.6
+    energyKj: 1974
+    protein_g: 21.5
     fat_g: 15.5
     satFat_g: 2.2
-    carbs_g: 67.6
+    carbs_g: 66.8
     fiber_g: 22.7
     sugar_g: 7.1
     sodium_mg: 251
-    availableCarb_g: 44.6
+    availableCarb_g: 44.2
   glycemic:
     gi: 39
     gl: 17
@@ -143,21 +143,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 65
-    nr: 70.1
+    nrf: 62.6
+    nr: 67.7
     lim: 5
     penalties:
       satFat: 2.4
       freeSugar: 0.3
       sodium: 2.3
-    coverage: 1
+    coverage: 0.93
     energySources:
       - name: "great northern beans"
         pct: 62
@@ -169,25 +169,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 157
-    copper: 75
-    manganese: 67
+    copper: 69
+    manganese: 66
     folate: 57
     iron: 51
     vitC: 39
     magnesium: 38
-    thiamin: 34
+    thiamin: 33
     phosphorus: 31
     potassium: 29
-    vitE: 25
     selenium: 22
-    vitB6: 21
+    vitB6: 20
+    calcium: 19
     zinc: 19
     pantothenicAcid: 18
-    calcium: 18
     riboflavin: 16
+    vitE: 14
     niacin: 12
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,6 +217,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

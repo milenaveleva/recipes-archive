@@ -77,7 +77,7 @@ ingredients:
     item: spring onion greens
     note: cut into 12 mm pieces
     grams: 30
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 12 g mint leaves, fresh, roughly chopped
@@ -117,13 +117,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 500
-    energyKj: 2092
+    energyKj: 2091
     protein_g: 20.9
     fat_g: 21.7
     satFat_g: 3.3
-    carbs_g: 61.2
-    fiber_g: 7.9
-    sugar_g: 3.4
+    carbs_g: 61.1
+    fiber_g: 7.8
+    sugar_g: 3.5
     sodium_mg: 145
     availableCarb_g: 53.3
   glycemic:
@@ -173,9 +173,9 @@ nutrition:
     vitE: 26
     magnesium: 26
     zinc: 22
-    vitK: 19
-    thiamin: 19
     phosphorus: 19
+    thiamin: 18
+    vitK: 17
     iron: 15
     pantothenicAcid: 13
     vitB6: 12
@@ -189,19 +189,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.073
+    load: 1.503
     ratios:
-      oligos: 1.824
-      fructose: 0.494
+      oligos: 1.194
+      fructose: 0.614
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.388
-      gos_g: 0.032
-      excessFructose_g: 0.074
+      fructan_g: 0.26
+      gos_g: 0.034
+      excessFructose_g: 0.092
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

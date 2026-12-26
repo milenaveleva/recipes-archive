@@ -31,7 +31,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 128
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 240 g yellow peaches, peeled and chopped
@@ -95,24 +95,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 183
-    protein_g: 0.4
+    energyKcal: 43
+    energyKj: 181
+    protein_g: 0.3
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 9.1
+    carbs_g: 9
     fiber_g: 0.8
-    sugar_g: 8
+    sugar_g: 8.1
     sodium_mg: 2
-    availableCarb_g: 7.9
+    availableCarb_g: 7.8
   glycemic:
-    gi: 58
+    gi: 59
     gl: 5
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 4
@@ -126,25 +126,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7
-    nr: 36.4
-    lim: 29.4
+    nrf: 5.6
+    nr: 35.4
+    lim: 29.8
     penalties:
-      satFat: 0.8
-      freeSugar: 28.4
+      satFat: 1
+      freeSugar: 28.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 52
+        pct: 53
       - name: "canola oil"
         pct: 18
       - name: "yellow peaches"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 16
+    vitK: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -154,16 +154,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.903
+    load: 5.592
     ratios:
-      oligos: 2.254
-      fructose: 2.778
+      oligos: 1.245
+      fructose: 2.971
       polyols: 1.999
       lactose: 0
     perServing:
-      fructan_g: 0.443
-      gos_g: 0.008
-      excessFructose_g: 0.417
+      fructan_g: 0.238
+      gos_g: 0.011
+      excessFructose_g: 0.446
       lactose_g: 0
       sorbitol_g: 0.381
       mannitol_g: 0.019

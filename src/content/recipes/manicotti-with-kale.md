@@ -1,0 +1,272 @@
+---
+title: Manicotti with Kale
+description: Pasta tubes piped full of a ricotta, Parmesan and mozzarella filling with wilted baby kale and spring onion greens, baked under tomato sauce and melted cheese.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/07/Low-FODMAP-Manicotti-on-a-white-plate-with-silver-fork-green-napkin-1.jpg
+imageAlt: Manicotti with Kale
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-manicotti-with-kale/
+  kcalPerServing: 780
+servings: 6
+prepTime: PT20M
+cookTime: PT55M
+totalTime: PT1H15M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 198 g whole-wheat manicotti shells, dry
+    group: Pasta & Filling
+    quantity: 198
+    unit: g
+    item: whole-wheat manicotti shells
+    note: dry
+    grams: 198
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp garlic-infused olive oil
+    group: Pasta & Filling
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 16 g spring onion greens, chopped
+    group: Pasta & Filling
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 85 g baby kale, chopped
+    group: Pasta & Filling
+    quantity: 85
+    unit: g
+    item: baby kale
+    note: chopped
+    grams: 85
+    fdcId: 168421
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 eggs
+    group: Pasta & Filling
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 425 g ricotta
+    group: Pasta & Filling
+    quantity: 425
+    unit: g
+    item: ricotta
+    grams: 425
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: baked
+  - raw: 65 g Parmesan, grated
+    group: Pasta & Filling
+    quantity: 65
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 65
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+  - raw: 55 g mozzarella, shredded
+    group: Pasta & Filling
+    quantity: 55
+    unit: g
+    item: mozzarella
+    note: shredded
+    grams: 55
+    fdcId: 83120360
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8 g flat-leaf parsley, finely chopped
+    group: Pasta & Filling
+    quantity: 8
+    unit: g
+    item: flat-leaf parsley
+    note: finely chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    group: Pasta & Filling
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 720 ml marinara sauce
+    group: Assembly & Topping
+    quantity: 720
+    unit: ml
+    item: marinara sauce
+    grams: 760.8
+    milliliters: 720
+    fdcId: 171597
+    matchConfidence: high
+    cooking: baked
+  - raw: 225 g mozzarella, shredded
+    group: Assembly & Topping
+    quantity: 225
+    unit: g
+    item: mozzarella
+    note: shredded
+    grams: 225
+    fdcId: 83120360
+    matchConfidence: medium
+    cooking: baked
+  - raw: 25 g Parmesan, grated
+    group: Assembly & Topping
+    quantity: 25
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 25
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 535
+    energyKj: 2240
+    protein_g: 28.4
+    fat_g: 29.5
+    satFat_g: 14.7
+    carbs_g: 41.3
+    fiber_g: 6.1
+    sugar_g: 8.4
+    sodium_mg: 508
+    availableCarb_g: 35.2
+  glycemic:
+    gi: 41
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 60
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 4
+    band: low
+    nrf: 28.5
+    nr: 48.2
+    lim: 19.7
+    penalties:
+      satFat: 13.7
+      freeSugar: 1.8
+      sodium: 4.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat manicotti shells"
+        pct: 22
+      - name: "mozzarella"
+        pct: 22
+      - name: "ricotta"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 86
+    selenium: 77
+    manganese: 58
+    riboflavin: 54
+    niacin: 45
+    calcium: 44
+    phosphorus: 42
+    vitB12: 41
+    vitA: 39
+    zinc: 32
+    copper: 32
+    vitE: 29
+    vitB6: 26
+    magnesium: 22
+    pantothenicAcid: 18
+    potassium: 16
+    folate: 15
+    iron: 15
+    vitC: 14
+    thiamin: 13
+    choline: 12
+  processing:
+    minimallyProcessedPct: 34.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.531
+    ratios:
+      oligos: 2.289
+      fructose: 0.217
+      polyols: 0.058
+      lactose: 0.208
+    perServing:
+      fructan_g: 0.608
+      gos_g: 0.046
+      excessFructose_g: 0.033
+      lactose_g: 0.208
+      sorbitol_g: 0.012
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) with a shelf in the middle and have ready a 23 × 33 cm ceramic baking dish.
+2. Boil the manicotti shells in a large pot of water for exactly 4 minutes, so they stay firm enough to fill, and drain.
+3. Warm the garlic oil in a large frying pan over medium-low heat and soften the spring onion greens for a few minutes without browning. Add the kale and stir for a minute or two until wilted, then leave to cool.
+4. Beat the eggs in a large bowl and mix in the ricotta, the 65 g Parmesan, the 55 g mozzarella, the parsley and the cooled kale. Season well with pepper.
+5. Spread enough tomato sauce over the base of the dish to cover it. Spoon the filling into a piping bag and snip a 1 cm opening. Fill each shell in turn without overstuffing and lay them side by side in a single layer.
+6. Pour the rest of the sauce evenly over the top and scatter with the remaining cheeses. Bake, covered with foil, for 40 minutes, then uncover and bake for about 10 minutes more, until the cheese is lightly browned. Rest for a few minutes and serve with a green salad.

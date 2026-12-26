@@ -39,7 +39,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 40
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 10 g fresh ginger, finely chopped
@@ -152,14 +152,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2157
-    protein_g: 14.9
+    energyKcal: 515
+    energyKj: 2155
+    protein_g: 14.8
     fat_g: 20.7
     satFat_g: 10.5
-    carbs_g: 80.9
-    fiber_g: 15.2
-    sugar_g: 26.2
+    carbs_g: 80.7
+    fiber_g: 15.1
+    sugar_g: 26.4
     sodium_mg: 207
     availableCarb_g: 65.6
   glycemic:
@@ -184,8 +184,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.9
-    nr: 81.9
+    nrf: 69.8
+    nr: 81.8
     lim: 12
     penalties:
       satFat: 10.2
@@ -206,12 +206,12 @@ nutrition:
     vitC: 101
     vitE: 77
     copper: 53
-    vitA: 50
-    iron: 36
+    vitA: 51
+    iron: 35
     potassium: 33
     magnesium: 31
-    vitK: 29
-    folate: 29
+    folate: 28
+    vitK: 24
     vitB6: 19
     thiamin: 17
     pantothenicAcid: 14
@@ -229,16 +229,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.341
+    load: 31.952
     ratios:
-      oligos: 9.591
-      fructose: 2.175
+      oligos: 8.33
+      fructose: 2.416
       polyols: 25.371
       lactose: 0
     perServing:
-      fructan_g: 1.715
-      gos_g: 0.523
-      excessFructose_g: 0.326
+      fructan_g: 1.459
+      gos_g: 0.527
+      excessFructose_g: 0.362
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 5.073

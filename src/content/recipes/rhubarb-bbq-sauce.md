@@ -1,0 +1,227 @@
+---
+title: Rhubarb BBQ Sauce
+description: A tangy, smoky barbecue sauce built on a bottle of ready-made sauce, simmered with fresh rhubarb, leek greens, molasses, brown sugar and warm spices until the rhubarb melts in.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/05/rhubarb-BBQ-sauce-on-measuring-cup-with-fresh-rhubarb-alongside.jpg
+imageAlt: Rhubarb BBQ Sauce
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/rhubarb-bbq-sauce/
+  kcalPerServing: 88
+servings: 14
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 72 g leek greens, chopped
+    quantity: 72
+    unit: g
+    item: leek greens
+    note: chopped
+    grams: 72
+    fdcId: 81006308
+    matchConfidence: medium
+    cooking: fried
+  - raw: 340 g barbecue sauce
+    quantity: 340
+    unit: g
+    item: barbecue sauce
+    grams: 340
+    fdcId: 174523
+    matchConfidence: high
+    cooking: boiled
+  - raw: 455 g rhubarb, trimmed and chopped
+    quantity: 455
+    unit: g
+    item: rhubarb
+    note: trimmed and chopped
+    grams: 455
+    fdcId: 167758
+    matchConfidence: high
+    cooking: boiled
+  - raw: 80 g honey
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp honey
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp apple cider vinegar
+    quantity: 2
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 1/2 tsp celery seeds
+    quantity: 1.5
+    unit: tsp
+    item: celery seeds
+    grams: 3
+    milliliters: 7.39338
+    fdcId: 170920
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 1/2 tsp ground cumin
+    quantity: 1.5
+    unit: tsp
+    item: ground cumin
+    grams: 3.2
+    milliliters: 7.39338
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp smoked paprika
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/2 tsp ground chipotle pepper
+    quantity: 0.5
+    unit: tsp
+    item: ground chipotle pepper
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper, freshly ground, to taste
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 91
+    energyKj: 381
+    protein_g: 0.7
+    fat_g: 2.3
+    satFat_g: 0.3
+    carbs_g: 18
+    fiber_g: 1.1
+    sugar_g: 14.9
+    sodium_mg: 186
+    availableCarb_g: 17
+  glycemic:
+    gi: 58
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 43
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -12.7
+    nr: 28
+    lim: 40.7
+    penalties:
+      satFat: 1.7
+      freeSugar: 30.2
+      sodium: 8.9
+    coverage: 1
+    energySources:
+      - name: "barbecue sauce"
+        pct: 39
+      - name: "honey"
+        pct: 29
+      - name: "garlic-infused olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 39.4
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.672
+    ratios:
+      oligos: 1.239
+      fructose: 4.049
+      polyols: 0.003
+      lactose: 0
+    perServing:
+      fructan_g: 0.235
+      gos_g: 0.013
+      excessFructose_g: 0.607
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Warm the oil in a large saucepan over medium heat, tilting the pan to coat the base. Cook the leek greens for 2 minutes or so, until soft but not coloured.
+2. Stir in the barbecue sauce, rhubarb, honey, molasses, vinegar, celery seeds, cumin, paprika and chipotle (up to 1 teaspoon for more heat), plus a few turns of pepper.
+3. Cover, lower the heat and simmer for about 10 minutes, until the rhubarb has collapsed into the sauce. Taste and adjust the spices.
+4. Brush it on grilled fish, tofu or vegetables, or keep it in a jar in the fridge.
+5. For a larger, milder batch, add a second bottle of barbecue sauce with the same amount of rhubarb and spices; the result is just as good.

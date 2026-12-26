@@ -1,0 +1,173 @@
+---
+title: Tzatziki
+description: Thick strained yogurt stirred with well-squeezed grated cucumber, garlic oil, lemon, dill and mint.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/04/tzatziki-ingredients-copy.jpg
+imageAlt: Tzatziki
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/tzatziki/
+  kcalPerServing: 75
+servings: 6
+prepTime: PT3H10M
+totalTime: PT3H10M
+cuisine: Greek
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 490 g plain yogurt
+    quantity: 490
+    unit: g
+    item: plain yogurt
+    grams: 490
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: raw
+  - raw: 225 g cucumber, peeled and seeded
+    quantity: 225
+    unit: g
+    item: cucumber
+    note: peeled and seeded
+    grams: 225
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp garlic-infused olive oil
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp dill, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: dill
+    note: fresh, chopped
+    grams: 0.6
+    milliliters: 14.7868
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp mint, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: mint
+    note: fresh, chopped
+    grams: 1.6
+    milliliters: 14.7868
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 84
+    energyKj: 350
+    protein_g: 3.4
+    fat_g: 5.4
+    satFat_g: 2.2
+    carbs_g: 5.8
+    fiber_g: 0.2
+    sugar_g: 4.2
+    sodium_mg: 42
+    availableCarb_g: 5.6
+  glycemic:
+    gi: 24
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 25.3
+    nr: 40.6
+    lim: 15.3
+    penalties:
+      satFat: 12.9
+      freeSugar: 0.2
+      sodium: 2.2
+    coverage: 1
+    energySources:
+      - name: "plain yogurt"
+        pct: 69
+      - name: "garlic-infused olive oil"
+        pct: 24
+      - name: "cucumber"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 13
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.656
+    ratios:
+      oligos: 0.005
+      fructose: 0.294
+      polyols: 0.188
+      lactose: 2.413
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0
+      excessFructose_g: 0.044
+      lactose_g: 2.413
+      sorbitol_g: 0
+      mannitol_g: 0.038
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Line a fine sieve with a double layer of cheesecloth and rest it over a bowl. Tip in the yogurt and leave it to drain for 3 hours, until thick.
+2. While it drains, coarsely grate the cucumber onto a clean tea towel, gather the towel up and wring it hard over the sink to get rid of as much liquid as you can.
+3. Mix the thickened yogurt with the cucumber, garlic oil, lemon juice, dill and mint. Let it stand for an hour so the flavours come together, or serve straight away. It keeps for 2 days in a covered container in the fridge.
+4. The drier the cucumber, the thicker the tzatziki: wring it until hardly another drop comes out.

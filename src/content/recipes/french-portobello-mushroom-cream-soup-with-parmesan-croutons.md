@@ -128,21 +128,21 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1625
-    protein_g: 13.8
-    fat_g: 19.6
-    satFat_g: 3.8
+    energyKcal: 386
+    energyKj: 1616
+    protein_g: 13.6
+    fat_g: 19.4
+    satFat_g: 3.6
     carbs_g: 41.7
     fiber_g: 4.8
-    sugar_g: 6.2
-    sodium_mg: 1019
-    availableCarb_g: 36.9
+    sugar_g: 6.1
+    sodium_mg: 967
+    availableCarb_g: 36.8
   glycemic:
     gi: 60
     gl: 22
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 34
-    lim: 16.6
+    nrf: 18.1
+    nr: 33.9
+    lim: 15.8
     penalties:
-      satFat: 4.9
+      satFat: 4.6
       freeSugar: 0.3
-      sodium: 11.4
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 23
       - name: "plant-based cooking cream"
@@ -199,25 +199,25 @@ nutrition:
     calcium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 33.6
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 33.8
+    ultraProcessedPct: 14.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.457
+    load: 14.455
     ratios:
       oligos: 11.752
       fructose: 0.352
       polyols: 5.044
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 2.148
       gos_g: 0.294
       excessFructose_g: 0.053
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0.105
       mannitol_g: 1.913
     method: FODMAP v1 (Varney 2017 cut-offs)

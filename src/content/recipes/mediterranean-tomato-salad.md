@@ -40,8 +40,6 @@ ingredients:
     note: optional
     grams: 2
     milliliters: 4.92892
-    fdcId: 9000115
-    matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
   - raw: 1 clove garlic, finely grated

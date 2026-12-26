@@ -73,7 +73,7 @@ ingredients:
     item: hot sauce
     grams: 7
     milliliters: 7.39338
-    fdcId: 88454512
+    fdcId: 174527
     matchConfidence: medium
     cooking: baked
   - raw: 245 g plant-based Greek-style yogurt, unsweetened
@@ -133,7 +133,7 @@ ingredients:
     item: hot sauce
     grams: 3
     milliliters: 2.46446
-    fdcId: 88454512
+    fdcId: 174527
     matchConfidence: medium
     cooking: raw
   - raw: 61 g quinoa, dry
@@ -208,16 +208,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
+    energyKcal: 333
+    energyKj: 1393
     protein_g: 28.9
     fat_g: 14.2
     satFat_g: 2
-    carbs_g: 29.8
-    fiber_g: 8.6
+    carbs_g: 29.7
+    fiber_g: 8.5
     sugar_g: 8.7
-    sodium_mg: 422
-    availableCarb_g: 21.3
+    sodium_mg: 376
+    availableCarb_g: 21.2
   glycemic:
     gi: 30
     gl: 6
@@ -231,7 +231,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -240,14 +240,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.2
-    nr: 79.5
-    lim: 9.3
+    nrf: 71.1
+    nr: 79.8
+    lim: 8.7
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 0.8
-      sodium: 5.5
-    coverage: 0.99
+      sodium: 4.9
+    coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 39
@@ -272,12 +272,12 @@ nutrition:
     riboflavin: 26
     potassium: 19
     vitB6: 18
+    vitC: 16
     vitA: 14
-    vitC: 14
     pantothenicAcid: 14
     niacin: 10
   processing:
-    minimallyProcessedPct: 59.1
+    minimallyProcessedPct: 59.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -285,14 +285,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.679
+    load: 9.676
     ratios:
-      oligos: 8.445
+      oligos: 8.442
       fructose: 1.98
       polyols: 0.488
       lactose: 0
     perServing:
-      fructan_g: 1.398
+      fructan_g: 1.397
       gos_g: 0.471
       excessFructose_g: 0.297
       lactose_g: 0

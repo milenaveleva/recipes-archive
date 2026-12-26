@@ -1,0 +1,142 @@
+---
+title: Preserved Lemons
+description: Lemon wedges packed in a jar with coarse salt and covered with fresh lemon juice, cured for a week into the soft, intensely flavoured Moroccan condiment.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/09/preserved-lemons-855x570-1.jpg
+imageAlt: Preserved Lemons
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/preserved-lemons/
+  kcalPerServing: 8
+servings: 36
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Moroccan
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 large lemons, washed, each cut into 8 wedges
+    quantity: 4
+    unit: large
+    item: lemons
+    note: washed, each cut into 8 wedges
+    grams: 368
+    fdcId: 86000021
+    matchConfidence: high
+    cooking: raw
+  - raw: 360 ml lemon juice (from about 8 large lemons)
+    quantity: 360
+    unit: ml
+    item: lemon juice
+    note: from about 8 large lemons
+    grams: 371.3
+    milliliters: 360
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 tbsp coarse salt, for curing
+    quantity: 10
+    unit: tbsp
+    item: coarse salt
+    note: for curing
+    grams: 180
+    milliliters: 147.868
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 7
+    energyKj: 28
+    protein_g: 0.1
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 1.2
+    fiber_g: 0.2
+    sugar_g: 0.6
+    sodium_mg: 1908
+    availableCarb_g: 1.1
+  glycemic:
+    gi: 15
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 15
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1083.7
+    nr: 148.3
+    lim: 1232
+    penalties:
+      satFat: 2.1
+      freeSugar: 7.7
+      sodium: 1222.2
+    coverage: 1
+    energySources:
+      - name: "lemons"
+        pct: 67
+      - name: "lemon juice"
+        pct: 33
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.06
+    ratios:
+      oligos: 0.046
+      fructose: 0.028
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.009
+      gos_g: 0
+      excessFructose_g: 0.011
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Scald a 1-litre glass jar and its lid with boiling water, drain and let them air-dry.
+2. Juice up to 8 of the lemons until you have 360 ml; a hand reamer makes quick work of it. Freeze any extra juice in an ice-cube tray.
+3. Cut 4 of the remaining lemons into 8 wedges each, leaving the seeds in.
+4. Put a few wedges in the jar, cover them with salt and keep layering wedges and salt, ending with salt. Press down lightly, then pour in the lemon juice so the lemons are fully submerged.
+5. Close the jar and leave it at room temperature for 7 days, turning it upside down a few times each day so the salt, juice and lemons stay mixed.
+6. After curing, keep the jar in the fridge; the lemons last for at least three months. To use, rinse a wedge gently and the seeds will slip away, then chop it into your dish.

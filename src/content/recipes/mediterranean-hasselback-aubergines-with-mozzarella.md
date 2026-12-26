@@ -85,7 +85,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp salt
@@ -110,15 +110,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2685
-    protein_g: 29.5
-    fat_g: 48.6
-    satFat_g: 19.5
+    energyKcal: 638
+    energyKj: 2670
+    protein_g: 29.2
+    fat_g: 48.3
+    satFat_g: 19.2
     carbs_g: 26.3
     fiber_g: 11.4
-    sugar_g: 14.8
-    sodium_mg: 2057
+    sugar_g: 14.6
+    sodium_mg: 1978
     availableCarb_g: 14.5
   glycemic:
     gi: 12
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
+    nrf: 24.1
     nr: 52.6
-    lim: 29.2
+    lim: 28.5
     penalties:
-      satFat: 15.2
+      satFat: 15
       freeSugar: 0
-      sodium: 13.9
+      sodium: 13.5
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -162,25 +162,25 @@ nutrition:
   micronutrients:
     vitE: 55
     vitK: 50
-    riboflavin: 49
-    calcium: 49
-    vitB12: 48
+    riboflavin: 48
+    calcium: 48
     copper: 48
     manganese: 47
+    vitB12: 46
     vitA: 42
-    phosphorus: 41
+    phosphorus: 40
     vitC: 37
     zinc: 37
     vitB6: 27
-    pantothenicAcid: 24
     folate: 24
     potassium: 24
+    pantothenicAcid: 23
     magnesium: 22
     selenium: 20
     niacin: 18
     thiamin: 17
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 34.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,17 +188,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.855
+    load: 4.852
     ratios:
       oligos: 3.281
       fructose: 1.175
       polyols: 1.65
-      lactose: 0.323
+      lactose: 0.317
     perServing:
       fructan_g: 0.639
       gos_g: 0.017
       excessFructose_g: 0.176
-      lactose_g: 0.323
+      lactose_g: 0.317
       sorbitol_g: 0.33
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

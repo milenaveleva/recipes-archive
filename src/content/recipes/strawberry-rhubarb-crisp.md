@@ -1,0 +1,231 @@
+---
+title: Strawberry Rhubarb Crisp
+description: A briefly cooked, glossy strawberry and rhubarb filling under clusters of brown sugar and oat crumble, baked until golden and bubbling.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/05/strawberry-rhubarb-crisp-on-a-white-plate-with-spoon-alongside-stack-of-pink-plates-and-whole-crisp-in-background.jpg
+imageAlt: Strawberry Rhubarb Crisp
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/strawberry-rhubarb-crisp/
+  kcalPerServing: 263
+servings: 10
+prepTime: PT20M
+cookTime: PT45M
+totalTime: PT1H5M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g rhubarb, cut into 2.5 cm pieces
+    group: Strawberry Rhubarb Filling
+    quantity: 455
+    unit: g
+    item: rhubarb
+    note: cut into 2.5 cm pieces
+    grams: 455
+    fdcId: 167758
+    matchConfidence: high
+    cooking: baked
+  - raw: 340 g strawberries, hulled and halved
+    group: Strawberry Rhubarb Filling
+    quantity: 340
+    unit: g
+    item: strawberries
+    note: hulled and halved
+    grams: 340
+    fdcId: 167762
+    matchConfidence: high
+    cooking: baked
+  - raw: 74 g honey
+    group: Strawberry Rhubarb Filling
+    quantity: 74
+    unit: g
+    item: honey
+    grams: 74
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/2 tsp ground cinnamon
+    group: Strawberry Rhubarb Filling
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 1/2 tbsp cornstarch
+    group: Strawberry Rhubarb Filling
+    quantity: 1.5
+    unit: tbsp
+    item: cornstarch
+    grams: 12
+    milliliters: 22.1802
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 ml lemon juice
+    group: Strawberry Rhubarb Filling
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 3/4 tbsp olive oil
+    group: Crisp Topping
+    quantity: 4.75
+    unit: tbsp
+    item: olive oil
+    grams: 64.1
+    milliliters: 70.2373
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g honey
+    group: Crisp Topping
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 82 g brown rice flour
+    group: Crisp Topping
+    quantity: 82
+    unit: g
+    item: brown rice flour
+    grams: 82
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 55 g rolled oats
+    group: Crisp Topping
+    quantity: 55
+    unit: g
+    item: rolled oats
+    grams: 55
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/4 tsp ground cinnamon, heaped
+    group: Crisp Topping
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    note: heaped
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 192
+    energyKj: 805
+    protein_g: 2
+    fat_g: 7.2
+    satFat_g: 1
+    carbs_g: 32.4
+    fiber_g: 2.5
+    sugar_g: 18.2
+    sodium_mg: 4
+    availableCarb_g: 29.8
+  glycemic:
+    gi: 58
+    gl: 17
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.2
+    nr: 32.5
+    lim: 19.3
+    penalties:
+      satFat: 2.7
+      freeSugar: 16.6
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 31
+      - name: "olive oil"
+        pct: 29
+      - name: "brown rice flour"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 26
+    vitC: 21
+    vitK: 15
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.826
+    ratios:
+      oligos: 0.179
+      fructose: 7.737
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.028
+      gos_g: 0.023
+      excessFructose_g: 1.161
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the middle of the oven and heat it to 190°C (375°F). Grease a 23 cm glass or ceramic pie dish.
+2. Filling: combine both fruits with the honey and cinnamon in a medium pan over medium heat. Cook for about 5 minutes, stirring often, until the fruit releases its juice and starts to simmer. Stir the cornstarch into the lemon juice, add it to the pan and simmer for a minute or two more, stirring, until the juices look glossy and slightly thick. Scrape into the pie dish.
+3. Topping: in a medium bowl, whisk the olive oil with the honey, then stir in the flour, oats and cinnamon until evenly mixed. Squeeze it into clumps with your hands and scatter them over the fruit.
+4. Bake for 35 to 45 minutes, until the crumble is browned and juices bubble up around the edge. Let it rest for 5 minutes so the juices can set a little, then serve warm or at room temperature.
+5. The topping is crispest on the day it is baked; if you need to keep it overnight, cover it loosely with foil at cool room temperature rather than in the fridge.

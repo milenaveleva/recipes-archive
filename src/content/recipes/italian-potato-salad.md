@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: pitted kalamata olives
     grams: 70
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: medium
     cooking: raw
   - raw: 6 g basil, fresh, chopped
@@ -93,23 +93,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 226
-    energyKj: 946
+    energyKj: 945
     protein_g: 5.8
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 46
+    carbs_g: 45.5
     fiber_g: 7.4
     sugar_g: 4.5
     sodium_mg: 165
-    availableCarb_g: 38.2
+    availableCarb_g: 38
   glycemic:
-    gi: 73
+    gi: 74
     gl: 28
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -117,21 +117,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 8
     band: high
-    nrf: 74.9
-    nr: 79.5
+    nrf: 71.8
+    nr: 76.3
     lim: 4.5
     penalties:
       satFat: 1
       freeSugar: 0.3
       sodium: 3.2
-    coverage: 1
+    coverage: 0.95
     energySources:
       - name: "baby potatoes"
         pct: 77
@@ -142,8 +142,8 @@ nutrition:
   micronutrients:
     vitK: 68
     vitC: 62
-    vitB6: 42
-    copper: 36
+    vitB6: 41
+    copper: 32
     potassium: 24
     iron: 22
     manganese: 20
@@ -154,7 +154,7 @@ nutrition:
     folate: 15
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,6 +184,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

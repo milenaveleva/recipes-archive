@@ -1,0 +1,242 @@
+---
+title: Sourdough Pizza
+description: Slow-fermented sourdough pizza dough, divided into four balls and cooked in a blazing-hot cast-iron pan with a simple herby tomato sauce and plenty of melting mozzarella.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/05/Low-FODMAP-Pizza-Sourdough-PIzza-graphic.jpg
+imageAlt: Sourdough Pizza
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-sourdough-pizza/
+  kcalPerServing: 304
+servings: 12
+prepTime: PT20M
+cookTime: PT20M
+totalTime: PT40M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 315 ml warm water
+    group: Pizza Dough
+    quantity: 315
+    unit: ml
+    item: warm water
+    grams: 315.5
+    milliliters: 315
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 120 g active sourdough starter, at room temperature
+    group: Pizza Dough
+    quantity: 120
+    unit: g
+    item: active sourdough starter
+    note: at room temperature
+    grams: 60
+    fdcId: 790085
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+  - raw: 2 tbsp extra virgin olive oil
+    group: Pizza Dough
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 500 g whole-wheat bread flour
+    group: Pizza Dough
+    quantity: 500
+    unit: g
+    item: whole-wheat bread flour
+    grams: 500
+    fdcId: 89000125
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp medium-grind cornmeal, for the pan
+    group: Pizza Dough
+    quantity: 1
+    unit: tbsp
+    item: medium-grind cornmeal
+    note: for the pan
+    grams: 9.8
+    milliliters: 14.7868
+    fdcId: 172015
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil, for brushing
+    group: Pizza Dough
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    note: for brushing
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 720 g canned whole peeled tomatoes in juice
+    group: Sauce & Toppings
+    quantity: 720
+    unit: g
+    item: canned whole peeled tomatoes in juice
+    grams: 720
+    fdcId: 84009222
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp dried basil
+    group: Sauce & Toppings
+    quantity: 0.5
+    unit: tsp
+    item: dried basil
+    grams: 0.3
+    milliliters: 2.46446
+    fdcId: 171317
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/4 tsp dried oregano
+    group: Sauce & Toppings
+    quantity: 0.25
+    unit: tsp
+    item: dried oregano
+    grams: 0.2
+    milliliters: 1.23223
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/4 tsp garlic-flavour seasoning
+    group: Sauce & Toppings
+    quantity: 0.25
+    unit: tsp
+    item: garlic-flavour seasoning
+    milliliters: 1.23223
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 570 g low-moisture mozzarella, shredded
+    group: Sauce & Toppings
+    quantity: 570
+    unit: g
+    item: low-moisture mozzarella
+    note: shredded
+    grams: 570
+    fdcId: 171244
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 344
+    energyKj: 1439
+    protein_g: 17.3
+    fat_g: 14.8
+    satFat_g: 6.1
+    carbs_g: 36.3
+    fiber_g: 3.5
+    sugar_g: 2.9
+    sodium_mg: 348
+    availableCarb_g: 32.9
+  glycemic:
+    gi: 53
+    gl: 17
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 9
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 24.3
+    nr: 38.7
+    lim: 14.3
+    penalties:
+      satFat: 8.9
+      freeSugar: 1
+      sodium: 4.4
+    coverage: 1
+    energySources:
+      - name: "low-moisture mozzarella"
+        pct: 41
+      - name: "whole-wheat bread flour"
+        pct: 38
+      - name: "extra virgin olive oil"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    calcium: 27
+    selenium: 26
+    phosphorus: 23
+    vitB12: 18
+    zinc: 18
+    vitA: 14
+    riboflavin: 14
+    vitE: 13
+    magnesium: 11
+    manganese: 11
+    iron: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 17.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.723
+    ratios:
+      oligos: 1.057
+      fructose: 0.8
+      polyols: 0
+      lactose: 0.532
+    perServing:
+      fructan_g: 0.196
+      gos_g: 0.119
+      excessFructose_g: 0.12
+      lactose_g: 0.532
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. The day before (about 24 hours ahead), pour the warm water into a large bowl, or the bowl of a stand mixer. Stir in the starter and the 2 tablespoons of olive oil, then add the flour and mix, by hand or with the dough hook on low-medium speed, until it comes together. It will look ragged at first; keep kneading until you have a damp, springy ball.
+2. Put the dough in a roomy covered container and leave it at room temperature for 30 to 60 minutes. With wet hands, lift the underside of the dough up and over the top, stretching gently, then turn the container and repeat; do 4 to 6 of these stretch-and-folds.
+3. Cover again and leave at room temperature for about 12 hours, or overnight, until the dough has grown by at least half and up to double.
+4. Turn the dough out, cut it into four equal pieces with a bench scraper and shape each into a tight ball. Cover and refrigerate for 6 to 36 hours.
+5. For the sauce, blitz the tomatoes with their juice briefly in a blender, or pass them through a food mill, and stir in the basil, oregano and garlic seasoning.
+6. At least 2 hours before baking, take the dough out of the fridge (longer in a cool kitchen). Put a rack in the upper third of the oven and heat it to 260°C (500°F). Have the sauce and cheese ready.
+7. Heat a 30 cm cast-iron pan over medium heat on the hob until very hot but not smoking. Press one ball of dough out to about 23 cm. Sprinkle a pinch of cornmeal into the pan and carefully lay in the dough. Brush it lightly with olive oil and cook until bubbles start to appear.
+8. Spread about 180 ml of sauce right to the edges and top with a quarter of the mozzarella. Transfer the pan to the oven and bake for 10 to 15 minutes, until the cheese is bubbling and golden. Serve straight away and repeat with the remaining dough; two pans let you bake two at a time.

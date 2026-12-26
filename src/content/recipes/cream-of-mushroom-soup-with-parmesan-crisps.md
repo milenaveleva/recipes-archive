@@ -66,7 +66,7 @@ ingredients:
     item: parmesan cheese
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -94,15 +94,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
-    protein_g: 9.4
-    fat_g: 29.9
-    satFat_g: 5.7
-    carbs_g: 7.2
+    energyKcal: 322
+    energyKj: 1348
+    protein_g: 9.1
+    fat_g: 29.6
+    satFat_g: 5.4
+    carbs_g: 7.1
     fiber_g: 1.9
-    sugar_g: 3
-    sodium_mg: 921
+    sugar_g: 2.9
+    sodium_mg: 856
     availableCarb_g: 5.2
   glycemic:
     gi: 12
@@ -126,56 +126,54 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 33
-    lim: 21.4
+    nrf: 12.5
+    nr: 32.7
+    lim: 20.2
     penalties:
-      satFat: 8.7
+      satFat: 8.3
       freeSugar: 0.3
-      sodium: 12.3
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 51
       - name: "plant-based cooking cream"
-        pct: 23
+        pct: 24
       - name: "parmesan cheese"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 41
     vitE: 36
-    riboflavin: 32
+    riboflavin: 31
     selenium: 30
     pantothenicAcid: 21
     niacin: 18
-    phosphorus: 16
+    phosphorus: 15
     vitK: 14
-    calcium: 14
-    vitA: 10
+    calcium: 13
     thiamin: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 57.1
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 57.6
+    ultraProcessedPct: 23.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.861
+    load: 7.859
     ratios:
       oligos: 6.56
       fructose: 0.012
       polyols: 2.571
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 1.088
       gos_g: 0.224
       excessFructose_g: 0.002
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0.053
       mannitol_g: 0.975
     method: FODMAP v1 (Varney 2017 cut-offs)

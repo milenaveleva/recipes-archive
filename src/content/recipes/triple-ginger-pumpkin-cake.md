@@ -1,0 +1,235 @@
+---
+title: Triple Ginger Pumpkin Cake
+description: A moist, homely pumpkin snack cake spiced with fresh, ground and crystallised ginger plus cinnamon, baked in a square tin and cut into squares.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/10/low-FODMAP-triple-ginger-pumpkin-cake-on-plate-forks-alongside.jpg
+imageAlt: Triple Ginger Pumpkin Cake
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-triple-ginger-pumpkin-cake/
+  kcalPerServing: 187
+servings: 16
+prepTime: PT10M
+cookTime: PT49M
+totalTime: PT59M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 290 g brown rice flour
+    quantity: 290
+    unit: g
+    item: brown rice flour
+    grams: 290
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 425 g canned pumpkin purée
+    quantity: 425
+    unit: g
+    item: canned pumpkin purée
+    grams: 425
+    fdcId: 168450
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g honey
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 ml canola oil
+    quantity: 180
+    unit: ml
+    item: canola oil
+    grams: 170.4
+    milliliters: 180
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 eggs, at room temperature
+    quantity: 4
+    item: eggs
+    note: at room temperature
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 6 g fresh ginger, peeled and grated, with its juice
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: peeled and grated, with its juice
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 ½ tsp ground cinnamon
+    quantity: 1.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 3.9
+    milliliters: 7.39338
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ¼ tsp ground ginger
+    quantity: 1.25
+    unit: tsp
+    item: ground ginger
+    grams: 2.2
+    milliliters: 6.161149999999999
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 70 g crystallised ginger, minced
+    quantity: 70
+    unit: g
+    item: crystallised ginger
+    note: minced
+    grams: 70
+    fdcId: 9000143
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 244
+    energyKj: 1022
+    protein_g: 3.2
+    fat_g: 12.4
+    satFat_g: 1.3
+    carbs_g: 31.3
+    fiber_g: 1.8
+    sugar_g: 14.8
+    sodium_mg: 145
+    availableCarb_g: 29.5
+  glycemic:
+    gi: 64
+    gl: 19
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.1
+    nr: 31.7
+    lim: 16.6
+    penalties:
+      satFat: 2.7
+      freeSugar: 11.3
+      sodium: 2.6
+    coverage: 1
+    energySources:
+      - name: "canola oil"
+        pct: 39
+      - name: "brown rice flour"
+        pct: 27
+      - name: "honey"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 38
+    vitA: 25
+    vitE: 17
+    phosphorus: 12
+    vitK: 10
+    pantothenicAcid: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.721
+    ratios:
+      oligos: 0.25
+      fructose: 4.334
+      polyols: 1.262
+      lactose: 0
+    perServing:
+      fructan_g: 0.037
+      gos_g: 0.019
+      excessFructose_g: 0.65
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.252
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Put a shelf in the middle of the oven and heat it to 180°C (350°F). Grease a 23 cm square tin and line it with a strip of baking paper that hangs over two opposite sides.
+2. In a large bowl, whisk the flour, baking powder and baking soda together, then make a hollow in the middle.
+3. In another bowl, whisk the pumpkin, honey, oil, eggs, fresh ginger with its juice, cinnamon, ground ginger and vanilla until smooth.
+4. Pour the pumpkin mixture into the dry ingredients and whisk only until a few streaks of flour remain, then fold in the crystallised ginger. The batter is thick; scrape it into the tin and smooth the top.
+5. Bake for 40 to 50 minutes, until a toothpick in the centre comes out clean. Cool in the tin on a rack for about 15 minutes, then lift it out by the paper and let it cool completely on the rack.
+6. Peel off the paper and cut into 16 squares. Wrapped in foil, it keeps at room temperature for up to 4 days.
+7. Use a thick, solid-pack canned pumpkin rather than a watery purée or pumpkin pie filling; it gives the most reliable crumb.

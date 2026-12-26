@@ -49,7 +49,7 @@ ingredients:
     item: spring onion greens
     note: roughly chopped
     grams: 50
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 300 g feta, crumbled
@@ -126,15 +126,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 330
-    energyKj: 1380
-    protein_g: 15.4
-    fat_g: 19.8
+    energyKj: 1379
+    protein_g: 15.3
+    fat_g: 19.9
     satFat_g: 7.3
-    carbs_g: 25.7
-    fiber_g: 4.7
-    sugar_g: 2.3
+    carbs_g: 25.6
+    fiber_g: 4.6
+    sugar_g: 2.4
     sodium_mg: 994
-    availableCarb_g: 21.1
+    availableCarb_g: 21
   glycemic:
     gi: 44
     gl: 9
@@ -156,11 +156,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 85.9
-    lim: 24.2
+    nrf: 61.6
+    nr: 85.8
+    lim: 24.3
     penalties:
-      satFat: 11
+      satFat: 11.1
       freeSugar: 0.1
       sodium: 13.1
     coverage: 1
@@ -174,16 +174,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 519
-    vitA: 72
+    vitK: 516
+    vitA: 73
     manganese: 67
     folate: 52
     riboflavin: 48
     vitC: 35
-    iron: 29
     magnesium: 29
-    copper: 29
     vitE: 28
+    iron: 28
+    copper: 28
     vitB6: 24
     calcium: 24
     selenium: 23
@@ -201,19 +201,19 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.807
+    load: 6.095
     ratios:
-      oligos: 6.292
-      fructose: 1.019
+      oligos: 5.504
+      fructose: 1.17
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 1.215
-      gos_g: 0.103
-      excessFructose_g: 0.153
+      fructan_g: 1.055
+      gos_g: 0.105
+      excessFructose_g: 0.176
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0

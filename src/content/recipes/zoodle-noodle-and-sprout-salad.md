@@ -1,0 +1,282 @@
+---
+title: Zoodle, Noodle and Sprout Salad
+description: A crunchy noodle salad of chickpea spaghetti and zucchini noodles with bean sprouts, carrot, coriander and pressed tofu, tossed in a gingery peanut and lime dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/main-image-of-Low-FODMAP-Zoodles-Noodles-Sprouts-Salad-in-glass-bowl.jpg
+imageAlt: Zoodle, Noodle and Sprout Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-zoodles-noodles-sprouts-salad/
+  kcalPerServing: 366
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Asian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 400 g extra-firm tofu
+    group: Salad
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: raw
+  - raw: 225 g chickpea spaghetti
+    group: Salad
+    quantity: 225
+    unit: g
+    item: chickpea spaghetti
+    grams: 225
+    fdcId: 9000133
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 g zucchini, spiralized
+    group: Salad
+    quantity: 200
+    unit: g
+    item: zucchini
+    note: spiralized
+    grams: 200
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g mung bean sprouts
+    group: Salad
+    quantity: 200
+    unit: g
+    item: mung bean sprouts
+    grams: 200
+    fdcId: 169957
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 carrots, shredded
+    group: Salad
+    quantity: 2
+    item: carrots
+    note: shredded
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g coriander, fresh, chopped
+    group: Salad
+    quantity: 16
+    unit: g
+    item: coriander
+    note: fresh, chopped
+    grams: 16
+    fdcId: 169997
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp garlic-infused olive oil
+    group: Peanut lime dressing
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml low-sodium soy sauce
+    group: Peanut lime dressing
+    quantity: 60
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 54.8
+    milliliters: 60
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml rice vinegar
+    group: Peanut lime dressing
+    quantity: 60
+    unit: ml
+    item: rice vinegar
+    grams: 60
+    milliliters: 60
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 67 g smooth peanut butter
+    group: Peanut lime dressing
+    quantity: 67
+    unit: g
+    item: smooth peanut butter
+    grams: 67
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml fresh lime juice
+    group: Peanut lime dressing
+    quantity: 30
+    unit: ml
+    item: fresh lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp toasted sesame oil
+    group: Peanut lime dressing
+    quantity: 2
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 g spring onion greens, roughly chopped
+    group: Peanut lime dressing
+    quantity: 8
+    unit: g
+    item: spring onion greens
+    note: roughly chopped
+    grams: 8
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tsp honey
+    group: Peanut lime dressing
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 9.4
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 g fresh ginger, peeled and minced
+    group: Peanut lime dressing
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: peeled and minced
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 348
+    energyKj: 1458
+    protein_g: 18.2
+    fat_g: 20.8
+    satFat_g: 3.2
+    carbs_g: 26.5
+    fiber_g: 6.4
+    sugar_g: 6.1
+    sodium_mg: 272
+    availableCarb_g: 20.2
+  glycemic:
+    gi: 39
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.3
+    nr: 50.9
+    lim: 8.6
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.6
+      sodium: 3.4
+    coverage: 1
+    energySources:
+      - name: "chickpea spaghetti"
+        pct: 30
+      - name: "extra-firm tofu"
+        pct: 21
+      - name: "garlic-infused olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 40
+    copper: 33
+    calcium: 29
+    vitK: 20
+    magnesium: 19
+    iron: 17
+    selenium: 17
+    vitA: 15
+    vitE: 15
+    vitC: 13
+    folate: 13
+    phosphorus: 13
+    thiamin: 12
+    riboflavin: 12
+    niacin: 12
+    zinc: 12
+    vitB6: 11
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.15
+    ratios:
+      oligos: 2.242
+      fructose: 1.666
+      polyols: 0.15
+      lactose: 0
+    perServing:
+      fructan_g: 0.214
+      gos_g: 0.41
+      excessFructose_g: 0.25
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.03
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. For the dressing, put the garlic oil, soy sauce, vinegar, peanut butter, lime juice, sesame oil, spring onion greens, honey and ginger in a blender in that order, so the liquid sits under the peanut butter. Blend until completely smooth, adding a spoonful of water at a time if it is too thick.
+2. Cook the spaghetti in plenty of boiling water until just al dente, drain, rinse under cold water and drain well.
+3. Halve the tofu block horizontally into two slabs. Sandwich them between thick layers of kitchen paper on a board, set another board and a heavy pan on top and leave for about 10 minutes to press out the water. Cut the tofu into cubes.
+4. In a large bowl, toss the spaghetti, zucchini noodles, bean sprouts, carrot and coriander with most of the dressing. Add the tofu and toss gently, with more dressing to taste.
+5. Serve straight away, or keep it covered in the fridge for up to 3 days.
+6. Leftover cooked salmon, flaked, is a good addition.

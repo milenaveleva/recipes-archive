@@ -104,7 +104,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 10
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 40 g red cabbage, shredded
@@ -171,14 +171,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 669
-    energyKj: 2800
-    protein_g: 36.3
+    energyKj: 2798
+    protein_g: 36.2
     fat_g: 24.5
     satFat_g: 4.1
-    carbs_g: 83.3
-    fiber_g: 10.3
-    sugar_g: 9.8
-    sodium_mg: 1259
+    carbs_g: 83.1
+    fiber_g: 10.2
+    sugar_g: 9.9
+    sodium_mg: 1258
     availableCarb_g: 73
   glycemic:
     gi: 62
@@ -202,8 +202,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 58.9
+    nrf: 47.4
+    nr: 58.8
     lim: 11.4
     penalties:
       satFat: 3.1
@@ -221,21 +221,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 195
-    copper: 98
+    copper: 97
     calcium: 69
     selenium: 66
     niacin: 56
     magnesium: 56
     thiamin: 55
-    vitA: 50
+    vitA: 51
     phosphorus: 50
-    vitB6: 46
-    zinc: 44
+    vitB6: 47
+    zinc: 43
     vitC: 38
-    vitK: 36
-    riboflavin: 34
-    folate: 34
-    iron: 32
+    riboflavin: 33
+    folate: 33
+    vitK: 32
+    iron: 31
     pantothenicAcid: 27
     potassium: 22
     vitE: 17
@@ -248,16 +248,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.088
+    load: 4.948
     ratios:
-      oligos: 5.87
-      fructose: 0.119
+      oligos: 4.609
+      fructose: 0.36
       polyols: 0.318
       lactose: 0
     perServing:
-      fructan_g: 0.904
-      gos_g: 0.546
-      excessFructose_g: 0.018
+      fructan_g: 0.648
+      gos_g: 0.549
+      excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.1

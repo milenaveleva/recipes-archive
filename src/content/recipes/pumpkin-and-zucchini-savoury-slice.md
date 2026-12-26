@@ -98,7 +98,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 8
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: baked
   - raw: 250 g cherry tomatoes, halved
@@ -136,9 +136,9 @@ nutrition:
     protein_g: 12.4
     fat_g: 9.1
     satFat_g: 3.6
-    carbs_g: 23.2
+    carbs_g: 23.1
     fiber_g: 3.2
-    sugar_g: 8.6
+    sugar_g: 8.7
     sodium_mg: 161
     availableCarb_g: 19.9
   glycemic:
@@ -206,16 +206,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.346
+    load: 8.294
     ratios:
-      oligos: 1.891
-      fructose: 1.737
+      oligos: 1.723
+      fructose: 1.769
       polyols: 5.637
       lactose: 0.054
     perServing:
-      fructan_g: 0.353
-      gos_g: 0.026
-      excessFructose_g: 0.261
+      fructan_g: 0.319
+      gos_g: 0.027
+      excessFructose_g: 0.265
       lactose_g: 0.054
       sorbitol_g: 0
       mannitol_g: 1.127

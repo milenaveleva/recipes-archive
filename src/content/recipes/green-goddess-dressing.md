@@ -77,7 +77,7 @@ ingredients:
     note: chopped
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 oil-packed anchovy fillets, drained
@@ -107,23 +107,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 60
-    energyKj: 253
+    energyKj: 252
     protein_g: 3.7
-    fat_g: 3.1
+    fat_g: 3.2
     satFat_g: 0.9
-    carbs_g: 4.7
-    fiber_g: 0.4
+    carbs_g: 4.6
+    fiber_g: 0.3
     sugar_g: 2.6
     sodium_mg: 97
     availableCarb_g: 4.3
   glycemic:
-    gi: 39
+    gi: 40
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 60
   nutriScore:
     grade: B
     points: 1
@@ -138,9 +138,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.9
-    nr: 62.2
-    lim: 15.2
+    nrf: 46.7
+    nr: 62
+    lim: 15.3
     penalties:
       satFat: 7.8
       freeSugar: 0.5
@@ -156,28 +156,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 69
-    vitC: 11
+    vitK: 68
+    vitC: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 22.5
+    minimallyProcessedPct: 70.4
+    ultraProcessedPct: 22.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.044
+    load: 1.702
     ratios:
-      oligos: 1.611
-      fructose: 0.131
+      oligos: 1.233
+      fructose: 0.203
       polyols: 0
       lactose: 0.737
     perServing:
-      fructan_g: 0.316
-      gos_g: 0.013
-      excessFructose_g: 0.02
+      fructan_g: 0.239
+      gos_g: 0.014
+      excessFructose_g: 0.03
       lactose_g: 0.737
       sorbitol_g: 0
       mannitol_g: 0

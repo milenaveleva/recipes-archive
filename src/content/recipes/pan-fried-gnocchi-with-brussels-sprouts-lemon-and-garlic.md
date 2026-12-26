@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -101,15 +101,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 891
-    energyKj: 3727
-    protein_g: 30
-    fat_g: 38.3
-    satFat_g: 9
-    carbs_g: 115.6
+    energyKcal: 885
+    energyKj: 3703
+    protein_g: 29.5
+    fat_g: 37.7
+    satFat_g: 8.3
+    carbs_g: 115.5
     fiber_g: 15.5
-    sugar_g: 15.6
-    sodium_mg: 1022
+    sugar_g: 15.4
+    sodium_mg: 892
     availableCarb_g: 99.9
   glycemic:
     gi: 54
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.7
+    nrf: 47.6
     nr: 56.8
-    lim: 10.1
+    lim: 9.2
     penalties:
-      satFat: 5
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 49
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 27
-      - name: "Parmesan"
-        pct: 12
+      - name: "Brussels sprouts"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,22 +156,22 @@ nutrition:
     vitE: 39
     manganese: 37
     vitB6: 30
-    calcium: 30
-    phosphorus: 27
+    calcium: 29
     potassium: 27
+    phosphorus: 26
     magnesium: 24
     folate: 23
     thiamin: 22
-    riboflavin: 21
+    riboflavin: 20
     copper: 20
     selenium: 18
-    zinc: 16
     pantothenicAcid: 15
-    vitB12: 15
-    vitA: 14
+    zinc: 15
     iron: 14
+    vitA: 13
+    vitB12: 13
   processing:
-    minimallyProcessedPct: 39
+    minimallyProcessedPct: 39.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,17 +179,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.83
+    load: 15.825
     ratios:
       oligos: 14.882
       fructose: 0.269
       polyols: 1.591
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 2.956
       gos_g: 0.021
       excessFructose_g: 0.04
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0.318
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -104,7 +104,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch fresh parsley
@@ -119,15 +119,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2578
-    protein_g: 20.8
-    fat_g: 26.3
-    satFat_g: 5.5
-    carbs_g: 81.1
+    energyKcal: 613
+    energyKj: 2566
+    protein_g: 20.6
+    fat_g: 26
+    satFat_g: 5.1
+    carbs_g: 81
     fiber_g: 11.3
-    sugar_g: 5.4
-    sodium_mg: 424
+    sugar_g: 5.3
+    sodium_mg: 359
     availableCarb_g: 67.6
   glycemic:
     gi: 49
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 37.5
-    lim: 7.8
+    nrf: 30.3
+    nr: 37.4
+    lim: 7.1
     penalties:
-      satFat: 4.4
+      satFat: 4.2
       freeSugar: 0.4
-      sodium: 3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -171,7 +171,7 @@ nutrition:
   micronutrients:
     vitK: 150
     manganese: 139
-    selenium: 132
+    selenium: 131
     copper: 58
     niacin: 40
     phosphorus: 40
@@ -180,15 +180,15 @@ nutrition:
     thiamin: 31
     vitE: 29
     vitB6: 28
-    pantothenicAcid: 25
+    pantothenicAcid: 24
     iron: 24
     vitC: 23
     riboflavin: 22
-    calcium: 21
+    calcium: 20
     folate: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 9.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,17 +196,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.513
+    load: 9.511
     ratios:
       oligos: 4.601
       fructose: 1.149
       polyols: 6.055
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.906
       gos_g: 0.104
       excessFructose_g: 0.172
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0.222
       mannitol_g: 2.2
     method: FODMAP v1 (Varney 2017 cut-offs)

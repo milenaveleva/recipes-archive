@@ -1,0 +1,191 @@
+---
+title: Potato Gratin with Mushrooms and Gruyère
+description: Thin slices of Yukon Gold potato and oyster mushroom simmered in a creamy oat milk sauce, then baked under Gruyère until golden and bubbling.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/03/low-FODMAP-Potato-Cheese-Gratin-with-Mushrooms-in-casserole-dish-and-on-green-plate.jpg
+imageAlt: Potato Gratin with Mushrooms and Gruyère
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-potato-cheese-gratin-with-mushrooms/
+  kcalPerServing: 175
+servings: 14
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: French
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 tbsp garlic-infused olive oil, divided
+    quantity: 3
+    unit: tbsp
+    item: garlic-infused olive oil
+    note: divided
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 170 g oyster mushrooms, cleaned and chopped
+    quantity: 170
+    unit: g
+    item: oyster mushrooms
+    note: cleaned and chopped
+    grams: 170
+    fdcId: 168580
+    matchConfidence: high
+    cooking: fried
+  - raw: 910 g Yukon Gold potatoes, peeled
+    quantity: 910
+    unit: g
+    item: Yukon Gold potatoes
+    note: peeled
+    grams: 910
+    fdcId: 2346403
+    matchConfidence: high
+    cooking: baked
+  - raw: 360 ml oat milk, unsweetened, at room temperature
+    quantity: 360
+    unit: ml
+    item: oat milk
+    note: unsweetened, at room temperature
+    grams: 370.8
+    milliliters: 360
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 360 ml plant-based cream, at room temperature
+    quantity: 360
+    unit: ml
+    item: plant-based cream
+    note: at room temperature
+    grams: 360
+    milliliters: 360
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 115 g Gruyère, grated
+    quantity: 115
+    unit: g
+    item: Gruyère
+    note: grated
+    grams: 115
+    fdcId: 171242
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 161
+    energyKj: 673
+    protein_g: 5.1
+    fat_g: 9.8
+    satFat_g: 2.4
+    carbs_g: 13.7
+    fiber_g: 9.3
+    sugar_g: 1.9
+    sodium_mg: 78
+    availableCarb_g: 4.4
+  glycemic:
+    gi: 35
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 47
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 0.58
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 46
+    nr: 61.1
+    lim: 15.1
+    penalties:
+      satFat: 13
+      freeSugar: 0
+      sodium: 2.1
+    coverage: 0.58
+    energySources:
+      - name: "Yukon Gold potatoes"
+        pct: 29
+      - name: "plant-based cream"
+        pct: 24
+      - name: "Gruyère"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 17
+    vitC: 13
+    vitE: 13
+    niacin: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 47.4
+    ultraProcessedPct: 31.6
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.873
+    ratios:
+      oligos: 0.601
+      fructose: 0.42
+      polyols: 0.122
+      lactose: 0
+    perServing:
+      fructan_g: 0.03
+      gos_g: 0.096
+      excessFructose_g: 0.063
+      lactose_g: 0
+      sorbitol_g: 0.005
+      mannitol_g: 0.019
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the middle of the oven and heat it to 200°C (400°F). Grease a shallow 2.8-litre baking dish with 1 tablespoon of the oil.
+2. Heat the remaining 2 tablespoons of oil in a large, wide saucepan over medium heat and cook the mushrooms for a few minutes until soft. Take the pan off the heat.
+3. Slice the potatoes very thinly, about 3 mm, using a mandoline, a food processor fitted with a slicing blade or a very sharp knife.
+4. Add the potatoes, oat milk, cream and plenty of black pepper to the mushrooms. Bring to a lively simmer over medium heat, shaking the pan now and then, and simmer for 3 minutes.
+5. Carefully pour everything into the baking dish and ease it into an even layer. Scatter the Gruyère over the top.
+6. Bake for 35 to 45 minutes, until a knife slides easily through the potatoes and the top is golden and bubbling. It may look a little loose at first; let it rest on a rack for at least 15 minutes so it sets, and serve warm or at room temperature.

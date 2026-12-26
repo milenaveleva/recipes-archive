@@ -1,0 +1,174 @@
+---
+title: Russian Dressing
+description: A creamy pink dressing of yogurt and ketchup sharpened with horseradish, Worcestershire and a few drops of hot sauce, for sandwiches, burgers and wedge salads.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/05/horizontal-image-of-Low-FODMAP-Russian-Dressing-in-a-clear-glass-bowl-with-handles-blue-backdrop.jpg
+imageAlt: Russian Dressing
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-russian-dressing/
+  kcalPerServing: 170
+servings: 10
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 226 g Greek yogurt
+    quantity: 226
+    unit: g
+    item: Greek yogurt
+    grams: 226
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g ketchup
+    quantity: 60
+    unit: g
+    item: ketchup
+    grams: 60
+    fdcId: 9000121
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tbsp prepared horseradish, drained
+    quantity: 1.5
+    unit: tbsp
+    item: prepared horseradish
+    note: drained
+    grams: 22.5
+    milliliters: 22.1802
+    fdcId: 173472
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp spring onion greens, very finely chopped
+    quantity: 1
+    unit: tbsp
+    item: spring onion greens
+    note: very finely chopped
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp Worcestershire sauce
+    quantity: 1
+    unit: tsp
+    item: Worcestershire sauce
+    grams: 5.7
+    milliliters: 4.92892
+    fdcId: 171610
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/4 tsp paprika
+    quantity: 0.25
+    unit: tsp
+    item: paprika
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/4 tsp hot sauce, to taste
+    quantity: 0.25
+    unit: tsp
+    item: hot sauce
+    note: to taste
+    grams: 1.6
+    milliliters: 1.23223
+    fdcId: 171186
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 28
+    energyKj: 118
+    protein_g: 2.1
+    fat_g: 1.2
+    satFat_g: 0.5
+    carbs_g: 2.2
+    fiber_g: 0.1
+    sugar_g: 1.6
+    sodium_mg: 70
+    availableCarb_g: 2.1
+  glycemic:
+    gi: 31
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 23
+    nr: 44.6
+    lim: 21.6
+    penalties:
+      satFat: 9.7
+      freeSugar: 1.1
+      sodium: 10.8
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 78
+      - name: "ketchup"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 0.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.702
+    ratios:
+      oligos: 0.151
+      fructose: 0.073
+      polyols: 0.001
+      lactose: 0.589
+    perServing:
+      fructan_g: 0.028
+      gos_g: 0.002
+      excessFructose_g: 0.011
+      lactose_g: 0.589
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Whisk the yogurt, ketchup, horseradish, spring onion greens, Worcestershire sauce and paprika together in a bowl until smooth.
+2. Add hot sauce a few drops at a time, tasting as you go, until it has the heat you like.
+3. Serve straight away or keep in a sealed jar in the fridge for up to a week.

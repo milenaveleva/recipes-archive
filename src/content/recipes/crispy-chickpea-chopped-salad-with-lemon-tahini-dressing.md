@@ -81,7 +81,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 140 g cherry tomatoes, halved
@@ -190,18 +190,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 743
+    energyKcal: 177
+    energyKj: 742
     protein_g: 4.7
     fat_g: 12.1
     satFat_g: 1.6
-    carbs_g: 14.3
+    carbs_g: 14.2
     fiber_g: 3.6
-    sugar_g: 3.3
+    sugar_g: 3.4
     sodium_mg: 55
     availableCarb_g: 10.6
   glycemic:
-    gi: 32
+    gi: 33
     gl: 3
     giBand: low
     glBand: low
@@ -222,8 +222,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 48.3
+    nrf: 42.1
+    nr: 48.2
     lim: 6.1
     penalties:
       satFat: 4.6
@@ -240,11 +240,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 37
     manganese: 37
+    vitK: 35
     folate: 21
     copper: 19
-    vitA: 14
+    vitA: 15
     vitC: 14
     vitE: 11
     thiamin: 11
@@ -254,19 +254,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.54
+    load: 2.932
     ratios:
-      oligos: 2.845
-      fructose: 1.306
+      oligos: 2.172
+      fructose: 1.434
       polyols: 0.085
       lactose: 0
     perServing:
-      fructan_g: 0.485
-      gos_g: 0.228
-      excessFructose_g: 0.196
+      fructan_g: 0.349
+      gos_g: 0.23
+      excessFructose_g: 0.215
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.017

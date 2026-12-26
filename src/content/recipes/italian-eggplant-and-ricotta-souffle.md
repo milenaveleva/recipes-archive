@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 80
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 100 g plant-based cooking cream
@@ -129,16 +129,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1807
-    protein_g: 21
-    fat_g: 30.4
-    satFat_g: 10.7
-    carbs_g: 20.3
+    energyKcal: 427
+    energyKj: 1787
+    protein_g: 20.5
+    fat_g: 29.9
+    satFat_g: 10.2
+    carbs_g: 20.2
     fiber_g: 5.4
-    sugar_g: 6.7
-    sodium_mg: 523
-    availableCarb_g: 14.8
+    sugar_g: 6.6
+    sodium_mg: 419
+    availableCarb_g: 14.7
   glycemic:
     gi: 23
     gl: 3
@@ -148,8 +148,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 29
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -159,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 44
-    lim: 17.8
+    nrf: 27.4
+    nr: 43.8
+    lim: 16.4
     penalties:
-      satFat: 12.4
+      satFat: 11.9
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "ricotta cheese"
@@ -175,50 +175,50 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "parmesan cheese"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 43
-    riboflavin: 39
-    calcium: 34
-    phosphorus: 32
+    selenium: 42
+    riboflavin: 38
+    calcium: 33
     manganese: 32
+    phosphorus: 31
     vitK: 30
-    vitB12: 30
+    vitB12: 29
     vitE: 27
     copper: 27
     pantothenicAcid: 25
     vitA: 23
     choline: 21
-    zinc: 19
     vitB6: 18
-    magnesium: 16
+    zinc: 18
+    magnesium: 15
     folate: 14
-    potassium: 14
+    potassium: 13
     thiamin: 11
-    iron: 11
     niacin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 43.6
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 44
+    ultraProcessedPct: 15.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.566
+    load: 2.562
     ratios:
       oligos: 2.042
       fructose: 0.024
       polyols: 0.825
-      lactose: 0.199
+      lactose: 0.191
     perServing:
       fructan_g: 0.314
       gos_g: 0.112
       excessFructose_g: 0.004
-      lactose_g: 0.199
+      lactose_g: 0.191
       sorbitol_g: 0.165
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 100
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 80 g whole-wheat breadcrumbs
@@ -94,27 +94,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2788
-    protein_g: 41.4
-    fat_g: 40.9
-    satFat_g: 22.8
+    energyKcal: 661
+    energyKj: 2764
+    protein_g: 40.9
+    fat_g: 40.4
+    satFat_g: 22.2
     carbs_g: 37.6
     fiber_g: 11.5
-    sugar_g: 15.9
-    sodium_mg: 1252
-    availableCarb_g: 25.9
+    sugar_g: 15.7
+    sodium_mg: 1122
+    availableCarb_g: 25.8
   glycemic:
-    gi: 27
+    gi: 28
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 44
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -123,35 +123,35 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
+    score: 5
+    band: moderate
+    nrf: 32.3
     nr: 56.9
-    lim: 25.6
+    lim: 24.5
     penalties:
-      satFat: 17.1
+      satFat: 16.8
       freeSugar: 0.3
-      sodium: 8.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "balls mozzarella"
-        pct: 48
+        pct: 49
       - name: "grated Parmesan"
-        pct: 16
+        pct: 15
       - name: "whole-wheat breadcrumbs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 70
-    calcium: 69
+    calcium: 68
     vitK: 65
     riboflavin: 61
     copper: 59
-    vitB12: 57
+    vitB12: 56
     phosphorus: 55
-    vitA: 53
-    zinc: 51
+    vitA: 52
+    zinc: 50
     selenium: 41
     vitB6: 34
     vitE: 31
@@ -164,25 +164,25 @@ nutrition:
     potassium: 25
     iron: 19
   processing:
-    minimallyProcessedPct: 19.8
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 20
+    ultraProcessedPct: 11.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.202
+    load: 4.197
     ratios:
       oligos: 0.532
       fructose: 2.707
       polyols: 1.21
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 0.094
       gos_g: 0.058
       excessFructose_g: 0.406
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0.242
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

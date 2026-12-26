@@ -72,7 +72,7 @@ ingredients:
     item: pitted black olives
     note: roughly chopped
     grams: 18
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: high
     cooking: baked
   - raw: 150 g cherry tomatoes, halved
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
+    energyKcal: 354
     energyKj: 1483
-    protein_g: 15.1
+    protein_g: 15
     fat_g: 16.5
     satFat_g: 2
-    carbs_g: 41.3
+    carbs_g: 41.2
     fiber_g: 9.1
     sugar_g: 7.2
     sodium_mg: 60
-    availableCarb_g: 32.2
+    availableCarb_g: 32.1
   glycemic:
     gi: 35
     gl: 11
@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 41.2
+    nrf: 36.9
+    nr: 40.7
     lim: 3.8
     penalties:
       satFat: 2.8
       freeSugar: 0.3
       sodium: 0.7
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "chickpeas"
         pct: 53
@@ -155,7 +155,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 124
-    copper: 71
+    copper: 70
     folate: 38
     vitK: 35
     thiamin: 33
@@ -203,6 +203,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

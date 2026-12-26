@@ -1,0 +1,367 @@
+---
+title: Summer Rolls
+description: Soft rice paper rolls packed with prawns, rice noodles, lettuce, fresh herbs, quick-pickled carrot and crisp vegetables, served with a peanut hoisin dip and sweet chilli sauce.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/Summer-Rolls-cut-open-copy.jpg
+imageAlt: Summer Rolls
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/summer-rolls/
+  kcalPerServing: 247
+servings: 12
+prepTime: PT20M
+cookTime: PT5M
+totalTime: PT25M
+cuisine: Vietnamese
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 149 g honey
+    group: Sweet Chili Sauce
+    quantity: 149
+    unit: g
+    item: honey
+    grams: 149
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 tbsp water
+    group: Sweet Chili Sauce
+    quantity: 5
+    unit: tbsp
+    item: water
+    grams: 74.1
+    milliliters: 73.934
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tsp sambal oelek
+    group: Sweet Chili Sauce
+    quantity: 2
+    unit: tsp
+    item: sambal oelek
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 94553401
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp rice vinegar
+    group: Sweet Chili Sauce
+    quantity: 1
+    unit: tbsp
+    item: rice vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 ml lime juice
+    group: Sweet Chili Sauce
+    quantity: 5
+    unit: ml
+    item: lime juice
+    grams: 5.1
+    milliliters: 5
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 tbsp rice vinegar
+    group: Pickled Carrots
+    quantity: 5
+    unit: tbsp
+    item: rice vinegar
+    grams: 75
+    milliliters: 73.934
+    fdcId: 81017016
+    matchConfidence: high
+    eatenFraction: 0.2
+    cooking: raw
+  - raw: 4 tbsp water
+    group: Pickled Carrots
+    quantity: 4
+    unit: tbsp
+    item: water
+    grams: 59.3
+    milliliters: 59.1472
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1/8 tsp low-sodium soy sauce
+    group: Pickled Carrots
+    quantity: 0.125
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 0.6
+    milliliters: 0.616115
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/8 tsp toasted sesame oil
+    group: Pickled Carrots
+    quantity: 0.125
+    unit: tsp
+    item: toasted sesame oil
+    grams: 0.6
+    milliliters: 0.616115
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 medium carrots, peeled and cut into 10 cm matchsticks
+    group: Pickled Carrots
+    quantity: 2
+    unit: medium
+    item: carrots
+    note: peeled and cut into 10 cm matchsticks
+    grams: 122
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp low-sodium soy sauce
+    group: Hoisin Dipping Sauce
+    quantity: 4
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tbsp honey
+    group: Hoisin Dipping Sauce
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 28
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp smooth peanut butter
+    group: Hoisin Dipping Sauce
+    quantity: 1
+    unit: tbsp
+    item: smooth peanut butter
+    grams: 16.1
+    milliliters: 14.7868
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp mirin
+    group: Hoisin Dipping Sauce
+    quantity: 1
+    unit: tsp
+    item: mirin
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 81016025
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 g fresh ginger, grated
+    group: Hoisin Dipping Sauce
+    quantity: 1
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 1
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 170 g brown rice vermicelli, dry
+    group: Summer Rolls
+    quantity: 170
+    unit: g
+    item: brown rice vermicelli
+    note: dry
+    grams: 170
+    fdcId: 81001115
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 12 rice paper wrappers (22 cm)
+    group: Summer Rolls
+    quantity: 12
+    item: rice paper wrappers
+    note: 22 cm
+    grams: 110
+    fdcId: 81001169
+    matchConfidence: medium
+    cooking: raw
+  - raw: 18 large cooked prawns, peeled, deveined and halved lengthwise
+    group: Summer Rolls
+    quantity: 18
+    unit: large
+    item: cooked prawns
+    note: peeled, deveined and halved lengthwise
+    grams: 270
+    fdcId: 86001654
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 12 red leaf lettuce leaves
+    group: Summer Rolls
+    quantity: 12
+    item: red leaf lettuce leaves
+    grams: 120
+    fdcId: 168431
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g coriander sprigs, fresh
+    group: Summer Rolls
+    quantity: 15
+    unit: g
+    item: coriander sprigs
+    note: fresh
+    grams: 15
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g mint leaves, fresh
+    group: Summer Rolls
+    quantity: 10
+    unit: g
+    item: mint leaves
+    note: fresh
+    grams: 10
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 cucumber, partly peeled, seeded and cut into 10 cm matchsticks
+    group: Summer Rolls
+    quantity: 0.5
+    item: cucumber
+    note: partly peeled, seeded and cut into 10 cm matchsticks
+    grams: 150
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g red cabbage, thinly sliced
+    group: Summer Rolls
+    quantity: 60
+    unit: g
+    item: red cabbage
+    note: thinly sliced
+    grams: 60
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g spring onion greens (from about 12 spring onions)
+    group: Summer Rolls
+    quantity: 60
+    unit: g
+    item: spring onion greens
+    note: from about 12 spring onions
+    grams: 60
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 168
+    energyKj: 702
+    protein_g: 5.8
+    fat_g: 1.3
+    satFat_g: 0.3
+    carbs_g: 34.8
+    fiber_g: 1.1
+    sugar_g: 13.7
+    sodium_mg: 490
+    availableCarb_g: 33.7
+  glycemic:
+    gi: 55
+    gl: 18
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 7.9
+    nr: 36.1
+    lim: 28.2
+    penalties:
+      satFat: 0.9
+      freeSugar: 14.7
+      sodium: 12.7
+    coverage: 0.83
+    energySources:
+      - name: "brown rice vermicelli"
+        pct: 30
+      - name: "honey"
+        pct: 27
+      - name: "rice paper wrappers"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 26
+    vitA: 16
+    vitB12: 16
+    selenium: 11
+  processing:
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.014
+    ratios:
+      oligos: 0.848
+      fructose: 5.409
+      polyols: 0.181
+      lactose: 0
+    perServing:
+      fructan_g: 0.159
+      gos_g: 0.019
+      excessFructose_g: 0.811
+      lactose_g: 0
+      sorbitol_g: 0.003
+      mannitol_g: 0.033
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+updatedAt: "2026-12-26"
+---
+
+## Method
+
+1. Sweet chilli sauce: stir the honey, water and sambal oelek together in a small pan and boil over medium-high heat until the honey dissolves. Off the heat, whisk in the rice vinegar and lime juice and leave to cool.
+2. Pickled carrots: in a non-reactive bowl, whisk the rice vinegar, water, soy sauce and sesame oil. Add the carrot matchsticks and leave them for 5 to 10 minutes while you prepare everything else.
+3. Hoisin dip: whisk the soy sauce, honey, peanut butter, mirin and ginger together in a small bowl. It can be made a day ahead and chilled.
+4. Bring a large pot of water to the boil, add the vermicelli and cook for about 3 minutes after it returns to the boil, until tender but with a little bite. Drain.
+5. Lay out all the fillings within reach. Dip one rice paper in lukewarm water just until it softens, then lay it flat on a smooth plate. Place three prawn halves a quarter of the way down from the top edge, add a lettuce leaf, then some herbs, drained carrot, cucumber, cabbage, spring onion greens and a small bundle of noodles.
+6. Fold the top of the wrapper over the filling, tuck in both sides and roll it up snugly. Press gently and set it on a platter, seam side down. Repeat with the rest.
+7. Serve as soon as possible with the hoisin dip and the sweet chilli sauce. They hold for about an hour under a light covering of cling film; avoid the fridge, which makes the wrappers tough.
+8. For a vegetarian version, use 340 g firm tofu cut into thin strips, placed directly on the wrapper under the lettuce.

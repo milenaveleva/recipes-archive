@@ -57,7 +57,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 21
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 4 g basil leaves, fresh, chopped
@@ -78,15 +78,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
-    protein_g: 6.7
-    fat_g: 13.5
-    satFat_g: 2.8
+    energyKcal: 198
+    energyKj: 827
+    protein_g: 6.6
+    fat_g: 13.4
+    satFat_g: 2.7
     carbs_g: 16.5
     fiber_g: 4.1
     sugar_g: 7.2
-    sodium_mg: 232
+    sodium_mg: 205
     availableCarb_g: 12.4
   glycemic:
     gi: 14
@@ -103,20 +103,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
+    nrf: 42.7
     nr: 54
-    lim: 12.1
+    lim: 11.3
     penalties:
-      satFat: 7.1
+      satFat: 6.8
       freeSugar: 0
-      sodium: 5.1
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -130,7 +130,7 @@ nutrition:
   micronutrients:
     copper: 33
     manganese: 32
-    magnesium: 21
+    magnesium: 20
     niacin: 16
     pantothenicAcid: 15
     vitB6: 15
@@ -143,7 +143,7 @@ nutrition:
     vitC: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 79.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -151,17 +151,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.198
+    load: 8.197
     ratios:
       oligos: 1.446
       fructose: 1.303
       polyols: 6.167
-      lactose: 0.008
+      lactose: 0.006
     perServing:
       fructan_g: 0.237
       gos_g: 0.101
       excessFructose_g: 0.196
-      lactose_g: 0.008
+      lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 1.233
     method: FODMAP v1 (Varney 2017 cut-offs)

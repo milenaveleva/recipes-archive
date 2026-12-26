@@ -1,0 +1,223 @@
+---
+title: Fruit Crumble Bars
+description: An oat and walnut crumble pressed into a pan, spread with strawberry jam and blueberries and strawberries, then topped with more crumble and baked.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/03/Close-up-of-Vegan-Fruit-Crumble-Bars-by-Flour-Craft-on-white-background.jpg
+imageAlt: Fruit Crumble Bars
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/vegan-low-fodmap-fruit-crumble-bars/
+  kcalPerServing: 479
+servings: 12
+prepTime: PT15M
+cookTime: PT45M
+totalTime: PT1H
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 149 g rolled oats
+    quantity: 149
+    unit: g
+    item: rolled oats
+    grams: 149
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 g brown rice flour
+    quantity: 180
+    unit: g
+    item: brown rice flour
+    grams: 180
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 45 g tapioca starch
+    quantity: 45
+    unit: g
+    item: tapioca starch
+    grams: 45
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g honey
+    quantity: 200
+    unit: g
+    item: honey
+    grams: 200
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/2 tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 57 g walnuts, chopped
+    quantity: 57
+    unit: g
+    item: walnuts
+    note: chopped
+    grams: 57
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 12 tbsp olive oil
+    quantity: 12
+    unit: tbsp
+    item: olive oil
+    grams: 162
+    milliliters: 177.4416
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 216 g strawberry jam
+    quantity: 216
+    unit: g
+    item: strawberry jam
+    grams: 216
+    fdcId: 169641
+    matchConfidence: medium
+    cooking: baked
+  - raw: 125 g blueberries
+    quantity: 125
+    unit: g
+    item: blueberries
+    grams: 125
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+  - raw: 166 g strawberries, sliced
+    quantity: 166
+    unit: g
+    item: strawberries
+    note: sliced
+    grams: 166
+    fdcId: 167762
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 379
+    energyKj: 1586
+    protein_g: 3.7
+    fat_g: 18.1
+    satFat_g: 2.4
+    carbs_g: 53.4
+    fiber_g: 3
+    sugar_g: 24.4
+    sodium_mg: 60
+    availableCarb_g: 50.4
+  glycemic:
+    gi: 61
+    gl: 31
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 1.9
+    nr: 17.6
+    lim: 15.7
+    penalties:
+      satFat: 3.2
+      freeSugar: 11.8
+      sodium: 0.7
+    coverage: 0.96
+    energySources:
+      - name: "olive oil"
+        pct: 31
+      - name: "brown rice flour"
+        pct: 15
+      - name: "rolled oats"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 39
+    vitE: 16
+    copper: 16
+    magnesium: 11
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.439
+    ratios:
+      oligos: 0.388
+      fructose: 6.245
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.062
+      gos_g: 0.055
+      excessFructose_g: 0.937
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 190°C (375°F). Line a 23 cm square tin with foil, oil it, then lay in parchment cut to leave a 2.5 cm overhang on every side so the bars lift out cleanly.
+2. In a large bowl, toss the oats, rice flour, tapioca starch, honey, baking soda, walnuts and cinnamon together. Add the olive oil and work it in with your hands or a wooden spoon until the mix clumps together.
+3. Press two thirds of the crumble firmly and evenly over the base of the tin, right into the corners. Spread the jam on top, keeping 1 cm clear around the edges, and scatter the berries over. Sprinkle on the remaining crumble, letting some fruit peek through.
+4. Bake for 40 to 45 minutes, swapping shelves halfway, until golden and the fruit is bubbling. Cool completely in the tin, then chill for at least 2 hours before lifting out and cutting into 12 bars.
+5. Make a double batch of the crumble and keep it frozen: tossed fruit with a little tapioca starch, sugar and lemon juice, topped with crumble, makes a quick baked crisp.

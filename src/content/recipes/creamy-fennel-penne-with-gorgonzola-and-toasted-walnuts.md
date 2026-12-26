@@ -88,20 +88,20 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2798
-    protein_g: 26.1
-    fat_g: 35.6
-    satFat_g: 10.6
+    energyKcal: 666
+    energyKj: 2788
+    protein_g: 25.9
+    fat_g: 35.4
+    satFat_g: 10.4
     carbs_g: 68.1
     fiber_g: 11.4
-    sugar_g: 5.6
-    sodium_mg: 472
+    sugar_g: 5.5
+    sodium_mg: 420
     availableCarb_g: 56.7
   glycemic:
     gi: 47
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 33.9
-    lim: 11
+    nrf: 23.2
+    nr: 33.8
+    lim: 10.5
     penalties:
-      satFat: 7.9
+      satFat: 7.8
       freeSugar: 0
-      sodium: 3.1
+      sodium: 2.7
     coverage: 0.9
     energySources:
       - name: "whole-wheat penne"
@@ -144,27 +144,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 138
-    selenium: 121
+    selenium: 120
     copper: 78
     vitK: 72
     phosphorus: 42
     niacin: 41
     zinc: 38
     magnesium: 32
-    riboflavin: 27
     calcium: 27
+    riboflavin: 26
     pantothenicAcid: 25
     thiamin: 24
     vitB6: 22
     folate: 22
-    iron: 18
     vitE: 17
+    iron: 17
     vitA: 15
     potassium: 14
-    vitB12: 12
+    vitB12: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 76.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,17 +172,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.802
+    load: 2.8
     ratios:
       oligos: 2.464
       fructose: 0.344
       polyols: 0.317
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 0.459
       gos_g: 0.115
       excessFructose_g: 0.052
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)

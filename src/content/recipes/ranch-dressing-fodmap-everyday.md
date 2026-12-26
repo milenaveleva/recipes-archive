@@ -1,0 +1,216 @@
+---
+title: Ranch Dressing
+description: A creamy, tangy herb dressing of chives, dill, parsley and spring onion greens, shaken together in a jar in a few minutes.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/04/Low-FODMAP-Ranch-Dressing-in-clear-glass-pitcher-green-salad-in-background.jpg
+imageAlt: Ranch Dressing
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-ranch-dressing/
+  kcalPerServing: 235
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 120 ml oat milk, unsweetened
+    quantity: 120
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 123.6
+    milliliters: 120
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 ml lemon juice
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 113 g Greek yogurt
+    quantity: 113
+    unit: g
+    item: Greek yogurt
+    grams: 113
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp chives, fresh, finely chopped
+    quantity: 2
+    unit: tbsp
+    item: chives
+    note: fresh, finely chopped
+    grams: 6
+    milliliters: 29.5736
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp dill, fresh, finely chopped
+    quantity: 1
+    unit: tbsp
+    item: dill
+    note: fresh, finely chopped
+    grams: 0.6
+    milliliters: 14.7868
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp flat-leaf parsley, finely chopped
+    quantity: 1
+    unit: tbsp
+    item: flat-leaf parsley
+    note: finely chopped
+    grams: 3.8
+    milliliters: 14.7868
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp spring onion greens, finely chopped
+    quantity: 1
+    unit: tbsp
+    item: spring onion greens
+    note: finely chopped
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp garlic-infused olive oil
+    quantity: 2
+    unit: tsp
+    item: garlic-infused olive oil
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 tsp Dijon mustard
+    quantity: 0.5
+    unit: tsp
+    item: Dijon mustard
+    grams: 2.5
+    milliliters: 2.46446
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 64
+    energyKj: 268
+    protein_g: 2.9
+    fat_g: 4.1
+    satFat_g: 1.1
+    carbs_g: 4
+    fiber_g: 0.2
+    sugar_g: 2.4
+    sodium_mg: 36
+    availableCarb_g: 3.9
+  glycemic:
+    gi: 44
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 65
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 3
+    band: low
+    nrf: 21.9
+    nr: 32.7
+    lim: 10.9
+    penalties:
+      satFat: 8.2
+      freeSugar: 0.2
+      sodium: 2.4
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 43
+      - name: "garlic-infused olive oil"
+        pct: 31
+      - name: "oat milk"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 19
+  processing:
+    minimallyProcessedPct: 78.7
+    ultraProcessedPct: 21.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.131
+    ratios:
+      oligos: 0.686
+      fructose: 0.103
+      polyols: 0
+      lactose: 0.737
+    perServing:
+      fructan_g: 0.132
+      gos_g: 0.012
+      excessFructose_g: 0.015
+      lactose_g: 0.737
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Pour the oat milk and lemon juice into a 500 ml jar with a lid and leave for 5 minutes to thicken slightly.
+2. Add the yogurt, chives, dill, parsley, spring onion greens, oil and mustard, screw on the lid and shake hard until smooth. Season with pepper.
+3. Use straight away or keep in the fridge for up to 3 days. The fresh herbs carry the flavour, so it is best made in small batches as you need it.
+4. For a thicker, tangier dressing, replace the milk and lemon juice with 114 g plain yogurt and thin it with a little milk if needed.

@@ -1,0 +1,233 @@
+---
+title: Two-Mushroom Miso Soup
+description: A deeply savoury broth of dried shiitake, kombu and torn oyster mushrooms with diced root vegetables, finished with miso and batons of firm tofu.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/03/close-up-of-tofu-mushroom-soup-in-rustic-bowl.jpg
+imageAlt: Two-Mushroom Miso Soup
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-two-mushroom-miso-soup/
+  kcalPerServing: 204
+servings: 4
+prepTime: PT10M
+cookTime: PT40M
+totalTime: PT50M
+cuisine: Japanese
+course: Soup
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 28 g dried shiitake mushrooms
+    quantity: 28
+    unit: g
+    item: dried shiitake mushrooms
+    grams: 28
+    fdcId: 168436
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 medium carrot, peeled and diced
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: peeled and diced
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 medium parsnip, peeled and diced
+    quantity: 1
+    unit: medium
+    item: parsnip
+    note: peeled and diced
+    grams: 84.6
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g celeriac, peeled and diced
+    quantity: 400
+    unit: g
+    item: celeriac
+    note: peeled and diced
+    grams: 400
+    fdcId: 170400
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 130 g oyster mushrooms
+    quantity: 130
+    unit: g
+    item: oyster mushrooms
+    grams: 130
+    fdcId: 168580
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 sheet kombu
+    quantity: 1
+    item: sheet kombu
+    grams: 10
+    fdcId: 82020990
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 3 tsp miso
+    quantity: 3
+    unit: tsp
+    item: miso
+    grams: 18
+    milliliters: 14.78676
+    fdcId: 172442
+    matchConfidence: high
+    cooking: raw
+  - raw: 130 g firm tofu, cut into batons
+    quantity: 130
+    unit: g
+    item: firm tofu
+    note: cut into batons
+    grams: 130
+    fdcId: 172475
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g coriander leaves, fresh, to garnish
+    quantity: 5
+    unit: g
+    item: coriander leaves
+    note: fresh, to garnish
+    grams: 5
+    fdcId: 169997
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce, to serve
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    note: to serve
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 210
+    energyKj: 879
+    protein_g: 10.2
+    fat_g: 10.5
+    satFat_g: 1.5
+    carbs_g: 23.2
+    fiber_g: 5.7
+    sugar_g: 4.7
+    sodium_mg: 409
+    availableCarb_g: 14.6
+  glycemic:
+    gi: 38
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 21
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 54
+    nr: 66.1
+    lim: 12.1
+    penalties:
+      satFat: 3.6
+      freeSugar: 0
+      sodium: 8.5
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 28
+      - name: "firm tofu"
+        pct: 22
+      - name: "celeriac"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 73
+    vitK: 48
+    pantothenicAcid: 34
+    manganese: 33
+    riboflavin: 25
+    niacin: 23
+    calcium: 22
+    vitB6: 20
+    phosphorus: 20
+    selenium: 19
+    zinc: 16
+    thiamin: 15
+    magnesium: 15
+    potassium: 15
+    vitA: 13
+    iron: 13
+    folate: 12
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 72.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.636
+    ratios:
+      oligos: 0.843
+      fructose: 2.467
+      polyols: 6.748
+      lactose: 0
+    perServing:
+      fructan_g: 0.114
+      gos_g: 0.082
+      excessFructose_g: 0.37
+      lactose_g: 0
+      sorbitol_g: 0.257
+      mannitol_g: 2.442
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Cover the dried shiitake with just-boiled water and leave them for 15 minutes to soften.
+2. Peel the carrot, parsnip and celeriac and cut them into small cubes. Warm the oil in a large pot and fry the cubes gently for about 5 minutes. Tear the oyster mushrooms into small pieces, add them to the pot and stir.
+3. Add the shiitake with their soaking water and enough boiling water to bring the total to about 2 litres. Lay the kombu sheet over the top, put the lid on and simmer gently for 30 minutes.
+4. Mix the miso with double its volume of hot water until there are no lumps. Remove the kombu, set the pot off the heat, then stir in the miso and add the tofu batons.
+5. Ladle into bowls and finish with coriander leaves and a splash of soy sauce or a few drops of toasted sesame oil.

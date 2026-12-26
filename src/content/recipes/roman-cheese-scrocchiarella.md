@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 2 sprigs rosemary, fresh
@@ -93,15 +93,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2782
-    protein_g: 32.4
-    fat_g: 27.3
-    satFat_g: 12.8
+    energyKcal: 663
+    energyKj: 2773
+    protein_g: 32.2
+    fat_g: 27.1
+    satFat_g: 12.6
     carbs_g: 72.4
     fiber_g: 11.1
-    sugar_g: 0.5
-    sodium_mg: 701
+    sugar_g: 0.4
+    sodium_mg: 649
     availableCarb_g: 61.2
   glycemic:
     gi: 69
@@ -124,13 +124,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 36.6
-    lim: 14.2
+    nrf: 22.7
+    nr: 36.5
+    lim: 13.8
     penalties:
-      satFat: 9.7
+      satFat: 9.5
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -146,21 +146,21 @@ nutrition:
     selenium: 53
     thiamin: 51
     copper: 51
-    phosphorus: 46
     zinc: 46
-    calcium: 38
+    phosphorus: 45
+    calcium: 37
     magnesium: 37
     niacin: 36
-    riboflavin: 33
-    vitB12: 23
-    iron: 23
+    riboflavin: 32
+    vitB12: 22
+    iron: 22
     folate: 20
     vitA: 19
     vitB6: 19
-    pantothenicAcid: 17
+    pantothenicAcid: 16
     vitE: 13
   processing:
-    minimallyProcessedPct: 65.6
+    minimallyProcessedPct: 65.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -168,17 +168,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.784
+    load: 4.782
     ratios:
       oligos: 4.777
       fructose: 0
       polyols: 0
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 1.076
       gos_g: 0.357
       excessFructose_g: 0
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

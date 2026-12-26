@@ -81,7 +81,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 25
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 320 g brown rice, dry
@@ -129,23 +129,23 @@ ingredients:
     item: hot sauce
     grams: 15
     milliliters: 14.7868
-    fdcId: 88454512
+    fdcId: 174527
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2401
-    protein_g: 27.6
+    energyKcal: 571
+    energyKj: 2390
+    protein_g: 27.5
     fat_g: 21
     satFat_g: 3.1
-    carbs_g: 74.7
-    fiber_g: 10.8
-    sugar_g: 5.1
-    sodium_mg: 453
-    availableCarb_g: 63.9
+    carbs_g: 74.3
+    fiber_g: 10.6
+    sugar_g: 5.2
+    sodium_mg: 366
+    availableCarb_g: 63.6
   glycemic:
-    gi: 65
+    gi: 66
     gl: 42
     giBand: medium
     glBand: high
@@ -157,7 +157,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -166,14 +166,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.4
-    nr: 64.6
-    lim: 6.1
+    nrf: 59.4
+    nr: 64.8
+    lim: 5.5
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 3.4
-    coverage: 0.99
+      sodium: 2.8
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 51
@@ -185,25 +185,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 155
-    vitC: 104
+    vitC: 107
     copper: 71
     selenium: 54
     calcium: 50
     thiamin: 48
-    magnesium: 44
+    magnesium: 43
     niacin: 40
     phosphorus: 36
     zinc: 33
-    vitB6: 30
-    iron: 28
-    vitE: 25
-    vitK: 23
+    vitB6: 31
+    iron: 27
+    vitE: 24
+    vitK: 20
     potassium: 18
     riboflavin: 17
-    pantothenicAcid: 16
+    pantothenicAcid: 17
     folate: 15
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,16 +211,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.81
+    load: 6.564
     ratios:
-      oligos: 4.484
-      fructose: 2.962
+      oligos: 3.691
+      fructose: 3.113
       polyols: 1.606
       lactose: 0
     perServing:
-      fructan_g: 0.622
-      gos_g: 0.362
-      excessFructose_g: 0.444
+      fructan_g: 0.461
+      gos_g: 0.364
+      excessFructose_g: 0.467
       lactose_g: 0
       sorbitol_g: 0.321
       mannitol_g: 0
@@ -230,10 +230,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -41,19 +41,19 @@ ingredients:
     note: finely chopped
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 513
-    energyKj: 2145
+    energyKcal: 512
+    energyKj: 2144
     protein_g: 22
-    fat_g: 27.9
-    satFat_g: 15.2
-    carbs_g: 43.7
-    fiber_g: 9
-    sugar_g: 2.6
+    fat_g: 28
+    satFat_g: 15.3
+    carbs_g: 43.6
+    fiber_g: 8.9
+    sugar_g: 2.7
     sodium_mg: 932
     availableCarb_g: 34.7
   glycemic:
@@ -71,14 +71,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 38.8
+    nrf: 15.3
+    nr: 38.7
     lim: 23.4
     penalties:
       satFat: 14.9
@@ -102,31 +102,31 @@ nutrition:
     zinc: 35
     copper: 29
     niacin: 28
-    vitA: 22
+    vitA: 23
     magnesium: 22
-    vitB6: 18
-    vitK: 15
+    vitB6: 19
     vitB12: 14
     iron: 14
+    vitK: 12
   processing:
-    minimallyProcessedPct: 0.4
+    minimallyProcessedPct: 0.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.076
+    load: 2.392
     ratios:
-      oligos: 3.018
-      fructose: 0.047
+      oligos: 2.262
+      fructose: 0.192
       polyols: 0
       lactose: 0.069
     perServing:
-      fructan_g: 0.557
-      gos_g: 0.2
-      excessFructose_g: 0.007
+      fructan_g: 0.404
+      gos_g: 0.202
+      excessFructose_g: 0.029
       lactose_g: 0.069
       sorbitol_g: 0
       mannitol_g: 0

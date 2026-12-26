@@ -1,0 +1,227 @@
+---
+title: Tangy Potato and Egg Salad with Olives and Pickles
+description: Waxy new potatoes tossed warm with vinegar, then folded with chopped egg, cornichons, Kalamata olives, celery and parsley in a creamy mustard dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/06/Low-FODMAP-Tangy-Potato-Egg-Salad-with-Olives-Pickles-on-a-grey-oval-platter-against-a-blue-backdrop.jpg
+imageAlt: Tangy Potato and Egg Salad with Olives and Pickles
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-tangy-potato-egg-salad-with-olives-pickles/
+  kcalPerServing: 255
+servings: 6
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 680 g small waxy potatoes, scrubbed
+    quantity: 680
+    unit: g
+    item: small waxy potatoes
+    note: scrubbed
+    grams: 680
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp white wine vinegar, divided
+    quantity: 2
+    unit: tbsp
+    item: white wine vinegar
+    note: divided
+    grams: 29.8
+    milliliters: 29.5736
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 eggs, hard-boiled, peeled and chopped
+    quantity: 3
+    item: eggs
+    note: hard-boiled, peeled and chopped
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 8 cornichons, thickly sliced
+    quantity: 8
+    item: cornichons
+    note: thickly sliced
+    grams: 40
+    fdcId: 94207008
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 pitted Kalamata olives, thickly sliced
+    quantity: 8
+    item: pitted Kalamata olives
+    note: thickly sliced
+    grams: 32
+    fdcId: 82013033
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 celery stalk, diced
+    quantity: 1
+    item: celery stalk
+    note: diced
+    grams: 40
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+  - raw: 113 g Greek yogurt
+    quantity: 113
+    unit: g
+    item: Greek yogurt
+    grams: 113
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 g plant-based sour cream
+    quantity: 80
+    unit: g
+    item: plant-based sour cream
+    grams: 80
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 tsp Dijon mustard
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g flat-leaf parsley leaves, fresh
+    quantity: 10
+    unit: g
+    item: flat-leaf parsley leaves
+    note: fresh
+    grams: 10
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 162
+    energyKj: 678
+    protein_g: 8
+    fat_g: 4.6
+    satFat_g: 1.4
+    carbs_g: 22.2
+    fiber_g: 3
+    sugar_g: 2.4
+    sodium_mg: 188
+    availableCarb_g: 19.2
+  glycemic:
+    gi: 73
+    gl: 14
+    giBand: high
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 7
+    band: high
+    nrf: 47.6
+    nr: 57
+    lim: 9.5
+    penalties:
+      satFat: 4.4
+      freeSugar: 0
+      sodium: 5.1
+    coverage: 0.97
+    energySources:
+      - name: "small waxy potatoes"
+        pct: 54
+      - name: "eggs"
+        pct: 22
+      - name: "Greek yogurt"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 28
+    vitC: 23
+    vitB6: 23
+    selenium: 19
+    copper: 18
+    riboflavin: 15
+    vitB12: 14
+    choline: 14
+    pantothenicAcid: 13
+    phosphorus: 12
+    potassium: 12
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 90.4
+    ultraProcessedPct: 3.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.75
+    ratios:
+      oligos: 0.137
+      fructose: 0
+      polyols: 0.334
+      lactose: 0.515
+    perServing:
+      fructan_g: 0.004
+      gos_g: 0.036
+      excessFructose_g: 0
+      lactose_g: 0.515
+      sorbitol_g: 0
+      mannitol_g: 0.067
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Boil the potatoes in a large pan of water for about 25 minutes, until a knife just goes through. Drain and let them steam off for a few minutes.
+2. Halve the potatoes into a large bowl and toss them with 1 tbsp of the vinegar. Leave until only faintly warm, then fold in the cornichons, olives and celery.
+3. In a small bowl whisk the yogurt, sour cream, Dijon mustard and the remaining vinegar, and season generously with pepper.
+4. Pour the dressing over the potatoes and fold through, followed by the chopped eggs and the parsley. Serve just warm or chilled.
+5. It keeps for a day in a covered container in the fridge.
+6. Any waxy potato holds its shape here: Yukon Gold, small yellow-fleshed or red-skinned potatoes all work.

@@ -1,0 +1,233 @@
+---
+title: Pantry Pasta with Tuna, Lemon and Olives
+description: Fusilli tossed in a quick skillet sauce of tuna, Kalamata olives, anchovies, capers and lemon, loosened with starchy pasta water and finished with parsley.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/09/Low-FODMAP-Pantry-Pasta-with-Tuna-Lemon-Olives-on-a-gray-platter-with-serving-spoons.jpg
+imageAlt: Pantry Pasta with Tuna, Lemon and Olives
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-pantry-pasta-with-tuna-lemon-olives/
+  kcalPerServing: 444
+servings: 4
+prepTime: PT5M
+cookTime: PT8M
+totalTime: PT13M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 320 g whole-wheat fusilli, dry
+    quantity: 320
+    unit: g
+    item: whole-wheat fusilli
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 16 g spring onion greens, finely chopped
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: finely chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 225 g canned light tuna in water, drained
+    quantity: 225
+    unit: g
+    item: canned light tuna in water
+    note: drained
+    grams: 225
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: fried
+  - raw: 10 Kalamata olives, pitted and halved
+    quantity: 10
+    item: Kalamata olives
+    note: pitted and halved
+    grams: 40
+    fdcId: 82013033
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 anchovy fillets, chopped
+    quantity: 2
+    item: anchovy fillets
+    note: chopped
+    grams: 8
+    fdcId: 174183
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp capers, drained
+    quantity: 1
+    unit: tbsp
+    item: capers
+    note: drained
+    grams: 8.6
+    milliliters: 14.7868
+    fdcId: 172238
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp lemon zest, finely grated
+    quantity: 1
+    unit: tbsp
+    item: lemon zest
+    note: finely grated
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 g flat-leaf parsley, fresh, finely chopped
+    quantity: 8
+    unit: g
+    item: flat-leaf parsley
+    note: fresh, finely chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 413
+    energyKj: 1726
+    protein_g: 22.9
+    fat_g: 11.3
+    satFat_g: 1.7
+    carbs_g: 60.3
+    fiber_g: 8.1
+    sugar_g: 2.7
+    sodium_mg: 377
+    availableCarb_g: 52.2
+  glycemic:
+    gi: 50
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 4
+    band: low
+    nrf: 30.7
+    nr: 36.7
+    lim: 6
+    penalties:
+      satFat: 2
+      freeSugar: 0
+      sodium: 4
+    coverage: 0.97
+    energySources:
+      - name: "whole-wheat fusilli"
+        pct: 68
+      - name: "garlic-infused olive oil"
+        pct: 14
+      - name: "canned light tuna in water"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 188
+    manganese: 106
+    niacin: 67
+    vitB12: 60
+    copper: 47
+    vitK: 39
+    phosphorus: 26
+    zinc: 26
+    magnesium: 25
+    vitB6: 22
+    thiamin: 20
+    iron: 19
+    riboflavin: 15
+    pantothenicAcid: 15
+    vitE: 13
+    folate: 12
+  processing:
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.324
+    ratios:
+      oligos: 1.075
+      fructose: 0.497
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.238
+      gos_g: 0.033
+      excessFructose_g: 0.075
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Bring a large pan of water to the boil and cook the fusilli until al dente.
+2. While it cooks, warm the garlic-infused oil in a large frying pan over medium heat. Add the spring onion greens and cook for a minute or two until soft, then add the tuna, olives, anchovies, capers, lemon juice and zest and stir for about a minute until well mixed.
+3. Before draining the pasta, scoop out about 240 ml of its cooking water and keep it to one side; it is what brings the sauce together.
+4. Turn the heat under the frying pan to low and add the drained pasta. Toss with tongs, splashing in the reserved water a little at a time until everything is glossy and coated. Grind over plenty of black pepper, toss through the parsley and serve.

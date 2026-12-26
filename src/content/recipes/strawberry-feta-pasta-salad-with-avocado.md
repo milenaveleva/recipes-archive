@@ -1,0 +1,280 @@
+---
+title: Strawberry Feta Pasta Salad with Avocado
+description: Chilled fusilli tossed with sliced strawberries, romaine, avocado, feta and toasted almonds in a creamy honey poppy-seed yogurt dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2024/04/strawberry-feta-pasta-salad-in-white-bowl-horizontal-image.jpg
+imageAlt: Strawberry Feta Pasta Salad with Avocado
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-strawberry-feta-pasta-salad-with-avocado/
+  kcalPerServing: 429
+servings: 8
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 142 g plain Greek yogurt
+    group: Dressing
+    quantity: 142
+    unit: g
+    item: plain Greek yogurt
+    grams: 142
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml apple cider vinegar
+    group: Dressing
+    quantity: 60
+    unit: ml
+    item: apple cider vinegar
+    grams: 60.9
+    milliliters: 60
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tbsp extra virgin olive oil
+    group: Dressing
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml honey
+    group: Dressing
+    quantity: 60
+    unit: ml
+    item: honey
+    grams: 86
+    milliliters: 60
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp poppy seeds
+    group: Dressing
+    quantity: 2
+    unit: tsp
+    item: poppy seeds
+    grams: 5.6
+    milliliters: 9.85784
+    fdcId: 171330
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp Dijon mustard
+    group: Dressing
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    group: Dressing
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 640 g whole-wheat fusilli
+    group: Pasta Salad
+    quantity: 640
+    unit: g
+    item: whole-wheat fusilli
+    grams: 640
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 455 g strawberries, hulled and sliced
+    group: Pasta Salad
+    quantity: 455
+    unit: g
+    item: strawberries
+    note: hulled and sliced
+    grams: 455
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 188 g romaine lettuce, shredded
+    group: Pasta Salad
+    quantity: 188
+    unit: g
+    item: romaine lettuce
+    note: shredded
+    grams: 188
+    fdcId: 169247
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 g avocado, peeled, pitted and diced
+    group: Pasta Salad
+    quantity: 300
+    unit: g
+    item: avocado
+    note: peeled, pitted and diced
+    grams: 300
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 113 g feta, crumbled
+    group: Pasta Salad
+    quantity: 113
+    unit: g
+    item: feta
+    note: crumbled
+    grams: 113
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 46 g sliced almonds, lightly toasted
+    group: Pasta Salad
+    quantity: 46
+    unit: g
+    item: sliced almonds
+    note: lightly toasted
+    grams: 46
+    fdcId: 170567
+    matchConfidence: medium
+    cooking: raw
+  - raw: 16 g spring onion greens, chopped
+    group: Pasta Salad
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 552
+    energyKj: 2308
+    protein_g: 17.9
+    fat_g: 22.4
+    satFat_g: 5.1
+    carbs_g: 77.5
+    fiber_g: 11.6
+    sugar_g: 15.4
+    sodium_mg: 288
+    availableCarb_g: 65.8
+  glycemic:
+    gi: 50
+    gl: 33
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 4
+    band: low
+    nrf: 31.8
+    nr: 41.9
+    lim: 10.1
+    penalties:
+      satFat: 4.6
+      freeSugar: 3.2
+      sodium: 2.3
+    coverage: 1
+    energySources:
+      - name: "whole-wheat fusilli"
+        pct: 51
+      - name: "extra virgin olive oil"
+        pct: 11
+      - name: "avocado"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 127
+    selenium: 122
+    copper: 62
+    vitC: 42
+    niacin: 37
+    vitK: 35
+    riboflavin: 34
+    zinc: 32
+    folate: 31
+    magnesium: 31
+    pantothenicAcid: 30
+    phosphorus: 30
+    thiamin: 26
+    vitE: 25
+    vitB6: 24
+    iron: 18
+    vitB12: 15
+    vitA: 14
+    calcium: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.306
+    ratios:
+      oligos: 1.035
+      fructose: 6.554
+      polyols: 0.002
+      lactose: 0.467
+    perServing:
+      fructan_g: 0.225
+      gos_g: 0.054
+      excessFructose_g: 0.983
+      lactose_g: 0.467
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. For the dressing, whisk the yogurt, vinegar, olive oil, honey, poppy seeds and mustard together in a small bowl, or shake them in a lidded jar. Add pepper to taste.
+2. Boil the pasta until al dente, drain and rinse under cold water to stop the cooking. Shake off as much water as you can, tip it into a large bowl and let it cool to room temperature.
+3. Add the strawberries, lettuce, avocado, feta, almonds and spring onion greens, pour the dressing over and fold gently until everything is coated.
+4. Serve straight away, or cover and hold at room temperature for up to 2 hours. Leftovers keep in the fridge for 3 days; let them come back to room temperature before serving.

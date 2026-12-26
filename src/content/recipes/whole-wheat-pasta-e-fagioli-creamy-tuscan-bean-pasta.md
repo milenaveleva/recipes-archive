@@ -126,21 +126,21 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2355
-    protein_g: 24.4
-    fat_g: 16.5
-    satFat_g: 4.1
-    carbs_g: 87.6
+    energyKcal: 560
+    energyKj: 2343
+    protein_g: 24.2
+    fat_g: 16.2
+    satFat_g: 3.8
+    carbs_g: 87.5
     fiber_g: 14.1
-    sugar_g: 7.3
-    sodium_mg: 722
-    availableCarb_g: 73.4
+    sugar_g: 7.2
+    sodium_mg: 657
+    availableCarb_g: 73.3
   glycemic:
     gi: 44
     gl: 32
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 41.4
-    lim: 9.4
+    nrf: 32.7
+    nr: 41.3
+    lim: 8.7
     penalties:
-      satFat: 3.6
+      satFat: 3.4
       freeSugar: 0.2
-      sodium: 5.6
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "whole-wheat short pasta"
@@ -182,17 +182,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 136
-    selenium: 128
+    selenium: 127
     copper: 73
-    zinc: 37
+    zinc: 36
     magnesium: 35
     phosphorus: 35
     niacin: 33
     thiamin: 31
     folate: 27
     iron: 25
-    riboflavin: 22
     vitB6: 22
+    riboflavin: 21
     pantothenicAcid: 20
     vitA: 19
     calcium: 19
@@ -200,7 +200,7 @@ nutrition:
     potassium: 15
     vitK: 14
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,17 +208,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.686
+    load: 11.683
     ratios:
       oligos: 11.149
       fructose: 0.406
       polyols: 0.65
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 2.073
       gos_g: 0.474
       excessFructose_g: 0.061
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0.13
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 15
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: zest of ½ lemon
@@ -64,15 +64,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1808
-    protein_g: 14.2
-    fat_g: 11.5
-    satFat_g: 6.5
+    energyKcal: 431
+    energyKj: 1803
+    protein_g: 14.1
+    fat_g: 11.4
+    satFat_g: 6.3
     carbs_g: 69.8
     fiber_g: 8.9
     sugar_g: 1.6
-    sodium_mg: 178
+    sodium_mg: 152
     availableCarb_g: 60.9
   glycemic:
     gi: 54
@@ -94,15 +94,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
+    score: 3
+    band: low
+    nrf: 20.5
     nr: 29.4
-    lim: 9.3
+    lim: 8.9
     penalties:
-      satFat: 7.5
+      satFat: 7.4
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-grain corn spaghetti"
@@ -117,10 +117,10 @@ nutrition:
     phosphorus: 27
     riboflavin: 25
     magnesium: 24
-    selenium: 23
+    selenium: 22
     vitB12: 19
-    zinc: 19
     calcium: 18
+    zinc: 18
     copper: 18
     manganese: 17
     pantothenicAcid: 14
@@ -128,7 +128,7 @@ nutrition:
     vitB6: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -136,17 +136,17 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.239
+    load: 0.237
     ratios:
       oligos: 0.014
       fructose: 0
       polyols: 0
-      lactose: 0.233
+      lactose: 0.231
     perServing:
       fructan_g: 0.002
       gos_g: 0.001
       excessFructose_g: 0
-      lactose_g: 0.233
+      lactose_g: 0.231
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

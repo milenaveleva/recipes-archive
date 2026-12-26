@@ -72,7 +72,7 @@ ingredients:
     item: grated Parmesan
     grams: 10
     milliliters: 29.5736
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 15 g parsley, fresh
@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2129
-    protein_g: 29.5
+    energyKcal: 508
+    energyKj: 2126
+    protein_g: 29.4
     fat_g: 17.3
-    satFat_g: 3.1
+    satFat_g: 3
     carbs_g: 64.3
     fiber_g: 7.7
     sugar_g: 6.2
-    sodium_mg: 230
-    availableCarb_g: 56.6
+    sodium_mg: 217
+    availableCarb_g: 56.5
   glycemic:
     gi: 47
     gl: 26
@@ -118,13 +118,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
+    nrf: 36.7
     nr: 42.9
-    lim: 6.4
+    lim: 6.3
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 1.5
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -152,10 +152,10 @@ nutrition:
     calcium: 15
     pantothenicAcid: 14
     riboflavin: 12
-    folate: 12
+    folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,12 +168,12 @@ nutrition:
       oligos: 4.148
       fructose: 0.429
       polyols: 0.01
-      lactose: 0.004
+      lactose: 0.003
     perServing:
       fructan_g: 0.844
       gos_g: 0.041
       excessFructose_g: 0.064
-      lactose_g: 0.004
+      lactose_g: 0.003
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -91,7 +91,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -138,15 +138,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2585
-    protein_g: 26.5
-    fat_g: 20.4
-    satFat_g: 8.7
+    energyKcal: 615
+    energyKj: 2573
+    protein_g: 26.3
+    fat_g: 20.1
+    satFat_g: 8.4
     carbs_g: 88.4
     fiber_g: 11.8
-    sugar_g: 6.8
-    sodium_mg: 399
+    sugar_g: 6.7
+    sodium_mg: 334
     availableCarb_g: 76.5
   glycemic:
     gi: 56
@@ -157,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 43
-    lim: 9.9
+    nrf: 33.7
+    nr: 42.9
+    lim: 9.3
     penalties:
-      satFat: 7
+      satFat: 6.8
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -191,25 +191,25 @@ nutrition:
     selenium: 125
     manganese: 120
     copper: 63
-    phosphorus: 42
     vitB6: 41
+    phosphorus: 41
     niacin: 40
     zinc: 39
-    vitB12: 34
+    vitB12: 33
     magnesium: 33
     vitA: 31
     riboflavin: 31
     thiamin: 29
-    calcium: 27
     vitC: 26
-    pantothenicAcid: 24
+    calcium: 26
+    pantothenicAcid: 23
     iron: 21
     folate: 18
     potassium: 18
     vitE: 14
     vitK: 13
   processing:
-    minimallyProcessedPct: 74.7
+    minimallyProcessedPct: 75
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,17 +217,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.433
+    load: 7.431
     ratios:
       oligos: 6.868
       fructose: 0.411
       polyols: 0.7
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 1.34
       gos_g: 0.089
       excessFructose_g: 0.062
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0.14
     method: FODMAP v1 (Varney 2017 cut-offs)

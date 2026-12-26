@@ -43,7 +43,7 @@ ingredients:
     note: chopped
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp capers, drained
@@ -117,15 +117,15 @@ nutrition:
     fiber_g: 1
     sugar_g: 0.8
     sodium_mg: 239
-    availableCarb_g: 5.1
+    availableCarb_g: 5
   glycemic:
-    gi: 46
+    gi: 47
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 1
@@ -180,19 +180,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.711
+    load: 0.483
     ratios:
-      oligos: 0.691
-      fructose: 0.039
+      oligos: 0.439
+      fructose: 0.088
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.131
-      gos_g: 0.026
-      excessFructose_g: 0.006
+      fructan_g: 0.08
+      gos_g: 0.027
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

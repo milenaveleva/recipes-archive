@@ -94,9 +94,8 @@ ingredients:
     item: sumac
     grams: 3
     milliliters: 4.92892
-    fdcId: 9000115
-    matchConfidence: medium
     cooking: raw
+    excludeFromNutrition: true
   - raw: 60 ml lemon juice
     group: For the lemon vinaigrette
     quantity: 60
@@ -207,15 +206,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1348
-    protein_g: 11.2
-    fat_g: 20.9
+    energyKcal: 319
+    energyKj: 1333
+    protein_g: 11.1
+    fat_g: 20.6
     satFat_g: 2.8
-    carbs_g: 27.8
-    fiber_g: 9.8
+    carbs_g: 27.7
+    fiber_g: 9.7
     sugar_g: 7.5
-    sodium_mg: 98
+    sodium_mg: 83
     availableCarb_g: 18
   glycemic:
     gi: 39
@@ -239,19 +238,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.7
-    nr: 91.5
-    lim: 6.8
+    nrf: 84.8
+    nr: 91.4
+    lim: 6.6
     penalties:
-      satFat: 4.4
-      freeSugar: 1.1
-      sodium: 1.3
+      satFat: 4.3
+      freeSugar: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
         pct: 37
       - name: "chickpeas"
-        pct: 25
+        pct: 26
       - name: "kale"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -269,7 +268,7 @@ nutrition:
     magnesium: 21
     calcium: 20
     vitB6: 19
-    iron: 19
+    iron: 17
     phosphorus: 17
     potassium: 16
     pantothenicAcid: 15
@@ -284,15 +283,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.744
+    load: 13.718
     ratios:
-      oligos: 13.117
+      oligos: 13.091
       fructose: 0.784
       polyols: 0.469
       lactose: 0.002
     perServing:
-      fructan_g: 2.403
-      gos_g: 0.429
+      fructan_g: 2.399
+      gos_g: 0.424
       excessFructose_g: 0.118
       lactose_g: 0.002
       sorbitol_g: 0.094

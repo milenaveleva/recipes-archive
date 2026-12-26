@@ -93,7 +93,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 1 clove garlic
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2576
-    protein_g: 12.2
-    fat_g: 46.9
-    satFat_g: 7.4
-    carbs_g: 46.6
+    energyKcal: 613
+    energyKj: 2566
+    protein_g: 12
+    fat_g: 46.7
+    satFat_g: 7.1
+    carbs_g: 46.5
     fiber_g: 10.3
-    sugar_g: 22.3
-    sodium_mg: 361
-    availableCarb_g: 36.3
+    sugar_g: 22.2
+    sodium_mg: 309
+    availableCarb_g: 36.2
   glycemic:
     gi: 25
     gl: 9
@@ -141,20 +141,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 45
-    lim: 8.5
+    nrf: 36.9
+    nr: 44.9
+    lim: 8
     penalties:
-      satFat: 6
+      satFat: 5.8
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -173,37 +173,37 @@ nutrition:
     niacin: 40
     pantothenicAcid: 39
     vitB6: 38
-    magnesium: 33
+    magnesium: 32
     potassium: 27
     thiamin: 26
     vitK: 23
-    riboflavin: 23
     phosphorus: 23
     zinc: 23
-    calcium: 21
+    riboflavin: 22
     iron: 21
+    calcium: 20
     folate: 18
     vitA: 11
   processing:
-    minimallyProcessedPct: 51.8
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 52
+    ultraProcessedPct: 12.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.836
+    load: 26.834
     ratios:
       oligos: 5.119
       fructose: 4.374
       polyols: 19.895
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 0.796
       gos_g: 0.259
       excessFructose_g: 0.656
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 3.979
     method: FODMAP v1 (Varney 2017 cut-offs)

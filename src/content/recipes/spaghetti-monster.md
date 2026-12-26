@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: sliced cheese
     grams: 100
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 520 g bell peppers (mixed colours)
@@ -176,16 +176,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2724
-    protein_g: 32.9
-    fat_g: 21.8
-    satFat_g: 9.9
-    carbs_g: 91.6
+    energyKcal: 645
+    energyKj: 2700
+    protein_g: 32.4
+    fat_g: 21.2
+    satFat_g: 9.3
+    carbs_g: 91.5
     fiber_g: 14.7
-    sugar_g: 20.9
-    sodium_mg: 1101
-    availableCarb_g: 76.9
+    sugar_g: 20.7
+    sodium_mg: 971
+    availableCarb_g: 76.8
   glycemic:
     gi: 41
     gl: 32
@@ -201,26 +201,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 8
     band: high
-    nrf: 76.1
-    nr: 91.3
-    lim: 15.2
+    nrf: 77.6
+    nr: 91.6
+    lim: 14
     penalties:
-      satFat: 7.6
+      satFat: 7.2
       freeSugar: 0.3
-      sodium: 7.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 44
       - name: "sliced cheese"
-        pct: 16
+        pct: 15
       - name: "mozzarella"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -234,20 +234,20 @@ nutrition:
     vitB6: 61
     niacin: 58
     vitE: 51
-    phosphorus: 51
     riboflavin: 50
-    zinc: 47
-    calcium: 44
+    phosphorus: 50
+    zinc: 46
     iron: 44
     magnesium: 44
+    calcium: 43
     thiamin: 41
-    pantothenicAcid: 34
+    pantothenicAcid: 33
     folate: 33
-    vitA: 31
+    vitA: 30
     potassium: 30
-    vitB12: 27
+    vitB12: 25
   processing:
-    minimallyProcessedPct: 54.8
+    minimallyProcessedPct: 55.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -255,17 +255,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.577
+    load: 7.572
     ratios:
       oligos: 4.502
       fructose: 5.081
       polyols: 0.227
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 0.898
       gos_g: 0.058
       excessFructose_g: 0.762
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

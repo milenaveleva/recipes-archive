@@ -1,0 +1,193 @@
+---
+title: Trout Roe on Tiny Potatoes with Lemon Zest
+description: Thyme-roasted fingerling potatoes, halved and topped with lemony sour cream, glistening trout roe and a scatter of spring onion greens.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/11/Trout-Roe-on-Tiny-Potatoes-with-Lemon-Zest-Sea-Salt-e1573496882417.jpg
+imageAlt: Trout Roe on Tiny Potatoes with Lemon Zest
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/trout-roe-on-tiny-potatoes-with-lemon-zest-sea-salt/
+  kcalPerServing: 224
+servings: 6
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: American
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 910 g fingerling potatoes
+    quantity: 910
+    unit: g
+    item: fingerling potatoes
+    grams: 910
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 tbsp extra virgin olive oil, divided
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    note: divided
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp thyme leaves, fresh
+    quantity: 2
+    unit: tsp
+    item: thyme leaves
+    note: fresh
+    grams: 1.6
+    milliliters: 9.85784
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 g plant-based sour cream
+    quantity: 180
+    unit: g
+    item: plant-based sour cream
+    grams: 180
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 lemon, zested and juiced
+    quantity: 1
+    item: lemon
+    note: zested and juiced
+    grams: 60
+    fdcId: 86000021
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 115 g trout roe
+    quantity: 115
+    unit: g
+    item: trout roe
+    grams: 115
+    fdcId: 81010140
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 spring onions, green parts only, minced
+    quantity: 2
+    item: spring onions
+    note: green parts only, minced
+    grams: 16
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 302
+    energyKj: 1263
+    protein_g: 10.6
+    fat_g: 17.3
+    satFat_g: 2.5
+    carbs_g: 27.9
+    fiber_g: 3.5
+    sugar_g: 1.7
+    sodium_mg: 195
+    availableCarb_g: 24.4
+  glycemic:
+    gi: 74
+    gl: 18
+    giBand: high
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.3
+    nr: 48.3
+    lim: 7
+    penalties:
+      satFat: 4.1
+      freeSugar: 0.1
+      sodium: 2.8
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 40
+      - name: "fingerling potatoes"
+        pct: 39
+      - name: "trout roe"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 35
+    vitE: 26
+    vitB6: 26
+    copper: 22
+    potassium: 16
+    vitK: 15
+    magnesium: 14
+    manganese: 13
+    iron: 11
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.99
+    ratios:
+      oligos: 0.952
+      fructose: 0.021
+      polyols: 0
+      lactose: 0.054
+    perServing:
+      fructan_g: 0.137
+      gos_g: 0.082
+      excessFructose_g: 0.003
+      lactose_g: 0.054
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F).
+2. Toss the potatoes in a large bowl with 4 tablespoons of the olive oil and the thyme, spread them on a baking sheet and roast for 25 to 30 minutes, until a knife slides easily into the middle. Let them cool.
+3. Whisk the sour cream with 1 tablespoon of warm water until smooth. In a second small bowl, whisk the remaining 2 tablespoons of oil with the lemon zest and juice, then stir half of this lemon oil into the sour cream and keep the rest.
+4. Halve the potatoes lengthwise and trim a thin sliver off each rounded side so the halves sit steady. Arrange them cut side up on a platter, top each with a little sour cream and a spoonful of roe, drizzle with the reserved lemon oil and finish with the spring onion greens.

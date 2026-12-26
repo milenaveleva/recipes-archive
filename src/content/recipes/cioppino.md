@@ -40,7 +40,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 64
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 1 green bell pepper, cored and diced
@@ -187,16 +187,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1404
-    protein_g: 35.2
+    energyKcal: 335
+    energyKj: 1403
+    protein_g: 35.1
     fat_g: 9.7
     satFat_g: 1.7
-    carbs_g: 27.7
-    fiber_g: 3.6
-    sugar_g: 8
+    carbs_g: 27.5
+    fiber_g: 3.5
+    sugar_g: 8.2
     sodium_mg: 704
-    availableCarb_g: 24.1
+    availableCarb_g: 24
   glycemic:
     gi: 30
     gl: 7
@@ -212,15 +212,15 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 58.1
-    nr: 71.5
+    nrf: 58
+    nr: 71.4
     lim: 13.4
     penalties:
       satFat: 2.5
@@ -243,8 +243,8 @@ nutrition:
     manganese: 67
     vitC: 37
     vitE: 32
-    vitK: 31
     vitB6: 30
+    vitK: 27
     thiamin: 27
     vitD: 26
     pantothenicAcid: 25
@@ -256,27 +256,28 @@ nutrition:
     potassium: 18
     choline: 17
     calcium: 14
-    riboflavin: 13
+    riboflavin: 12
     folate: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.383
+    load: 4.471
     ratios:
-      oligos: 4.743
-      fructose: 1.246
+      oligos: 3.735
+      fructose: 1.439
       polyols: 0.029
       lactose: 0.004
     perServing:
-      fructan_g: 0.911
-      gos_g: 0.089
-      excessFructose_g: 0.187
+      fructan_g: 0.706
+      gos_g: 0.092
+      excessFructose_g: 0.216
       lactose_g: 0.004
       sorbitol_g: 0.006
       mannitol_g: 0

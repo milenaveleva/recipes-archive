@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: finely grated parmesan cheese
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp garlic granules
@@ -119,15 +119,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1821
-    protein_g: 25.2
-    fat_g: 25
-    satFat_g: 7
+    energyKcal: 432
+    energyKj: 1807
+    protein_g: 24.9
+    fat_g: 24.7
+    satFat_g: 6.6
     carbs_g: 29.8
     fiber_g: 8.5
-    sugar_g: 6.7
-    sodium_mg: 518
+    sugar_g: 6.5
+    sodium_mg: 439
     availableCarb_g: 21.3
   glycemic:
     gi: 44
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50
+    nrf: 51.1
     nr: 63.9
-    lim: 13.9
+    lim: 12.8
     penalties:
-      satFat: 8
-      freeSugar: 0.7
-      sodium: 5.2
+      satFat: 7.6
+      freeSugar: 0.8
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "vegetable oil"
@@ -165,7 +165,7 @@ nutrition:
       - name: "whole-wheat panko breadcrumbs"
         pct: 22
       - name: "eggs"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,39 +177,39 @@ nutrition:
     thiamin: 44
     folate: 40
     copper: 38
-    phosphorus: 35
+    phosphorus: 34
     choline: 32
     vitB6: 29
-    pantothenicAcid: 28
     iron: 28
     vitE: 27
     niacin: 27
-    calcium: 26
+    pantothenicAcid: 27
+    calcium: 25
     vitB12: 24
     potassium: 23
     zinc: 23
     magnesium: 21
-    vitA: 20
+    vitA: 19
   processing:
-    minimallyProcessedPct: 62.7
-    ultraProcessedPct: 23
+    minimallyProcessedPct: 63.2
+    ultraProcessedPct: 23.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.472
+    load: 33.469
     ratios:
       oligos: 30.072
       fructose: 5.138
       polyols: 1.233
-      lactose: 0.427
+      lactose: 0.421
     perServing:
       fructan_g: 5.968
       gos_g: 0.11
       excessFructose_g: 0.771
-      lactose_g: 0.427
+      lactose_g: 0.421
       sorbitol_g: 0
       mannitol_g: 0.247
     method: FODMAP v1 (Varney 2017 cut-offs)

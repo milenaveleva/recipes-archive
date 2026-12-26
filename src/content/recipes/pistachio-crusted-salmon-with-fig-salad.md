@@ -42,7 +42,7 @@ ingredients:
     item: grated parmesan
     grams: 10
     milliliters: 29.5736
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp shelled unsalted pistachios
@@ -112,15 +112,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3540
-    protein_g: 48.5
-    fat_g: 63.3
-    satFat_g: 11.8
+    energyKcal: 845
+    energyKj: 3535
+    protein_g: 48.3
+    fat_g: 63.2
+    satFat_g: 11.7
     carbs_g: 21.4
     fiber_g: 4.6
     sugar_g: 10.4
-    sodium_mg: 306
+    sodium_mg: 280
     availableCarb_g: 16.8
   glycemic:
     gi: 36
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
+    nrf: 27.8
     nr: 36.4
-    lim: 8.8
+    lim: 8.6
     penalties:
-      satFat: 7
+      satFat: 6.9
       freeSugar: 0.2
-      sodium: 1.6
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -184,7 +184,7 @@ nutrition:
     zinc: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,17 +192,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.74
+    load: 2.739
     ratios:
       oligos: 2.58
       fructose: 0.092
       polyols: 0.221
-      lactose: 0.008
+      lactose: 0.006
     perServing:
       fructan_g: 0.137
       gos_g: 0.616
       excessFructose_g: 0.014
-      lactose_g: 0.008
+      lactose_g: 0.006
       sorbitol_g: 0.044
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

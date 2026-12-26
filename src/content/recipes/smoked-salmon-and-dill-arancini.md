@@ -75,7 +75,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 50 g green olives, pitted and finely chopped
@@ -158,14 +158,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2990
+    energyKcal: 714
+    energyKj: 2989
     protein_g: 24.7
     fat_g: 28.6
     satFat_g: 8.5
-    carbs_g: 90.1
+    carbs_g: 90
     fiber_g: 5.1
-    sugar_g: 3.1
+    sugar_g: 3.2
     sodium_mg: 1361
     availableCarb_g: 85
   glycemic:
@@ -193,7 +193,7 @@ nutrition:
     nr: 27.1
     lim: 14.5
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0.2
       sodium: 8.3
     coverage: 0.97
@@ -221,30 +221,30 @@ nutrition:
     vitB12: 21
     vitA: 19
     selenium: 19
-    vitK: 18
+    vitK: 16
     calcium: 15
     iron: 15
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.6
+    minimallyProcessedPct: 78.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.841
+    load: 2.385
     ratios:
-      oligos: 2.797
-      fructose: 0.087
+      oligos: 2.293
+      fructose: 0.184
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.514
-      gos_g: 0.075
-      excessFructose_g: 0.013
+      fructan_g: 0.412
+      gos_g: 0.077
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

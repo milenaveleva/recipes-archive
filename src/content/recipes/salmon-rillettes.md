@@ -1,0 +1,197 @@
+---
+title: Salmon Rillettes
+description: A rustic French-style spread of gently poached salmon and diced smoked salmon bound with olive oil, lemon, chives and capers, for crackers, bread or raw vegetables.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/11/Low-FODMAP-Salmon-Rillettes-in-white-bowl-with-toasted-baguette-pearl-handled-knife-alongside.jpg
+imageAlt: Salmon Rillettes
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-salmon-rillettes/
+  kcalPerServing: 75
+servings: 16
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: French
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 225 g wild salmon fillet, boned
+    quantity: 225
+    unit: g
+    item: wild salmon fillet
+    note: boned
+    grams: 225
+    fdcId: 86001659
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 3/4 tbsp olive oil
+    quantity: 4.75
+    unit: tbsp
+    item: olive oil
+    grams: 64.1
+    milliliters: 70.2373
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 22 ml lemon juice
+    quantity: 22
+    unit: ml
+    item: lemon juice
+    grams: 22.7
+    milliliters: 22
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp extra-virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 155 g smoked salmon, cut into small dice
+    quantity: 155
+    unit: g
+    item: smoked salmon
+    note: cut into small dice
+    grams: 155
+    fdcId: 96122410
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp chives, fresh, snipped
+    quantity: 2
+    unit: tbsp
+    item: chives
+    note: fresh, snipped
+    grams: 6
+    milliliters: 29.5736
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp capers, drained
+    quantity: 1
+    unit: tbsp
+    item: capers
+    note: drained
+    grams: 8.6
+    milliliters: 14.7868
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+  - raw: white pepper, to taste
+    item: white pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 81017064
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 73
+    energyKj: 304
+    protein_g: 5.5
+    fat_g: 5.6
+    satFat_g: 0.8
+    carbs_g: 0.3
+    fiber_g: 0
+    sugar_g: 0.2
+    sodium_mg: 203
+    availableCarb_g: 0.2
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.8
+    nr: 29
+    lim: 18.3
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.4
+      sodium: 12.2
+    coverage: 0.65
+    energySources:
+      - name: "olive oil"
+        pct: 49
+      - name: "wild salmon fillet"
+        pct: 20
+      - name: "smoked salmon"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 27
+  processing:
+    minimallyProcessedPct: 80.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.12
+    ratios:
+      oligos: 0.11
+      fructose: 0.019
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.022
+      gos_g: 0
+      excessFructose_g: 0.003
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Lay the salmon skin side down in a frying pan and cover it with cold water. Bring slowly to a simmer over low to medium heat and cook gently until almost cooked through. Take the pan off the heat and leave the fish in the water for a few minutes, until it is opaque and flakes easily.
+2. Lift the salmon onto several layers of kitchen paper to drain and let it cool.
+3. In a medium bowl whisk the olive oil with the lemon juice, then fold in the smoked salmon, capers and chives.
+4. Flake the cooled salmon into the bowl, leaving the skin behind, and fold everything together. Season with pepper.
+5. Cover and chill for at least 2 hours so the flavours come together; it keeps up to 2 days in a sealed container. Let it come to room temperature and serve with raw vegetables, crackers or bread.
+6. Fresh salmon varies a lot in fat. If the mixture seems dry, stir in another spoonful of olive oil.

@@ -1,0 +1,233 @@
+---
+title: Spiced Rhubarb Chutney
+description: Tart rhubarb cooked down quickly with cider vinegar, two kinds of ginger, warm spices and raisins, finished with toasted walnuts for crunch.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/04/spiced-rhubarb-chutney-in-glass-bowl-alongside-pork-chops.jpg
+imageAlt: Spiced Rhubarb Chutney
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/spiced-rhubarb-chutney/
+  kcalPerServing: 106
+servings: 12
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1 tbsp garlic-infused olive oil
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 25 g spring onion greens, chopped
+    quantity: 25
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 25
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 570 g rhubarb, cut into 1 cm pieces
+    quantity: 570
+    unit: g
+    item: rhubarb
+    note: cut into 1 cm pieces
+    grams: 570
+    fdcId: 167758
+    matchConfidence: high
+    cooking: boiled
+  - raw: 112 g honey
+    quantity: 112
+    unit: g
+    item: honey
+    grams: 112
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 75 ml apple cider vinegar
+    quantity: 75
+    unit: ml
+    item: apple cider vinegar
+    grams: 76.1
+    milliliters: 75
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 g crystallized ginger, finely chopped
+    quantity: 30
+    unit: g
+    item: crystallized ginger
+    note: finely chopped
+    grams: 30
+    fdcId: 9000143
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 g fresh ginger, grated
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/2 tsp ground cumin
+    quantity: 0.5
+    unit: tsp
+    item: ground cumin
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/4 tsp ground allspice
+    quantity: 0.25
+    unit: tsp
+    item: ground allspice
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 171315
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/4 tsp red pepper flakes
+    quantity: 0.25
+    unit: tsp
+    item: red pepper flakes
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: high
+    cooking: boiled
+  - raw: 42 g raisins
+    quantity: 42
+    unit: g
+    item: raisins
+    grams: 42
+    fdcId: 168165
+    matchConfidence: high
+    cooking: boiled
+  - raw: 22 g walnuts, toasted and chopped
+    quantity: 22
+    unit: g
+    item: walnuts
+    note: toasted and chopped
+    grams: 22
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 83
+    energyKj: 346
+    protein_g: 0.9
+    fat_g: 2.5
+    satFat_g: 0.3
+    carbs_g: 15.3
+    fiber_g: 1.3
+    sugar_g: 12.6
+    sodium_mg: 4
+    availableCarb_g: 14
+  glycemic:
+    gi: 55
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 1
+    band: poor
+    nrf: 4.8
+    nr: 30.2
+    lim: 25.4
+    penalties:
+      satFat: 1.8
+      freeSugar: 23.3
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 34
+      - name: "walnuts"
+        pct: 16
+      - name: "raisins"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 15
+  processing:
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 10.1
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.526
+    ratios:
+      oligos: 0.341
+      fructose: 4.355
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.064
+      gos_g: 0.008
+      excessFructose_g: 0.653
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Warm the oil in a medium non-reactive saucepan over medium heat. Add half the spring onion greens and cook gently for a few minutes until soft but not coloured.
+2. Tip in the rest of the spring onion greens with the rhubarb, honey, vinegar, both gingers, cumin, allspice, chilli flakes and raisins, and stir well.
+3. Keep over medium heat, stirring now and then, until it comes to a simmer, then cook for 5 to 8 minutes more, until the rhubarb is soft and the mixture has thickened.
+4. Take the pan off the heat, stir in the walnuts and let it cool. Serve at room temperature; it keeps in a sealed container in the fridge for up to 2 weeks.
+5. A shallot- or onion-flavoured oil in place of the garlic oil gives the chutney a sweeter, more savoury depth.

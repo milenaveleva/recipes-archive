@@ -1,0 +1,145 @@
+---
+title: Sautéed Prawns
+description: Large prawns cooked quickly in shimmering olive oil just until they turn pink, then finished with black pepper.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/No-FODMAP-sauteed-shrimp-on-white-plate-2.jpg
+imageAlt: Sautéed Prawns
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/no-fodmap-sauteed-shrimp/
+  kcalPerServing: 120
+servings: 4
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g large prawns, peeled and deveined
+    quantity: 455
+    unit: g
+    item: large prawns
+    note: peeled and deveined
+    grams: 455
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: ¼ tsp black pepper, freshly ground
+    quantity: 0.25
+    unit: tsp
+    item: black pepper
+    note: freshly ground
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 111
+    energyKj: 464
+    protein_g: 15.5
+    fat_g: 4.1
+    satFat_g: 0.8
+    carbs_g: 3.4
+    fiber_g: 0
+    sugar_g: 3.3
+    sodium_mg: 166
+    availableCarb_g: 3.4
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 7
+    band: high
+    nrf: 61.4
+    nr: 77.6
+    lim: 16.2
+    penalties:
+      satFat: 3.7
+      freeSugar: 5.9
+      sodium: 6.5
+    coverage: 1
+    energySources:
+      - name: "large prawns"
+        pct: 73
+      - name: "olive oil"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 14
+    iron: 12
+    magnesium: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Pour enough olive oil into a large heavy frying pan to coat the base well and heat it over medium heat until it shimmers.
+2. Add the prawns in one layer and cook, turning once, just until they are pink all over; this takes only a couple of minutes, so stay by the pan.
+3. Grind over some pepper and serve straight away.

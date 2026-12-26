@@ -95,7 +95,7 @@ ingredients:
     unit: g
     item: parmesan
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 5 tbsp extra virgin olive oil
@@ -120,15 +120,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 757
-    energyKj: 3167
-    protein_g: 19.7
-    fat_g: 40.7
-    satFat_g: 11.5
-    carbs_g: 82.1
+    energyKcal: 755
+    energyKj: 3157
+    protein_g: 19.5
+    fat_g: 40.4
+    satFat_g: 11.2
+    carbs_g: 82
     fiber_g: 5.7
     sugar_g: 10.9
-    sodium_mg: 1137
+    sodium_mg: 1085
     availableCarb_g: 74.7
   glycemic:
     gi: 64
@@ -152,13 +152,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 24.8
-    lim: 14.3
+    nrf: 10.8
+    nr: 24.7
+    lim: 13.9
     penalties:
-      satFat: 7.6
+      satFat: 7.5
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 6.3
     coverage: 0.66
     energySources:
       - name: "short-grain brown rice"
@@ -170,16 +170,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 39
+    phosphorus: 38
     magnesium: 37
     copper: 34
-    calcium: 24
     manganese: 24
+    calcium: 23
     riboflavin: 19
     vitA: 18
     vitE: 18
-    vitB12: 17
-    zinc: 16
+    vitB12: 16
+    zinc: 15
     vitK: 14
     pantothenicAcid: 13
     vitB6: 13
@@ -188,7 +188,7 @@ nutrition:
     niacin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,17 +196,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.586
+    load: 34.584
     ratios:
       oligos: 9.355
       fructose: 20.701
       polyols: 9.2
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 1.793
       gos_g: 0.116
       excessFructose_g: 3.105
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 1.84
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

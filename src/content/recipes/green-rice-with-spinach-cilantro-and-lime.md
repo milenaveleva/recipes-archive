@@ -56,7 +56,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 13
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 16 g cilantro, fresh, finely chopped
@@ -86,7 +86,7 @@ nutrition:
     satFat_g: 0.9
     carbs_g: 37
     fiber_g: 1.9
-    sugar_g: 1.1
+    sugar_g: 1.2
     sodium_mg: 311
     availableCarb_g: 35.1
   glycemic:
@@ -96,7 +96,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 2
@@ -110,8 +110,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 31
+    nrf: 22.2
+    nr: 30.9
     lim: 8.7
     penalties:
       satFat: 2.2
@@ -126,7 +126,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 47
+    vitK: 46
     manganese: 36
     copper: 23
     niacin: 22
@@ -142,19 +142,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.503
+    load: 1.256
     ratios:
-      oligos: 1.482
-      fructose: 0.043
+      oligos: 1.208
+      fructose: 0.095
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.266
-      gos_g: 0.04
-      excessFructose_g: 0.006
+      fructan_g: 0.211
+      gos_g: 0.041
+      excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -101,7 +101,7 @@ ingredients:
     item: parmesan cheese
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 8½ tbsp extra virgin olive oil
@@ -153,18 +153,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 932
-    energyKj: 3901
-    protein_g: 35.8
-    fat_g: 54.4
-    satFat_g: 10.7
-    carbs_g: 75.7
+    energyKcal: 929
+    energyKj: 3889
+    protein_g: 35.6
+    fat_g: 54.1
+    satFat_g: 10.3
+    carbs_g: 75.6
     fiber_g: 5.9
-    sugar_g: 7.5
-    sodium_mg: 2435
+    sugar_g: 7.4
+    sodium_mg: 2369
     availableCarb_g: 69.8
   glycemic:
-    gi: 59
+    gi: 60
     gl: 41
     giBand: medium
     glBand: high
@@ -172,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -185,13 +185,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 33
-    lim: 17.4
+    nrf: 15.9
+    nr: 32.9
+    lim: 17
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 0.4
-      sodium: 11.4
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -204,29 +204,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
-    vitB12: 105
+    vitB12: 104
     niacin: 87
     vitB6: 69
     vitE: 61
     thiamin: 59
-    pantothenicAcid: 55
     vitK: 54
+    pantothenicAcid: 54
     selenium: 50
-    phosphorus: 49
+    phosphorus: 48
     copper: 48
     vitD: 44
     magnesium: 42
     riboflavin: 36
     vitC: 32
-    zinc: 28
+    zinc: 27
     vitA: 21
     potassium: 21
     folate: 19
     iron: 19
     choline: 18
-    calcium: 18
+    calcium: 17
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -234,17 +234,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.909
+    load: 15.907
     ratios:
       oligos: 14.99
       fructose: 1.574
       polyols: 0.247
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 2.864
       gos_g: 0.15
       excessFructose_g: 0.236
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0.049
     method: FODMAP v1 (Varney 2017 cut-offs)

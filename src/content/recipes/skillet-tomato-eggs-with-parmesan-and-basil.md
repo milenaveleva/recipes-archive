@@ -78,7 +78,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp chilli flakes
@@ -111,15 +111,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1921
-    protein_g: 26.4
-    fat_g: 30.6
-    satFat_g: 9
-    carbs_g: 22.6
+    energyKcal: 453
+    energyKj: 1897
+    protein_g: 25.9
+    fat_g: 30
+    satFat_g: 8.3
+    carbs_g: 22.5
     fiber_g: 5.1
-    sugar_g: 11.8
-    sodium_mg: 941
+    sugar_g: 11.6
+    sodium_mg: 811
     availableCarb_g: 17.4
   glycemic:
     gi: 12
@@ -131,33 +131,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
+    nrf: 46.1
     nr: 63.1
-    lim: 18.7
+    lim: 17
     penalties:
-      satFat: 9.8
+      satFat: 9.2
       freeSugar: 0
-      sodium: 8.9
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 31
+        pct: 32
       - name: "sunflower oil"
         pct: 26
       - name: "parmesan"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,17 +166,17 @@ nutrition:
     copper: 56
     riboflavin: 50
     choline: 49
-    pantothenicAcid: 40
-    vitB12: 40
-    phosphorus: 38
+    pantothenicAcid: 39
+    vitB12: 38
     vitK: 37
-    calcium: 36
+    phosphorus: 37
     vitB6: 35
-    vitA: 30
+    calcium: 34
+    vitA: 29
     iron: 28
     manganese: 27
     vitC: 26
-    zinc: 26
+    zinc: 25
     thiamin: 19
     folate: 19
     potassium: 19
@@ -184,7 +184,7 @@ nutrition:
     niacin: 17
     vitD: 10
   processing:
-    minimallyProcessedPct: 63.5
+    minimallyProcessedPct: 64.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,17 +192,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.333
+    load: 14.328
     ratios:
       oligos: 12.211
       fructose: 4.196
       polyols: 0.009
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 2.323
       gos_g: 0.119
       excessFructose_g: 0.629
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

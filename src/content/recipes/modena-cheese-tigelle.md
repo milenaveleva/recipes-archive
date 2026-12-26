@@ -88,7 +88,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 1 sprig rosemary, fresh
@@ -103,15 +103,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3200
-    protein_g: 30.4
-    fat_g: 37.4
-    satFat_g: 19.5
+    energyKcal: 762
+    energyKj: 3188
+    protein_g: 30.1
+    fat_g: 37.1
+    satFat_g: 19.2
     carbs_g: 77.4
     fiber_g: 11.2
-    sugar_g: 3.8
-    sodium_mg: 509
+    sugar_g: 3.7
+    sodium_mg: 444
     availableCarb_g: 66.2
   glycemic:
     gi: 68
@@ -134,17 +134,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 32.7
-    lim: 15.8
+    nrf: 17.2
+    nr: 32.5
+    lim: 15.3
     penalties:
-      satFat: 12.7
+      satFat: 12.6
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 2.5
     coverage: 0.84
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 49
       - name: "mascarpone"
         pct: 18
       - name: "Gorgonzola"
@@ -157,21 +157,21 @@ nutrition:
     phosphorus: 50
     thiamin: 49
     selenium: 48
-    zinc: 43
+    zinc: 42
     niacin: 41
     magnesium: 37
     vitA: 31
     riboflavin: 31
     calcium: 30
     folate: 28
-    vitB12: 26
+    vitB12: 25
     iron: 24
     pantothenicAcid: 22
     vitB6: 20
     vitE: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 57.3
+    minimallyProcessedPct: 57.5
     ultraProcessedPct: 2.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,17 +179,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.569
+    load: 5.566
     ratios:
       oligos: 4.835
       fructose: 0.329
       polyols: 0
-      lactose: 1.14
+      lactose: 1.135
     perServing:
       fructan_g: 1.084
       gos_g: 0.365
       excessFructose_g: 0.049
-      lactose_g: 1.14
+      lactose_g: 1.135
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

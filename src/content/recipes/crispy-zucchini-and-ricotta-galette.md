@@ -41,7 +41,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp ice-cold water
@@ -133,15 +133,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2394
-    protein_g: 18.1
-    fat_g: 36.7
-    satFat_g: 9.5
+    energyKcal: 570
+    energyKj: 2386
+    protein_g: 18
+    fat_g: 36.5
+    satFat_g: 9.3
     carbs_g: 44.3
     fiber_g: 6.5
     sugar_g: 3
-    sodium_mg: 796
+    sodium_mg: 757
     availableCarb_g: 37.8
   glycemic:
     gi: 60
@@ -163,15 +163,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 34.5
-    lim: 14.4
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 34.4
+    lim: 13.9
     penalties:
-      satFat: 8.3
+      satFat: 8.2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -187,11 +187,11 @@ nutrition:
     selenium: 39
     copper: 36
     riboflavin: 32
-    phosphorus: 32
     vitK: 31
+    phosphorus: 31
     vitE: 29
     magnesium: 25
-    zinc: 25
+    zinc: 24
     thiamin: 22
     vitB6: 22
     calcium: 21
@@ -200,12 +200,12 @@ nutrition:
     vitB12: 18
     iron: 17
     pantothenicAcid: 16
-    vitA: 15
+    vitA: 14
     potassium: 13
     choline: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,17 +213,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.518
+    load: 5.516
     ratios:
       oligos: 4.382
       fructose: 2.091
       polyols: 0
-      lactose: 0.18
+      lactose: 0.177
     perServing:
       fructan_g: 0.932
       gos_g: 0.181
       excessFructose_g: 0.314
-      lactose_g: 0.18
+      lactose_g: 0.177
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

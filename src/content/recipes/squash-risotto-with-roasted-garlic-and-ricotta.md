@@ -130,20 +130,20 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2280
-    protein_g: 16.5
-    fat_g: 18.5
-    satFat_g: 6.2
+    energyKcal: 542
+    energyKj: 2268
+    protein_g: 16.3
+    fat_g: 18.2
+    satFat_g: 5.9
     carbs_g: 80.2
     fiber_g: 4.1
-    sugar_g: 8
-    sodium_mg: 1021
+    sugar_g: 7.9
+    sodium_mg: 956
     availableCarb_g: 76
   glycemic:
     gi: 63
@@ -160,20 +160,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
+    nrf: 36.3
     nr: 49.7
-    lim: 14.1
+    lim: 13.3
     penalties:
-      satFat: 5.7
+      satFat: 5.4
       freeSugar: 0.2
-      sodium: 8.1
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -186,26 +186,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 146
-    vitA: 80
+    vitA: 79
     copper: 54
     vitB6: 37
     magnesium: 37
     pantothenicAcid: 35
     phosphorus: 35
     thiamin: 34
-    riboflavin: 31
+    riboflavin: 30
     niacin: 30
     vitE: 29
     zinc: 26
     calcium: 23
-    vitB12: 20
     potassium: 20
+    vitB12: 19
     vitC: 17
     iron: 17
     selenium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,17 +213,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.568
+    load: 14.565
     ratios:
       oligos: 11.483
       fructose: 0.089
       polyols: 5.969
-      lactose: 0.113
+      lactose: 0.108
     perServing:
       fructan_g: 2.105
       gos_g: 0.209
       excessFructose_g: 0.013
-      lactose_g: 0.113
+      lactose_g: 0.108
       sorbitol_g: 0
       mannitol_g: 1.194
     method: FODMAP v1 (Varney 2017 cut-offs)

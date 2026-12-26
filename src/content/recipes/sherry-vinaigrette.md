@@ -1,0 +1,145 @@
+---
+title: Sherry Vinaigrette
+description: A sharp, nutty jar dressing of extra virgin olive oil, sherry vinegar and Dijon mustard, shaken together in a minute.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/05/Sherry-Vinaigrette-copy.jpg
+imageAlt: Sherry Vinaigrette
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/sherry-vinaigrette/
+  kcalPerServing: 186
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Spanish
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 13 tbsp extra virgin olive oil
+    quantity: 13
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 175.5
+    milliliters: 192.2284
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 ml sherry vinegar
+    quantity: 75
+    unit: ml
+    item: sherry vinegar
+    grams: 76.1
+    milliliters: 75
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp Dijon mustard
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, freshly ground, to taste
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 828
+    protein_g: 0.1
+    fat_g: 22.1
+    satFat_g: 3
+    carbs_g: 0.2
+    fiber_g: 0.1
+    sugar_g: 0.1
+    sodium_mg: 30
+    availableCarb_g: 0.1
+  glycemic:
+    gi: 12
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 17
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 1
+    band: poor
+    nrf: 3.5
+    nr: 11.9
+    lim: 8.3
+    penalties:
+      satFat: 7.7
+      freeSugar: 0
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 98
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 21
+    vitK: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.048
+    ratios:
+      oligos: 0
+      fructose: 0.048
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.019
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Put the oil, vinegar and mustard in a jar with a tight lid and shake hard until emulsified. Add pepper to taste.
+2. Use it straight away or keep it in the fridge for up to a week. Let it come back to room temperature before using (stand the jar in warm water to hurry it) and shake well each time.
+3. This dressing is on the tangy side; the classic balance is three parts oil to one part vinegar, so adjust it to your taste.

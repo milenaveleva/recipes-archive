@@ -1,0 +1,171 @@
+---
+title: Pumpkin Biscuits
+description: Tender, golden American-style biscuits made with pumpkin purée and a touch of brown sugar, best eaten warm from the oven.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/10/low-FODMAP-Pumpkin-Biscuits-with-melting-butter.jpg
+imageAlt: Pumpkin Biscuits
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-pumpkin-biscuits/
+  kcalPerServing: 116
+servings: 20
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Bread
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 326 g brown rice flour
+    quantity: 326
+    unit: g
+    item: brown rice flour
+    grams: 326
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp baking powder
+    quantity: 1
+    unit: tbsp
+    item: baking powder
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 1/4 tbsp olive oil, chilled
+    quantity: 6.25
+    unit: tbsp
+    item: olive oil
+    note: chilled
+    grams: 84.4
+    milliliters: 92.41749999999999
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 244 g canned pumpkin purée
+    quantity: 244
+    unit: g
+    item: canned pumpkin purée
+    grams: 244
+    fdcId: 86000422
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 eggs, at room temperature, beaten
+    quantity: 2
+    item: eggs
+    note: at room temperature, beaten
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 120
+    energyKj: 503
+    protein_g: 1.8
+    fat_g: 5.2
+    satFat_g: 0.8
+    carbs_g: 17.2
+    fiber_g: 0.8
+    sugar_g: 3.6
+    sodium_mg: 63
+    availableCarb_g: 16.4
+  glycemic:
+    gi: 66
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 22.1
+    nr: 29.2
+    lim: 7.1
+    penalties:
+      satFat: 3.5
+      freeSugar: 1.3
+      sodium: 2.3
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 50
+      - name: "olive oil"
+        pct: 31
+      - name: "canned pumpkin purée"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.987
+    ratios:
+      oligos: 0.28
+      fructose: 0.327
+      polyols: 1.52
+      lactose: 0
+    perServing:
+      fructan_g: 0.043
+      gos_g: 0.018
+      excessFructose_g: 0.049
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.304
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set shelves in the upper and lower thirds of the oven and heat it to 200°C (400°F). Line two rimmed half-sheet trays with baking paper.
+2. Whisk the flour, honey and baking powder together in a mixing bowl.
+3. Drizzle in the olive oil and rub it through the flour with your fingertips until the mixture looks like coarse crumbs. Add the pumpkin and beaten eggs and stir just until evenly moistened and the dough holds together.
+4. Turn the dough onto a very lightly floured surface and gently bring it together by hand. Pat or roll it to about 2 cm thick and stamp out rounds with a 5 cm cutter, dipping the cutter in flour to stop it sticking. Press the scraps together lightly to cut more, and space the biscuits out on the trays.
+5. Bake for 15 to 20 minutes, until lightly browned underneath. Cool on the trays for 5 minutes and serve warm or at room temperature, as soon as possible.

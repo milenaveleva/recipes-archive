@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: grated parmesan
     grams: 100
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 125 g mozzarella
@@ -191,18 +191,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2897
-    protein_g: 27.5
-    fat_g: 27.1
-    satFat_g: 8.4
+    energyKcal: 688
+    energyKj: 2881
+    protein_g: 27.1
+    fat_g: 26.7
+    satFat_g: 7.9
     carbs_g: 93.7
     fiber_g: 16.6
-    sugar_g: 18.2
-    sodium_mg: 720
-    availableCarb_g: 77
+    sugar_g: 18.1
+    sodium_mg: 633
+    availableCarb_g: 76.9
   glycemic:
-    gi: 46
+    gi: 47
     gl: 36
     giBand: low
     glBand: medium
@@ -223,13 +223,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 44.3
-    lim: 10.6
+    nrf: 34.4
+    nr: 44.2
+    lim: 9.8
     penalties:
-      satFat: 6
+      satFat: 5.8
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
@@ -237,24 +237,24 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
       - name: "grated parmesan"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 155
-    selenium: 129
-    copper: 94
+    selenium: 128
+    copper: 93
     niacin: 47
     phosphorus: 44
     vitK: 42
-    magnesium: 41
-    zinc: 41
+    magnesium: 40
+    zinc: 40
     thiamin: 37
     vitB6: 36
     vitE: 35
     riboflavin: 34
     pantothenicAcid: 33
-    calcium: 31
+    calcium: 30
     iron: 30
     folate: 23
     potassium: 22
@@ -262,7 +262,7 @@ nutrition:
     vitA: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 70.9
     ultraProcessedPct: 5.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -270,17 +270,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.286
+    load: 9.283
     ratios:
       oligos: 7.257
       fructose: 3.116
       polyols: 0.917
-      lactose: 0.025
+      lactose: 0.018
     perServing:
       fructan_g: 1.462
       gos_g: 0.152
       excessFructose_g: 0.467
-      lactose_g: 0.025
+      lactose_g: 0.018
       sorbitol_g: 0.183
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

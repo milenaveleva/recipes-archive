@@ -88,7 +88,7 @@ ingredients:
     item: grated Parmesan
     grams: 15
     milliliters: 44.3604
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: boiled
   - raw: 1.5 tsp ground black pepper
@@ -114,15 +114,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2050
-    protein_g: 15.8
-    fat_g: 27.9
-    satFat_g: 4.5
+    energyKcal: 489
+    energyKj: 2046
+    protein_g: 15.7
+    fat_g: 27.8
+    satFat_g: 4.4
     carbs_g: 48.7
     fiber_g: 10.4
     sugar_g: 6.7
-    sodium_mg: 206
+    sodium_mg: 187
     availableCarb_g: 38.3
   glycemic:
     gi: 41
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
+    nrf: 30.5
     nr: 37.1
-    lim: 6.9
+    lim: 6.6
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0.5
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -167,7 +167,7 @@ nutrition:
     manganese: 76
     copper: 46
     vitE: 31
-    selenium: 28
+    selenium: 27
     folate: 26
     thiamin: 24
     magnesium: 21
@@ -183,25 +183,25 @@ nutrition:
     pantothenicAcid: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 15.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.367
+    load: 22.366
     ratios:
       oligos: 21.062
       fructose: 2.601
       polyols: 0
-      lactose: 0.009
+      lactose: 0.007
     perServing:
       fructan_g: 3.897
       gos_g: 0.689
       excessFructose_g: 0.39
-      lactose_g: 0.009
+      lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

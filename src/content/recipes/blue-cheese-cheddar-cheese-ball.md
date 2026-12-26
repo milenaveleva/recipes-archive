@@ -48,7 +48,7 @@ ingredients:
     note: finely chopped
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1/4 tsp cayenne pepper
@@ -102,11 +102,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.5
+    nrf: -0.6
     nr: 28.9
     lim: 29.4
     penalties:
-      satFat: 23
+      satFat: 23.1
       freeSugar: 0
       sodium: 6.4
     coverage: 1
@@ -130,16 +130,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.522
+    load: 0.491
     ratios:
-      oligos: 0.209
-      fructose: 0.005
+      oligos: 0.133
+      fructose: 0.02
       polyols: 0
       lactose: 0.414
     perServing:
-      fructan_g: 0.044
+      fructan_g: 0.029
       gos_g: 0.004
-      excessFructose_g: 0.001
+      excessFructose_g: 0.003
       lactose_g: 0.414
       sorbitol_g: 0
       mannitol_g: 0

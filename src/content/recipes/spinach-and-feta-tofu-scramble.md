@@ -38,7 +38,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 25
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 2 tsp nutritional yeast
@@ -115,15 +115,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 427
-    energyKj: 1789
-    protein_g: 33.2
+    energyKj: 1786
+    protein_g: 33.1
     fat_g: 30.4
     satFat_g: 10.2
-    carbs_g: 14.2
-    fiber_g: 6.6
-    sugar_g: 2.9
+    carbs_g: 14
+    fiber_g: 6.5
+    sugar_g: 3.1
     sodium_mg: 337
-    availableCarb_g: 7.6
+    availableCarb_g: 7.5
   glycemic:
     gi: 21
     gl: 2
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.5
-    nr: 83.9
+    nrf: 68.3
+    nr: 83.8
     lim: 15.4
     penalties:
-      satFat: 11.9
+      satFat: 12
       freeSugar: 0
       sodium: 3.4
     coverage: 1
@@ -164,42 +164,42 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 267
+    vitK: 262
     manganese: 122
     calcium: 98
-    copper: 86
+    copper: 85
     selenium: 57
     thiamin: 42
-    iron: 42
+    iron: 41
     magnesium: 37
-    folate: 36
+    folate: 35
+    vitA: 32
     phosphorus: 31
-    vitA: 30
     vitE: 30
     zinc: 30
     riboflavin: 24
     vitB6: 17
     potassium: 17
-    vitC: 14
+    vitC: 13
   processing:
-    minimallyProcessedPct: 20.7
+    minimallyProcessedPct: 20.6
     ultraProcessedPct: 20.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.356
+    load: 4.931
     ratios:
-      oligos: 6.178
-      fructose: 0.356
+      oligos: 4.603
+      fructose: 0.657
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.79
-      gos_g: 0.57
-      excessFructose_g: 0.053
+      fructan_g: 0.47
+      gos_g: 0.575
+      excessFructose_g: 0.099
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

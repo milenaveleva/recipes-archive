@@ -43,7 +43,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 3 anchovy fillets in oil
@@ -200,7 +200,7 @@ ingredients:
     item: Parmesan
     note: finely grated, divided
     grams: 150
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 145 g brown rice flour
@@ -276,16 +276,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
-    protein_g: 13
-    fat_g: 16.1
-    satFat_g: 5.5
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 12.9
+    fat_g: 16
+    satFat_g: 5.3
     carbs_g: 23.5
     fiber_g: 4.6
     sugar_g: 6.1
-    sodium_mg: 535
-    availableCarb_g: 18.9
+    sodium_mg: 502
+    availableCarb_g: 18.8
   glycemic:
     gi: 42
     gl: 8
@@ -308,13 +308,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 45.7
-    lim: 18.1
+    nrf: 28.1
+    nr: 45.6
+    lim: 17.4
     penalties:
-      satFat: 9.8
+      satFat: 9.6
       freeSugar: 0
-      sodium: 8.3
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "whole-wheat panko breadcrumbs"
@@ -328,10 +328,10 @@ nutrition:
   micronutrients:
     copper: 23
     manganese: 20
-    vitK: 18
     calcium: 18
     selenium: 18
     vitE: 17
+    vitK: 17
     riboflavin: 17
     phosphorus: 17
     vitB12: 14
@@ -344,7 +344,7 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.7
+    minimallyProcessedPct: 62
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -352,17 +352,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.444
+    load: 2.391
     ratios:
-      oligos: 0.956
-      fructose: 1.528
+      oligos: 0.788
+      fructose: 1.561
       polyols: 0.367
-      lactose: 0.14
+      lactose: 0.138
     perServing:
-      fructan_g: 0.178
-      gos_g: 0.047
-      excessFructose_g: 0.229
-      lactose_g: 0.14
+      fructan_g: 0.144
+      gos_g: 0.048
+      excessFructose_g: 0.234
+      lactose_g: 0.138
       sorbitol_g: 0.073
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

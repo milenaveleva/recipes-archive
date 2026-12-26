@@ -143,9 +143,8 @@ ingredients:
     item: ground sumac
     grams: 3
     milliliters: 4.92892
-    fdcId: 9000115
-    matchConfidence: medium
     cooking: raw
+    excludeFromNutrition: true
   - raw: 2 cloves garlic
     group: Pomegranate Lime Dressing
     quantity: 2
@@ -185,16 +184,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
-    protein_g: 14.1
-    fat_g: 13
+    energyKcal: 330
+    energyKj: 1379
+    protein_g: 14
+    fat_g: 12.7
     satFat_g: 2.1
-    carbs_g: 47.5
-    fiber_g: 10.4
+    carbs_g: 47.3
+    fiber_g: 10.3
     sugar_g: 25.5
-    sodium_mg: 50
-    availableCarb_g: 34.6
+    sodium_mg: 35
+    availableCarb_g: 34.5
   glycemic:
     gi: 51
     gl: 18
@@ -218,16 +217,16 @@ nutrition:
     score: 8
     band: high
     nrf: 70.8
-    nr: 84.8
-    lim: 13.9
+    nr: 84.6
+    lim: 13.8
     penalties:
       satFat: 3.2
-      freeSugar: 10.1
-      sodium: 0.6
+      freeSugar: 10.2
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 27
+        pct: 28
       - name: "pomegranate molasses"
         pct: 21
       - name: "tahini"
@@ -240,20 +239,20 @@ nutrition:
     copper: 63
     manganese: 61
     folate: 37
-    magnesium: 37
+    magnesium: 36
     phosphorus: 31
     pantothenicAcid: 29
     thiamin: 25
     riboflavin: 25
     vitB6: 25
     zinc: 25
-    iron: 24
+    iron: 23
     potassium: 21
     selenium: 18
     choline: 17
     niacin: 16
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 78.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -261,15 +260,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.416
+    load: 36.403
     ratios:
-      oligos: 5.81
+      oligos: 5.784
       fructose: 8.862
       polyols: 24.649
       lactose: 0
     perServing:
-      fructan_g: 0.994
-      gos_g: 0.352
+      fructan_g: 0.991
+      gos_g: 0.347
       excessFructose_g: 1.329
       lactose_g: 0
       sorbitol_g: 0

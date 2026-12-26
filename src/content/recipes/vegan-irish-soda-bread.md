@@ -1,0 +1,223 @@
+---
+title: Vegan Irish Soda Bread
+description: A quick, yeast-free round loaf flavoured with caraway and studded with raisins, risen with baking soda and soured almond milk.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2023/02/wedge-of-vegan-low-FODMAP-Irish-soda-bread-on-white-plate-loaf-in-back-on-wooden-board.jpg
+imageAlt: Vegan Irish Soda Bread
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/vegan-low-fodmap-irish-soda-bread/
+  kcalPerServing: 177
+servings: 10
+prepTime: PT10M
+cookTime: PT35M
+totalTime: PT45M
+cuisine: Irish
+course: Bread
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 165 ml almond milk, unsweetened
+    quantity: 165
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 182.7
+    milliliters: 165
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 ml lemon juice
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 242 g brown rice flour
+    quantity: 242
+    unit: g
+    item: brown rice flour
+    grams: 242
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tbsp honey
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 28
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp caraway seeds
+    quantity: 2
+    unit: tsp
+    item: caraway seeds
+    grams: 4.2
+    milliliters: 9.85784
+    fdcId: 170918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 83 g raisins
+    quantity: 83
+    unit: g
+    item: raisins
+    grams: 83
+    fdcId: 168165
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp warm water
+    quantity: 2
+    unit: tbsp
+    item: warm water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 1/2 tsp egg replacer powder
+    quantity: 1.5
+    unit: tsp
+    item: egg replacer powder
+    grams: 5
+    milliliters: 7.39338
+    fdcId: 92005020
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 3 tbsp olive oil
+    quantity: 3
+    unit: tbsp
+    item: olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 164
+    energyKj: 687
+    protein_g: 2.2
+    fat_g: 5
+    satFat_g: 0.7
+    carbs_g: 29.4
+    fiber_g: 1.6
+    sugar_g: 7.9
+    sodium_mg: 116
+    availableCarb_g: 27.8
+  glycemic:
+    gi: 62
+    gl: 17
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.4
+    nr: 21.5
+    lim: 8.1
+    penalties:
+      satFat: 2.2
+      freeSugar: 2.8
+      sodium: 3.1
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 54
+      - name: "olive oil"
+        pct: 22
+      - name: "raisins"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 44
+    phosphorus: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.368
+    ratios:
+      oligos: 0.179
+      fructose: 3.278
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.018
+      gos_g: 0.026
+      excessFructose_g: 0.492
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 190°C (375°F) with a shelf in the middle and line a rimmed baking sheet with parchment.
+2. Stir the lemon juice into the almond milk and leave it for 5 minutes to thicken slightly.
+3. In a mixing bowl, whisk the flour, honey, caraway, baking powder and baking soda, then toss in the raisins.
+4. Whisk the warm water and egg replacer together in a small cup. Add it to the dry ingredients with the soured milk and the olive oil and stir until you have a dough with no dry patches.
+5. Turn the dough out onto the sheet and, with damp hands, pat it into a round about 15 to 17 cm across and 2.5 cm thick. Cut a deep cross over the top with a serrated knife, right out to the edges.
+6. Bake for 30 to 35 minutes, until lightly browned and hollow-sounding when tapped underneath. Leave on the sheet for 5 minutes, then cool on a rack. Serve warm or at room temperature, ideally the day it is baked.

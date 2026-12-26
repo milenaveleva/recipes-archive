@@ -49,7 +49,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: baked
   - raw: 2 1/2 tsp baking powder
@@ -109,14 +109,14 @@ nutrition:
   perServing:
     energyKcal: 189
     energyKj: 790
-    protein_g: 4.5
+    protein_g: 4.4
     fat_g: 9.9
     satFat_g: 2.6
     carbs_g: 21.4
     fiber_g: 1
-    sugar_g: 0.9
+    sugar_g: 1
     sodium_mg: 168
-    availableCarb_g: 20.4
+    availableCarb_g: 20.3
   glycemic:
     gi: 65
     gl: 13
@@ -132,13 +132,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.5
+    nrf: 14.4
     nr: 25.7
     lim: 11.2
     penalties:
@@ -160,24 +160,24 @@ nutrition:
     phosphorus: 17
     vitB6: 11
   processing:
-    minimallyProcessedPct: 80.8
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.718
+    load: 0.475
     ratios:
-      oligos: 0.629
-      fructose: 0.17
+      oligos: 0.36
+      fructose: 0.221
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 0.112
-      gos_g: 0.024
-      excessFructose_g: 0.025
+      fructan_g: 0.057
+      gos_g: 0.025
+      excessFructose_g: 0.033
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0

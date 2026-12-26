@@ -88,20 +88,20 @@ ingredients:
     unit: g
     item: grated parmesan cheese
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2413
-    protein_g: 26.1
-    fat_g: 25.5
-    satFat_g: 12.1
+    energyKcal: 573
+    energyKj: 2399
+    protein_g: 25.8
+    fat_g: 25.1
+    satFat_g: 11.7
     carbs_g: 63.9
     fiber_g: 7.1
-    sugar_g: 13.7
-    sodium_mg: 804
+    sugar_g: 13.6
+    sodium_mg: 726
     availableCarb_g: 56.8
   glycemic:
     gi: 51
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
+    nrf: 43.9
     nr: 59.6
-    lim: 16.6
+    lim: 15.7
     penalties:
-      satFat: 10.5
+      satFat: 10.2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -144,18 +144,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 138
-    calcium: 36
+    calcium: 35
     riboflavin: 31
-    vitB12: 29
     phosphorus: 29
+    vitB12: 28
     vitA: 26
     vitB6: 25
-    zinc: 25
+    zinc: 24
     vitE: 21
     manganese: 19
     copper: 18
-    magnesium: 17
     potassium: 17
+    magnesium: 16
     selenium: 15
     folate: 14
     pantothenicAcid: 12
@@ -163,7 +163,7 @@ nutrition:
     thiamin: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 23.2
+    minimallyProcessedPct: 23.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -171,17 +171,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.606
+    load: 20.603
     ratios:
       oligos: 19.139
       fructose: 2.782
       polyols: 0.131
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 3.682
       gos_g: 0.146
       excessFructose_g: 0.417
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0.026
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

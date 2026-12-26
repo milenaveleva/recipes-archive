@@ -40,7 +40,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 240 ml plant-based cooking cream, at room temperature
@@ -90,14 +90,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 141
+    energyKcal: 140
     energyKj: 588
     protein_g: 3.8
     fat_g: 10.8
     satFat_g: 1.7
     carbs_g: 8.4
     fiber_g: 0.7
-    sugar_g: 3.1
+    sugar_g: 3.2
     sodium_mg: 69
     availableCarb_g: 7.7
   glycemic:
@@ -121,8 +121,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 33.4
+    nrf: 23.9
+    nr: 33.3
     lim: 9.3
     penalties:
       satFat: 6.1
@@ -150,16 +150,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.508
+    load: 1.446
     ratios:
-      oligos: 0.958
-      fructose: 0.338
+      oligos: 0.756
+      fructose: 0.376
       polyols: 0.691
       lactose: 0
     perServing:
-      fructan_g: 0.099
-      gos_g: 0.094
-      excessFructose_g: 0.051
+      fructan_g: 0.058
+      gos_g: 0.095
+      excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0.138
       mannitol_g: 0

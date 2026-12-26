@@ -40,7 +40,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 455 g large shrimp, peeled
@@ -133,14 +133,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2112
+    energyKcal: 504
+    energyKj: 2111
     protein_g: 28.7
     fat_g: 14.8
     satFat_g: 2.3
-    carbs_g: 71.7
+    carbs_g: 71.5
     fiber_g: 9.9
-    sugar_g: 10.7
+    sugar_g: 10.8
     sodium_mg: 512
     availableCarb_g: 61.7
   glycemic:
@@ -165,8 +165,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 50.8
+    nrf: 42.6
+    nr: 50.7
     lim: 8.2
     penalties:
       satFat: 2.3
@@ -185,20 +185,20 @@ nutrition:
   micronutrients:
     manganese: 115
     selenium: 114
-    copper: 64
-    vitK: 58
-    magnesium: 38
+    copper: 63
+    vitK: 55
     niacin: 37
+    magnesium: 37
     vitE: 35
-    iron: 34
+    iron: 33
     thiamin: 26
     zinc: 25
+    vitB6: 22
     phosphorus: 22
-    vitB6: 21
     vitC: 20
-    pantothenicAcid: 19
-    potassium: 17
+    pantothenicAcid: 20
     riboflavin: 16
+    potassium: 16
     folate: 15
     calcium: 15
   processing:
@@ -210,16 +210,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.37
+    load: 3.878
     ratios:
-      oligos: 3.034
-      fructose: 2.659
+      oligos: 2.025
+      fructose: 2.852
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 0.623
-      gos_g: 0.039
-      excessFructose_g: 0.399
+      fructan_g: 0.419
+      gos_g: 0.042
+      excessFructose_g: 0.428
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

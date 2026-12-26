@@ -8,5 +8,15 @@
     "slug": "chocolate-spangled-meringue-kisses",
     "code": "KCAL_PER_SERVING",
     "reason": "Bite-size meringue kisses, 36 to the batch: about 13 kcal each is the real value."
+  },
+  {
+    "slug": "lemon-pepper-seasoning",
+    "code": "KCAL_PER_SERVING",
+    "reason": "Salt-free spice blend counted in the source's 60 servings of about 1/4 tsp: about 1 kcal each is the real value."
+  },
+  {
+    "slug": "peppermint-meringues",
+    "code": "KCAL_PER_SERVING",
+    "reason": "Bite-size meringue cookies, 60 to the batch: about 6 kcal each is the real value."
   }
 ]

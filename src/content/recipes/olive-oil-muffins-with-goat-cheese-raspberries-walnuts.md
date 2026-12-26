@@ -1,0 +1,254 @@
+---
+title: Olive Oil Muffins with Goat Cheese, Raspberries & Walnuts
+description: Not-too-sweet olive oil muffins with orange zest and fresh raspberries, layered with crumbled goat cheese and finished with toasted walnuts and a whole berry on top.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/05/Main-image-of-Low-FODMAP-Olive-Oil-Muffins-with-Goat-Cheese-Walnuts-and-Raspberries-blue-backdrop-and-blue-plate.jpg
+imageAlt: Olive Oil Muffins with Goat Cheese, Raspberries & Walnuts
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-olive-oil-muffins-with-goat-cheese-raspberries-walnuts/
+  kcalPerServing: 294
+servings: 12
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 240 ml oat milk, unsweetened, at room temperature
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened, at room temperature
+    grams: 247.2
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 290 g brown rice flour
+    quantity: 290
+    unit: g
+    item: brown rice flour
+    grams: 290
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 1/2 tsp baking powder
+    quantity: 1.5
+    unit: tsp
+    item: baking powder
+    grams: 6.9
+    milliliters: 7.39338
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 eggs, at room temperature
+    quantity: 3
+    item: eggs
+    note: at room temperature
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g honey
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 tbsp extra virgin olive oil
+    quantity: 5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp orange zest, finely grated
+    quantity: 1
+    unit: tsp
+    item: orange zest
+    note: finely grated
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 173 g fresh raspberries (123 g chopped, 12 whole)
+    quantity: 173
+    unit: g
+    item: fresh raspberries
+    note: 123 g chopped, 12 whole
+    grams: 173
+    fdcId: 167755
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g walnuts, toasted and chopped
+    quantity: 50
+    unit: g
+    item: walnuts
+    note: toasted and chopped
+    grams: 50
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 140 g soft goat cheese, crumbled
+    quantity: 140
+    unit: g
+    item: soft goat cheese
+    note: crumbled
+    grams: 140
+    fdcId: 87000098
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 268
+    energyKj: 1121
+    protein_g: 6.3
+    fat_g: 13.4
+    satFat_g: 3.4
+    carbs_g: 32.1
+    fiber_g: 2.2
+    sugar_g: 10.1
+    sodium_mg: 175
+    availableCarb_g: 29.9
+  glycemic:
+    gi: 62
+    gl: 19
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 8.6
+    nr: 24
+    lim: 15.4
+    penalties:
+      satFat: 6.4
+      freeSugar: 6.2
+      sodium: 2.8
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 33
+      - name: "extra virgin olive oil"
+        pct: 19
+      - name: "soft goat cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 54
+    phosphorus: 17
+    copper: 17
+    vitB6: 13
+    pantothenicAcid: 11
+    vitE: 10
+    thiamin: 10
+    niacin: 10
+    magnesium: 10
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 3.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.199
+    ratios:
+      oligos: 0.189
+      fructose: 3.943
+      polyols: 0.072
+      lactose: 0.18
+    perServing:
+      fructan_g: 0.027
+      gos_g: 0.03
+      excessFructose_g: 0.591
+      lactose_g: 0.18
+      sorbitol_g: 0
+      mannitol_g: 0.014
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 220°C (425°F) with a rack in the centre, and line a 12-hole muffin tin with paper cases or grease it.
+2. Stir the lemon juice into the milk and leave for about 5 minutes to thicken slightly.
+3. In a large bowl, whisk the flour, baking powder and baking soda, and make a hollow in the middle.
+4. In another bowl, whisk the eggs with the honey, then whisk in the soured milk, olive oil, orange zest and vanilla until smooth.
+5. Pour the wet mixture into the dry and stir with a spatula only until combined. Fold in the chopped raspberries and about three quarters of the walnuts.
+6. Half-fill the cases with batter and crumble half the goat cheese over them. Cover with the rest of the batter, then top with the remaining cheese and walnuts and press a whole raspberry into each.
+7. Bake for 12 to 15 minutes, until golden at the edges and springy when pressed lightly; turn the tin halfway and lay foil over the top if they colour too fast. Cool in the tin for 3 minutes, then move to a rack.
+8. They are best slightly warm on the day of baking, and freeze well for up to a month; warm through gently before serving.

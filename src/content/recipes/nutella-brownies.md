@@ -1,0 +1,220 @@
+---
+title: Nutella Brownies
+description: Small, fudgy squares made with homemade chocolate hazelnut spread, with extra spread swirled over the top before a short bake.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/03/close-up-of-a-low-FODMAP-Nutella-Brownies-held-in-hand.jpg
+imageAlt: Nutella Brownies
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-nutella-brownies/
+  kcalPerServing: 66
+servings: 36
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 187 g hazelnuts, peeled and lightly toasted
+    group: Chocolate Hazelnut Spread
+    quantity: 187
+    unit: g
+    item: hazelnuts
+    note: peeled and lightly toasted
+    grams: 187
+    fdcId: 170581
+    matchConfidence: medium
+    cooking: baked
+  - raw: 56 g honey
+    group: Chocolate Hazelnut Spread
+    quantity: 56
+    unit: g
+    item: honey
+    grams: 56
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 tbsp Dutch-process cocoa powder, sifted
+    group: Chocolate Hazelnut Spread
+    quantity: 5
+    unit: tbsp
+    item: Dutch-process cocoa powder
+    note: sifted
+    grams: 27
+    milliliters: 73.934
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 1/2 tbsp hazelnut oil
+    group: Chocolate Hazelnut Spread
+    quantity: 2.5
+    unit: tbsp
+    item: hazelnut oil
+    grams: 34
+    milliliters: 36.967
+    fdcId: 94116585
+    matchConfidence: high
+    cooking: baked
+  - raw: ¾ tsp vanilla extract
+    group: Chocolate Hazelnut Spread
+    quantity: 0.75
+    unit: tsp
+    item: vanilla extract
+    grams: 3.2
+    milliliters: 3.69669
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Brownies
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    group: Brownies
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    group: Brownies
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    group: Brownies
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 96 g brown rice flour
+    group: Brownies
+    quantity: 96
+    unit: g
+    item: brown rice flour
+    grams: 96
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 84
+    energyKj: 349
+    protein_g: 1.5
+    fat_g: 6.1
+    satFat_g: 0.7
+    carbs_g: 6.5
+    fiber_g: 0.8
+    sugar_g: 3.4
+    sodium_mg: 5
+    availableCarb_g: 5.7
+  glycemic:
+    gi: 61
+    gl: 3
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.7
+    nr: 27.7
+    lim: 11.9
+    penalties:
+      satFat: 4.3
+      freeSugar: 7.4
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "hazelnuts"
+        pct: 39
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "honey"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 20
+    copper: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.384
+    ratios:
+      oligos: 0.154
+      fructose: 1.307
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.038
+      gos_g: 0.008
+      excessFructose_g: 0.196
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. For the spread, grind the hazelnuts in a food processor, scraping down now and then, until as fine as possible. Add the honey, cocoa, oil and vanilla and process until smooth and thick; you need about 332 g.
+2. Heat the oven to 180°C (350°F) with a rack in the centre. Grease a 23 cm square tin and line the base and two sides with parchment, leaving an overhang.
+3. Beat the olive oil and honey with an electric mixer until well blended and creamy. Beat in the vanilla, then the eggs one at a time.
+4. Beat in about 266 g of the spread until smooth, scraping the bowl well. Add the flour on low speed until a few streaks remain, then finish folding with a spatula.
+5. Spread the batter in the tin. Dot the remaining spread over the top in small spoonfuls and swirl it through with a skewer or the tip of a knife.
+6. Bake for 12 to 20 minutes, checking from 12; they dry out quickly and are ready when a cocktail stick comes out with moist crumbs.
+7. Cool for a few minutes, then chill to stop the cooking. Once cold, lift out by the paper and cut into a 6 by 6 grid. Keep in an airtight box for 3 days, or wrap well and freeze for a month.

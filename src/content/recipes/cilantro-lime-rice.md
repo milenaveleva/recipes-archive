@@ -39,7 +39,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 4 tbsp garlic-infused olive oil
@@ -77,14 +77,14 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 781
+    energyKcal: 186
+    energyKj: 780
     protein_g: 2.7
     fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 26.5
-    fiber_g: 1.5
-    sugar_g: 0.4
+    carbs_g: 26.4
+    fiber_g: 1.4
+    sugar_g: 0.5
     sodium_mg: 4
     availableCarb_g: 25
   glycemic:
@@ -109,11 +109,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.7
-    nr: 21.9
+    nrf: 18.6
+    nr: 21.8
     lim: 3.2
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
@@ -126,7 +126,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 43
-    vitK: 20
+    vitK: 19
     niacin: 14
     thiamin: 13
     copper: 12
@@ -139,19 +139,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.087
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.631
     ratios:
-      oligos: 1.068
-      fructose: 0.038
+      oligos: 0.564
+      fructose: 0.134
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.195
-      gos_g: 0.025
-      excessFructose_g: 0.006
+      fructan_g: 0.093
+      gos_g: 0.027
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

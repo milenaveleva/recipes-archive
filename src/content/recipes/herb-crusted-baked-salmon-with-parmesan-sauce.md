@@ -47,7 +47,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 3 cloves garlic
@@ -144,15 +144,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 703
-    energyKj: 2940
-    protein_g: 53.5
-    fat_g: 46.8
-    satFat_g: 11.3
+    energyKcal: 699
+    energyKj: 2926
+    protein_g: 53.2
+    fat_g: 46.5
+    satFat_g: 10.9
     carbs_g: 17.3
     fiber_g: 5.3
-    sugar_g: 7.7
-    sodium_mg: 409
+    sugar_g: 7.6
+    sodium_mg: 331
     availableCarb_g: 12
   glycemic:
     gi: 14
@@ -164,7 +164,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -176,13 +176,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 50.5
-    lim: 10.7
+    nrf: 40.4
+    nr: 50.4
+    lim: 10
     penalties:
-      satFat: 8
+      satFat: 7.8
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -190,13 +190,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 17
       - name: "Parmesan"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 240
+    vitB12: 239
     niacin: 116
-    selenium: 101
+    selenium: 100
     vitD: 90
     vitB6: 84
     vitK: 83
@@ -208,16 +208,16 @@ nutrition:
     riboflavin: 44
     choline: 33
     copper: 33
-    magnesium: 28
+    magnesium: 27
     potassium: 27
     manganese: 27
     folate: 26
-    calcium: 23
+    calcium: 22
     vitA: 21
     iron: 18
-    zinc: 18
+    zinc: 17
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -225,17 +225,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.027
+    load: 6.024
     ratios:
       oligos: 4.699
       fructose: 1.224
       polyols: 0.796
-      lactose: 0.634
+      lactose: 0.628
     perServing:
       fructan_g: 0.834
       gos_g: 0.152
       excessFructose_g: 0.184
-      lactose_g: 0.634
+      lactose_g: 0.628
       sorbitol_g: 0.191
       mannitol_g: 0.127
     method: FODMAP v1 (Varney 2017 cut-offs)

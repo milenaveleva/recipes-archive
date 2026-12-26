@@ -159,7 +159,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: baked
   - raw: 8 g flat-leaf parsley, chopped
@@ -203,7 +203,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 232
-    energyKj: 972
+    energyKj: 971
     protein_g: 2.9
     fat_g: 14.7
     satFat_g: 1.9
@@ -233,7 +233,7 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.6
+    nrf: 13.5
     nr: 21.2
     lim: 7.6
     penalties:
@@ -255,7 +255,6 @@ nutrition:
     vitE: 15
     vitK: 15
     phosphorus: 11
-    copper: 10
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 2.9
@@ -265,16 +264,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.016
+    load: 0.965
     ratios:
-      oligos: 0.558
-      fructose: 0.738
+      oligos: 0.39
+      fructose: 0.77
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.105
+      fructan_g: 0.07
       gos_g: 0.021
-      excessFructose_g: 0.111
+      excessFructose_g: 0.115
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 25
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: boiled
   - raw: ½ tsp garlic seasoning
@@ -79,14 +79,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 59
-    energyKj: 248
+    energyKj: 246
     protein_g: 2.9
-    fat_g: 4.6
+    fat_g: 4.5
     satFat_g: 0.8
     carbs_g: 3
     fiber_g: 1.6
     sugar_g: 0.5
-    sodium_mg: 83
+    sodium_mg: 76
     availableCarb_g: 1.3
   glycemic:
     gi: 10
@@ -109,13 +109,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 197.6
-    nr: 210.3
-    lim: 12.8
+    nrf: 199.1
+    nr: 211.1
+    lim: 12.1
     penalties:
-      satFat: 6.7
+      satFat: 6.4
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -128,7 +128,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 298
-    vitA: 36
+    vitA: 35
     folate: 31
     manganese: 30
     vitC: 20
@@ -138,8 +138,8 @@ nutrition:
     copper: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 24.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -151,12 +151,12 @@ nutrition:
       oligos: 0.484
       fructose: 0.196
       polyols: 0
-      lactose: 0.002
+      lactose: 0.001
     perServing:
       fructan_g: 0.065
       gos_g: 0.032
       excessFructose_g: 0.029
-      lactose_g: 0.002
+      lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

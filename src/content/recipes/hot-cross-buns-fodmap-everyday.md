@@ -1,0 +1,286 @@
+---
+title: Hot Cross Buns
+description: Soft, cardamom-and-orange scented Easter buns studded with currants, made from a starch-and-rice-flour dough proved overnight and finished with an orange glaze cross.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/03/Hot-cross-buns-by-Flour-Craft-closeup-icing-applied-in-pan_.jpg
+imageAlt: Hot Cross Buns
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-hot-cross-buns/
+  kcalPerServing: 563
+servings: 12
+prepTime: PT30M
+cookTime: PT25M
+totalTime: PT55M
+cuisine: British
+course: Bread
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 144 g currants
+    quantity: 144
+    unit: g
+    item: currants
+    grams: 144
+    fdcId: 173964
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 ml warm water, for soaking
+    quantity: 120
+    unit: ml
+    item: warm water
+    note: for soaking
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 260 g cornstarch
+    quantity: 260
+    unit: g
+    item: cornstarch
+    grams: 260
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 65 g tapioca starch
+    quantity: 65
+    unit: g
+    item: tapioca starch
+    grams: 65
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: 75 g brown rice flour
+    quantity: 75
+    unit: g
+    item: brown rice flour
+    grams: 75
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 35 g millet flour
+    quantity: 35
+    unit: g
+    item: millet flour
+    grams: 35
+    fdcId: 172023
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp instant yeast
+    quantity: 1
+    unit: tbsp
+    item: instant yeast
+    grams: 12
+    milliliters: 14.7868
+    fdcId: 175043
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp xanthan gum
+    quantity: 1
+    unit: tbsp
+    item: xanthan gum
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 169045
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 1 tsp ground cardamom
+    quantity: 1
+    unit: tsp
+    item: ground cardamom
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: baked
+  - raw: 300 ml oat milk, unsweetened, at room temperature
+    quantity: 300
+    unit: ml
+    item: oat milk
+    note: unsweetened, at room temperature
+    grams: 309
+    milliliters: 300
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 eggs, at room temperature
+    quantity: 3
+    item: eggs
+    note: at room temperature
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp orange zest
+    quantity: 1
+    unit: tbsp
+    item: orange zest
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 169103
+    matchConfidence: high
+    cooking: baked
+  - raw: 12 1/2 tbsp olive oil
+    quantity: 12.5
+    unit: tbsp
+    item: olive oil
+    grams: 168.7
+    milliliters: 184.83499999999998
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg yolk, for brushing
+    quantity: 1
+    item: egg yolk
+    note: for brushing
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: baked
+  - raw: 68 g honey
+    quantity: 68
+    unit: g
+    item: honey
+    grams: 68
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml fresh orange juice
+    quantity: 60
+    unit: ml
+    item: fresh orange juice
+    grams: 62.9
+    milliliters: 60
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 333
+    energyKj: 1392
+    protein_g: 3.5
+    fat_g: 16.3
+    satFat_g: 2.6
+    carbs_g: 43.3
+    fiber_g: 2
+    sugar_g: 8.5
+    sodium_mg: 32
+    availableCarb_g: 41.3
+  glycemic:
+    gi: 61
+    gl: 25
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 37
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 8
+    nr: 16.2
+    lim: 8.1
+    penalties:
+      satFat: 3.9
+      freeSugar: 3.8
+      sodium: 0.4
+    coverage: 0.96
+    energySources:
+      - name: "olive oil"
+        pct: 37
+      - name: "cornstarch"
+        pct: 25
+      - name: "brown rice flour"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 18
+    vitE: 16
+    thiamin: 14
+    selenium: 12
+  processing:
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.137
+    ratios:
+      oligos: 0.472
+      fructose: 2.9
+      polyols: 0
+      lactose: 0.001
+    perServing:
+      fructan_g: 0.11
+      gos_g: 0.03
+      excessFructose_g: 0.435
+      lactose_g: 0.001
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Put the currants to soak in the warm water for 10 minutes while you make the dough.
+2. In a stand mixer with the paddle, mix the cornstarch, tapioca starch, brown rice flour, millet flour, honey, yeast, xanthan gum and cardamom on low until evenly blended. Add the milk, eggs, vanilla and orange zest and beat on high for 3 minutes; the dough turns pale and glossy and this beating is what makes the buns light.
+3. Turn the mixer to low and pour in the olive oil in a slow stream. Drain the currants, add them, then beat on high for another 3 minutes until the dough is shiny and sticky.
+4. Scrape the dough into an oiled bowl, cover and leave at room temperature for about 2 hours, until doubled.
+5. Spray ring moulds set on a lined baking sheet, or a 23 × 33 cm tin, well with cooking spray. With wet hands, take orange-sized portions of dough (about 80 ml each) and pass them lightly from hand to hand to form rough balls, then set them in the moulds or tin. Spray the tops, cover with cling film and refrigerate overnight to finish proving.
+6. Next morning heat the oven to 165°C (325°F). Beat the egg yolk with 1 tbsp water and brush it over the buns. Bake for 20 to 25 minutes, turning the tin halfway, until the tops are light golden. Leave them to cool completely in the tin before unmoulding.
+7. For the glaze, whisk the honey with enough of the orange juice to make a thick, smooth, shiny icing; add water a teaspoon at a time if it is too stiff. Pipe or spoon a cross onto each bun and let it set before serving.

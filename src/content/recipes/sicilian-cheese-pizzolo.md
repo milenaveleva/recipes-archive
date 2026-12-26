@@ -69,7 +69,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 10 basil leaves, fresh
@@ -122,15 +122,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 758
-    energyKj: 3170
-    protein_g: 36
-    fat_g: 34.2
-    satFat_g: 15.8
-    carbs_g: 77.4
+    energyKcal: 755
+    energyKj: 3158
+    protein_g: 35.7
+    fat_g: 33.9
+    satFat_g: 15.5
+    carbs_g: 77.3
     fiber_g: 11.4
-    sugar_g: 1.5
-    sodium_mg: 519
+    sugar_g: 1.4
+    sodium_mg: 454
     availableCarb_g: 65.9
   glycemic:
     gi: 65
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 36.5
-    lim: 13.6
+    nrf: 23.3
+    nr: 36.4
+    lim: 13.1
     penalties:
-      satFat: 10.4
+      satFat: 10.3
       freeSugar: 0.2
-      sodium: 3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -173,26 +173,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 160
-    selenium: 61
+    selenium: 60
     phosphorus: 56
     copper: 54
-    zinc: 52
+    zinc: 51
     thiamin: 48
     riboflavin: 48
-    calcium: 41
+    calcium: 40
     magnesium: 39
     vitB12: 38
     niacin: 35
     vitA: 29
     folate: 28
     iron: 25
-    vitB6: 22
+    vitB6: 21
     pantothenicAcid: 18
     vitE: 17
     vitK: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 62
+    minimallyProcessedPct: 62.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,17 +200,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.988
+    load: 4.986
     ratios:
       oligos: 4.747
       fructose: 0.329
       polyols: 0
-      lactose: 0.154
+      lactose: 0.149
     perServing:
       fructan_g: 1.07
       gos_g: 0.353
       excessFructose_g: 0.049
-      lactose_g: 0.154
+      lactose_g: 0.149
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

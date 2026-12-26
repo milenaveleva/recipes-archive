@@ -1,0 +1,213 @@
+---
+title: Tofu Kimchi Stew
+description: A quick, warming Korean-style stew of soft tofu slabs, daikon and kimchi simmered in a gochugaru and soy broth with ginger and spring onion greens.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/05/low-FODMAP-Kimchi-and-Tofu-Stew-in-white-bowl-on-gray-stone-surface-1.jpg
+imageAlt: Tofu Kimchi Stew
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/lower-fodmap-tofu-kimchi-stew/
+  kcalPerServing: 124
+servings: 8
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Korean
+course: Soup
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1 tbsp garlic-infused olive oil
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 64 g spring onion greens, roughly chopped
+    quantity: 64
+    unit: g
+    item: spring onion greens
+    note: roughly chopped
+    grams: 64
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp spring onion greens, chopped, for garnish
+    quantity: 2
+    unit: tbsp
+    item: spring onion greens
+    note: chopped, for garnish
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g piece fresh ginger, peeled and minced
+    quantity: 10
+    unit: g
+    item: piece fresh ginger
+    note: peeled and minced
+    grams: 10
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: fried
+  - raw: 960 ml vegetable stock
+    quantity: 960
+    unit: ml
+    item: vegetable stock
+    grams: 896.7
+    milliliters: 960
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp low-sodium soy sauce
+    quantity: 3
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp gochugaru
+    quantity: 2
+    unit: tbsp
+    item: gochugaru
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 9000166
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 170 g daikon, peeled and cut into 6 mm discs
+    quantity: 170
+    unit: g
+    item: daikon
+    note: peeled and cut into 6 mm discs
+    grams: 170
+    fdcId: 81006132
+    matchConfidence: high
+    cooking: boiled
+  - raw: 64 g kimchi
+    quantity: 64
+    unit: g
+    item: kimchi
+    grams: 64
+    fdcId: 170392
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 g firm tofu, cut into 6 mm slabs
+    quantity: 400
+    unit: g
+    item: firm tofu
+    note: cut into 6 mm slabs
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 105
+    energyKj: 441
+    protein_g: 9.8
+    fat_g: 6.3
+    satFat_g: 0.9
+    carbs_g: 4.9
+    fiber_g: 2.1
+    sugar_g: 2.3
+    sodium_mg: 574
+    availableCarb_g: 2.8
+  glycemic:
+    gi: 13
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 7
+    band: high
+    nrf: 56.2
+    nr: 84.8
+    lim: 28.6
+    penalties:
+      satFat: 4.5
+      freeSugar: 0.5
+      sodium: 23.7
+    coverage: 0.99
+    energySources:
+      - name: "firm tofu"
+        pct: 68
+      - name: "garlic-infused olive oil"
+        pct: 14
+      - name: "vegetable stock"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    calcium: 28
+    copper: 23
+    vitK: 16
+    selenium: 16
+    iron: 10
+  processing:
+    minimallyProcessedPct: 22.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.546
+    ratios:
+      oligos: 2.31
+      fructose: 0.345
+      polyols: 0.126
+      lactose: 0
+    perServing:
+      fructan_g: 0.404
+      gos_g: 0.091
+      excessFructose_g: 0.052
+      lactose_g: 0
+      sorbitol_g: 0.025
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Warm the garlic oil in a deep pot over medium-low heat and add the 64 g spring onion greens and the ginger. Cook gently for a few minutes until soft, without letting them colour.
+2. Whisk in the stock, soy sauce and gochugaru, add the daikon and simmer gently for about 10 minutes, until the daikon is tender but still has some bite.
+3. Stir in the kimchi, slide in the tofu slabs and simmer for about 5 minutes more, until the tofu is hot right through.
+4. Ladle into bowls, scatter with the remaining spring onion greens and serve. It is best eaten fresh, though it keeps in the fridge overnight.

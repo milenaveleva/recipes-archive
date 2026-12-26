@@ -41,7 +41,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: zest of 1 unwaxed lemon
@@ -100,15 +100,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2037
-    protein_g: 18
-    fat_g: 20.1
-    satFat_g: 4.9
+    energyKcal: 483
+    energyKj: 2023
+    protein_g: 17.6
+    fat_g: 19.8
+    satFat_g: 4.5
     carbs_g: 64.8
     fiber_g: 9.4
-    sugar_g: 4.4
-    sodium_mg: 278
+    sugar_g: 4.3
+    sodium_mg: 200
     availableCarb_g: 55.4
   glycemic:
     gi: 48
@@ -119,8 +119,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -132,13 +132,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 35
-    lim: 7.6
+    nrf: 28.2
+    nr: 34.8
+    lim: 6.6
     penalties:
-      satFat: 5
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -146,29 +146,29 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 121
+    selenium: 120
     manganese: 114
     vitK: 48
     copper: 48
     niacin: 32
-    phosphorus: 31
-    zinc: 28
+    phosphorus: 30
+    zinc: 27
     magnesium: 25
     thiamin: 19
-    calcium: 19
     vitE: 18
     pantothenicAcid: 18
+    calcium: 18
     riboflavin: 16
     vitB6: 15
     iron: 15
     folate: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -176,17 +176,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.434
+    load: 2.431
     ratios:
       oligos: 2.11
       fructose: 0.433
       polyols: 0.191
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 0.408
       gos_g: 0.07
       excessFructose_g: 0.065
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0.038
     method: FODMAP v1 (Varney 2017 cut-offs)

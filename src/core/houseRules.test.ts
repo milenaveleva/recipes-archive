@@ -792,6 +792,25 @@ describe('the 80 g grain rule applies when the grain is the base of the dish', (
   });
 });
 
+describe('a namesake or wrong form → the record the line means', () => {
+  it.each([
+    ['32 g spring onion greens, chopped', 170005, 170006],
+    ['2 spring onions, white and green parts, sliced', 170005, 170005],
+    ['16 g spring onion greens, finely chopped', 82020267, 170006],
+    ['54 g leek greens, finely chopped', 88608222, 81006308],
+    ['2 green cardamom pods', 93000559, 95723239],
+    ['150 g fresh pineapple, very finely chopped, with its juice', 89000438, 169124],
+    ['60 ml reserved juice from the canned pineapple', 89000438, 89000438],
+    ['30 g vanilla protein powder', 81001071, 84007493],
+    ['30 g vegan protein powder', 81001071, 81001071],
+    ['240 ml plant-based whipping cream', 87000138, 82011214],
+    ['135 g natural peanut butter', 172344, 172470],
+    ['8 large sea scallops (225 g), patted dry', 88179650, 95236198],
+  ])('%s on %i → %i', (raw, from, to) => {
+    expect(normalizeIngredient({ raw, fdcId: from, grams: 10 }, { foodById }).value.fdcId).toBe(to);
+  });
+});
+
 describe('one record per food keeps a distinct form', () => {
   it('keeps pomegranate arils on their own record', () => {
     for (const id of [83140226, 92006845]) {

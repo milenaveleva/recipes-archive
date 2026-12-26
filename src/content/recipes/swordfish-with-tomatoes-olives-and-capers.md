@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: pitted Kalamata olives
     grams: 40
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: medium
     cooking: boiled
   - raw: ½ tsp dried oregano
@@ -122,15 +122,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 720
-    energyKj: 3014
-    protein_g: 50.5
+    energyKj: 3013
+    protein_g: 50.4
     fat_g: 24.4
     satFat_g: 4
-    carbs_g: 82.1
+    carbs_g: 81.5
     fiber_g: 10.1
     sugar_g: 12.2
     sodium_mg: 871
-    availableCarb_g: 72
+    availableCarb_g: 71.7
   glycemic:
     gi: 51
     gl: 37
@@ -146,21 +146,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 48.9
+    nrf: 39.8
+    nr: 47.8
     lim: 8
     penalties:
       satFat: 2.7
       freeSugar: 0
       sodium: 5.3
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "couscous"
         pct: 39
@@ -172,17 +172,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 156
-    copper: 73
+    copper: 69
     manganese: 49
     iron: 44
-    vitE: 41
     vitC: 38
     magnesium: 38
     potassium: 36
     niacin: 34
+    vitE: 33
     pantothenicAcid: 28
     vitB6: 28
-    thiamin: 25
+    thiamin: 24
     phosphorus: 17
     riboflavin: 15
     folate: 15
@@ -190,7 +190,7 @@ nutrition:
     calcium: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 86
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,6 +221,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

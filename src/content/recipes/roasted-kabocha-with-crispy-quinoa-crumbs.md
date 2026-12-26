@@ -68,14 +68,14 @@ ingredients:
     note: thinly sliced
     grams: 18
     milliliters: 44.3604
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 145
     energyKj: 608
-    protein_g: 2.5
+    protein_g: 2.4
     fat_g: 7.5
     satFat_g: 1
     carbs_g: 20.5
@@ -105,7 +105,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.4
+    nrf: 76.3
     nr: 79.9
     lim: 3.5
     penalties:
@@ -125,7 +125,7 @@ nutrition:
   micronutrients:
     vitC: 32
     vitE: 28
-    vitA: 17
+    vitA: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -135,16 +135,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.708
+    load: 9.638
     ratios:
-      oligos: 1.863
-      fructose: 0.014
+      oligos: 1.637
+      fructose: 0.058
       polyols: 8.762
       lactose: 0
     perServing:
-      fructan_g: 0.329
-      gos_g: 0.053
-      excessFructose_g: 0.002
+      fructan_g: 0.283
+      gos_g: 0.054
+      excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 1.75

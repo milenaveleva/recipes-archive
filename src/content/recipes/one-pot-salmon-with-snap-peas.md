@@ -1,0 +1,254 @@
+---
+title: One-Pot Salmon with Snap Peas
+description: Salmon steamed over jasmine rice with sugar snap peas and red pepper in a single pan, spooned with a gingery soy, rice vinegar and sesame sauce.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/11/closeup-of-low-FODMAP-one-pot-salmon-with-snow-peas-in-skillet-on-gray-quartz-surface.jpg
+imageAlt: One-Pot Salmon with Snap Peas
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-one-pot-salmon-with-snap-peas/
+  kcalPerServing: 511
+servings: 4
+prepTime: PT5M
+cookTime: PT25M
+totalTime: PT30M
+cuisine: Asian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 555 ml water
+    quantity: 555
+    unit: ml
+    item: water
+    grams: 556
+    milliliters: 555
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 320 g brown jasmine rice, dry
+    quantity: 320
+    unit: g
+    item: brown jasmine rice
+    note: dry
+    grams: 320
+    fdcId: 169706
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 455 g skinless salmon fillet, cut into 4 pieces
+    quantity: 455
+    unit: g
+    item: skinless salmon fillet
+    note: cut into 4 pieces
+    grams: 455
+    fdcId: 175167
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 56 g sugar snap peas
+    quantity: 56
+    unit: g
+    item: sugar snap peas
+    grams: 56
+    fdcId: 170010
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 75 g red bell pepper, cored and thinly sliced
+    quantity: 75
+    unit: g
+    item: red bell pepper
+    note: cored and thinly sliced
+    grams: 75
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: steamed
+  - raw: 75 ml low-sodium soy sauce
+    group: Sauce
+    quantity: 75
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 68.5
+    milliliters: 75
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp rice vinegar
+    group: Sauce
+    quantity: 3
+    unit: tbsp
+    item: rice vinegar
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: Sauce
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp spring onion greens, chopped
+    group: Sauce
+    quantity: 2
+    unit: tbsp
+    item: spring onion greens
+    note: chopped
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 g fresh ginger, peeled and grated
+    group: Sauce
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: peeled and grated
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp toasted sesame oil
+    group: Sauce
+    quantity: 1
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp hot pepper sauce
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: hot pepper sauce
+    grams: 2.4
+    milliliters: 2.46446
+    fdcId: 174527
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 599
+    energyKj: 2504
+    protein_g: 31.4
+    fat_g: 20.9
+    satFat_g: 4.4
+    carbs_g: 69.4
+    fiber_g: 3.5
+    sugar_g: 6.2
+    sodium_mg: 698
+    availableCarb_g: 65.7
+  glycemic:
+    gi: 64
+    gl: 42
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 4
+    band: low
+    nrf: 27.1
+    nr: 37.2
+    lim: 10.1
+    penalties:
+      satFat: 3.7
+      freeSugar: 1.3
+      sodium: 5.1
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 48
+      - name: "skinless salmon fillet"
+        pct: 40
+      - name: "toasted sesame oil"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 141
+    vitB12: 131
+    niacin: 77
+    vitB6: 63
+    pantothenicAcid: 47
+    selenium: 45
+    vitD: 44
+    thiamin: 41
+    phosphorus: 39
+    vitC: 38
+    magnesium: 38
+    copper: 34
+    vitE: 28
+    riboflavin: 21
+    zinc: 21
+    choline: 18
+    potassium: 15
+    folate: 14
+    iron: 13
+    vitA: 11
+  processing:
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.399
+    ratios:
+      oligos: 0.912
+      fructose: 1.909
+      polyols: 0.033
+      lactose: 0
+    perServing:
+      fructan_g: 0.146
+      gos_g: 0.076
+      excessFructose_g: 0.286
+      lactose_g: 0
+      sorbitol_g: 0.007
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Combine the water and rice in a 30 cm frying pan with a lid. Cover, bring to the boil, then lower the heat to the gentlest simmer and cook for 10 minutes.
+2. Set the salmon pieces on the rice, cover and cook on low for 8 minutes. Add the snap peas and red pepper around the fish, cover and cook for about 5 minutes more, until the salmon is just done.
+3. While it cooks, whisk the soy sauce, rice vinegar, honey, spring onion greens, ginger and sesame oil together, adding hot sauce to taste.
+4. Spoon some of the sauce over the salmon and vegetables and serve at once, with the rest on the side.

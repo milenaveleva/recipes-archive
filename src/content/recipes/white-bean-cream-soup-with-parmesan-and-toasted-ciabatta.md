@@ -75,7 +75,7 @@ ingredients:
     item: grated Parmesan
     grams: 15
     milliliters: 44.3604
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 1½ tsp ground black pepper
@@ -104,14 +104,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 423
-    energyKj: 1772
-    protein_g: 12.9
-    fat_g: 24.7
-    satFat_g: 4.1
+    energyKj: 1768
+    protein_g: 12.8
+    fat_g: 24.6
+    satFat_g: 4
     carbs_g: 40.7
     fiber_g: 8
     sugar_g: 6.1
-    sodium_mg: 239
+    sodium_mg: 220
     availableCarb_g: 32.7
   glycemic:
     gi: 46
@@ -120,7 +120,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -1
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
+    nrf: 27.3
     nr: 35
-    lim: 7.9
+    lim: 7.6
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0.7
-      sodium: 2.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -171,25 +171,25 @@ nutrition:
     riboflavin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 74
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 22.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.482
+    load: 20.481
     ratios:
       oligos: 18.96
       fructose: 3.035
       polyols: 0
-      lactose: 0.009
+      lactose: 0.008
     perServing:
       fructan_g: 3.532
       gos_g: 0.513
       excessFructose_g: 0.455
-      lactose_g: 0.009
+      lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

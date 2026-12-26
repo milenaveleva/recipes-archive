@@ -1,0 +1,213 @@
+---
+title: Winter Vegetable Frittata
+description: Matchsticks of carrot, parsnip and celeriac fried with thyme and kale, set in beaten eggs and finished under the grill with crumbled blue cheese.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/11/Winter-Vegetable-Frittata.jpg
+imageAlt: Winter Vegetable Frittata
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/winter-vegetable-frittata/
+  kcalPerServing: 169
+servings: 8
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: British
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 carrots, peeled and cut into matchsticks
+    quantity: 2
+    item: carrots
+    note: peeled and cut into matchsticks
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 parsnip, peeled and cut into matchsticks
+    quantity: 1
+    item: parsnip
+    note: peeled and cut into matchsticks
+    grams: 130
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: fried
+  - raw: 350 g celeriac, peeled and cut into matchsticks
+    quantity: 350
+    unit: g
+    item: celeriac
+    note: peeled and cut into matchsticks
+    grams: 350
+    fdcId: 170400
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp garlic-infused olive oil
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 2/3 tbsp olive oil
+    quantity: 1.667
+    unit: tbsp
+    item: olive oil
+    grams: 22.5
+    milliliters: 24.6495956
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 sprigs thyme, fresh, leaves picked
+    quantity: 2
+    unit: sprigs
+    item: thyme
+    note: fresh, leaves picked
+    grams: 1
+    fdcId: 173470
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g kale, stalks removed, shredded
+    quantity: 50
+    unit: g
+    item: kale
+    note: stalks removed, shredded
+    grams: 50
+    fdcId: 168421
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 eggs, beaten
+    quantity: 6
+    item: eggs
+    note: beaten
+    grams: 300
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g blue cheese, crumbled
+    quantity: 150
+    unit: g
+    item: blue cheese
+    note: crumbled
+    grams: 150
+    fdcId: 83120354
+    matchConfidence: high
+    cooking: grilled
+nutrition:
+  perServing:
+    energyKcal: 194
+    energyKj: 812
+    protein_g: 9.8
+    fat_g: 13.8
+    satFat_g: 5.4
+    carbs_g: 8.4
+    fiber_g: 2.2
+    sugar_g: 2.5
+    sodium_mg: 342
+    availableCarb_g: 5.2
+  glycemic:
+    gi: 21
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 49
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 53.5
+    lim: 21.6
+    penalties:
+      satFat: 14
+      freeSugar: 0
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "blue cheese"
+        pct: 33
+      - name: "eggs"
+        pct: 28
+      - name: "olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 43
+    vitA: 26
+    riboflavin: 24
+    selenium: 24
+    choline: 18
+    vitB12: 17
+    phosphorus: 17
+    pantothenicAcid: 15
+    calcium: 12
+    zinc: 12
+    vitB6: 11
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 66.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.251
+    ratios:
+      oligos: 0.449
+      fructose: 0.292
+      polyols: 2.735
+      lactose: 0
+    perServing:
+      fructan_g: 0.077
+      gos_g: 0.013
+      excessFructose_g: 0.044
+      lactose_g: 0
+      sorbitol_g: 0.101
+      mannitol_g: 0.993
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the grill to medium-high. Peel the carrots, parsnip and celeriac and cut them into long, thin matchsticks.
+2. Warm the garlic oil and olive oil in a large non-stick, ovenproof frying pan over medium-high heat. Tip in the vegetable matchsticks and cook them, stirring often, for 5 to 6 minutes until soft. Stir in the thyme for a couple of minutes, then turn up the heat, add the kale and cook for 2 to 3 minutes until wilted. Take the pan off the heat.
+3. Spread the vegetables evenly over the pan, pour in the eggs and scatter the cheese on top. Return the pan to a very low heat just until the underside sets.
+4. Slide the pan under the grill, shielding the handle if it is not heatproof, and give it a few minutes, until the eggs are just set with a slight wobble in the centre. Rest for 2 to 3 minutes, then turn out, slice and serve hot or at room temperature.
+5. Celeriac looks gnarly but peels easily with a sharp knife once rinsed, revealing creamy flesh underneath.

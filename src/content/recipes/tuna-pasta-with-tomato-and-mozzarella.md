@@ -96,7 +96,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 20
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 8 g fresh chives
@@ -127,15 +127,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2033
-    protein_g: 33
-    fat_g: 11.9
-    satFat_g: 4.4
+    energyKcal: 485
+    energyKj: 2028
+    protein_g: 32.9
+    fat_g: 11.8
+    satFat_g: 4.3
     carbs_g: 67.7
     fiber_g: 9.5
     sugar_g: 6.7
-    sodium_mg: 510
+    sodium_mg: 484
     availableCarb_g: 58.2
   glycemic:
     gi: 46
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 46.8
-    lim: 9.1
+    nrf: 38
+    nr: 46.7
+    lim: 8.8
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -179,7 +179,7 @@ nutrition:
   micronutrients:
     selenium: 203
     manganese: 114
-    vitB12: 77
+    vitB12: 76
     niacin: 74
     copper: 61
     phosphorus: 41
@@ -197,7 +197,7 @@ nutrition:
     vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 67.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,17 +205,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.063
+    load: 9.062
     ratios:
       oligos: 7.976
       fructose: 1.884
       polyols: 0
-      lactose: 0.29
+      lactose: 0.288
     perServing:
       fructan_g: 1.566
       gos_g: 0.085
       excessFructose_g: 0.283
-      lactose_g: 0.29
+      lactose_g: 0.288
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

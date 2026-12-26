@@ -29,7 +29,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp serrano chilli, seeded and minced
@@ -63,16 +63,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 12
+    energyKcal: 11
     energyKj: 48
-    protein_g: 0.6
+    protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 2.5
     fiber_g: 0.8
     sugar_g: 1.6
     sodium_mg: 3
-    availableCarb_g: 1.8
+    availableCarb_g: 1.7
   glycemic:
     gi: 15
     gl: 0
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 218.5
-    nr: 220.9
-    lim: 2.4
+    nrf: 219.2
+    nr: 221.7
+    lim: 2.5
     penalties:
-      satFat: 0.7
+      satFat: 0.9
       freeSugar: 0.4
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "ripe plum tomatoes"
-        pct: 89
+        pct: 90
       - name: "spring onion greens"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -117,19 +117,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.75
+    load: 0.654
     ratios:
-      oligos: 0.512
-      fructose: 0.474
+      oligos: 0.26
+      fructose: 0.523
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.1
-      gos_g: 0.002
-      excessFructose_g: 0.071
+      fructan_g: 0.049
+      gos_g: 0.003
+      excessFructose_g: 0.078
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

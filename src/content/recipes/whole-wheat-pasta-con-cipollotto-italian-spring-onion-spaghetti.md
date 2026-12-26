@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: zest of 1 organic lemon
@@ -95,15 +95,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2755
-    protein_g: 20.8
-    fat_g: 36.7
-    satFat_g: 7.8
-    carbs_g: 68.6
+    energyKcal: 654
+    energyKj: 2736
+    protein_g: 20.4
+    fat_g: 36.3
+    satFat_g: 7.3
+    carbs_g: 68.5
     fiber_g: 10.5
-    sugar_g: 5.2
-    sodium_mg: 359
+    sugar_g: 5
+    sodium_mg: 254
     availableCarb_g: 58.1
   glycemic:
     gi: 47
@@ -115,7 +115,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -127,13 +127,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 35
-    lim: 8.3
+    nrf: 27.6
+    nr: 34.8
+    lim: 7.3
     penalties:
-      satFat: 5.9
+      satFat: 5.6
       freeSugar: 0
-      sodium: 2.4
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -141,31 +141,31 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "parmesan cheese"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 188
-    selenium: 124
+    selenium: 123
     manganese: 114
-    copper: 52
+    copper: 51
     vitE: 34
-    phosphorus: 34
+    phosphorus: 33
     niacin: 32
     zinc: 31
     magnesium: 28
-    calcium: 27
+    calcium: 26
     thiamin: 24
     iron: 23
     riboflavin: 22
-    folate: 22
     vitC: 21
+    folate: 21
     vitB6: 18
     pantothenicAcid: 17
-    vitB12: 12
     vitA: 10
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 87.4
+    minimallyProcessedPct: 88
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,17 +173,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.465
+    load: 29.461
     ratios:
       oligos: 28.841
       fructose: 1.216
       polyols: 0.001
-      lactose: 0.03
+      lactose: 0.022
     perServing:
       fructan_g: 5.682
       gos_g: 0.142
       excessFructose_g: 0.182
-      lactose_g: 0.03
+      lactose_g: 0.022
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -120,7 +120,7 @@ ingredients:
     note: minced
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: sriracha, to taste
@@ -133,7 +133,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 230
-    energyKj: 964
+    energyKj: 963
     protein_g: 17.1
     fat_g: 6.5
     satFat_g: 1
@@ -165,10 +165,10 @@ nutrition:
     score: 7
     band: high
     nrf: 50.5
-    nr: 73.4
-    lim: 22.8
+    nr: 73.3
+    lim: 22.9
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 1.2
       sodium: 19.5
     coverage: 0.79
@@ -182,22 +182,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 93
+    vitK: 91
     manganese: 57
     copper: 40
-    calcium: 36
+    calcium: 35
     vitC: 30
     thiamin: 24
     magnesium: 20
     phosphorus: 19
     selenium: 19
-    riboflavin: 17
+    riboflavin: 16
     zinc: 16
     iron: 15
     vitB6: 13
     pantothenicAcid: 12
+    vitA: 11
     folate: 11
-    vitA: 10
     niacin: 10
     potassium: 10
   processing:
@@ -209,16 +209,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.921
+    load: 3.579
     ratios:
-      oligos: 3.505
-      fructose: 0.691
+      oligos: 3.127
+      fructose: 0.763
       polyols: 0.141
       lactose: 0
     perServing:
-      fructan_g: 0.617
-      gos_g: 0.155
-      excessFructose_g: 0.104
+      fructan_g: 0.54
+      gos_g: 0.156
+      excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.029

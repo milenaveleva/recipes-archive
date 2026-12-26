@@ -1,0 +1,208 @@
+---
+title: Rhubarb Scones
+description: Tender, rich wedge scones studded with sugared diced rhubarb, with a sparkle of raw sugar on top; best warm on the day they are baked.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/05/closeup-of-rhubarb-scones-on-a-black-wire-rack.jpg
+imageAlt: Rhubarb Scones
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/rhubarb-scones/
+  kcalPerServing: 261
+servings: 10
+prepTime: PT15M
+cookTime: PT18M
+totalTime: PT33M
+cuisine: English
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 280 g fresh rhubarb, diced
+    quantity: 280
+    unit: g
+    item: fresh rhubarb
+    note: diced
+    grams: 280
+    fdcId: 167758
+    matchConfidence: high
+    cooking: baked
+    prep: blended
+  - raw: 74 g honey, divided
+    quantity: 74
+    unit: g
+    item: honey
+    note: divided
+    grams: 74
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 326 g brown rice flour
+    quantity: 326
+    unit: g
+    item: brown rice flour
+    grams: 326
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp baking powder
+    quantity: 1
+    unit: tbsp
+    item: baking powder
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 1/4 tbsp olive oil, chilled
+    quantity: 6.25
+    unit: tbsp
+    item: olive oil
+    note: chilled
+    grams: 84.4
+    milliliters: 92.41749999999999
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 ml cold unsweetened oat milk
+    quantity: 180
+    unit: ml
+    item: cold unsweetened oat milk
+    grams: 185.4
+    milliliters: 180
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/4 tsp vanilla extract
+    quantity: 0.25
+    unit: tsp
+    item: vanilla extract
+    grams: 1.1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 238
+    energyKj: 994
+    protein_g: 2.8
+    fat_g: 9.6
+    satFat_g: 1.4
+    carbs_g: 36.9
+    fiber_g: 1.8
+    sugar_g: 8.6
+    sodium_mg: 119
+    availableCarb_g: 35
+  glycemic:
+    gi: 64
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 11.1
+    nr: 22.7
+    lim: 11.6
+    penalties:
+      satFat: 3
+      freeSugar: 6.5
+      sodium: 2.2
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 50
+      - name: "olive oil"
+        pct: 31
+      - name: "honey"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 61
+    phosphorus: 20
+    vitB6: 13
+    vitE: 12
+    niacin: 12
+    vitK: 11
+    thiamin: 11
+    calcium: 10
+    magnesium: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.293
+    ratios:
+      oligos: 0.157
+      fructose: 3.214
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.015
+      gos_g: 0.031
+      excessFructose_g: 0.482
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 220°C (425°F) with a rack in the upper part and line a large baking sheet with baking paper.
+2. Toss the rhubarb with half the honey (about 50 g) and leave it for 10 minutes, stirring now and then, while it turns juicy.
+3. In a large bowl, whisk the flour with the rest of the honey and the baking powder.
+4. Drizzle the chilled olive oil over the flour and work it in with a fork or pastry blender until the mixture is evenly crumbly. Add the rhubarb with its juice and fold it through a few times with a spatula, then pour over the oat milk and vanilla and stir and fold just until a soft dough forms.
+5. Turn the dough onto a lightly floured surface and, with floured hands, pat it into a round about 25 cm (10 inches) across. Sprinkle with the raw honey, cut into 10 wedges and set them apart on the baking sheet.
+6. Bake for 15 to 18 minutes, until the scones are lightly coloured and a little darker at the edges. Cool on the sheet for 5 to 10 minutes and serve warm or at room temperature.
+7. Scones are best fresh; wrapped in foil they keep overnight, or freeze them for up to a month and warm them gently after thawing.

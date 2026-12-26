@@ -139,7 +139,7 @@ ingredients:
     item: hot sauce
     grams: 5
     milliliters: 4.92892
-    fdcId: 88454512
+    fdcId: 174527
     matchConfidence: high
     cooking: raw
   - raw: 75 ml water
@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1400
-    protein_g: 22.7
-    fat_g: 7.7
+    energyKcal: 334
+    energyKj: 1395
+    protein_g: 22.6
+    fat_g: 7.6
     satFat_g: 1.1
-    carbs_g: 48.4
-    fiber_g: 11.5
+    carbs_g: 48.2
+    fiber_g: 11.4
     sugar_g: 8.9
-    sodium_mg: 454
-    availableCarb_g: 36.5
+    sodium_mg: 416
+    availableCarb_g: 36.4
   glycemic:
     gi: 37
     gl: 13
@@ -178,7 +178,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -187,14 +187,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 56.9
-    lim: 7.8
+    nrf: 49.8
+    nr: 57.1
+    lim: 7.3
     penalties:
       satFat: 1.6
       freeSugar: 0.3
-      sodium: 5.9
-    coverage: 0.99
+      sodium: 5.4
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 67
@@ -216,16 +216,16 @@ nutrition:
     vitB6: 23
     magnesium: 22
     riboflavin: 20
+    vitC: 17
     vitK: 17
     vitB12: 17
     calcium: 17
     potassium: 16
-    vitC: 15
     choline: 15
     selenium: 15
     niacin: 14
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 84
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,9 +233,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.603
+    load: 12.601
     ratios:
-      oligos: 11.244
+      oligos: 11.241
       fructose: 0.584
       polyols: 2.134
       lactose: 0
@@ -257,7 +257,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

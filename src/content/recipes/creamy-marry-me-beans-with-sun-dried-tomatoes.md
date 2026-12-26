@@ -102,7 +102,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 20
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp rapeseed oil
@@ -125,15 +125,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2013
-    protein_g: 20.6
-    fat_g: 23.7
-    satFat_g: 3.6
-    carbs_g: 52.9
+    energyKcal: 479
+    energyKj: 2004
+    protein_g: 20.4
+    fat_g: 23.5
+    satFat_g: 3.3
+    carbs_g: 52.8
     fiber_g: 13.2
-    sugar_g: 12.4
-    sodium_mg: 651
+    sugar_g: 12.3
+    sodium_mg: 599
     availableCarb_g: 39.6
   glycemic:
     gi: 35
@@ -157,13 +157,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.7
+    nrf: 53.5
     nr: 64.3
-    lim: 11.6
+    lim: 10.8
     penalties:
-      satFat: 5.2
+      satFat: 4.9
       freeSugar: 0.4
-      sodium: 5.9
+      sodium: 5.4
     coverage: 0.71
     energySources:
       - name: "cannellini beans"
@@ -184,7 +184,7 @@ nutrition:
     magnesium: 33
     iron: 32
     phosphorus: 29
-    vitB6: 26
+    vitB6: 25
     zinc: 20
     calcium: 19
     vitA: 18
@@ -193,9 +193,8 @@ nutrition:
     niacin: 14
     folate: 12
     pantothenicAcid: 11
-    selenium: 10
   processing:
-    minimallyProcessedPct: 75.3
+    minimallyProcessedPct: 75.7
     ultraProcessedPct: 6.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,17 +202,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.218
+    load: 23.216
     ratios:
       oligos: 21.853
       fructose: 2.715
       polyols: 0
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 3.993
       gos_g: 0.772
       excessFructose_g: 0.407
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

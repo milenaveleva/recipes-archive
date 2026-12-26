@@ -169,7 +169,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 12 g basil leaves, fresh, torn
@@ -223,15 +223,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 635
-    energyKj: 2657
-    protein_g: 30.9
+    energyKj: 2655
+    protein_g: 30.8
     fat_g: 27.5
     satFat_g: 3.9
-    carbs_g: 77.4
+    carbs_g: 77.3
     fiber_g: 12.7
-    sugar_g: 13.8
+    sugar_g: 13.9
     sodium_mg: 733
-    availableCarb_g: 64.6
+    availableCarb_g: 64.5
   glycemic:
     gi: 49
     gl: 31
@@ -254,8 +254,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.9
-    nr: 57.5
+    nrf: 47.8
+    nr: 57.4
     lim: 9.6
     penalties:
       satFat: 3.1
@@ -274,19 +274,19 @@ nutrition:
   micronutrients:
     manganese: 167
     selenium: 147
-    copper: 94
-    vitK: 87
+    copper: 93
+    vitK: 83
     vitC: 60
     calcium: 60
     magnesium: 46
     zinc: 39
     phosphorus: 38
     thiamin: 37
-    niacin: 36
-    folate: 36
-    iron: 33
+    niacin: 35
+    folate: 35
+    iron: 32
     vitB6: 27
-    vitA: 24
+    vitA: 25
     riboflavin: 24
     pantothenicAcid: 22
     vitE: 20
@@ -297,19 +297,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.803
+    load: 3.906
     ratios:
-      oligos: 3.592
-      fructose: 2.215
+      oligos: 2.584
+      fructose: 2.408
       polyols: 0.206
       lactose: 0
     perServing:
-      fructan_g: 0.628
-      gos_g: 0.22
-      excessFructose_g: 0.332
+      fructan_g: 0.423
+      gos_g: 0.223
+      excessFructose_g: 0.361
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0.031

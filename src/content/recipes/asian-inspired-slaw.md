@@ -47,7 +47,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 8 g coriander, fresh, chopped
@@ -135,12 +135,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 98
-    energyKj: 409
-    protein_g: 1.2
+    energyKj: 408
+    protein_g: 1.1
     fat_g: 7.7
     satFat_g: 1.1
-    carbs_g: 6.9
-    fiber_g: 1.6
+    carbs_g: 6.8
+    fiber_g: 1.5
     sugar_g: 4.3
     sodium_mg: 76
     availableCarb_g: 5.2
@@ -151,7 +151,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 51
   nutriScore:
     grade: B
     points: 2
@@ -165,11 +165,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.9
-    nr: 77.9
+    nrf: 64.8
+    nr: 77.8
     lim: 13
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 4
       sodium: 3.4
     coverage: 1
@@ -183,8 +183,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 39
-    vitK: 34
+    vitC: 38
+    vitK: 32
     vitA: 13
   processing:
     minimallyProcessedPct: 99
@@ -195,16 +195,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.772
+    load: 1.563
     ratios:
-      oligos: 1.217
-      fructose: 0.892
+      oligos: 0.713
+      fructose: 0.988
       polyols: 0.218
       lactose: 0
     perServing:
-      fructan_g: 0.231
-      gos_g: 0.022
-      excessFructose_g: 0.134
+      fructan_g: 0.128
+      gos_g: 0.024
+      excessFructose_g: 0.148
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0.02

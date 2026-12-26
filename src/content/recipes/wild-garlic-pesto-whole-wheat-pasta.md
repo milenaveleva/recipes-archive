@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 150
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 1 bunch parsley
@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: grated cheese
     grams: 150
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 1 clove garlic
@@ -139,19 +139,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1152
-    energyKj: 4821
-    protein_g: 47.8
-    fat_g: 77.4
-    satFat_g: 19.5
-    carbs_g: 75.6
+    energyKcal: 1135
+    energyKj: 4749
+    protein_g: 46.2
+    fat_g: 75.6
+    satFat_g: 17.6
+    carbs_g: 75.4
     fiber_g: 10.3
-    sugar_g: 6.4
-    sodium_mg: 1301
-    availableCarb_g: 65.3
+    sugar_g: 5.8
+    sodium_mg: 910
+    availableCarb_g: 65.1
   glycemic:
-    gi: 45
-    gl: 29
+    gi: 46
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -159,7 +159,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 36
-    lim: 13.4
+    nrf: 24.4
+    nr: 35.7
+    lim: 11.2
     penalties:
-      satFat: 8.5
+      satFat: 7.8
       freeSugar: 0
-      sodium: 4.9
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 24
+        pct: 25
       - name: "olive oil"
         pct: 18
       - name: "pine nuts"
@@ -190,45 +190,45 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 226
-    selenium: 152
+    selenium: 150
     vitK: 123
-    copper: 101
-    phosphorus: 82
-    calcium: 77
+    copper: 100
+    phosphorus: 80
+    calcium: 73
     vitE: 71
-    zinc: 64
-    magnesium: 51
+    zinc: 61
+    magnesium: 50
     niacin: 38
-    riboflavin: 37
-    vitB6: 37
+    riboflavin: 36
+    vitB6: 36
     thiamin: 32
     iron: 31
-    vitA: 27
-    pantothenicAcid: 26
-    vitB12: 24
+    vitA: 25
+    pantothenicAcid: 25
+    vitB12: 21
     folate: 18
     potassium: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 63.1
-    ultraProcessedPct: 9.9
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.581
+    load: 32.566
     ratios:
       oligos: 32.15
       fructose: 0.749
       polyols: 0
-      lactose: 0.112
+      lactose: 0.083
     perServing:
       fructan_g: 6.076
       gos_g: 0.471
       excessFructose_g: 0.112
-      lactose_g: 0.112
+      lactose_g: 0.083
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

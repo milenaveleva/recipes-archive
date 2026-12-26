@@ -1,0 +1,137 @@
+---
+title: Iced White Tea with Mango
+description: Delicate chilled white tea over ice with pieces of ripe mango in every glass.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/07/horizontal-image-of-low-FODMAP-Iced-White-Tea-with-Mango-in-decorative-clear-glasses-on-dark-background.jpg
+imageAlt: Iced White Tea with Mango
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-iced-white-tea-with-mango/
+  kcalPerServing: 28
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 300 g ice cubes
+    quantity: 300
+    unit: g
+    item: ice cubes
+    grams: 300
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 960 ml white tea, brewed and chilled
+    quantity: 960
+    unit: ml
+    item: white tea
+    note: brewed and chilled
+    grams: 994.1
+    milliliters: 960
+    fdcId: 171917
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 160 g ripe mango flesh, cut into cubes or spears
+    quantity: 160
+    unit: g
+    item: ripe mango flesh
+    note: cut into cubes or spears
+    grams: 160
+    fdcId: 169910
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 26
+    energyKj: 111
+    protein_g: 0.9
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 6
+    fiber_g: 0.6
+    sugar_g: 5.5
+    sodium_mg: 4
+    availableCarb_g: 5.4
+  glycemic:
+    gi: 48
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 113
+    nr: 114.5
+    lim: 1.4
+    penalties:
+      satFat: 0.7
+      freeSugar: 0
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "ripe mango flesh"
+        pct: 91
+      - name: "white tea"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 20
+    vitC: 16
+    riboflavin: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.672
+    ratios:
+      oligos: 0.005
+      fructose: 2.67
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0
+      excessFructose_g: 1.068
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Fill clear glasses with ice and pour the chilled tea over.
+2. Drop the mango into the glasses, dividing it evenly, and serve at once.

@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 30 g pine nuts
@@ -102,15 +102,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2390
-    protein_g: 19.7
-    fat_g: 28.4
-    satFat_g: 5.3
+    energyKcal: 568
+    energyKj: 2377
+    protein_g: 19.4
+    fat_g: 28.1
+    satFat_g: 5
     carbs_g: 67.5
     fiber_g: 10.5
-    sugar_g: 5.3
-    sodium_mg: 223
+    sugar_g: 5.2
+    sodium_mg: 158
     availableCarb_g: 55.3
   glycemic:
     gi: 48
@@ -134,17 +134,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 41.7
-    lim: 6.4
+    nrf: 36
+    nr: 41.6
+    lim: 5.7
     penalties:
-      satFat: 4.7
+      satFat: 4.4
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 49
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 27
       - name: "Parmesan cheese"
@@ -158,7 +158,7 @@ nutrition:
     copper: 58
     niacin: 34
     phosphorus: 33
-    zinc: 33
+    zinc: 32
     magnesium: 31
     vitK: 28
     pantothenicAcid: 26
@@ -166,13 +166,13 @@ nutrition:
     vitE: 25
     thiamin: 25
     folate: 23
-    riboflavin: 21
+    riboflavin: 20
     iron: 18
-    calcium: 16
+    calcium: 15
     choline: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,17 +180,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.791
+    load: 20.788
     ratios:
       oligos: 4.035
       fructose: 1.157
       polyols: 17.607
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.818
       gos_g: 0.063
       excessFructose_g: 0.174
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 3.521
     method: FODMAP v1 (Varney 2017 cut-offs)

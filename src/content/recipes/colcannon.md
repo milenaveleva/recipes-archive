@@ -59,7 +59,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 250 ml oat milk, unsweetened
@@ -82,13 +82,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 279
-    energyKj: 1167
-    protein_g: 5.6
+    energyKj: 1166
+    protein_g: 5.5
     fat_g: 9.7
     satFat_g: 1.4
-    carbs_g: 44.6
-    fiber_g: 4
-    sugar_g: 3.6
+    carbs_g: 44.5
+    fiber_g: 3.9
+    sugar_g: 3.7
     sodium_mg: 30
     availableCarb_g: 40.6
   glycemic:
@@ -113,8 +113,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 40.3
+    nrf: 37.2
+    nr: 40.2
     lim: 3
     penalties:
       satFat: 2.5
@@ -132,9 +132,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB6: 44
-    vitK: 25
     copper: 25
-    vitC: 24
+    vitC: 23
+    vitK: 23
     potassium: 19
     manganese: 18
     thiamin: 14
@@ -150,19 +150,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.563
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.955
     ratios:
-      oligos: 1.428
-      fructose: 0.162
+      oligos: 0.756
+      fructose: 0.29
       polyols: 0.109
       lactose: 0
     perServing:
-      fructan_g: 0.273
-      gos_g: 0.022
-      excessFructose_g: 0.024
+      fructan_g: 0.137
+      gos_g: 0.024
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0

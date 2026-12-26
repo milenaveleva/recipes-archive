@@ -89,7 +89,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch black pepper
@@ -114,15 +114,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 954
-    energyKj: 3992
-    protein_g: 28.8
-    fat_g: 49.4
-    satFat_g: 10.2
-    carbs_g: 103.9
+    energyKcal: 948
+    energyKj: 3968
+    protein_g: 28.3
+    fat_g: 48.8
+    satFat_g: 9.5
+    carbs_g: 103.8
     fiber_g: 7.9
-    sugar_g: 13.3
-    sodium_mg: 1050
+    sugar_g: 13.1
+    sodium_mg: 919
     availableCarb_g: 96
   glycemic:
     gi: 56
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
-    nr: 29.5
-    lim: 10.1
+    nrf: 20.1
+    nr: 29.3
+    lim: 9.2
     penalties:
-      satFat: 5.3
+      satFat: 5
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -166,44 +166,43 @@ nutrition:
   micronutrients:
     vitE: 60
     copper: 59
-    riboflavin: 45
+    riboflavin: 44
     vitK: 39
     pantothenicAcid: 37
-    phosphorus: 31
+    phosphorus: 30
     vitC: 29
-    calcium: 29
-    selenium: 29
+    calcium: 28
+    selenium: 28
     magnesium: 25
     potassium: 25
     manganese: 25
     niacin: 24
     vitB6: 22
-    zinc: 20
-    vitA: 16
+    zinc: 19
+    vitA: 15
     folate: 14
     thiamin: 13
     iron: 12
-    vitB12: 10
   processing:
-    minimallyProcessedPct: 27.1
-    ultraProcessedPct: 15.9
+    minimallyProcessedPct: 27.2
+    ultraProcessedPct: 16
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.937
+    load: 16.932
     ratios:
       oligos: 13.131
       fructose: 3.459
       polyols: 4.117
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 2.276
       gos_g: 0.35
       excessFructose_g: 0.519
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0.086
       mannitol_g: 1.561
     method: FODMAP v1 (Varney 2017 cut-offs)

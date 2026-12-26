@@ -1,0 +1,242 @@
+---
+title: Shrimp Tacos
+description: Smoky chipotle-and-honey prawns seared in a hot pan, piled into charred corn tortillas with a lime-dressed cabbage slaw and a chipotle yogurt drizzle.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/06/closeup-image-Low-FOMAP-Shrimp-Tacos-with-Lime-Crema-on-wooden-board-wedges-of-lime-alongside.jpg
+imageAlt: Shrimp Tacos
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-shrimp-tacos/
+  kcalPerServing: 417
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Mexican
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 tbsp chipotle chillies in adobo sauce, divided
+    quantity: 2
+    unit: tbsp
+    item: chipotle chillies in adobo sauce
+    note: divided
+    grams: 34
+    milliliters: 29.5736
+    fdcId: 174523
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 1/4 tsp ground cumin
+    quantity: 0.25
+    unit: tsp
+    item: ground cumin
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 455 g medium or large prawns, peeled and deveined
+    quantity: 455
+    unit: g
+    item: medium or large prawns
+    note: peeled and deveined
+    grams: 455
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 113 g Greek yogurt
+    quantity: 113
+    unit: g
+    item: Greek yogurt
+    grams: 113
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 ml lime juice, divided
+    quantity: 10
+    unit: ml
+    item: lime juice
+    note: divided
+    grams: 10.2
+    milliliters: 10
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g green cabbage, shredded
+    quantity: 200
+    unit: g
+    item: green cabbage
+    note: shredded
+    grams: 200
+    fdcId: 169975
+    matchConfidence: medium
+    cooking: raw
+  - raw: 16 g spring onion greens, chopped
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 8 corn tortillas
+    quantity: 8
+    item: corn tortillas
+    grams: 208
+    fdcId: 175036
+    matchConfidence: high
+    cooking: grilled
+  - raw: 10 g coriander sprigs, fresh
+    quantity: 10
+    unit: g
+    item: coriander sprigs
+    note: fresh
+    grams: 10
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 limes, cut into wedges
+    quantity: 2
+    item: limes
+    note: cut into wedges
+    grams: 130
+    fdcId: 168155
+    matchConfidence: high
+    eatenFraction: 0.4
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 329
+    energyKj: 1377
+    protein_g: 21.9
+    fat_g: 10.5
+    satFat_g: 2.2
+    carbs_g: 39.9
+    fiber_g: 5.1
+    sugar_g: 13.8
+    sodium_mg: 275
+    availableCarb_g: 34.7
+  glycemic:
+    gi: 42
+    gl: 15
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 70
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.8
+    nr: 56
+    lim: 13.2
+    penalties:
+      satFat: 3.4
+      freeSugar: 6.2
+      sodium: 3.6
+    coverage: 1
+    energySources:
+      - name: "corn tortillas"
+        pct: 34
+      - name: "medium or large prawns"
+        pct: 25
+      - name: "garlic-infused olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 47
+    vitC: 29
+    magnesium: 23
+    vitE: 20
+    calcium: 18
+    iron: 18
+    phosphorus: 18
+    vitB6: 13
+    copper: 13
+    manganese: 13
+    riboflavin: 12
+    potassium: 12
+    selenium: 11
+  processing:
+    minimallyProcessedPct: 61.7
+    ultraProcessedPct: 3.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.117
+    ratios:
+      oligos: 0.7
+      fructose: 2.262
+      polyols: 0.137
+      lactose: 0.737
+    perServing:
+      fructan_g: 0.126
+      gos_g: 0.014
+      excessFructose_g: 0.339
+      lactose_g: 0.737
+      sorbitol_g: 0.027
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. In a medium bowl, stir together 1 tablespoon of the chipotle in adobo with the honey and cumin. Add the prawns, toss until coated and leave them to marinate while you get everything else ready.
+2. For the drizzle, mix the yogurt with the rest of the chipotle and 5 ml of the lime juice; set aside.
+3. In another bowl, toss the cabbage and spring onion greens with the remaining 5 ml lime juice.
+4. Char the tortillas one by one, either in a hot dry non-stick pan, turning once, or held with tongs over a gas flame, until lightly blistered in spots. Wrap them in a clean tea towel to keep warm.
+5. Heat the garlic-infused oil in a large frying pan or wok over high heat. Add the prawns and stir-fry for about 2 minutes, just until pink and opaque.
+6. Fill the tortillas with the prawns, top with the slaw and the chipotle yogurt, scatter over coriander and serve with lime wedges for squeezing.

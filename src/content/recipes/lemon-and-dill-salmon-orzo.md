@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: parmesan
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -122,15 +122,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1002
-    energyKj: 4193
-    protein_g: 54.2
-    fat_g: 59.7
-    satFat_g: 12.5
-    carbs_g: 67.1
+    energyKcal: 998
+    energyKj: 4174
+    protein_g: 53.8
+    fat_g: 59.2
+    satFat_g: 12
+    carbs_g: 67
     fiber_g: 8.9
-    sugar_g: 5.7
-    sodium_mg: 1046
+    sugar_g: 5.6
+    sodium_mg: 942
     availableCarb_g: 58.2
   glycemic:
     gi: 40
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 43.7
-    lim: 10.9
+    nrf: 33.3
+    nr: 43.6
+    lim: 10.3
     penalties:
-      satFat: 6.2
+      satFat: 6
       freeSugar: 0.2
-      sodium: 4.5
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -174,28 +174,28 @@ nutrition:
   micronutrients:
     vitK: 218
     selenium: 189
-    vitB12: 163
+    vitB12: 161
     manganese: 137
     niacin: 114
     vitE: 85
     vitB6: 75
     copper: 70
     vitD: 66
-    phosphorus: 66
+    phosphorus: 65
     pantothenicAcid: 58
-    vitA: 50
+    vitA: 49
     thiamin: 49
-    riboflavin: 47
     magnesium: 47
+    riboflavin: 46
     folate: 42
-    zinc: 39
+    zinc: 38
     vitC: 32
     iron: 30
-    calcium: 29
+    calcium: 28
     potassium: 25
     choline: 24
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 11.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,17 +203,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.84
+    load: 6.836
     ratios:
       oligos: 6.516
       fructose: 0.619
       polyols: 0
-      lactose: 0.03
+      lactose: 0.022
     perServing:
       fructan_g: 1.052
       gos_g: 0.306
       excessFructose_g: 0.093
-      lactose_g: 0.03
+      lactose_g: 0.022
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -92,15 +92,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 759
-    energyKj: 3176
-    protein_g: 29.9
-    fat_g: 42.4
-    satFat_g: 12.9
-    carbs_g: 73.2
+    energyKcal: 755
+    energyKj: 3157
+    protein_g: 29.4
+    fat_g: 41.9
+    satFat_g: 12.4
+    carbs_g: 73.1
     fiber_g: 9.1
-    sugar_g: 4.8
-    sodium_mg: 466
+    sugar_g: 4.6
+    sodium_mg: 362
     availableCarb_g: 64
   glycemic:
     gi: 44
@@ -124,13 +124,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.6
-    nr: 37.9
-    lim: 11.3
+    nrf: 27.3
+    nr: 37.8
+    lim: 10.5
     penalties:
-      satFat: 8.5
-      freeSugar: 0.1
-      sodium: 2.7
+      satFat: 8.2
+      freeSugar: 0.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -146,12 +146,12 @@ nutrition:
     selenium: 133
     copper: 72
     vitK: 63
-    phosphorus: 51
-    vitB12: 47
+    phosphorus: 50
     riboflavin: 45
-    calcium: 44
-    zinc: 44
+    vitB12: 45
+    calcium: 43
     magnesium: 43
+    zinc: 43
     niacin: 35
     pantothenicAcid: 30
     vitE: 28
@@ -163,7 +163,7 @@ nutrition:
     vitC: 18
     potassium: 14
   processing:
-    minimallyProcessedPct: 69.3
+    minimallyProcessedPct: 69.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -171,17 +171,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.4
+    load: 3.396
     ratios:
       oligos: 2.992
       fructose: 0.517
       polyols: 0
-      lactose: 0.3
+      lactose: 0.292
     perServing:
       fructan_g: 0.591
       gos_g: 0.1
       excessFructose_g: 0.078
-      lactose_g: 0.3
+      lactose_g: 0.292
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

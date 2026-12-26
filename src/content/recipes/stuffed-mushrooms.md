@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: grated cheese
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 10 g parsley, fresh
@@ -120,15 +120,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 467
-    protein_g: 6.9
-    fat_g: 7
-    satFat_g: 2.1
-    carbs_g: 5.9
+    energyKcal: 110
+    energyKj: 460
+    protein_g: 6.7
+    fat_g: 6.8
+    satFat_g: 1.9
+    carbs_g: 5.8
     fiber_g: 1.5
     sugar_g: 1.6
-    sodium_mg: 163
+    sodium_mg: 121
     availableCarb_g: 4.3
   glycemic:
     gi: 22
@@ -137,7 +137,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 17
   nutriScore:
     grade: A
     points: -4
@@ -145,41 +145,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.7
-    nr: 61.4
-    lim: 15.6
+    score: 7
+    band: high
+    nrf: 48
+    nr: 61.3
+    lim: 13.3
     penalties:
-      satFat: 9.3
+      satFat: 8.5
       freeSugar: 0
-      sodium: 6.3
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "grated cheese"
-        pct: 30
+        pct: 29
       - name: "rapeseed oil"
         pct: 23
       - name: "mushrooms"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 32
     vitK: 31
-    riboflavin: 30
+    riboflavin: 29
     pantothenicAcid: 26
     selenium: 23
     niacin: 18
-    vitA: 13
     phosphorus: 13
+    vitA: 12
   processing:
-    minimallyProcessedPct: 70.3
+    minimallyProcessedPct: 71.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,17 +187,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.195
+    load: 7.194
     ratios:
       oligos: 5.182
       fructose: 0.671
       polyols: 3.343
-      lactose: 0.012
+      lactose: 0.009
     perServing:
       fructan_g: 0.981
       gos_g: 0.055
       excessFructose_g: 0.101
-      lactose_g: 0.012
+      lactose_g: 0.009
       sorbitol_g: 0.068
       mannitol_g: 1.269
     method: FODMAP v1 (Varney 2017 cut-offs)

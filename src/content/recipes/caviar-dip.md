@@ -48,7 +48,7 @@ ingredients:
     note: minced
     grams: 6
     milliliters: 14.7868
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 5 ml lemon juice
@@ -123,7 +123,7 @@ nutrition:
     penalties:
       satFat: 21.6
       freeSugar: 0
-      sodium: 6.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -143,16 +143,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.798
+    load: 0.772
     ratios:
-      oligos: 0.216
-      fructose: 0.007
+      oligos: 0.153
+      fructose: 0.019
       polyols: 0
       lactose: 0.686
     perServing:
-      fructan_g: 0.026
+      fructan_g: 0.013
       gos_g: 0.027
-      excessFructose_g: 0.001
+      excessFructose_g: 0.003
       lactose_g: 0.686
       sorbitol_g: 0
       mannitol_g: 0

@@ -65,8 +65,6 @@ ingredients:
     item: sumac
     grams: 2.3
     milliliters: 3.69669
-    fdcId: 9000115
-    matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
   - raw: ½ tsp paprika

@@ -1,0 +1,323 @@
+---
+title: Spicy Sichuan Noodles and Shrimp Salad
+description: A big platter of chilled rice noodles and ginger-poached prawns with shredded carrot, cucumber and bean sprouts, all tossed in a fiery chilli oil, black vinegar and soy dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/04/side-view-of-Low-FODMAP-Spicy-Sichuan-Noodles-and-Shrimp-Salad-against-turquoise-bakcground.jpg
+imageAlt: Spicy Sichuan Noodles and Shrimp Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-spicy-sichuan-noodles-and-shrimp-salad/
+  kcalPerServing: 321
+servings: 6
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Chinese
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 tbsp garlic-infused olive oil
+    group: Dressing
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp toasted sesame oil
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp red pepper flakes
+    group: Dressing
+    quantity: 1
+    unit: tsp
+    item: red pepper flakes
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 ml low-sodium soy sauce
+    group: Dressing
+    quantity: 75
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 68.5
+    milliliters: 75
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp Chinese black vinegar
+    group: Dressing
+    quantity: 3
+    unit: tbsp
+    item: Chinese black vinegar
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp vegetable stock
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: vegetable stock
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp rice vinegar
+    group: Dressing
+    quantity: 1
+    unit: tsp
+    item: rice vinegar
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 g fresh ginger, minced
+    group: Dressing
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: minced
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tbsp honey
+    group: Dressing
+    quantity: 0.5
+    unit: tbsp
+    item: honey
+    grams: 14.1
+    milliliters: 7.3934
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 480 g brown rice noodles, 3 mm wide
+    group: Noodles & Shrimp
+    quantity: 480
+    unit: g
+    item: brown rice noodles
+    note: 3 mm wide
+    grams: 480
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 680 g medium raw prawns, peeled, deveined and patted dry
+    group: Noodles & Shrimp
+    quantity: 680
+    unit: g
+    item: medium raw prawns
+    note: peeled, deveined and patted dry
+    grams: 680
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: boiled
+  - raw: 32 g spring onion greens, minced, divided
+    group: Noodles & Shrimp
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: minced, divided
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp vegetable stock, for the marinade
+    group: Noodles & Shrimp
+    quantity: 2
+    unit: tbsp
+    item: vegetable stock
+    note: for the marinade
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp rice vinegar, for the marinade
+    group: Noodles & Shrimp
+    quantity: 1
+    unit: tsp
+    item: rice vinegar
+    note: for the marinade
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 9 g fresh ginger, minced
+    group: Noodles & Shrimp
+    quantity: 9
+    unit: g
+    item: fresh ginger
+    note: minced
+    grams: 9
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 carrots, peeled and cut into long thin strips
+    group: Noodles & Shrimp
+    quantity: 3
+    item: carrots
+    note: peeled and cut into long thin strips
+    grams: 180
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 English cucumber (15 cm), peeled, seeded, cut into thin strips and squeezed dry
+    group: Noodles & Shrimp
+    quantity: 1
+    item: English cucumber (15 cm)
+    note: peeled, seeded, cut into thin strips and squeezed dry
+    grams: 200
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 g mung bean sprouts
+    group: Noodles & Shrimp
+    quantity: 150
+    unit: g
+    item: mung bean sprouts
+    grams: 150
+    fdcId: 169957
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 539
+    energyKj: 2257
+    protein_g: 23.9
+    fat_g: 17.1
+    satFat_g: 2.8
+    carbs_g: 73.6
+    fiber_g: 4.6
+    sugar_g: 9.2
+    sodium_mg: 608
+    availableCarb_g: 69
+  glycemic:
+    gi: 64
+    gl: 44
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 4
+    band: low
+    nrf: 30
+    nr: 39.4
+    lim: 9.4
+    penalties:
+      satFat: 2.6
+      freeSugar: 1.9
+      sodium: 4.9
+    coverage: 1
+    energySources:
+      - name: "brown rice noodles"
+        pct: 54
+      - name: "garlic-infused olive oil"
+        pct: 15
+      - name: "medium raw prawns"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 111
+    niacin: 37
+    magnesium: 37
+    copper: 35
+    thiamin: 34
+    vitA: 30
+    vitB6: 28
+    vitK: 27
+    vitE: 26
+    selenium: 26
+    phosphorus: 23
+    iron: 20
+    pantothenicAcid: 19
+    zinc: 19
+    potassium: 14
+    riboflavin: 13
+    calcium: 12
+    folate: 11
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 98.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.988
+    ratios:
+      oligos: 1.398
+      fructose: 1.817
+      polyols: 0.473
+      lactose: 0
+    perServing:
+      fructan_g: 0.239
+      gos_g: 0.073
+      excessFructose_g: 0.272
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0.093
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. For the dressing, warm the garlic-infused oil and sesame oil in a small pan over medium heat until hot but not bubbling. Take off the heat, stir in the chilli flakes and leave to infuse for at least 10 minutes. Whisk in the soy sauce, black vinegar, stock, rice vinegar, ginger and honey until the honey dissolves. The dressing keeps in a sealed jar in the fridge for a week.
+2. Bring a large pot of water to the boil, stir in the noodles to separate them, then cover, take off the heat and leave for about 6 minutes, stirring often, until just tender. Drain, rinse under cold water and put them in a large bowl. Keep the pot.
+3. Meanwhile, toss the prawns in a non-metallic bowl with 2 tablespoons of the spring onion greens, the stock, rice vinegar and ginger, and leave for 10 minutes.
+4. Fill the pot with fresh water and bring it to the boil. Add the prawns, lower the heat and poach just until pink and opaque. Drain well.
+5. Toss the noodles with enough dressing to coat and arrange them on a platter. Coat the prawns with a little dressing in the same bowl and pile them in the middle of the noodles. Finally toss the carrot, cucumber and bean sprouts with some dressing and arrange them around the prawns.
+6. Scatter the rest of the spring onion greens over and serve, with any extra dressing on the side.
+7. The chilli flakes carry all the heat, so add more or fewer to taste.

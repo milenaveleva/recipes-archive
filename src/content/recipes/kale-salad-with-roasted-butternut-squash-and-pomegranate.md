@@ -92,7 +92,7 @@ ingredients:
     item: Parmesan cheese
     note: finely grated
     grams: 100
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 174 g pomegranate seeds
@@ -105,15 +105,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
-    protein_g: 7.8
-    fat_g: 14.6
-    satFat_g: 3.2
+    energyKcal: 224
+    energyKj: 939
+    protein_g: 7.7
+    fat_g: 14.4
+    satFat_g: 3
     carbs_g: 20.3
     fiber_g: 5.6
-    sugar_g: 6.6
-    sodium_mg: 212
+    sugar_g: 6.5
+    sodium_mg: 169
     availableCarb_g: 14.7
   glycemic:
     gi: 48
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 105.2
-    nr: 117.8
-    lim: 12.6
+    nrf: 106.9
+    nr: 118.3
+    lim: 11.4
     penalties:
-      satFat: 7.2
+      satFat: 6.8
       freeSugar: 1.4
-      sodium: 4.1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -161,20 +161,20 @@ nutrition:
     manganese: 43
     vitE: 23
     copper: 22
-    calcium: 21
     riboflavin: 20
+    calcium: 20
     magnesium: 20
     folate: 17
     thiamin: 15
     vitB6: 15
-    phosphorus: 15
     pantothenicAcid: 14
+    phosphorus: 14
     potassium: 14
     niacin: 13
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.31
+    load: 5.308
     ratios:
       oligos: 0.884
       fructose: 1.526
       polyols: 3.336
-      lactose: 0.012
+      lactose: 0.009
     perServing:
       fructan_g: 0.134
       gos_g: 0.07
       excessFructose_g: 0.229
-      lactose_g: 0.012
+      lactose_g: 0.009
       sorbitol_g: 0.047
       mannitol_g: 1.288
     method: FODMAP v1 (Varney 2017 cut-offs)

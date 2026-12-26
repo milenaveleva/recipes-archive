@@ -1,0 +1,277 @@
+---
+title: Roasted Carrot Tahini Soup
+description: Oven-caramelised carrots blended with vegetable broth, tahini, coconut milk and warm spices into a silky soup, sharpened with lime.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2025/01/Low-FODMAP-Roasted-Carrot-Tahini-Soup-in-a-ceramic-bowl-on-teal-background-with-spoon-inserted.jpg
+imageAlt: Roasted Carrot Tahini Soup
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-roasted-carrot-tahini-soup/
+  kcalPerServing: 346
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Middle Eastern
+course: Soup
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 680 g carrots, peeled and cut into small chunks
+    quantity: 680
+    unit: g
+    item: carrots
+    note: peeled and cut into small chunks
+    grams: 680
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 32 g spring onion greens, roughly chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: roughly chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 g leek, roughly chopped
+    quantity: 15
+    unit: g
+    item: leek
+    note: roughly chopped
+    grams: 15
+    fdcId: 169246
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 960 ml vegetable stock, divided
+    quantity: 960
+    unit: ml
+    item: vegetable stock
+    note: divided
+    grams: 896.7
+    milliliters: 960
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 120 ml reduced-fat coconut milk, well stirred
+    quantity: 120
+    unit: ml
+    item: reduced-fat coconut milk
+    note: well stirred
+    grams: 121.7
+    milliliters: 120
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 75 ml tahini, well stirred
+    quantity: 75
+    unit: ml
+    item: tahini
+    note: well stirred
+    grams: 76.1
+    milliliters: 75
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/4 tsp ground coriander
+    quantity: 0.25
+    unit: tsp
+    item: ground coriander
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/4 tsp curry powder
+    quantity: 0.25
+    unit: tsp
+    item: curry powder
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/4 tsp ground ginger
+    quantity: 0.25
+    unit: tsp
+    item: ground ginger
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/8 tsp ground cardamom
+    quantity: 0.125
+    unit: tsp
+    item: ground cardamom
+    grams: 0.2
+    milliliters: 0.616115
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/8 tsp ground turmeric
+    quantity: 0.125
+    unit: tsp
+    item: ground turmeric
+    grams: 0.4
+    milliliters: 0.616115
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 ml lime juice
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g pumpkin seeds, toasted
+    quantity: 15
+    unit: g
+    item: pumpkin seeds
+    note: toasted
+    grams: 15
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 301
+    energyKj: 1261
+    protein_g: 7.1
+    fat_g: 21
+    satFat_g: 5
+    carbs_g: 25.8
+    fiber_g: 7.2
+    sugar_g: 10.3
+    sodium_mg: 799
+    availableCarb_g: 18.6
+  glycemic:
+    gi: 33
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 8
+    band: high
+    nrf: 72.8
+    nr: 92.9
+    lim: 20.2
+    penalties:
+      satFat: 8.3
+      freeSugar: 0.4
+      sodium: 11.5
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 36
+      - name: "carrots"
+        pct: 23
+      - name: "garlic-infused olive oil"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 155
+    copper: 56
+    manganese: 40
+    vitK: 36
+    thiamin: 31
+    phosphorus: 22
+    niacin: 20
+    riboflavin: 19
+    vitB6: 18
+    magnesium: 17
+    vitE: 16
+    potassium: 16
+    zinc: 16
+    pantothenicAcid: 15
+    vitC: 12
+    folate: 12
+    calcium: 12
+    iron: 12
+  processing:
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.318
+    ratios:
+      oligos: 7.278
+      fructose: 0.38
+      polyols: 1.7
+      lactose: 0
+    perServing:
+      fructan_g: 1.319
+      gos_g: 0.278
+      excessFructose_g: 0.057
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.34
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the middle of the oven and heat it to 200°C (400°F).
+2. Toss the carrots, spring onion greens and leek with the oil and a good grinding of pepper, then spread them out on a large baking sheet.
+3. Roast for 20 to 25 minutes, until the carrots are tender and just starting to caramelise at the edges; watch that they don't scorch.
+4. Blend half the vegetables with roughly half the stock until smooth and pour into a saucepan. Blend the rest of the vegetables and stock with the tahini, coconut milk and spices and add to the pan. Stir in the lime juice and season with pepper.
+5. Warm the soup over low to medium heat until hot, then ladle into bowls and scatter pumpkin seeds over. It keeps in a sealed container in the fridge for up to 3 days.

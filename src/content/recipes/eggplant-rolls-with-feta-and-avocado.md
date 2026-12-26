@@ -72,7 +72,7 @@ ingredients:
     item: parmesan cheese
     grams: 5
     milliliters: 14.7868
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh parsley
@@ -96,14 +96,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 412
-    energyKj: 1725
+    energyKj: 1724
     protein_g: 14.6
-    fat_g: 34.7
+    fat_g: 34.6
     satFat_g: 13.1
     carbs_g: 14.1
     fiber_g: 7.9
     sugar_g: 6.4
-    sodium_mg: 1498
+    sodium_mg: 1489
     availableCarb_g: 6
   glycemic:
     gi: 10
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.3
+    nrf: 8.4
     nr: 39.9
-    lim: 31.7
+    lim: 31.6
     penalties:
-      satFat: 15.9
+      satFat: 15.8
       freeSugar: 0
-      sodium: 15.8
+      sodium: 15.7
     coverage: 0.94
     energySources:
       - name: "feta cheese"
@@ -162,9 +162,9 @@ nutrition:
     potassium: 15
     vitC: 14
     vitA: 12
-    magnesium: 12
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 49.1
+    minimallyProcessedPct: 49.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

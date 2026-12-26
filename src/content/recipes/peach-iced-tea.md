@@ -1,0 +1,164 @@
+---
+title: Peach Iced Tea
+description: A homemade peach syrup, simmered from fresh fruit and pressed through a sieve, stirred into glasses of chilled black tea over ice.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/06/peach-iced-tea-in-tall-glasses-with-silver-spoons-against-white-backdrop_.jpg
+imageAlt: Peach Iced Tea
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-peach-iced-tea/
+  kcalPerServing: 53
+servings: 16
+prepTime: PT15M
+cookTime: PT5M
+totalTime: PT20M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 400 g peaches, pitted and chopped, skin on
+    group: Peach Syrup
+    quantity: 400
+    unit: g
+    item: peaches
+    note: pitted and chopped, skin on
+    grams: 400
+    fdcId: 169928
+    matchConfidence: high
+    eatenFraction: 0.7
+    cooking: boiled
+  - raw: 240 ml water
+    group: Peach Syrup
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 112 g honey
+    group: Peach Syrup
+    quantity: 112
+    unit: g
+    item: honey
+    grams: 112
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2880 ml black tea, brewed and chilled
+    group: To Serve
+    quantity: 2880
+    unit: ml
+    item: black tea
+    note: brewed and chilled
+    grams: 2880
+    milliliters: 2880
+    fdcId: 173227
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1600 g ice cubes
+    group: To Serve
+    quantity: 1600
+    unit: g
+    item: ice cubes
+    grams: 1600
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 30
+    energyKj: 125
+    protein_g: 0.2
+    fat_g: 0
+    satFat_g: 0
+    carbs_g: 8
+    fiber_g: 0.3
+    sugar_g: 7.2
+    sodium_mg: 8
+    availableCarb_g: 7.6
+  glycemic:
+    gi: 58
+    gl: 4
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -8.5
+    nr: 31.2
+    lim: 39.7
+    penalties:
+      satFat: 0.1
+      freeSugar: 38.4
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 71
+      - name: "peaches"
+        pct: 23
+      - name: "black tea"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 18
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.776
+    ratios:
+      oligos: 0.338
+      fructose: 2.422
+      polyols: 0.185
+      lactose: 0
+    perServing:
+      fructan_g: 0.067
+      gos_g: 0.001
+      excessFructose_g: 0.363
+      lactose_g: 0
+      sorbitol_g: 0.053
+      mannitol_g: 0.022
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Wash, pit and chop the peaches; you need 400 g of fruit. Put them in a non-reactive saucepan with the water and honey, stir and heat gently over medium heat until bubbling. Let it bubble softly for 5 minutes, stirring now and then, then take off the heat and leave to steep for 30 minutes.
+2. Mash the fruit as finely as you can with a potato masher, then push it through a fine sieve set over a bowl with a spatula, pressing hard to get out as much purée as possible. Discard the solids, or stir them into porridge or yogurt.
+3. You should have just under 480 ml of honey; it keeps in a sealed container in the fridge for up to a week.
+4. For each drink, fill a glass with ice, pour in about 180 ml of chilled tea and stir in about 2 tablespoons of the peach honey. Serve straight away.

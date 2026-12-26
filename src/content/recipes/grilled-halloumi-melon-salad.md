@@ -68,7 +68,7 @@ ingredients:
     note: chopped
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     eatenFraction: 0.75
     cooking: raw
@@ -135,11 +135,11 @@ nutrition:
     protein_g: 10.7
     fat_g: 21
     satFat_g: 9.2
-    carbs_g: 17.2
+    carbs_g: 17.1
     fiber_g: 1.7
     sugar_g: 15.6
     sodium_mg: 534
-    availableCarb_g: 15.5
+    availableCarb_g: 15.4
   glycemic:
     gi: 56
     gl: 9
@@ -162,7 +162,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.7
+    nrf: 31.6
     nr: 55.4
     lim: 23.7
     penalties:
@@ -184,14 +184,14 @@ nutrition:
     calcium: 26
     vitA: 24
     phosphorus: 22
-    vitK: 19
     selenium: 19
+    vitK: 18
     zinc: 13
-    potassium: 11
     vitE: 10
     riboflavin: 10
     vitB6: 10
     folate: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 52
     ultraProcessedPct: 0
@@ -201,16 +201,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.995
+    load: 4.96
     ratios:
-      oligos: 2.049
-      fructose: 3.743
+      oligos: 1.936
+      fructose: 3.765
       polyols: 0
       lactose: 0.455
     perServing:
-      fructan_g: 0.409
+      fructan_g: 0.386
       gos_g: 0.001
-      excessFructose_g: 0.561
+      excessFructose_g: 0.565
       lactose_g: 0.455
       sorbitol_g: 0
       mannitol_g: 0

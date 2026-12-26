@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic
@@ -114,15 +114,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2322
-    protein_g: 22.3
-    fat_g: 22.6
-    satFat_g: 7.3
+    energyKcal: 552
+    energyKj: 2310
+    protein_g: 22
+    fat_g: 22.3
+    satFat_g: 7
     carbs_g: 72.6
     fiber_g: 8.8
-    sugar_g: 5.4
-    sodium_mg: 282
+    sugar_g: 5.3
+    sodium_mg: 217
     availableCarb_g: 63.8
   glycemic:
     gi: 48
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 36.2
-    lim: 8.9
+    nrf: 27.9
+    nr: 36.1
+    lim: 8.1
     penalties:
-      satFat: 6.6
+      satFat: 6.4
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -169,22 +169,22 @@ nutrition:
     copper: 90
     riboflavin: 53
     niacin: 46
-    phosphorus: 41
+    phosphorus: 40
     pantothenicAcid: 39
-    zinc: 36
+    zinc: 35
     magnesium: 29
     thiamin: 26
-    vitB6: 25
-    calcium: 25
+    vitB6: 24
+    calcium: 24
     vitK: 22
-    vitB12: 20
     iron: 20
+    vitB12: 19
     folate: 18
     vitE: 17
     potassium: 14
     vitA: 13
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 77.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,17 +192,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.731
+    load: 15.728
     ratios:
       oligos: 13.294
       fructose: 1.398
       polyols: 3.321
-      lactose: 0.154
+      lactose: 0.149
     perServing:
       fructan_g: 2.616
       gos_g: 0.098
       excessFructose_g: 0.21
-      lactose_g: 0.154
+      lactose_g: 0.149
       sorbitol_g: 0.069
       mannitol_g: 1.259
     method: FODMAP v1 (Varney 2017 cut-offs)
